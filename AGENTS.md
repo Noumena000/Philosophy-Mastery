@@ -1,0 +1,2 @@
+# Development instructions
+Read PEDAGOGICAL_STANDARDS.md and PROGRESS.md before editing. Preserve stable lesson IDs, storage namespace and relative paths. Work in tested increments. Never report planned content as implemented or internal review as independent review. Use original or appropriately licensed content only. Keep the site static, accessible, untimed by default and free of tracking. Do not modify other repositories.

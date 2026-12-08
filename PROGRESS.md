@@ -1,0 +1,2 @@
+# Initial development checkpoint
+Four introductory lessons, local bookmarks/notes, untimed formative checks and reflection prompts. Remaining 20 introductory lessons and 19 courses are planned. Next: deepen and independently review lessons 1–4, then develop lessons 5–8 and the primary-text library. Add formal argument mapping, spaced repetition, export and offline support later. Native mobile/browser/accessibility and independent scholarly review are outstanding. Deployment must be verified separately.
