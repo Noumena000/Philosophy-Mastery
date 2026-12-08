@@ -1,2 +1,2 @@
 # Test status
-Added a Node content-integrity test suite (`node --test tests/content.test.cjs`). It has not been executed in a Node runtime during this connector-only checkpoint. Browser regression and accessibility checks remain outstanding. Academic accuracy and external references require separate review.
+Node content integrity suite expanded for 12 lessons and 24 flashcards. Runtime test execution, browser regression, accessibility and independent academic review remain outstanding. Run `node --test tests/content.test.cjs` and `node --check app.js` and `node --check learning-tools.js` before release.

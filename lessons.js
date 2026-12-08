@@ -340,3 +340,338 @@ window.PHILOSOPHY_LESSONS.push(...[
     ]
   }
 ]);
+
+window.PHILOSOPHY_LESSONS.push(...[
+  {
+    "id": "intro-09",
+    "title": "The Nature of Knowledge",
+    "objectives": [
+      "Distinguish belief, truth and justification.",
+      "Explain why epistemic luck challenges a traditional account of knowledge.",
+      "Evaluate a proposed response to the Gettier problem."
+    ],
+    "sections": [
+      [
+        "Knowing versus guessing",
+        "Suppose you leave home without checking the weather and guess that it is raining downtown. Your guess turns out to be correct. A friend checked a live weather camera and reached the same conclusion. Both of you believe something true, but your friend seems to know something that you merely guessed. What explains this difference? Epistemology is the branch of philosophy concerned with knowledge, justification and related questions about belief."
+      ],
+      [
+        "Three proposed conditions",
+        "A belief is a person's acceptance of a proposition as true. A proposition is the content of a claim, such as the claim that it is raining downtown. Truth concerns whether that claim is actually correct. Justification concerns whether accepting it is adequately supported by reasons or evidence. A familiar traditional analysis proposes that a person knows a proposition if and only if the person believes it, it is true, and the person's belief is justified. This is called the justified true belief (JTB) account. It is a useful starting point, not an uncontested definition."
+      ],
+      [
+        "Worked comparison: the stopped clock",
+        "You consult a clock that normally works and reads noon. It really is noon, but unknown to you the clock stopped exactly twelve hours earlier. You believe the correct time and have what seems to be ordinary evidence. Yet your belief is accurate by coincidence. Compare this with an otherwise identical working clock: in that case, the mechanism connects your evidence to the actual time. The stopped-clock example illustrates epistemic luck: a belief's being true in a way that seems accidental relative to the believer's evidence. Whether the stopped-clock believer is justified depends partly on one's account of justification."
+      ],
+      [
+        "The Gettier challenge",
+        "In his 1963 paper, Edmund Gettier presented cases intended to show that justified true belief may not be sufficient for knowledge. Consider this original teaching example: a student has strong but misleading evidence that a classmate owns a blue bicycle, and therefore believes someone in the class owns a blue bicycle. The classmate actually owns none, but another student happens to own one. The general belief is true for a reason different from the one on which it was based. If it is justified, the JTB conditions are satisfied, yet knowledge appears absent. The example is an adaptation of the structure of Gettier cases, not a quotation from Gettier's paper."
+      ],
+      [
+        "Necessary and sufficient conditions",
+        "A necessary condition must hold for a target property to hold. A sufficient condition guarantees that property. If knowledge requires truth, truth is necessary for knowledge; it is not sufficient, because a lucky guess can be true. Gettier cases challenge the joint sufficiency of belief, truth and justification rather than showing that truth is unnecessary. To answer this challenge, one might add a condition excluding certain kinds of luck or revise the analysis itself."
+      ],
+      [
+        "Compare possible responses",
+        "A no-false-lemmas proposal seeks to exclude beliefs inferred from false premises. Reliabilism emphasizes suitably reliable belief-forming processes. Safety approaches ask, roughly, whether the belief could easily have been false in relevant nearby circumstances. These approaches face different counterexamples and require precise formulations. For instance, a generally reliable clock might fail on this occasion. Merely labeling a process reliable does not settle every question about knowledge."
+      ],
+      [
+        "Advanced exploration",
+        "Internalist theories of epistemic justification typically emphasize factors accessible to the subject or belonging to the subject's mental life; externalist theories permit relevant factors beyond that perspective. A person consulting a stopped clock may be indistinguishable from a person consulting a working clock from the inside. This creates a useful test of competing accounts. Do not equate internalism with skepticism or externalism with the claim that evidence never matters."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "intro-09-a",
+        "question": "A person correctly guesses a fact without any evidence. Which conclusion is best supported?",
+        "options": [
+          "The person's belief is true, but truth alone does not establish knowledge.",
+          "The person must have knowledge because the fact is true.",
+          "The person's belief is false because it is unjustified."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Truth and the adequacy of the grounds for belief are distinct.",
+          "This confuses a necessary condition with a sufficient condition.",
+          "A lack of justification does not make a proposition false."
+        ]
+      },
+      {
+        "id": "intro-09-b",
+        "question": "What is the central challenge posed by Gettier-style cases?",
+        "options": [
+          "Knowledge never requires truth.",
+          "All justified beliefs are false.",
+          "Justified true belief may fail to be sufficient for knowledge."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Gettier cases need not reject truth as a requirement.",
+          "The cases specifically involve beliefs that are true.",
+          "Correct. They motivate an account of knowledge that addresses epistemic luck."
+        ]
+      }
+    ],
+    "reflection": "Invent a case of a true belief reached through misleading evidence. Identify its belief, truth and possible justification separately. Explain whether it is knowledge, then consider one objection to your judgment.",
+    "model": "A person reads a normally accurate sign saying a train leaves at nine. The schedule changed, but a separate special train happens to leave at nine. The person's belief may be true and reasonably supported by apparent evidence yet accidentally true. A critic might deny justification if the sign was unreliable or argue that the relevant proposition needs to be specified more precisely.",
+    "references": [
+      [
+        "Stanford Encyclopedia of Philosophy: The Analysis of Knowledge",
+        "https://plato.stanford.edu/entries/knowledge-analysis/"
+      ],
+      [
+        "Stanford Encyclopedia of Philosophy: Epistemology",
+        "https://plato.stanford.edu/entries/epistemology/"
+      ]
+    ]
+  },
+  {
+    "id": "intro-10",
+    "title": "Skepticism and Certainty",
+    "objectives": [
+      "Distinguish ordinary doubt from philosophical skepticism.",
+      "Reconstruct a skeptical argument using explicit premises.",
+      "Compare responses without assuming certainty is necessary for knowledge."
+    ],
+    "sections": [
+      [
+        "When doubt is reasonable",
+        "You receive a message supposedly from a friend asking for money. The message could be genuine, or someone could have compromised the account. You call the friend to check. Ordinary doubt motivates a practical investigation; it is limited to a claim and can sometimes be resolved by additional evidence. Philosophical skepticism asks whether much more general classes of belief can be justified or known."
+      ],
+      [
+        "Possibility versus evidence",
+        "A skeptical hypothesis describes a possibility that threatens a class of knowledge claims. Perhaps an unusually vivid dream presents an apparently ordinary room. The possibility of dreaming does not by itself establish that you are dreaming. To derive a skeptical conclusion, an argument must connect the inability to exclude the hypothesis with the alleged absence of knowledge. The connection is philosophically controversial."
+      ],
+      [
+        "Worked reconstruction",
+        "Let P be 'I am sitting at a desk' and H be 'I am only dreaming that I am sitting at a desk and am not actually at one.' P entails not-H in this stipulated case. A skeptic might argue: (1) If I know P, then I can know not-H, given that I understand the entailment; (2) I cannot know not-H; therefore (3) I do not know P. The argument has the valid form if A then B; not-B; therefore not-A. Its conclusion depends on the truth of both premises, not merely its logical form."
+      ],
+      [
+        "Where the disagreement lies",
+        "The first premise appeals to a qualified closure principle: knowledge can extend to recognized consequences under appropriate conditions. The second says that the skeptical alternative cannot be ruled out in the relevant epistemic sense. A critic may reject the second premise, challenge the formulation or application of closure, or question whether ordinary knowledge requires the ability to exclude every imaginable alternative. Rejecting skepticism requires reasons, not merely pointing out that it seems impractical."
+      ],
+      [
+        "Certainty and fallibilism",
+        "Certainty can mean complete absence of subjective doubt or a very strong epistemic status. These meanings should not be confused: people can feel certain and still be mistaken. Fallibilism is the view, broadly, that knowledge can be compatible with some possibility of error. A fallibilist may know a train's departure time from dependable evidence without having an absolutely infallible guarantee."
+      ],
+      [
+        "Descartes and methodical doubt",
+        "In the Meditations, Descartes uses systematic doubt as a method for seeking secure foundations. He considers sensory error, dreaming and a powerful deceiver. His project is not simply to defend permanent skepticism; it attempts to discover what can withstand the doubt and rebuild knowledge. A reader should distinguish a skeptical method from a skeptical conclusion."
+      ],
+      [
+        "Advanced exploration",
+        "Moorean responses can reverse the direction of a skeptical argument, treating ordinary knowledge as more credible than a skeptical premise. Contextualist approaches examine whether the standards for attributing knowledge shift with conversational context. Other responses question the skeptic's requirements for evidence. None is automatically decisive merely because it has a name; compare what each must explain and what assumptions it introduces."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "intro-10-a",
+        "question": "Why does the mere possibility of a dream not establish that ordinary knowledge is impossible?",
+        "options": [
+          "Dreams never occur.",
+          "An additional premise is needed connecting that possibility to a failure of knowledge.",
+          "Every ordinary belief is infallible."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Dreams occur; their existence is not the issue.",
+          "Correct. The skeptic needs an epistemic principle, not just an imagined possibility.",
+          "Ordinary knowledge need not be treated as infallible."
+        ]
+      },
+      {
+        "id": "intro-10-b",
+        "question": "A person has reliable evidence but acknowledges a remote possibility of error. Which view most clearly allows this person to know?",
+        "options": [
+          "Fallibilism.",
+          "The requirement of absolute infallibility.",
+          "The claim that no beliefs are true."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Fallibilism allows knowledge despite some possibility of error.",
+          "An infallibility requirement would exclude the stipulated possibility.",
+          "Truth and knowledge are different, but denying all truth would not support this case."
+        ]
+      }
+    ],
+    "reflection": "Reconstruct the skeptical desk argument, then write one objection to a specific premise. Explain why your objection addresses that premise rather than merely restating your preferred conclusion.",
+    "model": "One may challenge premise 2 by arguing that perception and background evidence provide sufficient grounds for rejecting the dream hypothesis in ordinary circumstances. The skeptic can reply that the same apparent evidence is available in the dream. The dispute concerns what kind of evidence is required for knowledge.",
+    "references": [
+      [
+        "Stanford Encyclopedia of Philosophy: Skepticism",
+        "https://plato.stanford.edu/entries/skepticism/"
+      ],
+      [
+        "Descartes, Meditations (public-domain editions search)",
+        "https://www.gutenberg.org/ebooks/search/?query=Descartes+Meditations"
+      ]
+    ]
+  },
+  {
+    "id": "intro-11",
+    "title": "Rationalism and Empiricism",
+    "objectives": [
+      "Distinguish a priori and a posteriori justification.",
+      "Explain the central dispute between rationalism and empiricism.",
+      "Avoid treating the traditions as mutually exclusive stereotypes."
+    ],
+    "sections": [
+      [
+        "Two ways of finding out",
+        "To discover whether a particular apple is red, you normally look at it or consult observational evidence. To establish that seven plus five equals twelve, you can reason through arithmetic without inspecting a pile of twelve apples. Experience may have helped you learn numbers, but the grounds for accepting the calculation need not be a new sensory observation."
+      ],
+      [
+        "A priori and a posteriori",
+        "A priori justification is justification that does not depend on experiential evidence in the relevant sense. A posteriori justification depends on experience. The distinction concerns the source of justification, not necessarily when a belief was learned. Someone may first learn a mathematical proposition from a teacher but later understand a proof that justifies it independently of testimony. Philosophers dispute how to define the boundary."
+      ],
+      [
+        "Worked classification",
+        "Consider three claims: (1) it is raining in Albany; (2) no unmarried person is married, using the ordinary meanings of the terms; (3) every event has a cause. Observation is central to justifying the first. Understanding the meanings plausibly suffices for the second. The third is controversial: does it express a principle knowable through reason, a generalization supported by experience, or a framework presupposed by inquiry? Do not classify a claim merely by how abstract it sounds."
+      ],
+      [
+        "The rationalist emphasis",
+        "Rationalist approaches emphasize the role of reason in knowledge, especially the possibility of substantive knowledge not derived solely from sensory experience. Descartes, Spinoza and Leibniz are conventionally grouped as early modern rationalists, although their projects differ. Rationalists need not deny that experience provides knowledge about particular events."
+      ],
+      [
+        "The empiricist emphasis",
+        "Empiricist approaches emphasize experience as a source of concepts or knowledge. Locke, Berkeley and Hume are conventionally grouped as early modern empiricists, though their views differ greatly. Hume distinguishes relations of ideas from matters of fact. Empiricism does not require rejecting reasoning: inference, comparison and abstraction can be central to evaluating experiential evidence."
+      ],
+      [
+        "An important contrast",
+        "A claim about the origin of a concept is not identical to a claim about how a belief involving that concept is justified. One might acquire a concept through experience and nevertheless justify some propositions involving it through reasoning. Similarly, a proposition's being necessary does not automatically imply that it is knowable a priori. Later philosophy of language and metaphysics examine these distinctions in greater depth."
+      ],
+      [
+        "Advanced exploration",
+        "Kant's critical philosophy seeks to explain how experience and a priori structures contribute to knowledge. His distinction between analytic and synthetic judgments interacts with, but is not identical to, the a priori/a posteriori distinction. Avoid interpreting Kant as simply choosing a midpoint between two opposing camps. His project introduces its own theoretical questions about the conditions of possible experience."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "intro-11-a",
+        "question": "A person learns a theorem from a teacher and later proves it independently of observational evidence. What does the example illustrate?",
+        "options": [
+          "The history of learning a claim can differ from its grounds of justification.",
+          "All mathematical claims are empirical observations.",
+          "A priori justification means being born with an explicit belief."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Correct. Acquisition and justification are different questions.",
+          "The example specifically distinguishes proof from observation.",
+          "A priori justification does not mean an explicit belief was present at birth."
+        ]
+      },
+      {
+        "id": "intro-11-b",
+        "question": "Which statement fairly characterizes the early modern dispute?",
+        "options": [
+          "Empiricists refuse to reason.",
+          "Rationalists reject all sensory evidence.",
+          "The traditions differ about the roles and limits of reason and experience."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Empiricists use reasoning extensively.",
+          "Rationalist positions need not deny empirical knowledge.",
+          "Correct. The labels summarize tendencies rather than exhaustive or uniform doctrines."
+        ]
+      }
+    ],
+    "reflection": "Choose a claim from mathematics, science or ordinary life. Explain how you acquired the belief and what would justify it. Are those the same thing?",
+    "model": "I may first learn that the sum of two even integers is even from a textbook. The proof uses the fact that each even integer is twice an integer: 2a + 2b = 2(a+b). The book explains the claim, but the mathematical reasoning supplies a distinct ground for accepting it.",
+    "references": [
+      [
+        "Stanford Encyclopedia of Philosophy: Rationalism vs. Empiricism",
+        "https://plato.stanford.edu/entries/rationalism-empiricism/"
+      ],
+      [
+        "Stanford Encyclopedia of Philosophy: A Priori Justification and Knowledge",
+        "https://plato.stanford.edu/entries/apriori/"
+      ]
+    ]
+  },
+  {
+    "id": "intro-12",
+    "title": "The Nature of Reality",
+    "objectives": [
+      "Explain the distinction between metaphysics and epistemology.",
+      "Distinguish ontological questions from questions about evidence.",
+      "Compare competing metaphysical commitments using explicit arguments."
+    ],
+    "sections": [
+      [
+        "What kinds of things exist?",
+        "A library contains books, people and furniture. Does it also contain a collection, an institution, obligations, and information? Some of these seem less straightforwardly located than the furniture. When we ask what kinds of things exist and how they relate to each other, we are asking metaphysical questions. Metaphysics studies fundamental features of reality, including existence, identity, causation, modality and dependence."
+      ],
+      [
+        "Ontology and epistemology",
+        "Ontology is the study of what exists or what kinds of entities there are. Epistemology asks what we can know and how we are justified in believing it. Consider numbers. Whether numbers exist independently of human thought is an ontological question. How we could know about numbers is an epistemological question. An account of one may constrain the other, but the questions are not identical."
+      ],
+      [
+        "Worked comparison: properties",
+        "Two different apples are red. Are they instances of one shared property, or are there two particular rednesses, or is a different explanation required? A realist about universals may accept a repeatable property instantiated by different objects. A nominalist may seek to explain similarity without accepting universals. There are several forms of realism and nominalism; the contrast here introduces a dispute rather than exhaustively classifying it."
+      ],
+      [
+        "Dependence and levels of description",
+        "A paper banknote is a physical object, but its value depends on social institutions and practices. The physical facts matter, yet describing the paper's chemical composition does not by itself specify its monetary status. This illustrates ontological dependence: one kind of fact or entity may rely on another. It does not settle whether socially constituted facts are reducible to physical facts."
+      ],
+      [
+        "Possibility and necessity",
+        "Modality concerns possibility and necessity. A contingent truth is true but could have been false in the relevant sense. A necessary truth cannot have been false in that sense. A particular book could have been on a different shelf; the claim about its actual shelf is contingent. A logical truth, such as 'P or not-P' in classical logic, is true under every relevant classical valuation. Logical, metaphysical and physical possibility should be distinguished."
+      ],
+      [
+        "Evaluating metaphysical theories",
+        "Suppose two accounts explain the same ordinary judgments. Ask what entities each posits, how well each explains the judgments, whether it is internally consistent, and what further commitments follow. Ontological parsimony favors avoiding unnecessary commitments, other things equal. But a simpler inventory may require a more complicated explanation. Simplicity is a theoretical virtue, not a proof of truth."
+      ],
+      [
+        "Advanced exploration",
+        "A distinction between metaphysical realism and idealism concerns, in different formulations, the extent to which reality or particular aspects of it depend on minds or conceptual activity. These positions have many variants. Do not infer that every idealist denies ordinary objects, or that every realist thinks all social facts exist independently of human practices. Specify the domain and kind of dependence being disputed."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "intro-12-a",
+        "question": "Which question is primarily ontological?",
+        "options": [
+          "How do we know that a mathematical theorem is true?",
+          "Do numbers exist independently of human thought?",
+          "Who first published this particular proof?"
+        ],
+        "answer": 1,
+        "feedback": [
+          "This primarily concerns epistemic justification.",
+          "Correct. It asks about the existence and dependence of a kind of entity.",
+          "This is a historical question."
+        ]
+      },
+      {
+        "id": "intro-12-b",
+        "question": "Two theories explain the same facts, but one posits fewer entities. What follows?",
+        "options": [
+          "The simpler theory is necessarily true.",
+          "The more complex theory is necessarily false.",
+          "Parsimony may favor the simpler theory, but explanatory adequacy and other considerations still matter."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Simplicity is not a guarantee of truth.",
+          "Complexity can be justified by explanatory needs.",
+          "Correct. Parsimony is a defeasible theoretical consideration."
+        ]
+      }
+    ],
+    "reflection": "Choose an entity such as a university, a debt, a number or a fictional character. Explain two possible accounts of what it means for that entity to exist and identify a question that might distinguish them.",
+    "model": "A debt might be understood as a relation established by social and legal rules, rather than a physical object located beside the debtor. One account might emphasize institutional practices; another might analyze the underlying obligations. Ask what happens if the institution disappears while the parties still recognize the obligation.",
+    "references": [
+      [
+        "Stanford Encyclopedia of Philosophy: Metaphysics",
+        "https://plato.stanford.edu/entries/metaphysics/"
+      ],
+      [
+        "Stanford Encyclopedia of Philosophy: Nominalism in Metaphysics",
+        "https://plato.stanford.edu/entries/nominalism-metaphysics/"
+      ]
+    ]
+  }
+]);
