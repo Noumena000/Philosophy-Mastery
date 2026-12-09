@@ -54,3 +54,14 @@ Develop an account of contextual constraint on interpretation. Distinguish seman
 - Stanford Encyclopedia of Philosophy: https://plato.stanford.edu/entries/implicature/ and https://plato.stanford.edu/entries/logic-classical/
 
 Bibliographic starting points; no direct quotations. External links and lesson have not undergone independent scholarly review.
+
+## Expanded seminar areas (initial lesson implemented in each)
+15. Ancient philosophy — Plato, Aristotle, Hellenistic schools.
+16. Phenomenology — Husserl, Heidegger, Merleau-Ponty.
+17. Philosophy of religion — evil, religious epistemology, arguments about God.
+18. Aesthetics — art definitions, interpretation, artistic value.
+19. Philosophy of education — epistemic autonomy, aims of education, indoctrination.
+20. Social epistemology — testimony, expertise, epistemic injustice.
+21. Political philosophy — justice, legitimacy, equality, liberty.
+22. Early modern philosophy — Descartes, Spinoza, Leibniz, Locke, Berkeley, Hume.
+Additional topic coverage is planned; only the initial lesson in each of these eight areas is implemented.
