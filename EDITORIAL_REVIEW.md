@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapters 5–11
+## Continuation · chapters 5–12
 
-The December 9 content-only increment below supersedes the earlier intro-05 through intro-11 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increment below supersedes the earlier intro-05 through intro-12 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -150,14 +150,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-12 · The Nature of Reality
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 509 prose words; 4 active questions; 0 archived items.
-- **Initial deficiencies:** 509 words; universals, ontology and grounding are compressed; some examples remain administrative.
-- **Content reviewed / corrections:** Full chapter and question read-through; retained distinctions between quantification, dependence and fundamentality. No full rewrite claimed.
-- **Primary-source verification:** Quine reference inspected; DOI availability and source passage not newly verified in this pass.
-- **Assessment work:** All questions read; further revision remains necessary.
-- **Remaining limitations:** Expand universals/nominalism/tropes and Quinean commitment with arguments and objections; use philosophical persistence examples.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 2336 prose words; 18 active questions; 4 archived items.
+- **Initial deficiencies:** 509 words and four active questions; compressed ontology, universals and grounding; administrative examples.
+- **Content reviewed / corrections:** Read final overlay and active questions. Develops Aristotle's inquiry into being and substance; Quine's negative existentials and quantificational criterion; realist, trope and nominalist explanations; Leibniz's Law and material constitution; the Ship of Theseus; essence, grounding, supervenience, fundamentality, elimination, theory choice and metaontology. Includes original formal reconstructions and competing objections.
+- **Primary-source verification:** Corrected Quine's inherited reference to the verified JSTOR stable record 20123117 (1948, 21–38); checked indexed primary passages and accessible online transcription, Aristotle Metaphysics VII and relevant SEP reference entries. Carnap's original essay and Aristotle IV not independently checked in full. No translated or copyrighted passages reproduced.
+- **Assessment work:** 18 new explained single-answer questions; four previously active objects retired unchanged.
+- **Remaining limitations:** Detailed contemporary primary-paper analysis, ancient and medieval treatments of universals, and independent scholarly review; foundational chapter rather than exhaustive metaphysical theory.
+- **Technical verification:** Runtime integrity and exact historical-object comparison; synthetic restore and mastery-exclusion tests passed for all 51 archived items. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### adv-method-01 · Argument reconstruction and interpretive charity
