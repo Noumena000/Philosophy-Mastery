@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapters 5–10
+## Continuation · chapters 5–11
 
-The December 9 content-only increment below supersedes the earlier intro-05 through intro-10 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increment below supersedes the earlier intro-05 through intro-11 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -138,14 +138,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-11 · Rationalism and Empiricism
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 520 prose words; 4 active questions; 0 archived items.
-- **Initial deficiencies:** 494 words; categorical claim about testimony blurred a priori knowability with a learner’s actual warrant.
-- **Content reviewed / corrections:** Replaced the a priori section to distinguish knowability, acquisition and actual justification, marking testimonial apriority as disputed; added scholarly reference.
-- **Primary-source verification:** SEP A Priori Justification and Knowledge checked; Hume Enquiry IV checked. Cartesian wax and Kripke references still need fuller primary integration.
-- **Assessment work:** All questions read; further revision remains necessary.
-- **Remaining limitations:** Expand early modern positions through specific texts, not a two-school slogan; add questions on the corrected testimony distinction.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 3406 prose words; 17 active questions; 4 archived items.
+- **Initial deficiencies:** 520 words after partial correction; insufficient primary-text context and distinctions among acquisition, justification, modality, and meaning.
+- **Content reviewed / corrections:** Read final overlay and active questions. Develops the historical limits of the two-school classification, apriority and testimonial warrant, Cartesian wax argument, Locke's explicit-assent objection and reflection, Leibniz's dispositional innateness, Hume's missing shade and induction, Kant's synthetic a priori and objective succession, and Kripke's necessary a posteriori and reference-fixing examples. Distinguishes Quinean semantic holism and the epistemic/modal dimensions.
+- **Primary-source verification:** Prior register records verification of Hume IV and SEP apriority. This increment supplies primary-text section references from established bibliographic knowledge; the other linked editions and passages have not been independently checked in full. No translated or copyrighted passages reproduced. Primary-source link validation remains pending.
+- **Assessment work:** 17 new explained single-answer questions; four previously active objects retired unchanged.
+- **Remaining limitations:** Extended primary-text comparison of early modern rationalists and empiricists, transcendental arguments, and contemporary apriority; independent review outstanding.
+- **Technical verification:** Runtime integrity and exact historical-object comparison; synthetic restore and mastery-exclusion tests passed for all 47 archived items. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### intro-12 · The Nature of Reality

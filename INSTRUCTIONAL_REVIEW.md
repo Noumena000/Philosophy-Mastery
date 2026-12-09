@@ -1,6 +1,6 @@
 # Instructional review register
 
-Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 376 active questions and 43 archived historical items after the chapters 5–10 content-only increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
+Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 389 active questions and 47 archived historical items after the chapters 5–11 content-only increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
 
 This register covers the public curriculum in [curriculum.js](curriculum.js). Counts include instructional prose and keyed assessment items. The source column records the presence of a guided primary reading, and the figure column records chapter figures or the three integrated modeling experiments. Internal editorial review is distinct from independent review, which remains outstanding. See [completion inventory](COMPLETION.md) and [verification record](TEST_REPORT.md) for cross-course coverage and unresolved requirements.
 
@@ -8,7 +8,7 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 
 ## Foundations of Philosophical Inquiry
 
-12 chapters · 169 active questions
+12 chapters · 182 active questions
 
 | Chapter | Prose words | Questions | Primary guide | Figure or lab | Editorial status | Next academic check |
 |---|---:|---:|---|---|---|---|
@@ -22,7 +22,7 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 | [intro-08](https://noumena000.github.io/Philosophy-Mastery/#intro-08) · Plato's Allegory of the Cave | 3172 | 18 | Yes | Pending | Substantive editorial revision | Detailed interpretive scholarship; independent review and edition regeneration pending. |
 | [intro-09](https://noumena000.github.io/Philosophy-Mastery/#intro-09) · The Nature of Knowledge | 2960 | 17 | Yes | Pending | Substantive editorial revision | Detailed original contemporary primary works; independent review and edition regeneration pending. |
 | [intro-10](https://noumena000.github.io/Philosophy-Mastery/#intro-10) · Skepticism and Certainty | 3781 | 20 | Yes | Pending | Substantive editorial revision | Detailed original contemporary primary works; independent review and edition regeneration pending. |
-| [intro-11](https://noumena000.github.io/Philosophy-Mastery/#intro-11) · Rationalism and Empiricism | 520 | 4 | Yes | Pending | Editorial read-through; see register | Expand early modern positions through specific texts, not a two-school slogan; add questions on the corrected testimony distinction. |
+| [intro-11](https://noumena000.github.io/Philosophy-Mastery/#intro-11) · Rationalism and Empiricism | 3406 | 17 | Yes | Pending | Substantive editorial revision | Detailed primary-source verification; independent review and edition regeneration pending. |
 | [intro-12](https://noumena000.github.io/Philosophy-Mastery/#intro-12) · The Nature of Reality | 509 | 4 | Yes | Pending | Editorial read-through; see register | Expand universals/nominalism/tropes and Quinean commitment with arguments and objections; use philosophical persistence examples. |
 
 ## Philosophical Method and Formal Logic

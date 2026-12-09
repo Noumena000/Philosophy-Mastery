@@ -8,7 +8,8 @@
 - Replaced intro-08 with 3172 prose words and 18 explained assessments. Four historical objects retained unchanged; synthetic restore and mastery-exclusion checks passed for all 35 archived objects.
 - Replaced intro-09 with 2960 prose words and 17 explained assessments. Four historical objects retained unchanged; synthetic restore and mastery-exclusion checks passed for all 39 archived objects.
 - Replaced intro-10 with 3781 prose words and 20 explained assessments. Four historical objects retained unchanged; synthetic restore and mastery-exclusion checks passed for all 43 archived objects.
-- Next: intro-11 and intro-12 in curricular order before other volumes. Continue with primary texts and substantial exposition, not interface changes.
+- Replaced intro-11 with 3406 prose words and 17 explained assessments. Four historical objects retained unchanged; synthetic restore and mastery-exclusion checks passed for all 47 archived objects.
+- Next: intro-12 before other volumes. Continue with primary texts and substantial exposition, not interface changes.
 - This connector-based increment did not run browser or backup round-trip tests, regenerate binary editions, or verify deployed binary checksums. Existing PDF/EPUB editions describe the preceding release; do not mark a new release complete until all editions and tests are verified.
 
 ## Preceding release
