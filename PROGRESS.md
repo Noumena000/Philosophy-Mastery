@@ -12,3 +12,5 @@ Nine added advanced lessons (eight new seminar areas and modal logic), 27 advanc
 
 ## Textbook library checkpoint
 All 39 existing chapters organized into seven volumes with numbered parts and part-local chapter numbering; no lesson or question identifiers changed. Library and volume contents, within-chapter navigation, previous/next chapters, last-read resume, persistent reading font/size and theme preferences, mobile contents panel, print stylesheet. JavaScript syntax checks passed for all four scripts and every chapter maps to exactly one volume. Visual/browser and live deployment verification outstanding. No PDF/EPUB or standalone full-volume export yet.
+
+Additional smoke check: all 47 library, volume, and chapter routes executed without exceptions under a minimal simulated DOM, with last-read state recorded. This is not a real browser or visual regression test.
