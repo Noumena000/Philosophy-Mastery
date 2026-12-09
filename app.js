@@ -441,7 +441,7 @@
     for (const [format, suffix] of [["PDF", "pdf"], ["EPUB 3", "epub"]]) {
       const anchor = link("Download " + format, "./downloads/" + book.id + "." + suffix, group);
       anchor.download = book.id + "." + suffix;
-      anchor.setAttribute("aria-label", "Download " + book.title + " in " + format);
+      anchor.setAttribute("aria-label", "Download " + format + " · " + book.title);
     }
   }
 
