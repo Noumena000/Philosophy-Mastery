@@ -1,2 +1,5 @@
 # Development checkpoint 3
 Twelve introductory lessons, 24 formative questions, 12 reflection tasks, 24 flashcards with simple local scheduling, knowledge and skepticism laboratory, and persistent structured argument map. Existing lesson IDs and storage key preserved. Previous search, reading room, bookmarks and reasoning lab retained. Twelve introductory chapters and 19 courses remain planned. Next: identity, free will, mind-body problem and consciousness, deeper primary text work, accessibility and independent academic review. Tests need runtime execution; live deployment unverified.
+
+## Advanced track checkpoint
+Six advanced lessons integrated into navigation, search, bookmarks, notes, completion and existing untimed question renderer. Twelve new multiple-choice questions and six independent exercises. Introductory track and storage namespace retained. Advanced roadmap covers fourteen proposed seminars. Source inspection only; runtime/browser and deployment verification outstanding. Independent scholarly review outstanding.
