@@ -152,10 +152,24 @@
     chapter.references.forEach(([title, href]) => link(title, href, el("li", "", list)));
   }
 
+  function optionOrder(q) {
+    // Display order can vary without changing the option indices in saved learner records.
+    let seed = 2166136261;
+    for (const character of q.id) seed = Math.imul(seed ^ character.codePointAt(0), 16777619);
+    const indices = q.options.map((_, i) => i);
+    for (let i = indices.length - 1; i > 0; i--) {
+      seed = Math.imul(seed, 1664525) + 1013904223;
+      const j = (seed >>> 0) % (i + 1);
+      [indices[i], indices[j]] = [indices[j], indices[i]];
+    }
+    return indices;
+  }
+
   function explanatoryList(q, parent) {
     const list = el("ol", "", parent);
     list.type = "A";
-    q.feedback.forEach((reason, i) => {
+    optionOrder(q).forEach(i => {
+      const reason = q.feedback[i];
       const item = el("li", "", list);
       el("strong", (i === q.answer ? "Correct. " : "") + q.options[i] + " ", item);
       item.append(document.createTextNode(reason));
@@ -174,7 +188,8 @@
     const last = past.at(-1);
     const chosen = last?.choice ?? state.answers[q.id];
     const controls = [];
-    q.options.forEach((option, i) => {
+    optionOrder(q).forEach(i => {
+      const option = q.options[i];
       const label = el("label", "", fields);
       const radio = el("input", "", label);
       radio.type = "radio";
@@ -239,9 +254,33 @@
         correct: choice === q.answer, confidence: Number(confidence.value) }];
       save();
       evaluate(choice, true);
+      const readingProgress = document.getElementById("reading-progress");
+      if (readingProgress) showMetrics(q.chapter, readingProgress);
       retry.focus();
     });
   }
+
+  function showMetrics(chapter, parent) {
+    const metrics = study.evidence(chapter, state);
+    parent.textContent = metrics.answered + "/" + chapter.checks.length + " questions attempted · " +
+      metrics.latestCorrect + " correct on latest attempts · " + metrics.applied +
+      " advanced items correct · " + metrics.retained + " recalled after a scheduled delay";
+  }
+
+  const connections = {
+    "adv-method-01": ["intro-04", "adv-language-01", "adv-research-02"],
+    "adv-logic-01": ["intro-04", "adv-logic-02", "adv-logic-05"],
+    "adv-logic-02": ["adv-logic-01", "adv-logic-03", "adv-logic-05"],
+    "adv-epistemology-01": ["intro-09", "adv-socialep-01", "adv-research-01"],
+    "adv-language-01": ["adv-method-01", "adv-kant-02", "adv-law-01"],
+    "adv-metaphysics-01": ["intro-12", "adv-law-01", "adv-math-01"],
+    "adv-law-01": ["adv-method-01", "adv-language-01", "adv-politics-01"],
+    "adv-bioethics-01": ["adv-method-03", "adv-socialep-01"],
+    "adv-science-01": ["adv-logic-01", "adv-math-01"],
+    "adv-ai-01": ["adv-mind-01", "adv-language-01", "adv-socialep-01"],
+    "adv-research-01": ["adv-method-01", "adv-epistemology-01", "adv-research-02"],
+    "adv-research-02": ["adv-method-02", "adv-research-01"]
+  };
 
   function renderChapter(chapter, sectionTarget) {
     const { book, part } = chapterInfo.get(chapter.id);
@@ -292,14 +331,16 @@
       cumulative.forEach(q => question(q, main));
     }
     sources(chapter, main);
+    if (connections[chapter.id]) {
+      const list = el("ul", "", details("Related chapters and optional refreshers", main));
+      connections[chapter.id].forEach(id => link(byId.get(id).title, "#" + id, el("li", "", list)));
+    }
     link("Practice this chapter", "#practice/chapter/" + chapter.id, main);
     const status = el("section", "", main);
     heading("Reading progress", status, "h2");
     const progress = el("p", "", status);
-    const metrics = study.evidence(chapter, state);
-    progress.textContent = metrics.answered + "/" + chapter.checks.length + " questions attempted · " +
-      metrics.latestCorrect + " correct on latest attempts · " + metrics.applied +
-      " advanced items correct · " + metrics.retained + " recalled after a scheduled delay";
+    progress.id = "reading-progress";
+    showMetrics(chapter, progress);
     const read = button("", status, () => {
       state.done[chapter.id] = !state.done[chapter.id];
       save();
@@ -379,13 +420,13 @@
 
   const pathways = [
     ["Comprehensive philosophical study", ["adv-method-01", "adv-logic-01", "adv-ancient-01", "adv-epistemology-01", "adv-law-01", "adv-science-01", "adv-research-01"]],
-    ["Formal logic and analytical reasoning", ["intro-04", "adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04"]],
-    ["History of philosophy", ["adv-ancient-01", "adv-earlymodern-01", "adv-kant-01", "adv-phenomenology-01", "adv-comparative-01"]],
+    ["Formal logic and analytical reasoning", ["intro-04", "adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04", "adv-logic-05"]],
+    ["History of philosophy", ["adv-ancient-01", "adv-earlymodern-01", "adv-kant-01", "adv-kant-02", "adv-phenomenology-01", "adv-comparative-01", "adv-chinese-01"]],
     ["Theoretical philosophy", ["intro-09", "adv-epistemology-01", "adv-metaphysics-01", "adv-mind-01", "adv-language-01"]],
-    ["Ethics and applied philosophy", ["adv-metaethics-01", "adv-method-03", "adv-normative-01", "adv-politics-01"]],
+    ["Ethics and applied philosophy", ["adv-metaethics-01", "adv-method-03", "adv-normative-01", "adv-bioethics-01", "adv-politics-01"]],
     ["Philosophy of law", ["adv-method-01", "adv-law-01", "adv-politics-01", "adv-language-01"]],
     ["Philosophy of AI", ["adv-mind-01", "adv-language-01", "adv-ai-01", "adv-socialep-01"]],
-    ["Advanced philosophical scholarship", ["adv-method-02", "adv-method-03", "adv-research-01", "adv-socialep-01"]]
+    ["Advanced philosophical scholarship", ["adv-method-02", "adv-method-03", "adv-research-01", "adv-research-02", "adv-socialep-01"]]
   ];
 
   function routes() {
@@ -556,7 +597,7 @@
         el("p", q.question, article);
         const options = el("ol", "", article);
         options.type = "A";
-        q.options.forEach(choice => el("li", choice, options));
+        optionOrder(q).forEach(i => el("li", q.options[i], options));
         link("Answer and explanations", "#answer-" + q.id, article);
       }
     }
@@ -627,14 +668,42 @@
     }
   }
 
+  const glossaryItems = [
+    ["Abduction", "Reasoning that favors a hypothesis because of its comparative explanatory merits.", "intro-04"],
+    ["Accessibility relation", "A binary relation determining which points count as alternatives to a world in a Kripke model.", "adv-logic-04"],
+    ["Autonomous authorization", "Permission given through an appropriately informed and voluntary exercise of choice.", "adv-bioethics-01"],
+    ["Countermodel", "A model satisfying the premises and falsifying the conclusion under the specified semantics.", "adv-logic-01"],
+    ["Deductive validity", "The impossibility, relative to the intended interpretation, of all premises being true and the conclusion false.", "adv-logic-01"],
+    ["Discharge", "A proof operation that closes an assumption's scope while licensing a conclusion that accounts for its dependency.", "adv-logic-02"],
+    ["Empirical adequacy", "Correct representation of observable phenomena in the relevant sense of an account such as constructive empiricism.", "adv-science-01"],
+    ["Epistemic injustice", "A wrong affecting someone in their capacity as a knower. Testimonial and hermeneutical injustice are prominent examples.", "adv-socialep-01"],
+    ["Error theory", "In metaethics, a family of views holding that ordinary moral judgments aim to state truths yet systematically fail in the relevant respect.", "adv-metaethics-01"],
+    ["Explosion", "The property of a consequence relation in which a contradictory pair entails an arbitrary conclusion.", "adv-logic-05"],
+    ["Grounding", "A proposed relation of metaphysical dependence through which a fact obtains in virtue of others.", "adv-metaphysics-01"],
+    ["Immanent critique", "A criticism that locates pressure within the commitments and practices of the standpoint under investigation.", "adv-kant-02"],
+    ["Implicature", "Something communicated beyond what is said, often inferred from the speaker's choice among relevant utterances.", "adv-language-01"],
+    ["Internal point of view", "Hart's standpoint of those who use rules as standards for action and criticism.", "adv-law-01"],
+    ["Metatheoretical completeness", "The property that every consequence licensed by a specified semantics is derivable in the calculus.", "adv-logic-01"],
+    ["Metatheoretical soundness", "The property that every derivability claim in the calculus expresses a genuine entailment under the specified semantics.", "adv-logic-01"],
+    ["Pro tanto reason", "A genuine consideration in favor of something that may be outweighed by competing considerations.", "adv-method-01"],
+    ["Quantifier scope", "The syntactic region in which a quantifier binds occurrences of its variable.", "adv-logic-03"],
+    ["Reflective equilibrium", "Mutual adjustment of judgments, principles and, on wide accounts, background theories to achieve considered coherence.", "adv-method-03"],
+    ["Rule of recognition", "On Hart's theory, the fundamental social rule supplying the criteria for recognizing valid law in a system.", "adv-law-01"],
+    ["Safety", "An anti-luck condition under which the same way of forming a belief does not easily lead to false belief in nearby cases.", "adv-epistemology-01"],
+    ["Sound argument", "A deductively valid argument whose premises are actually true.", "intro-04"],
+    ["Supervenience", "A family of covariation theses under which differences of one kind require differences in a specified base.", "adv-metaphysics-01"],
+    ["Underdetermination", "The condition in which a given body or class of evidence is compatible with more than one theory.", "adv-science-01"]
+  ];
+
   function glossary() {
     heading("Philosophical glossary");
     const list = el("dl", "", main);
-    for (const [, term, meaning, chapter] of window.PHILOSOPHY_CARDS) {
-      el("dt", term.replace(/^What (is an? |is |does )?/, "").replace(/\?$/, ""), list);
+    for (const [term, meaning, chapter] of glossaryItems) {
+      el("dt", term, list);
       const item = el("dd", meaning + " ", list);
-      link("Related chapter", "#" + chapter, item);
+      link("Read " + byId.get(chapter).title, "#" + chapter, item);
     }
+    link("Open recall flashcards", "#flashcards", main);
   }
 
   function argumentLab(id) {

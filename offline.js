@@ -1,5 +1,5 @@
 // Bump after any change to an asset so a complete edition is installed atomically.
-const cacheName = "philosophy-mastery-edition-1";
+const cacheName = "philosophy-mastery-edition-2";
 const assets = ["./index.html", "./styles.css", "./lessons.js", "./advanced-lessons.js",
   "./learning-tools.js", "./curriculum.js", "./revisions.js", "./study.js", "./app.js"];
 const shell = new URL("./index.html", self.registration.scope).href;

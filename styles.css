@@ -73,3 +73,5 @@ figure caption,figure figcaption{text-align:left;padding:.55rem 0;color:var(--mu
 figure th,figure td{text-align:left;vertical-align:top;border:1px solid var(--line);padding:.35rem .5rem}
 @media(max-width:420px){.chapter-page h2{scroll-margin-top:135px}figure th,figure td{padding:.3rem}}
 @media print{.assessment-item [role=status],.assessment-item details,.assessment-item label:has(select),.book-actions,.storage-notice{display:none}fieldset,figure{break-inside:avoid}}
+main dt{font-weight:700;margin-top:1rem}
+main dd{margin:.15rem 0 .7rem}

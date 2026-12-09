@@ -27,11 +27,11 @@ Technical and accessibility coverage is reported in [TEST_REPORT.md](TEST_REPORT
 
 | ID and academic coverage | Depth | Primary guide | Checks | Visual | Status | Outstanding editorial work |
 |---|---:|---|---:|---|---|---|
-| [adv-method-01](https://noumena000.github.io/Philosophy-Mastery/#adv-method-01) · Argument reconstruction and interpretive charity | 125 words | Pending | 2 | Pending | Baseline | Add contextual evidence, alternative reconstructions and semantic countermodels with a non-AI case. |
+| [adv-method-01](https://noumena000.github.io/Philosophy-Mastery/#adv-method-01) · Argument reconstruction and interpretive charity | 527 words | Pending | 4 | Present | Expanded | Add a sustained primary-text comparison on interpretive charity. |
 | [adv-method-02](https://noumena000.github.io/Philosophy-Mastery/#adv-method-02) · Conceptual analysis and counterexamples | 131 words | Pending | 2 | Pending | Baseline | Distinguish extensional failure, individuating concepts and theory-guided cases. |
 | [adv-method-03](https://noumena000.github.io/Philosophy-Mastery/#adv-method-03) · Reflective equilibrium and theory choice | 116 words | Pending | 2 | Pending | Baseline | Add narrow and wide equilibrium, background theories and a debunking objection. |
 | [adv-logic-01](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01) · Semantic consequence and countermodels | 645 words | Pending | 5 | Present | Expanded | Add a formal source reading and proof of functional completeness. |
-| [adv-logic-02](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-02) · Natural deduction and conditional proof | 864 words | Present | 15 | Present | Expanded | Deepen proof search, nested reductio, disjunction elimination and comparison with Gentzen's calculus. |
+| [adv-logic-02](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-02) · Natural deduction and conditional proof | 2983 words | Present | 19 | Present | Expanded | Extend comparative rule systems and seek independent review of the proof and rule treatments. |
 | [adv-logic-03](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-03) · Quantifier scope and first-order models | 657 words | Pending | 5 | Present | Expanded | Add an extended account of substitution, multiple quantifiers and identity elimination. |
 | [adv-logic-04](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-04) · Modal logic: necessity, possibility and accessibility | 490 words | Present | 5 | Present | Expanded | Add fuller correspondence proofs and contrast epistemic, deontic and metaphysical models. |
 | [adv-logic-05](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-05) · Nonclassical consequence and reasoning with inconsistency | 435 words | Present | 3 | Present | New | Develop the full LP truth tables, distinguish strong and weak conditionals and expand comparisons with intuitionistic and relevance logic. |
@@ -43,6 +43,7 @@ Technical and accessibility coverage is reported in [TEST_REPORT.md](TEST_REPORT
 | [adv-ancient-01](https://noumena000.github.io/Philosophy-Mastery/#adv-ancient-01) · Plato: justice, psychic order and the city | 531 words | Present | 5 | Present | Expanded | Work through the third-part argument for spirit and the transition from psychic order to just conduct. |
 | [adv-earlymodern-01](https://noumena000.github.io/Philosophy-Mastery/#adv-earlymodern-01) · Descartes: methodic doubt, the cogito and certainty | 167 words | Present | 2 | Pending | Baseline | Track three stages of doubt and compare the cogito with theories of selfhood. |
 | [adv-kant-01](https://noumena000.github.io/Philosophy-Mastery/#adv-kant-01) · Transcendental idealism and empirical realism | 176 words | Pending | 2 | Pending | Baseline | Analyze Transcendental Aesthetic passages and compare two-world and two-aspect readings. |
+| [adv-kant-02](https://noumena000.github.io/Philosophy-Mastery/#adv-kant-02) · Hegel on consciousness and immanent critique | 482 words | Present | 2 | Present | New | Compare the Knowledge and Force transitions and contrasting readings of Sense-Certainty. |
 | [adv-phenomenology-01](https://noumena000.github.io/Philosophy-Mastery/#adv-phenomenology-01) · Husserl: intentionality, epoché and constitution | 156 words | Present | 2 | Pending | Baseline | Work through Ideas I §§30–32 and distinguish epoché, reflection and reduction. |
 | [adv-comparative-01](https://noumena000.github.io/Philosophy-Mastery/#adv-comparative-01) · No-self, personal identity and moral responsibility | 152 words | Pending | 2 | Pending | Baseline | Add a specific no-self discourse and contrast dependent arising and modern reductionism. |
 | [adv-chinese-01](https://noumena000.github.io/Philosophy-Mastery/#adv-chinese-01) · Mohist inclusive care and Confucian criticism | 332 words | Present | 2 | Pending | New | Add parallel Mozi and Mencius passage analysis and compare rival scholarly translations. |
@@ -53,7 +54,7 @@ Technical and accessibility coverage is reported in [TEST_REPORT.md](TEST_REPORT
 |---|---:|---|---:|---|---|---|
 | [adv-epistemology-01](https://noumena000.github.io/Philosophy-Mastery/#adv-epistemology-01) · Knowledge, epistemic luck and safety | 888 words | Present | 6 | Present | Expanded | Compare several published formulations of anti-luck conditions and expand knowledge-first objections. |
 | [adv-socialep-01](https://noumena000.github.io/Philosophy-Mastery/#adv-socialep-01) · Testimony, expertise and epistemic injustice | 165 words | Present | 2 | Pending | Baseline | Distinguish reductionism, anti-reductionism and epistemic injustice using competing defeaters. |
-| [adv-metaphysics-01](https://noumena000.github.io/Philosophy-Mastery/#adv-metaphysics-01) · Grounding, dependence and explanation | 149 words | Pending | 2 | Pending | Baseline | Distinguish grounding, identity, supervenience, causation and explanation via asymmetric examples. |
+| [adv-metaphysics-01](https://noumena000.github.io/Philosophy-Mastery/#adv-metaphysics-01) · Grounding, dependence and explanation | 467 words | Present | 4 | Present | Expanded | Expand the grounding/essence relationship and evaluate formal properties of grounding. |
 | [adv-mind-01](https://noumena000.github.io/Philosophy-Mastery/#adv-mind-01) · Physicalism and the knowledge argument | 165 words | Pending | 2 | Pending | Baseline | Reconstruct Mary's argument with explicit physical completeness and stage the ability, acquaintance and phenomenal-concept replies. |
 | [adv-language-01](https://noumena000.github.io/Philosophy-Mastery/#adv-language-01) · Meaning, implicature and contextual constraint | 671 words | Present | 5 | Present | Expanded | Expand the grammar–pragmatics debate, projection and rival treatments of embedded implicature. |
 
@@ -71,25 +72,27 @@ Technical and accessibility coverage is reported in [TEST_REPORT.md](TEST_REPORT
 
 | ID and academic coverage | Depth | Primary guide | Checks | Visual | Status | Outstanding editorial work |
 |---|---:|---|---:|---|---|---|
-| [adv-science-01](https://noumena000.github.io/Philosophy-Mastery/#adv-science-01) · Scientific realism and underdetermination | 139 words | Pending | 2 | Pending | Baseline | Separate temporary underdetermination, empirical equivalence and explanatory success. |
+| [adv-science-01](https://noumena000.github.io/Philosophy-Mastery/#adv-science-01) · Scientific realism and underdetermination | 422 words | Present | 4 | Present | Expanded | Compare constructive empiricism and structural realism through a historical episode. |
 | [adv-religion-01](https://noumena000.github.io/Philosophy-Mastery/#adv-religion-01) · The logical and evidential problems of evil | 191 words | Present | 2 | Pending | Baseline | Separate logical compatibility, Rowe's inference and skeptical-theist replies. |
 | [adv-aesthetics-01](https://noumena000.github.io/Philosophy-Mastery/#adv-aesthetics-01) · Art, aesthetic value and institutional theories | 161 words | Present | 2 | Pending | Baseline | Compare Danto's interpretation with Dickie's institutional position using indiscernible objects. |
 | [adv-education-01](https://noumena000.github.io/Philosophy-Mastery/#adv-education-01) · Education, indoctrination and epistemic autonomy | 152 words | Present | 2 | Pending | Baseline | Analyze Dewey on reflection and evaluate non-coercive reliance on expertise. |
 | [adv-ai-01](https://noumena000.github.io/Philosophy-Mastery/#adv-ai-01) · Machine understanding and epistemic responsibility | 542 words | Present | 4 | Present | Expanded | Compare semantic grounding, functional generalization and distributed epistemic responsibility through more cases. |
+| [adv-math-01](https://noumena000.github.io/Philosophy-Mastery/#adv-math-01) · Mathematical truth and the problem of access | 427 words | Present | 2 | Present | New | Develop the indispensability argument, nominalist paraphrase and structuralist variants. |
 
 ## Philosophical Research and Scholarship
 
 | ID and academic coverage | Depth | Primary guide | Checks | Visual | Status | Outstanding editorial work |
 |---|---:|---|---:|---|---|---|
 | [adv-research-01](https://noumena000.github.io/Philosophy-Mastery/#adv-research-01) · From philosophical question to defensible thesis | 645 words | Present | 5 | Present | Expanded | Split literature review, originality, reconstruction, interpretation and peer review into deeper lessons. |
+| [adv-research-02](https://noumena000.github.io/Philosophy-Mastery/#adv-research-02) · Peer review, interpretation and methodological limits | 500 words | Present | 3 | Present | New | Compare real published replies, interdisciplinary methods and contrasting peer-review expectations. |
 
 ## Outstanding curriculum coverage
 
-- History and traditions: substantive sequences on Aristotle, Roman and Hellenistic philosophy, medieval philosophy, Islamic philosophy, early modern philosophy beyond Descartes, Hegel, nineteenth-century philosophy, analytic and continental traditions, existentialism, and hermeneutics. Develop Indian, Buddhist, Chinese and African philosophical coverage with specialists and reliable texts.
+- History and traditions: substantive sequences on Aristotle, Roman and Hellenistic philosophy, medieval philosophy, Islamic philosophy, early modern philosophy beyond Descartes, Hegel beyond the introductory lesson, nineteenth-century philosophy, analytic and continental traditions, existentialism, and hermeneutics. Develop Indian, Buddhist, Chinese and African philosophical coverage with specialists and reliable texts.
 - Logic and method: sustained chapters on truth-functional completeness, first-order identity, quantified derivations, metalogic and nonclassical alternatives. Add further proof, translation and countermodel items.
 - Theoretical philosophy: more work on internalism, skepticism, disagreement, reference, mind and consciousness, ontology, causation, persistence, time and space.
 - Ethics and politics: normative and metaethical rival theories, professional ethics, extended bioethics, social and political philosophy, and jurisprudential traditions beyond the opening positivism lesson.
-- Special topics: philosophy of mathematics, technology and history need dedicated coverage. Existing chapters in science, religion, AI, education and aesthetics need substantial expansion. Add metaphilosophy across methods and scholarship.
+- Special topics: philosophy of mathematics needs further depth, and technology and history need dedicated coverage. Existing chapters in science, religion, AI, education and aesthetics need substantial expansion. Add metaphilosophy across methods and scholarship.
 - Scholarship: complete the research sequence with additional worked cases, comparison of methodologies, publication decisions and cumulative sets.
 
 Most chapters still need the sustained 3,000–5,000-word treatment and 15–25 determinate questions contemplated by the standards. Each volume needs greater question diversity for effective cumulative assessments. Historical timelines, interactive proofs and other instructional visual forms are still missing from much of the library. The glossary is selective.

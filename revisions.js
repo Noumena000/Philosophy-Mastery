@@ -37,15 +37,58 @@
         "From A → (B → C), derive B → (A → C). First assume B. Inside that subproof assume A. Apply →E to the premise and A to obtain B → C. Apply →E again to B → C and the still-open B to obtain C. Close the inner subproof to infer A → C while B remains open. Close the outer subproof to infer B → (A → C). Discharge order follows nesting. The line that cites the inner subproof must appear within the still-open outer one.",
         "A finished proof should survive three separate checks: whether each formula is well formed, whether each cited inference matches its rule and whether all cited lines were available. A proof with correct-looking intermediate sentences can fail solely because a citation crosses a closed boundary. Compare a countermodel in the previous logic chapter: the proof certifies consequence through local rule applications, while a countermodel refutes consequence with a single premise-preserving valuation."
       ]],
-      ["Summary", [
+      ["Interim synthesis", [
         "A conditional proof establishes what follows within an assumption and then records the dependency as a conditional. Negation introduction similarly discharges a supposition after contradiction. Track scope independently of formula shape. The next chapter applies this discipline to arbitrary objects and existential witnesses, where freshness restrictions play a role analogous to scope restrictions."
+      ]],
+      ["Proof by cases and inclusive disjunction", [
+        "A municipal clerk knows that either a proposal passed by ordinary vote or the mayor enacted it through an emergency authorization. Under either path the archive must publish a record, but the clerk does not yet know which path was taken. Let V represent passage by vote, E enactment by authorization and R a record requirement. The premises V ∨ E, V → R and E → R establish R through disjunction elimination. The method requires a branch for every disjunct, and each branch must establish the same conclusion.",
+        "Use the first three lines for V ∨ E, V → R and E → R. Assume V on line 4 and infer R by →E from lines 2 and 4 on line 5. Close that branch. Assume E on line 6 and infer R by →E from lines 3 and 6 on line 7. Close the second branch. Infer R on line 8 by ∨E, citing line 1 and both branches. The outer inference depends on the original disjunction and two conditionals. There is no remaining dependence on either V or E as a free assumption.",
+        "Notice the difference between independently deriving R twice and attempting to carry a branch-specific result across the branch boundary. After line 5, it is impermissible to copy V or the line-5 occurrence of R into the E branch. That would smuggle in a result whose warrant was conditional on an assumption the second branch does not make. However, both branches can cite every original premise. A proof by cases can therefore reuse a common premise or theorem in separate subproofs without transferring dependencies between them.",
+        "This proof works for an inclusive disjunction. If V and E both hold, each branch's conditional reasoning still licenses its conclusion. If exactly one holds, the branch for it applies. A common mistake is to add ¬E to the V branch merely because it is called a case. That strengthens the hypothesis beyond the introduction rule, so the derivation no longer establishes R whenever V holds. Exclusivity needs its own premise or its own derivation."
+      ]],
+      ["Interleaving strategies in a longer proof", [
+        "Derive (P ∨ Q) → R from P → (S ∧ R), Q → S and (Q ∧ S) → R. Begin with the outer goal, a conditional, so temporarily assume P ∨ Q. The working goal now is R. Neither standing premise has R alone accessible without another step. The disjunction suggests two local goals. In the P branch, apply the first premise by →E to obtain S ∧ R, then extract R by ∧E. In the Q branch, apply Q → S to obtain S. Introduce Q ∧ S using Q and S, then apply the third premise by →E to get R. Use ∨E to combine the branches within the outer subproof. Finally discharge P ∨ Q by →I, deriving the original conditional.",
+        "This proof illustrates two distinct kinds of dependency. The inner R lines depend on either P or Q as well as standing premises. The combined R line can use the disjunction as its warrant after removing those case assumptions. It remains dependent on the outer disjunction assumption until the final conditional is introduced. A proof outline that lists only formulas conceals these changing dependencies. A Fitch layout or proof tree makes them auditable.",
+        "Working backward also exposes why a proof might fail. Replace the third premise with R → (Q ∧ S). The Q branch still establishes Q ∧ S, but that new premise runs in the opposite direction. A failed plan could prompt a search for another derivation. Here a countervaluation settles the issue: assign P false, Q true, S true and R false. P → (S ∧ R) is true because P is false. Q → S is true since both are true. R → (Q ∧ S) is true because R is false. The proposed (P ∨ Q) → R is false because the disjunction is true and R false. This identifies a substantive missing premise rather than just a tactical failure.",
+        "In practical reasoning, accidental success of one branch is similarly weak. If a museum's backup procedure guarantees safe storage during a fire but the other contemplated emergency is a flood, the authorization to claim that storage will remain safe throughout requires a separate flood argument. Applying a single successful procedure to both branches without checking its conditions repeats the same scope error outside formal notation."
+      ]],
+      ["Proofs of equivalence and local substitution", [
+        "To prove P ↔ Q under the ordinary introduction rule, derive P → Q and Q → P, or establish the two directions in a matched pair of subproofs if the chosen rule presents them that way. A scientist might distinguish a sufficient diagnostic criterion from a necessary one. Establishing that a particular test flags every target item does not establish that every flagged item is a target. The two directions of a biconditional have different observational burdens.",
+        "Consider P ∧ Q and Q ∧ P. For one direction, assume P ∧ Q, and use conjunction elimination to obtain P and Q individually. Conjoin them in the order Q ∧ P. Discharge. For the reverse direction, assume Q ∧ P, extract Q and P and introduce P ∧ Q in the order needed. Discharge. Biconditional introduction combines the results. Under classical truth-functional semantics a truth table reaches the same result because both conjunctions are true only when both atoms are true.",
+        "An equivalence at the object-language level can be distinguished from an equivalence assertion in the metalanguage. The derivation of (P ∧ Q) ↔ (Q ∧ P) is a proof of a formula. The theorem that A can replace B in any truth-functional context whenever A and B agree on every valuation is a statement about formulas and their semantics. A structural argument works from the inside out: at the point of replacement the values agree, and each surrounding truth function preserves equality of the corresponding input. That argument may fail for a stronger notion of substitution in contexts where something other than truth value matters.",
+        "For example, a philosopher can assent to ‘Someone wrote the Treatise of Human Nature’ without knowing an equivalently true historical claim about its author. One cannot use sameness of truth value alone to substitute propositions under ‘believes that.’ Formal validity must be relative to a semantics suited to the context. Compare the separate treatment of world shifts in modal logic and differences between meaning and use in philosophy of language."
+      ]],
+      ["Classical reductio, negation and constructive warrant", [
+        "Start with ¬(¬P ∧ ¬Q), and aim for P ∨ Q. In a classical reductio assume ¬(P ∨ Q). To obtain ¬P, open an inner assumption P, infer P ∨ Q by ∨I and combine it with ¬(P ∨ Q) to reach ⊥. Discharge P by ¬I. To obtain ¬Q, do the parallel work under the fresh inner assumption Q, again reaching ⊥ from the disjunction and its negation. Discharge Q by ¬I. Now introduce ¬P ∧ ¬Q in the outer subproof, contradicting the original premise. Close the outer subproof and apply classical reductio. Without that last classical rule, negation introduction yields ¬¬(P ∨ Q).",
+        "Each line before the final inference has a constructive reading. To show ¬P, give a procedure converting any proof of P into a contradiction under the outer assumption. The same goes for ¬Q. At the top level, the argument rules out a denial of P ∨ Q. The remaining gap concerns whether the reasoning provides a proof of a disjunct. Classical validity of the target conditional follows from the table, but a constructive derivation using only the indicated rules has not supplied the disjunction.",
+        "The contrast should not be described as intuitionistic logic forbidding all arguments by contradiction. It licenses proving a negation by obtaining a contradiction from the corresponding positive assumption. In many systems of intuitionistic deduction it licenses explosion from ⊥, too. The disputed general rule goes from a contradiction under ¬A to A. If additional information settles A by a finite decision procedure, a constructive proof can use that information. The debate concerns availability in general.",
+        "An instructive analogue is existence in mathematics. A proof that nonexistence is impossible can be enough for a classical theorem. A proof providing an algorithm or explicit witness communicates more information. When a practical task is to find the object rather than license a general derivation, that informational difference matters. The proof style alone gives no reason to suppose that classical results are unreliable. It tells us what type of warrant a particular argument supplies."
+      ]],
+      ["Historical design and rule justification", [
+        "Gentzen's presentation distinguishes introduction rules, which establish a formula with a given principal connective, and elimination rules, which explain how a formula of that kind may be used. We have used a later linear notation with explicit indentation. Gentzen's branches and discharge conventions give a competing way to expose much the same kind of dependency. In both formats a rejection of a line citation can turn on availability even when the resulting sentence is logically equivalent to something provable by a different route.",
+        "One approach to explaining elimination rules is to examine an immediate introduction followed by elimination. Suppose a subproof from A yields B, then →I packages it as A → B. A proof of A is available separately. Applying →E yields B. The intermediate detour through the conditional can be removed by substituting the separate proof of A for the open uses of A in the original subproof. The final result then depends on just the premises that supplied the proof of A and those the B subproof already needed. This is a simple local normalization pattern.",
+        "Normalization results require a precise calculus and a definition of reductions and proof structure. Detecting one eliminable detour does not show that every derivation in every classical system normalizes. Similarly, verifying one sound rule does not prove completeness. Local harmony of introduction and elimination, global derivability, and semantic characterization of a valid argument are connected but distinct metatheoretic topics. This distinction avoids reading too much into a successful proof exercise.",
+        "Try reading the printed proof twice. In the first pass follow the announced goal and ask why each new subproof is opened. In the second reconstruct, line by line, the allowed citations and changes of dependency. If a symbol or quantifier is unclear, translate it before auditing scope. These are separate diagnostic tasks. Checking them separately makes it easier to explain an error rather than merely marking a proof invalid."
+      ]],
+      ["Transfer: necessity, explanation and warranted assertion", [
+        "From two genuine conditionals about material implication, a conclusion can follow even if there is no meaningful explanatory connection between their subjects beyond the intermediate formula. Ordinary conditionals are sometimes offered as explanations, causal rules, evidential indicators or policy directives. A successful formalization should make explicit which aspect of the ordinary argument it captures. In the harbor case an empirical challenge to whether alerts reliably follow watches attacks a premise. It does not overturn the proof from the stated conditionals.",
+        "The same distinction helps organize criticism of a published argument. First ask whether the conclusion follows assuming the stated premises. If a proof is possible, ask whether the premises are true or defensible. Then consider whether the formalization preserves the intended claim. A philosopher could accept the derivation for one interpretation of ‘if’ and reject a translation that erases a causal or counterfactual element. In a seminar discussion those objections lead to different revisions of the text.",
+        "The cumulative problems revisit assumption scope, truth-functional countermodels and the contrast between classical and constructive warrant. The important transfer is the ability to choose a test: try a derivation to certify support, a countermodel to defeat validity, and a separate source or argument to defend the premises. In later chapters the test expands to quantifier scope, possible-world structure and disagreement between logics.",
+        "Here is a worked transfer. A committee can fund either a library exhibit or a field trip. Its bylaws require supervision for exhibits and an access plan for trips. The committee wants to conclude that whichever option it funds, it will provide supervision and an access plan. Formalize E ∨ T, E → S and T → A. From these premises the E branch gives S and the T branch gives A. Both can establish S ∨ A by disjunction introduction, so a proof by cases gives that disjunctive conclusion. To test the stronger conclusion S ∧ A, let E and S be true, T and A false. Every premise holds while the conjunction fails. A reasoner who simply pools the branch conclusions treats each branch as unconditional information.",
+        "Could the practical argument be repaired? One route is to add E → A and T → S, so each branch can establish both requirements. Another is to add standing premises that every approved program satisfies A and S. Those revisions can produce the same formal verdict for different substantive reasons. They would correspond to different sentences in the bylaws and require different evidence from committee practice. This illustrates why inference repair is a matter of discovering the precise missing commitment. A stronger set of premises can trivially guarantee a result by explicitly asserting it, but that offers no independent reason to adopt it."
       ]]
     ],
     visuals: [{ section: 1, caption: "A Fitch-style proof of P → R from P → Q and Q → R",
       columns: ["Line", "Formula", "Scope and justification"], rows: [
         ["1", "P → Q", "Premise"], ["2", "Q → R", "Premise"], ["3", "P", "Open subproof"],
         ["4", "Q", "Inside: →E 1, 3"], ["5", "R", "Inside: →E 2, 4"], ["6", "P → R", "Outside: →I 3–5"]],
-      alternative: "Lines 4 and 5 depend on P. The concluding conditional on line 6 discharges P." }],
+      alternative: "Lines 4 and 5 depend on P. The concluding conditional on line 6 discharges P." },
+    { section: 6, caption: "Eliminating V ∨ E by parallel cases", columns: ["Line", "Formula", "Scope and justification"],
+      rows: [["1", "V ∨ E", "Premise"], ["2", "V → R", "Premise"], ["3", "E → R", "Premise"],
+        ["4", "V", "Open first case"], ["5", "R", "Inside first case: →E 2, 4"],
+        ["6", "E", "Close first case; open second"], ["7", "R", "Inside second case: →E 3, 6"],
+        ["8", "R", "Outside both: ∨E 1, 4–5, 6–7"]],
+      alternative: "Both disjuncts independently yield R. Closing both case assumptions leaves R dependent on the starting premises." }],
     primaryReading: { citation: "Gerhard Gentzen, “Untersuchungen über das logische Schließen I,” Mathematische Zeitschrift 39 (1935), 176–210. Read the opening discussion of natural deduction and the NJ/NK rules.",
       url: "https://geodesic.mathdoc.fr/item/MZ_1935__39_168546/" },
     readingAnalysis: "Trace the treatment of assumptions discharged by a rule. Compare Gentzen's derivation layout with the Fitch-style presentation above. The systems differ in notation and rule presentation. The comparison concerns how each tracks which assumptions an inference depends on.",
@@ -135,6 +178,34 @@
         ["The new citation fails because P does not match the antecedent Q.", "An inference rule checks the exact formulas, not just their shape."],
         ["The new citation fails because a premise cannot be cited inside a subproof.", "Standing premises remain available."],
         ["The new citation makes the conclusion of the overall argument false.", "An invalid step does not determine the truth of the argument's conclusion."]], true),
+    item("adv-logic-02-cases", 6, "advanced", "Disjunction elimination",
+      "Check which conclusion was derived under each separate assumption.",
+      "From V ∨ E, a learner has derived R in the V case and S in the E case. What can the learner do to finish a proof of R ∨ S by cases?", 0, [
+        ["Use disjunction introduction separately on R and on S to reach R ∨ S in each case, then discharge both.", "Both case branches now establish the same formula."],
+        ["Conjoin R and S outside the case subproofs.", "The two branch-specific results are not jointly available outside."],
+        ["Discharge the V case and assert R alone regardless of the E case.", "The disjunction leaves both options open."],
+        ["Conclude R → S by citing the last line of each branch.", "The branches do not derive S under an assumption of R."]]),
+    item("adv-logic-02-major", 7, "advanced", "Branch proof search",
+      "Inside the Q branch, identify exactly which premise has a conjunction as its antecedent.",
+      "In the proof of (P ∨ Q) → R, why introduce Q ∧ S in the Q branch?", 2, [
+        ["To claim that the other branch also establishes Q.", "The P branch has its own independent derivation of R."],
+        ["To discharge Q immediately before deriving R.", "The conjunction is derived inside the Q branch. Q remains open there."],
+        ["To match the antecedent of (Q ∧ S) → R and so derive R by →E.", "The new conjunction is the missing intermediate goal."],
+        ["To replace P → (S ∧ R) with a stronger premise.", "The P premise remains unchanged." ]]),
+    item("adv-logic-02-equivalence", 8, "intermediate", "Biconditional introduction",
+      "A test can have false positives even when every target triggers it.",
+      "Under the chapter's biconditional rule, what additional direction must be established after proving P → Q?", 3, [
+        ["P → (P ∧ Q)", "This direction still starts from P."],
+        ["¬Q → ¬P", "This is the classical contrapositive of the first direction."],
+        ["(P ∧ Q) → P", "One can eliminate the conjunction, but this does not start from Q alone."],
+        ["Q → P", "The biconditional also needs the converse implication."]]),
+    item("adv-logic-02-normalization", 10, "advanced", "Local normalization",
+      "Consider replacing a temporary assumption with an actual proof of that assumption.",
+      "A → B was just obtained from a subproof deriving B under A, and a separate proof of A is available. What removes the introduction–elimination detour?", 0, [
+        ["Substitute the proof of A for the open assumption uses of A in the B subproof.", "Then every use of A is warranted by its proof and B can be reached without forming and eliminating the conditional."],
+        ["Erase the subproof and retain B as a new premise.", "That loses the justification of B."],
+        ["Replace A with ¬A throughout the subproof.", "This changes the assumptions without supplying an equivalent warrant."],
+        ["Use B to infer A by conditional elimination.", "The conditional runs from A to B and does not license that reverse use."]], true),
     item("adv-logic-02-classical", 2, "advanced", "Classical and intuitionistic reasoning",
       "Ask what conclusion follows simply by negating the assumption used.",
       "Assume ¬A and derive ⊥. Which statement explains what a proof with intuitionistic negation introduction alone has established?", 2, [
@@ -668,6 +739,130 @@
         ["There are no successors.", "All three diamond claims are false."]], true)
   ]);
 
+  revise("adv-method-01", {
+    sections: [
+      ["What the conclusion commits its author to", [
+        "A speaker says at a town meeting, ‘The station is the only heated public room in winter, so closing it overnight would be a mistake.’ The explicit premise is an empirical claim about available facilities. ‘A mistake’ may express a decisive recommendation or a defeasible reason against closure. Reconstructions differ if the speaker is arguing against any closure, against the proposed hours, or against closure without providing a substitute. Consult the surrounding discussion before settling the conclusion's strength."
+      ]],
+      ["Three projects and three standards", [
+        "Exegesis aims to recover what the speaker is committed to as a matter of textual and contextual evidence. Rational reconstruction seeks a defensible inferential route to a recognizably related conclusion. Revision proposes a successor argument, which may abandon parts of the original. Suppose meeting minutes show that the speaker accepts immediate closure when a second public room opens. That evidence favors the conditional interpretation in exegesis. Separately, a bridge about municipal duties may improve the reasoning even if the speaker never accepted it.",
+        "Charity means testing a text under plausible interpretations that make sense of its argument. It is defeasible. If a letter repeatedly and explicitly says that the station must remain open regardless of alternatives, a merely conditional reconstruction sacrifices textual fidelity. Mark the conditional argument as an independent improvement. Too much charity can conceal the very commitment that makes a position distinctive."
+      ]],
+      ["An argument with layers of support", [
+        "Let U mean that closing the station in the proposed hours would leave no heated public access. Let N mean that people need such access overnight and R that there is a public reason against closure. U and N together can support R only with a normative bridge, for example (U ∧ N) → R. After conjoining U and N, apply conditional elimination. This proves R in the reconstructed argument. To reach a decisive conclusion against closure, add a comparison of the relevant access reason and competing reasons. Things such as urgent repairs can make that comparison significant.",
+        "A countermodel to U, N ⊨ R sets U and N true and R false. Such a valuation formally separates the propositions when R is treated as an independent atom. An illuminating ordinary case may involve a city with a role-based account on which a private landlord, rather than the municipality, bears all relevant duties. Whether that claim is persuasive is not the issue when testing formal validity absent a bridge. It helps identify the kind of morally substantive connection the speaker may need."
+      ]],
+      ["Objection, alternative and synthesis", [
+        "A critic might grant that there is a public reason and object to the decisive practical conclusion. A competing critic might deny the access claim and point to an overlooked shelter. The first objection targets weighting, the second a premise. An accusation that both critics have denied the same claim misses the structure. An argument map should draw the public reason as an intermediate conclusion and show how a separate balancing premise supports the recommendation.",
+        "This method travels across disciplines. In jurisprudence, identify an authority premise before inferring a duty. In textual interpretation, distinguish compatibility with a sentence from confirmation over competing readings. In logic, make the implicit bridge explicit before testing entailment. These operations produce information about different problems and warrant different kinds of criticism."
+      ]]
+    ],
+    visuals: [{ section: 2, caption: "Station closure argument map", columns: ["Stage", "Joint support", "Result"],
+      rows: [["1", "No replacement + overnight need + a normative bridge", "A public reason against closure"],
+        ["2", "The public reason + independent consideration of alternatives and competing reasons", "Potential all-things-considered recommendation"]],
+      alternative: "The case first establishes a reason. A separate inference is needed to make the recommendation decisive." }],
+    references: [["Analysis — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/analysis/"]]
+  }, [
+    item("adv-method-01-layer", 2, "advanced", "Pro tanto and decisive reasons",
+      "A reason can be genuine even if another reason defeats it.",
+      "Which objection grants R and contests the step to ‘keep the station open overnight’?", 1, [
+        ["A heated shelter already operates on the same block.", "This challenges the asserted lack of a replacement."],
+        ["A structural defect requires emergency repair, and its safety reason outweighs the access reason.", "The access reason survives, while the practical verdict can change."],
+        ["The city has no public responsibility for the stated need.", "This targets the normative bridge to R."],
+        ["No one needs overnight access.", "This attacks N, an earlier factual premise."]], true),
+    item("adv-method-01-exegesis", 1, "intermediate", "Textual warrant",
+      "Choose evidence about the speaker's interpretation rather than your preference.",
+      "Which fact favors an exegetical reconstruction restricted to closure without a replacement?", 2, [
+        ["The restricted argument would be more persuasive to a contemporary reader.", "Persuasiveness supplies limited evidence of intention."],
+        ["The restricted argument has a more recognizable logical form.", "Logical transparency alone does not attribute a commitment."],
+        ["In the same meeting the speaker explicitly permitted closure if an adequate replacement opened.", "The concession is evidence for the restriction."],
+        ["A modern philosopher could devise a countermodel to a broader interpretation.", "That challenges the broader argument, without directly settling what was intended."]])
+  ]);
+
+  revise("adv-metaphysics-01", {
+    sections: [
+      ["The dependence question", [
+        "An institution has a vacancy because its bylaws specify a tenure rule and an officeholder's term has ended. Several explanations are possible. An earlier accident can causally explain a vacancy. A constitutive explanation could cite the official term limit and its expiration as what makes the office vacant under the rules. A third explanation concerns why we believe the vacancy exists and might cite a public announcement. Grounding is a proposed relation of metaphysical dependence aimed at the second style of question."
+      ]],
+      ["Grounding and supervenience", [
+        "One way to test supervenience is to compare possible cases. If domain A supervenes on base B, there can be no A-difference without an appropriate B-difference. The relevant possibility range and comparison level must be specified. Two facts can covary necessarily without either explaining the other. For example, where P and ¬¬P are logically equivalent, their truth values do not vary independently under classical valuations. That result alone does not give a direction of metaphysical dependence.",
+        "A grounding claim adds an explanatory direction. Plausibly, a drink's being worth exactly a dollar in a specified contest depends on the rules of the contest and the drink meeting their conditions. The rule-defined status normally does not ground the obtaining of those conditions. An identity claim differs as well. If A and B are literally the same fact, and if grounding is assumed irreflexive, neither grounds the other. Some grounding debates complicate the identity and irreflexivity assumptions. Make those conditions explicit before drawing the general inference."
+      ]],
+      ["Partial and full grounds", [
+        "A partial ground contributes to what makes a fact hold. The presence of a signature might matter to a document's status without establishing the status on its own. A full ground would include the other relevant facts, such as recognized authority and a completed procedure in the stipulated case. This distinction prevents a familiar bad inference from ‘the signature helps explain the status’ to ‘any signature suffices.’ Grounding is also often contrasted with mere causal sequences since a constitutive explanation need not identify a prior event.",
+        "Some theorists use grounding to formulate a layered conception of reality. Others doubt that an unrestricted, unified relation underlies the different explanations grouped under that heading. A challenge is to show where grounding has explanatory value beyond redescribing the fact that one vocabulary depends on another. An answer can offer formal principles, informative cases, links to essence, or comparative virtues of rival explanations. A case involving institutional status may illustrate dependence without proving the same account works for mathematics or minds."
+      ]],
+      ["Synthesis", [
+        "For a proposed grounding explanation, identify the relata, state whether each contribution is partial or full, and compare causal, epistemic and constitutive directions. A modal pattern may constrain candidates but cannot by itself tell the explanatory story. The philosophy of law chapter gives a complementary example in which underlying practices constitute criteria of legal validity."
+      ]]
+    ],
+    primaryReading: { citation: "Jonathan Schaffer, “On What Grounds What,” in Metametaphysics, ed. David Chalmers, David Manley and Ryan Wasserman (Oxford University Press, 2009), 347–383. Read the opening contrast between existence and grounding." },
+    readingAnalysis: "Keep two questions distinct while reading: which entities exist, and which among the accepted entities are fundamental or derivative. Check whether a concession about existence leads to any immediate conclusion about dependence.",
+    visuals: [{ section: 1, caption: "Three questions about the same vacancy", columns: ["Question", "Illustrative answer"],
+      rows: [["How did it come about?", "An accident caused an early resignation"],
+        ["What makes it a vacancy?", "The rules plus the absence of a duly installed holder"],
+        ["How did we learn about it?", "The institution issued a verified announcement"]],
+      alternative: "Causal history, constitutive grounds and evidence can point in different directions." }],
+    references: [["Metaphysical Grounding — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/grounding/"]]
+  }, [
+    item("adv-metaphysics-01-modal", 1, "advanced", "Covariance and explanation",
+      "Does the evidence single out which status explains the other?",
+      "What follows from establishing that A and B always have the same truth value across the stipulated worlds?", 1, [
+        ["A grounds B, because A is written first.", "The notation supplies no direction."],
+        ["Their modal covariance is established, but its direction of explanation is unsettled.", "The same modal pattern is compatible with multiple explanations."],
+        ["Each is a later event than the other.", "Covariance entails no timing."],
+        ["Each is a partial ground for the other.", "Reciprocal grounding requires assumptions not supplied by covariance."]], true),
+    item("adv-metaphysics-01-full", 2, "intermediate", "Partial ground",
+      "Identify what the case grants and which accompanying conditions are still missing.",
+      "The charter says a record is authoritative if it is signed by an authorized official and deposited in the registry. Which proposed full ground matches those stipulated conditions?", 3, [
+        ["A signature by anyone.", "Authority and deposit remain missing."],
+        ["A deposit alone.", "No valid signature is established."],
+        ["A later historian's belief in the record.", "Belief is epistemic and not one of the constitutive conditions."],
+        ["A duly authorized signature together with deposit in the registry.", "The conjunction supplies both stipulated grounds."]])
+  ]);
+
+  revise("adv-science-01", {
+    sections: [
+      ["From prediction to ontology", [
+        "An astronomical model predicts a series of telescope readings and posits an otherwise undetected body. A rival fits the same readings by revising assumptions about how the telescope translates light into data. Both can be compatible with the initial evidence. Scientific realism asks what licenses commitment to the body, or more generally to the approximate truth of models about unobservables. Empirical adequacy, as used in constructive empiricism, concerns correctly representing observable phenomena. It is stronger than fitting one recorded data set and weaker than literal truth about every posited entity."
+      ]],
+      ["Underdetermination has scope", [
+        "Temporary underdetermination occurs when available evidence fails to discriminate between rivals, although further evidence could. Use an independent telescope whose calibration differs to investigate the hypotheses about instrument error. An in-principle claim of empirical equivalence requires a stronger argument about all relevant observations or a specified idealized range. Even if all existing observations fit both models, one may predict an otherwise unexplained regularity or combine better with independent results. Compatibility with present evidence does not by itself secure equality of warrant.",
+        "The role of auxiliary assumptions explains a difficult ambiguity. A prediction may follow from a main theory, calibration, initial conditions and a model of background effects. When the prediction fails, the conjunction is in trouble. The error need not lie in a unique conjunct. Independent calibration, varied experimental designs and comparative explanations can localize mistakes while leaving deductive certainty unavailable."
+      ]],
+      ["Two arguments and a selective response", [
+        "The no-miracles argument proposes that approximate truth best explains sustained predictive and explanatory success. It is abductive. A critic can argue that the selection of surviving theories favors successful predictions regardless of underlying truth, or that only some posits contribute to novel successes. The pessimistic historical argument invokes successful theories with central commitments later abandoned. Its strength depends on what counts as relevant success, on the historical sample and on whether today's proposed commitments resemble the abandoned components in the explanatory role they play.",
+        "Selective realism responds by trying to identify success-producing components or retained structure. A historical case can support this if the components were used to derive risky predictions and the successor retained identifiable relations. The response risks retrospective selectivity if it calls precisely whatever survived ‘success-producing’ only after the later theory arrives. A stronger defense supplies criteria available before the relevant successor becomes known."
+      ]],
+      ["Synthesis", [
+        "State the evidence class, the realist commitment and the alternative explanations of success. Distinguish fitting data from predicting new patterns and from explaining why they occur. A weaker ontological commitment may handle a particular historical counterexample while requiring an independent defense of its scope."
+      ]]
+    ],
+    primaryReading: { citation: "Larry Laudan, “A Confutation of Convergent Realism,” Philosophy of Science 48 (1981), 19–49. Compare the links claimed between approximate truth, reference and success." },
+    readingAnalysis: "Look for the direction of each implication Laudan attributes to convergence arguments. For a historical case, identify which theoretical posit is alleged to have failed to refer and which success the theory enjoyed. An example can challenge a proposed link without implying that all realist conclusions fail.",
+    visuals: [{ section: 1, caption: "Underdetermination diagnosis", columns: ["Evidence condition", "What follows"],
+      rows: [["Rivals fit the current readings", "Present fit does not separate them"],
+        ["Rivals differ on an independent calibration test", "New evidence can discriminate"],
+        ["Rivals agree under every stipulated observation", "A stronger equivalence result relative to that observation class"]],
+      alternative: "The stronger equivalence claim requires agreement over a larger range than the current data." }],
+    references: [["Scientific Realism — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/scientific-realism/"]]
+  }, [
+    item("adv-science-01-aux", 1, "advanced", "Testing with auxiliaries",
+      "Identify what together entails the prediction.",
+      "T and calibration assumption C jointly entail prediction P. The experiment establishes ¬P. What follows deductively?", 0, [
+        ["At least one of T or C is false.", "¬P refutes the conjunction that jointly entails P."],
+        ["T is false while C is true.", "Additional information is needed to isolate a failed assumption."],
+        ["C is false while T is true.", "The failure does not identify its own source."],
+        ["T and C are both false.", "Failure of a conjunction does not entail failure of both components."]]),
+    item("adv-science-01-select", 2, "advanced", "Retrospective selection",
+      "Does the proposed criterion identify the responsible components before the outcome is known?",
+      "What would strengthen selective realism's reply to the historical challenge?", 2, [
+        ["Classifying a component as essential solely because it survived.", "That builds the favorable historical outcome into the selection method."],
+        ["Denying that any unsuccessful theories ever predicted anything.", "The objection targets successful theories with rejected posits."],
+        ["Showing independently that selected components did the inferential work in risky successes before those components were retained.", "This connects success to the precise commitment without relying solely on hindsight."],
+        ["Counting only the number of terms the older model used.", "Vocabulary size does not identify which claims explained success."]], true)
+  ]);
+
   const crossDisciplinary = new Set([
     "adv-epistemology-01-index", "adv-language-01-ranking", "adv-law-01-bridge",
     "adv-research-01-evidence", "adv-ai-01-source", "adv-logic-02-valuation"
@@ -677,6 +872,150 @@
   }
 
   window.PHILOSOPHY_NEW_CHAPTERS = [
+    {
+      id: "adv-research-02",
+      title: "Peer review, interpretation and methodological limits",
+      objectives: ["Diagnose which replies address a reviewer's actual objection", "Separate interpretive evidence from conclusions that outrun it"],
+      sections: [
+        ["What a report is evaluating", [
+          "A manuscript claims that a philosopher's three remarks show a change of mind between two books. A reviewer finds the alleged change plausible but notes that the remarks may serve different argumentative purposes. The reviewer need not already know which reading is correct to identify a defect. The evidential comparison asks which hypothesis better predicts what the passages would say and where the remarks occur. A charitable report distinguishes the manuscript's result, the evidence for it and a possible alternative explanation.",
+          "Peer review typically helps an editor decide whether a manuscript is ready, needs revision or falls outside the venue's scope. A technically correct proof can warrant revision if it relies on an ambiguous interpretation that defeats the manuscript's main claim. An adverse recommendation about scope gives little evidence against the validity of the proof. Editorial decisions and judgments about particular claims therefore deserve separate interpretation."
+        ]],
+        ["Worked report: change or local purpose?", [
+          "Suppose a philosopher attributes a duty to keep promises in a general discussion and later denies an obligation in a case shaped by coercion. A manuscript infers that the philosopher abandoned the idea that promises create obligations. Three hypotheses deserve consideration: actual rejection, consistent acceptance with a scope restriction, or use of ‘obligation’ first for a reason and later for a decisive requirement. Each predicts the later denial and so that denial alone has limited discriminatory value.",
+          "Additional evidence might establish which distinction the second book recognizes. A neighboring discussion contrasts coerced and voluntary promises while reaffirming the force of the latter. That supports the scope-restriction reading over wholesale rejection. A defensible revision could narrow the thesis to the explicit treatment of the limits of obligation. The revision will be stronger if it explains both the earlier generalization and the later distinction, instead of relying on the new evidence while overlooking the initial general language."
+        ]],
+        ["Methodological limits and proportionate replies", [
+          "A referee asks for a more precise account of the cases that supposedly disprove a necessary condition. The author might respond by identifying a direct instance of the phenomenon without the required condition, or by replacing a universal target with a more limited one and acknowledging the change in conclusion. Adding a long bibliography can clarify the context but will not repair the inferential gap if none of its sources provides the needed case.",
+          "Different methods carry distinct limitations. Textual comparison can settle what is explicitly said while leaving open the truth of the claim. Thought experiments can show a logical or conceptual possibility under a description, but a respondent may challenge the description or its applicability. Empirical work can test how individuals respond without resolving which response is justified. A paper can combine methods by stating what each stage contributes and where a consequential normative bridge remains."
+        ]],
+        ["Synthesis", [
+          "A good review identifies the claim, reconstructs a pressure point and explains what evidence could matter. A good reply aligns the scope of the conclusion with the evidence or provides a stronger argument. The reviews that matter most to a philosopher are those that make a premise or inference independently assessable."
+        ]]
+      ],
+      primaryReading: { citation: "Edmund L. Gettier, “Is Justified True Belief Knowledge?” Analysis 23 (1963), 121–123. Compare the two cases and the precise form of the challenge." },
+      readingAnalysis: "Read as a referee. Verify that the paper's target is joint sufficiency under specified assumptions. Then imagine a proposed revision claiming that no justified truth counts as knowledge. Identify the extra reasoning that conclusion would require.",
+      references: [["Analysis — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/analysis/"],
+        ["The Analysis of Knowledge — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/knowledge-analysis/"]],
+      visuals: [{ section: 1, caption: "Comparing readings of the promises example", columns: ["Hypothesis", "Additional evidence that would favor it"],
+        rows: [["Wholesale rejection", "Explicit withdrawal of even voluntary promises' force"],
+          ["Restricted scope", "A contrast between coerced and voluntary undertakings"],
+          ["Different strength of obligation", "Explicit contrast of pro tanto and decisive reasons"]],
+        alternative: "All three can fit the isolated denial. Different nearby passages would support them differentially." }],
+      checks: [
+        item("adv-research-02-scope", 1, "advanced", "Alternative readings",
+          "Look for a discovery predicted by the restricted-scope reading.",
+          "Which discovery would most strongly support restricting the later denial to cases of coercion?", 3, [
+            ["The later book appeared in a different city.", "The location gives no information about scope."],
+            ["The isolated denial has been typeset accurately.", "Accuracy of the quote leaves the hypotheses open."],
+            ["A contemporary reviewer praises the earlier book's prose.", "The evaluation does not discriminate between interpretations."],
+            ["The next paragraph explicitly reaffirms the force of voluntary promises while denying it to coerced ones.", "The distinction accounts for the local denial without requiring a wholesale reversal."]]),
+        item("adv-research-02-reply", 2, "advanced", "Counterexample burden",
+          "To disprove necessity, remove the alleged requirement while retaining the target phenomenon.",
+          "A referee asks whether condition C is genuinely necessary for F. Which reply establishes that it is not, assuming the proposed case is possible?", 0, [
+            ["A case in which F occurs without C.", "That supplies an exception to F → C."],
+            ["A case with C that lacks F.", "That challenges sufficiency of C, not necessity."],
+            ["A case with both C and F.", "This behavior is compatible with C being necessary."],
+            ["A systematic overview showing F is commonly discussed.", "The volume of discussion supplies no instance of F without C."]], true),
+        item("adv-research-02-editor", 0, "intermediate", "Evidence from peer review",
+          "Distinguish an editorial recommendation from an independent premise evaluation.",
+          "A report recommends rejection for venue fit while conceding that the central counterexample works. What does the recommendation itself show about the counterexample?", 1, [
+            ["The case must be false.", "Venue assessment supplies no such inference."],
+            ["Very little beyond the separately stated evaluation of its merit.", "The report supplies a different reason for the proposed decision."],
+            ["The principle opposed by the case is necessarily true.", "A publication decision does not entail a philosophical thesis."],
+            ["The manuscript has met every possible journal's scope requirements.", "The report addresses one venue."]])
+      ]
+    },
+
+    {
+      id: "adv-kant-02",
+      title: "Hegel on consciousness and immanent critique",
+      objectives: ["Reconstruct the method of the Introduction to the Phenomenology", "Distinguish internal criticism from appeal to an external standard"],
+      sections: [
+        ["Why the standpoint of criticism matters", [
+          "A reader judges a historical mode of inquiry by a conclusion already accepted from outside it. That can be a legitimate comparison, but it does not show why a participant in the earlier inquiry faces a reason to revise the standpoint on its own terms. Hegel's introduction to the Phenomenology of Spirit asks how consciousness can examine what it takes to be knowledge without the philosopher merely imposing a standard from outside.",
+          "Consciousness distinguishes an object taken to be as it is in itself from its knowledge of that object. It can compare what it says it knows with what its own standard calls for. The distinction itself belongs to the way consciousness understands the situation. Thus a shape of consciousness can supply a standard for its own examination. The phenomenological observer follows the commitments and the difficulties they generate."
+        ]],
+        ["Experience and determinate negation", [
+          "First, state the form of knowledge and the account of its object. Second, identify the standard implied by that account. Third, show how the standpoint's practice frustrates the standard by its own lights. Ordinarily one might treat failure as merely discarding a candidate belief. Hegel's account of experience allows the failure to transform what the standpoint understands the object to be. A new object appears through recognition of limits in the prior way of taking it.",
+          "Determinate negation is a failure with content. A contradiction or insufficiency is informative when it can be traced to specific commitments that ought to be revised or differently related. One should resist describing every transition as an application of a fixed thesis–antithesis–synthesis recipe. The point of the chapter's reconstruction is to identify what this standpoint cannot sustain on its own terms and what the breakdown makes intelligible."
+        ]],
+        ["Sense-certainty as an application", [
+          "The subsequent chapter on sense-certainty treats immediate awareness as the richest access to a singular ‘this.’ Yet when it tries to articulate a ‘now,’ that expression can be used in materially different temporal situations. In the written note example, a claim tied to what is present now fails to report the new moment when the note is later read. The dialectical issue is what the standpoint takes immediacy to warrant and what its own attempt to express that knowledge discloses about mediation.",
+          "A modern semantic reply can insist that context-sensitive expressions can pick out particular times even though they are repeatable types. This objection is serious if Hegel's target is a thesis about how indexicals refer. It is less direct if the target is the self-understanding of a kind of knowledge that excludes any mediation. Distinguishing these interpretations helps prevent the commentator from substituting a modern problem for Hegel's question."
+        ]],
+        ["Synthesis", [
+          "An immanent critique identifies a tension within a standpoint and a reason for its revision. Its force depends on fidelity to the original commitments and on the claim that the successor follows from the particular failure. Compare philosophical argument reconstruction in Volume II and contextual interpretation in Volume IV."
+        ]]
+      ],
+      primaryReading: { citation: "G. W. F. Hegel, Phenomenology of Spirit (1807), Introduction, commonly numbered §§73–89, and “Sense-Certainty,” §§90–110. Use an edition with paragraph numbers." },
+      readingAnalysis: "Follow the distinction between what consciousness takes to be the object and what it takes to be knowing. Look for the point at which a failed comparison changes the conception of the object. In Sense-Certainty, compare the test involving ‘now’ with the outcome about immediacy.",
+      references: [["Georg Wilhelm Friedrich Hegel — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/hegel/"]],
+      visuals: [{ section: 1, caption: "Structure of an immanent test", columns: ["Stage", "Question"],
+        rows: [["Self-description", "What counts as knowledge for this standpoint?"], ["Test", "Does its own practice meet that standard?"],
+          ["Revision", "What specific failure gives the next standpoint its shape?"]],
+        alternative: "A revision follows from the standpoint's internal commitments and difficulties when the transition is successful." }],
+      checks: [
+        item("adv-kant-02-immanent", 1, "advanced", "Internal standard",
+          "Locate the warrant in commitments the position itself accepts.",
+          "Which move exemplifies an immanent critique in the chapter's sense?", 0, [
+            ["Show that an account of immediate knowledge requires practices that its own stated criterion excludes.", "The pressure comes from the account's relation to its own practices."],
+            ["Reject an account for disagreeing with a philosopher's theory introduced later.", "That imports an external standard."],
+            ["Claim that any disagreement destroys all knowledge.", "This bypasses analysis of the specific standpoint."],
+            ["Classify positions according to a fixed three-stage formula before reading them.", "That procedure fails to derive the transition from the commitments at issue."]]),
+        item("adv-kant-02-indexical", 2, "advanced", "Interpretation and counterargument",
+          "What changes when the target is self-understanding rather than reference?",
+          "A theory shows how a token of ‘now’ can denote a determinate time. What follows for the two readings considered?", 2, [
+            ["It refutes both readings by definition.", "The second reading concerns the place of mediation in the claimed knowledge."],
+            ["It confirms that all utterances are immediately known.", "A theory of reference does not establish an epistemic claim."],
+            ["It directly pressures a blanket denial of singular indexical reference, while leaving a critique of unmediated knowledge to be evaluated.", "The objection bears differently on a semantic claim and an epistemological one."],
+            ["It proves that Hegel never considered expressions such as ‘now.’", "The interpretive question arises from his own example."]], true)
+      ]
+    },
+    {
+      id: "adv-math-01",
+      title: "Mathematical truth and the problem of access",
+      objectives: ["Distinguish ontological realism from semantic uniformity", "Reconstruct Benacerraf's epistemic challenge without treating it as a disproof"],
+      sections: [
+        ["Truth and subject matter", [
+          "The assertion that a prime exists between 10 and 15 seems to have a straightforward witness. Under standard first-order interpretation, it is true when the mathematical domain contains an object satisfying the specified mathematical predicates. One may then ask what warrants taking the quantifier over a domain of mind-independent abstract objects, and what kind of knowledge a proof supplies if its subject matter is abstract.",
+          "Semantic uniformity favors treating like grammatical and logical structures alike unless there is reason to distinguish them. In an ordinary assertion that a planet exists between two orbital paths, the quantifier is interpreted as ranging over objects. Treating mathematical quantification similarly makes mathematical discourse compositionally intelligible. That methodological advantage does not settle whether the quantification must be read platonistically or what kinds of objects, if any, the theory requires."
+        ]],
+        ["The epistemic challenge", [
+          "Benacerraf's “Mathematical Truth” juxtaposes pressure for a satisfactory semantics with pressure for a satisfactory epistemology. A realist reading can give an apparently natural semantics. If numbers are abstract and causally inert, and knowing truths requires a suitable causal link to what makes them true, mathematical knowledge becomes hard to explain. The reasoning requires both the causal requirement and the purported insulation of the objects. A realist may reject the causal requirement for demonstrative domains. The remaining question is then how inference and concept formation track mathematical truths.",
+          "Proof provides public warrant through rules and premises that can be examined. To turn this into a full answer, give an account of how justified acceptance of axioms, choice of interpretations and reliability of inference are related. A formal derivation alone does not tell which axioms describe a target domain. Conversely, denying direct causal contact does not by itself show that logical or structural knowledge is impossible."
+        ]],
+        ["Rivals and pressure points", [
+          "A structuralist highlights positions in patterns rather than an intrinsic nature of particular numbers. Different implementations of an ordered progression can realize the same arithmetic structure. That explains why internal arithmetic can be invariant across implementations, while leaving open whether structures are abstract, instantiated or understood modally. A nominalist attempts to secure mathematical practice without commitment to abstract objects, for example through paraphrase or a theory of conservative use. The paraphrase owes preservation of mathematical and scientific inferential roles.",
+          "Compare the epistemic challenge with the distinct issue about identifying numbers with particular sets. Multiple set constructions can realize arithmetic while disagreeing about irrelevant membership facts. That underdetermination motivates a structural perspective. The access challenge asks how we know mathematical truths on an apparently natural account of what makes them true. Solving one problem does not automatically solve the other."
+        ]]
+      ],
+      primaryReading: { citation: "Paul Benacerraf, “Mathematical Truth,” Journal of Philosophy 70 (1973), 661–679. Read the introduction's paired desiderata, then the epistemological discussion." },
+      readingAnalysis: "Identify the demand for a general semantics and the demand for an account of knowledge. Reconstruct the challenge as an incompatibility among premises a theorist might revise. Distinguish it from the argument in “What Numbers Could Not Be” about competing identifications of numbers.",
+      references: [["Philosophy of Mathematics — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/philosophy-mathematics/"]],
+      visuals: [{ section: 1, caption: "Where the access problem gets its force", columns: ["Consideration", "Role"],
+        rows: [["Uniform semantics", "Treats mathematical quantification as significant"],
+          ["Causal isolation of abstracta", "Concerns the nature of the posited subject matter"],
+          ["Causal requirement on knowledge", "Creates the tension with mathematical knowledge"]],
+        alternative: "Semantic naturalness and a demanding epistemic condition pull in different directions once causal isolation is assumed." }],
+      checks: [
+        item("adv-math-01-causal", 1, "advanced", "Epistemic bridge",
+          "Identify the premise that makes causal isolation a problem for knowledge.",
+          "Which change most directly blocks the stated access argument while leaving abstract objects in the ontology?", 1, [
+            ["Accept that numbers play more roles in applied science.", "Usefulness alone does not address the causal requirement."],
+            ["Reject a general requirement of causal contact with abstract truth makers and defend a different form of warrant.", "This revises the epistemic bridge causing the conflict."],
+            ["Assume that no proof may use an abstract term.", "This does not explain how mathematical knowledge is possible."],
+            ["Deny that abstract objects exist.", "This avoids the proposed ontology rather than preserving it."]]),
+        item("adv-math-01-structural", 2, "advanced", "Structural invariance",
+          "Separate features essential to the ordered positions from details of one representation.",
+          "What does the existence of two set-theoretic implementations that agree arithmetically and differ on set membership most directly motivate?", 2, [
+            ["The view that no mathematical inference is valid.", "Arithmetic inference can be preserved across the implementations."],
+            ["Identifying arithmetic truth with every fact about either implementation.", "The example exposes incompatible extra facts after identification."],
+            ["Treating the relevant arithmetic facts as invariant under the choice of implementation.", "The common structure explains why arithmetic is unaffected by those differences."],
+            ["A causal theory of how abstract objects produce beliefs.", "The implementation comparison does not address causal access."]], true)
+      ]
+    },
+
     {
       id: "adv-logic-05",
       title: "Nonclassical consequence and reasoning with inconsistency",

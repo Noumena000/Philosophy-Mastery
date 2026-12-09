@@ -69,7 +69,8 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Kant and German idealism",
         "chapters": [
-          "adv-kant-01"
+          "adv-kant-01",
+          "adv-kant-02"
         ]
       },
       {
@@ -200,6 +201,12 @@ window.PHILOSOPHY_VOLUMES = [
         "chapters": [
           "adv-ai-01"
         ]
+      },
+      {
+        "title": "Philosophy of mathematics",
+        "chapters": [
+          "adv-math-01"
+        ]
       }
     ]
   },
@@ -211,7 +218,8 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Methods of scholarship",
         "chapters": [
-          "adv-research-01"
+          "adv-research-01",
+          "adv-research-02"
         ]
       }
     ]
