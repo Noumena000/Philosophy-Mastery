@@ -1,5 +1,13 @@
 # Editorial continuation record
 
+## December 9 · content-only foundation increment
+
+- Replaced intro-05 with 2158 prose words and 15 explained assessments; retained all four previous question objects unchanged in the archive. Runtime evaluation confirmed all other revision objects unchanged and new keys valid.
+- Next: intro-06, then intro-07 through intro-12 in curricular order before other volumes. Continue with primary texts and substantial exposition, not interface changes.
+- This connector-based increment did not run browser or backup round-trip tests, regenerate binary editions, or verify deployed binary checksums. Existing PDF/EPUB editions describe the preceding release; do not mark a new release complete until all editions and tests are verified.
+
+## Preceding release
+
 Development edition **2026.12-editorial-1** retains 57 chapters and seven volumes. Its active bank has **299 questions**; **20 replaced items** remain available as immutable historical records when the learner has saved answers or bookmarks. This is not an academic Version 1.0 completion claim. The content was published at e20ae662974159af050e32e35c9c685e2a8ee338 and verified live; see DEPLOYMENT_VERIFICATION.json and TEST_REPORT.md.
 
 ## Completed in this editorial pass

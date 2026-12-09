@@ -1,5 +1,9 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
+## Continuation · chapter 5
+
+The December 9 content-only increment below supersedes the earlier intro-05 record. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+
 ## Scope and standards
 
 The published inventory remains 57 chapters in seven volumes. This pass read all twelve foundation chapters and the metaethics chapter in full, including their active assessments. Four chapters received complete new prose; the preceding philosophy-centered Chapter 1 rewrite was retained and its assessment expanded. Two further foundation chapters received precise corrections. Other chapters are explicitly pending, not implicitly approved by earlier rewrite labels. Targeted removal of writing language in two advanced chapters is not counted as full review.
@@ -62,14 +66,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-05 · The Socratic Method
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 448 prose words; 4 active questions; 0 archived items.
-- **Initial deficiencies:** Only 448 words; clinical obedience example dominates the opening; some distractors are trivial.
-- **Content reviewed / corrections:** Full read-through identified need to begin with Laches rather than clinical training. Changed reading guide from list-writing to identifying a commitment. Full rewrite remains outstanding.
-- **Primary-source verification:** Reading attribution inspected internally; Laches passage and edition still require dedicated primary-source checking in the next rewrite.
-- **Assessment work:** All questions read; further revision remains necessary.
-- **Remaining limitations:** Rewrite around Laches 190d–193d, elenchus, aporia and the problem of positive knowledge. Replace the four-item bank under new IDs.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 2158 prose words; 15 active questions; 4 archived items.
+- **Initial deficiencies:** 448 words, generic examples, four questions.
+- **Content reviewed / corrections:** Read the final overlay and all active questions. Replaced with connected exposition of Laches, the search for definition, endurance, Nicias, elenchus, positive warrant and structured aporia; distinguishes ancient texts from contemporary formal reconstruction. Includes a comparison with Meno and Aristotle.
+- **Primary-source verification:** Checked numbered Laches text at 190d–193d and 194d–199e and SEP account of shorter ethical works; secondary references provided. Meno and Aristotle comparison references not separately link-verified in this increment.
+- **Assessment work:** 15 original single-answer questions, each with a hint and four explained alternatives. Prior four objects preserved unchanged under retiredChecks.
+- **Remaining limitations:** More detailed comparison of Vlastos and Benson's original scholarship, Greek terminology and independent scholarly review remain outstanding.
+- **Technical verification:** Runtime data evaluated in JavaScript; all other overlays unchanged, new keys/section pointers checked, archived objects exactly matched. Browser/backup round-trip and binary edition regeneration not performed; existing PDF/EPUB editions are the previous snapshot.
 - **Independent scholarly review:** Not performed.
 
 ### intro-06 · Philosophical Thought Experiments
