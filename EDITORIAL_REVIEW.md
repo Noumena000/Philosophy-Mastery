@@ -1,0 +1,697 @@
+# Scholarly editorial register · 2026.12-editorial-1
+
+## Scope and standards
+
+The published inventory remains 57 chapters in seven volumes. This pass read all twelve foundation chapters and the metaethics chapter in full, including their active assessments. Four chapters received complete new prose; the preceding philosophy-centered Chapter 1 rewrite was retained and its assessment expanded. Two further foundation chapters received precise corrections. Other chapters are explicitly pending, not implicitly approved by earlier rewrite labels. Targeted removal of writing language in two advanced chapters is not counted as full review.
+
+Statuses distinguish preliminary read-through, substantive revision, internal academic review, technical verification and independent scholarly review. None has independent scholarly review. No chapter is marked academically complete merely because it renders, passes tests or is published. The new exposition and assessments are original AI-assisted instructional work, internally checked.
+
+## Shared technical evidence
+
+The regression suite checks every chapter/section route and the existing learning features. New storage tests compare retired objects exactly against the pre-editorial bank, preserve old answers, attempts and bookmarks through backup restoration, and exclude them from current mastery. Browser tests exercise the visible historical archive. Reference HTTP checks are in REFERENCE_CHECKS.json; content/bibliographical work is described below. The technical verification record gives export and deployment scope.
+
+## Chapter records
+
+### intro-01 · What Is Philosophy?
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 1610 prose words; 15 active questions; 2 archived items.
+- **Initial deficiencies:** Prior register described an obsolete policy-scenario version. Two generic legacy questions remained.
+- **Content reviewed / corrections:** Retained the preceding philosophy-centered rewrite after full reading; replaced two generic questions and added nine philosophical questions. Corrected register and collapsed objectives.
+- **Primary-source verification:** Plato, Euthyphro 5d–6e, 10a–11b; public-domain Jowett edition link. The brief global-history survey is introductory, not a detailed history.
+- **Assessment work:** Nine new questions; two legacy items archived; six prior philosophical questions retained.
+- **Remaining limitations:** Compare the concise historical survey against the later history chapters; diversify future passage comparisons. No declaration of philosophical completeness.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-02 · Philosophical Inquiry and the Examined Life
+
+- **Stage:** Substantive revision and internal academic review; remaining limits below.
+- **Current inventory:** 1957 prose words; 15 active questions; 4 archived items.
+- **Initial deficiencies:** A 436-word outline centered professional recognition rather than the examined life.
+- **Content reviewed / corrections:** Complete new exposition: Socratic problem, Athenian setting, oracle, ethical priority, Crito, universal/vocational readings, practical understanding and epistemic dependence. Original comparison table.
+- **Primary-source verification:** Apology 21b–23b, 29d–30b, 38a; Crito 49a–d and 50a–54d; Jowett edition identities/links checked. Numbered scholarly edition recommended.
+- **Assessment work:** Entire bank replaced under new identifiers; originals preserved.
+- **Remaining limitations:** Expand comparisons with other traditions of philosophical living in the relevant history chapters; independent interpretation review outstanding.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-03 · Philosophical Questions and Methods
+
+- **Stage:** Substantive revision and internal academic review; remaining limits below.
+- **Current inventory:** 1908 prose words; 15 active questions; 4 archived items.
+- **Initial deficiencies:** A 412-word outline dominated by departmental promise and compliance examples.
+- **Content reviewed / corrections:** Complete new exposition: analytic directions, counterexamples, modal burdens, experimental inquiry, reflective equilibrium, transcendental argument, phenomenology, interpretation and conceptual revision.
+- **Primary-source verification:** Euthyphro 5d–6e and 10a–11b; Gettier Case II and bibliographical details. Secondary SEP entries checked for methodological distinctions.
+- **Assessment work:** Entire bank replaced under new identifiers; originals preserved.
+- **Remaining limitations:** This is a foundational comparison, not a full treatment of each method; advanced chapters still need sustained primary-source work.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-04 · Arguments, Reasons and Justification
+
+- **Stage:** Substantive revision and internal academic review; remaining limits below.
+- **Current inventory:** 1857 prose words; 15 active questions; 4 archived items.
+- **Initial deficiencies:** A 448-word argument lesson organized around moving municipal records; no guided primary reading.
+- **Content reviewed / corrections:** Complete new exposition using knowledge/factivity, Aristotle and Hume; explains every symbolic step, countermodels, soundness, induction, abduction, undercutters and linked reasons.
+- **Primary-source verification:** Prior Analytics I.1, 24b18–20 (Jenkinson); Enquiry IV Part II (Hume Texts Online). Modern examples explicitly original.
+- **Assessment work:** Entire bank replaced under new identifiers; originals preserved.
+- **Remaining limitations:** Advanced proof systems and the epistemology of premise justification remain the responsibility of deeper chapters.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-05 · The Socratic Method
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 448 prose words; 4 active questions; 0 archived items.
+- **Initial deficiencies:** Only 448 words; clinical obedience example dominates the opening; some distractors are trivial.
+- **Content reviewed / corrections:** Full read-through identified need to begin with Laches rather than clinical training. Changed reading guide from list-writing to identifying a commitment. Full rewrite remains outstanding.
+- **Primary-source verification:** Reading attribution inspected internally; Laches passage and edition still require dedicated primary-source checking in the next rewrite.
+- **Assessment work:** All questions read; further revision remains necessary.
+- **Remaining limitations:** Rewrite around Laches 190d–193d, elenchus, aporia and the problem of positive knowledge. Replace the four-item bank under new IDs.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-06 · Philosophical Thought Experiments
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 430 prose words; 4 active questions; 0 archived items.
+- **Initial deficiencies:** 430 words; means/side-effect analysis is compressed and four questions do not cover the topic.
+- **Content reviewed / corrections:** Read full prose and all options. Existing distinctions between coherence, verdict and explanation retained; no substantive rewrite claimed.
+- **Primary-source verification:** Thomson reference inspected as a reference; full article/permission and passage comparison not reverified in this pass.
+- **Assessment work:** All questions read; further revision remains necessary.
+- **Remaining limitations:** Develop authentic contrasting thought experiments, objections to intuition and scope of modal conclusions; strengthen all distractors.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-07 · Appearance and Reality
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 428 prose words; 4 active questions; 1 archived items.
+- **Initial deficiencies:** 428 words; an assessment inferred introspective indiscriminability from mere subjective similarity.
+- **Content reviewed / corrections:** Retired intro-07-indiscriminate unchanged. New item stipulates introspective indiscriminability and tests its limited epistemic implication without inferring common experiential nature.
+- **Primary-source verification:** Cartesian passage references inspected; new assessment is an original construction. Dedicated edition comparison remains outstanding.
+- **Assessment work:** One ambiguous question replaced under a new identifier; original preserved.
+- **Remaining limitations:** Expand sense-data, intentionalist and disjunctivist theories, the illusion/hallucination distinction and primary analysis.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-08 · Plato's Allegory of the Cave
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 448 prose words; 4 active questions; 0 archived items.
+- **Initial deficiencies:** 448 words; accurate central themes but scant treatment of the sun and divided line, with weak distractors.
+- **Content reviewed / corrections:** Read full chapter and questions. Checked Republic VII source/translation availability. No prose rewrite claimed.
+- **Primary-source verification:** Republic VII 514a–521b, Jowett source consulted; relationships with Book VI still require a sustained reading.
+- **Assessment work:** All questions read; further revision remains necessary.
+- **Remaining limitations:** Rewrite the cave as part of the Republic argument; develop epistemic, metaphysical, educational and political interpretations and objections.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-09 · The Nature of Knowledge
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 484 prose words; 4 active questions; 0 archived items.
+- **Initial deficiencies:** 484 words; correct local Gettier distinctions but too little account of justification or repair theories.
+- **Content reviewed / corrections:** Full prose/question read-through; no substantive prose edit. Identified the safety item’s trivial distractors and need for stronger modal comparisons.
+- **Primary-source verification:** Gettier Case II source and citation checked alongside intro-03; stopped-clock and barn cases distinguished from Gettier’s original case.
+- **Assessment work:** All questions read; further revision remains necessary.
+- **Remaining limitations:** Expand knowledge, warrant, luck, safety and sensitivity; replace simplistic answer alternatives.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-10 · Skepticism and Certainty
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 542 prose words; 4 active questions; 0 archived items.
+- **Initial deficiencies:** 542 words; compressed closure and contextualism treatments, with several implausible distractors.
+- **Content reviewed / corrections:** Full read-through of the argument and every choice. Closure is explicitly qualified by competent deduction, and the skeptical alternative is incompatible with P. These safeguards retained.
+- **Primary-source verification:** Moore and Descartes references inspected but editions/passage precision need further source work.
+- **Assessment work:** All questions read; further revision remains necessary.
+- **Remaining limitations:** Develop skeptical challenge, Moorean reversal and closure rejection through sustained arguments. Distinguish contextualism from subject-sensitive accounts.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-11 · Rationalism and Empiricism
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 520 prose words; 4 active questions; 0 archived items.
+- **Initial deficiencies:** 494 words; categorical claim about testimony blurred a priori knowability with a learner’s actual warrant.
+- **Content reviewed / corrections:** Replaced the a priori section to distinguish knowability, acquisition and actual justification, marking testimonial apriority as disputed; added scholarly reference.
+- **Primary-source verification:** SEP A Priori Justification and Knowledge checked; Hume Enquiry IV checked. Cartesian wax and Kripke references still need fuller primary integration.
+- **Assessment work:** All questions read; further revision remains necessary.
+- **Remaining limitations:** Expand early modern positions through specific texts, not a two-school slogan; add questions on the corrected testimony distinction.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### intro-12 · The Nature of Reality
+
+- **Stage:** Internal full-text read-through; partial correction or retained draft.
+- **Current inventory:** 509 prose words; 4 active questions; 0 archived items.
+- **Initial deficiencies:** 509 words; universals, ontology and grounding are compressed; some examples remain administrative.
+- **Content reviewed / corrections:** Full chapter and question read-through; retained distinctions between quantification, dependence and fundamentality. No full rewrite claimed.
+- **Primary-source verification:** Quine reference inspected; DOI availability and source passage not newly verified in this pass.
+- **Assessment work:** All questions read; further revision remains necessary.
+- **Remaining limitations:** Expand universals/nominalism/tropes and Quinean commitment with arguments and objections; use philosophical persistence examples.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-method-01 · Argument reconstruction and interpretive charity
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 530 prose words; 4 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add a sustained primary-text comparison on interpretive charity.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-method-02 · Conceptual analysis and counterexamples
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 883 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Develop Carnapian explication, ameliorative purpose and disputes over intuitions.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-method-03 · Reflective equilibrium and theory choice
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 817 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare Rawls and Daniels with motivated-coherence and debunking objections.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-logic-01 · Semantic consequence and countermodels
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 661 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add a formal source reading and proof of functional completeness.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-logic-02 · Natural deduction and conditional proof
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 3063 prose words; 19 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Extend comparative rule systems and seek independent review of the proof and rule treatments.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-logic-03 · Quantifier scope and first-order models
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 648 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add an extended account of substitution, multiple quantifiers and identity elimination.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-epistemology-01 · Knowledge, epistemic luck and safety
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 888 prose words; 6 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare several published formulations of anti-luck conditions and expand knowledge-first objections.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-metaphysics-01 · Grounding, dependence and explanation
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 467 prose words; 4 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Expand the grounding/essence relationship and evaluate formal properties of grounding.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-kant-01 · Transcendental idealism and empirical realism
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 662 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add guided selections on time and the transition to the Analytic.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-language-01 · Meaning, implicature and contextual constraint
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 671 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Expand the grammar–pragmatics debate, projection and rival treatments of embedded implicature.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-mind-01 · Physicalism and the knowledge argument
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 732 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare phenomenal concepts with higher-order and global-workspace approaches.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-metaethics-01 · Moral realism, error theory and expressivism
+
+- **Stage:** Substantive revision and internal academic review; remaining limits below.
+- **Current inventory:** 3391 prose words; 20 active questions; 5 archived items.
+- **Initial deficiencies:** 709 words; theories named with insufficient reconstruction; two questions had manifestly absurd alternatives.
+- **Content reviewed / corrections:** Complete new exposition of cognitivism, subjectivism, scoped error theory, queerness, open questions, synthetic naturalism, embedding, quasi-realism, motivation, disagreement, genealogy, constructivism and supervenience. Twenty new questions and theory comparison table.
+- **Primary-source verification:** Moore §§10–14 in public-domain 1922 reprint of 1903 work; Hume Treatise 3.1.1 and ¶27; Mackie 1977 chapter 1 §§8–9 bibliographical/section check, publisher link to later edition. No copyrighted text reproduced; reader needs a lawful Mackie copy.
+- **Assessment work:** Entire bank replaced under new identifiers; originals preserved.
+- **Remaining limitations:** Specialist comparisons of versions of expressivist semantics and constructivism remain selective. Contemporary disagreement is represented but not an exhaustive research survey; independent scholarly review outstanding.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-normative-01 · Contractualism, aggregation and individual complaints
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 725 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare more aggregation rules with cases of probabilistic harm.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-law-01 · Legal validity, obligation and interpretation
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 640 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Integrate a sustained Dworkin reading and the natural-law account of defective law.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-science-01 · Scientific realism and underdetermination
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 422 prose words; 4 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare constructive empiricism and structural realism through a historical episode.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-ai-01 · Machine understanding and epistemic responsibility
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 542 prose words; 4 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare semantic grounding, functional generalization and distributed epistemic responsibility through more cases.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-comparative-01 · No-self, personal identity and moral responsibility
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 698 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add a second Buddhist primary source and historical differences in person analysis.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-research-01 · From philosophical question to defensible thesis
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 645 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Split literature review, originality, reconstruction, interpretation and peer review into deeper lessons.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-ancient-01 · Plato: justice, psychic order and the city
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 531 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Work through the third-part argument for spirit and the transition from psychic order to just conduct.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-phenomenology-01 · Husserl: intentionality, epoché and constitution
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 640 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Extend to time consciousness, embodiment and a comparison with Merleau-Ponty.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-religion-01 · The logical and evidential problems of evil
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 749 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Connect the problem of evil to positive arguments, religious experience and evidential pluralism.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-aesthetics-01 · Art, aesthetic value and institutional theories
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 679 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add treatments of aesthetic normativity, aesthetic experience, fiction and imagination.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-education-01 · Education, indoctrination and epistemic autonomy
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 651 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add an audit of question calibration and accessible scaffolding.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-socialep-01 · Testimony, expertise and epistemic injustice
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 651 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add explicit peer disagreement, collective reliability and social roles of expertise.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-politics-01 · Rawls: the original position and justice as fairness
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 746 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add Rawls's political liberalism and contrasts with republican, feminist and libertarian positions.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-earlymodern-01 · Descartes: methodic doubt, the cogito and certainty
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 671 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add a study of the Cartesian Circle and competing readings of the cogito.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-logic-04 · Modal logic: necessity, possibility and accessibility
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 495 prose words; 5 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add fuller correspondence proofs and contrast epistemic, deontic and metaphysical models.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-research-02 · Peer review, interpretation and methodological limits
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 500 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare real published replies, interdisciplinary methods and contrasting peer-review expectations.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-kant-02 · Hegel on consciousness and immanent critique
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 482 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Compare the Knowledge and Force transitions and contrasting readings of Sense-Certainty.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-math-01 · Mathematical truth and the problem of access
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 427 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Develop the indispensability argument, nominalist paraphrase and structuralist variants.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-logic-05 · Nonclassical consequence and reasoning with inconsistency
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 440 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Develop the full LP truth tables, distinguish strong and weak conditionals and expand comparisons with intuitionistic and relevance logic.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-chinese-01 · Mohist inclusive care and Confucian criticism
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 332 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add parallel Mozi and Mencius passage analysis and compare rival scholarly translations.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-bioethics-01 · Informed consent, comprehension and clinical authority
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 394 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Specify the exact edition and passage for the two senses of consent, then add capacity and coercion cases.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-logic-06 · Probability, Bayesian confirmation and dependent evidence
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 656 prose words; 4 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Extend to inference to the best explanation, causal information and alternative interpretations of probability.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-language-02 · Reference, descriptions and semantic externalism
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 631 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add speech acts, truth, vagueness and a fuller treatment of compositionality.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-law-02 · Precedent, analogy and competing accounts of interpretation
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 630 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add historical and contemporary rival accounts of constitutional interpretation.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-normative-02 · Consequences, duties and virtue in practical judgment
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 740 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add care ethics, particularism, practical reasons and moral uncertainty.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-metaphysics-02 · Persistence, time and causal dependence
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 690 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add space, counterfactual accounts of laws and a comparison with powers theories.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-ai-02 · AI governance, measurement and accountable delegation
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 633 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add extended case mapping, systemic error and independently check source materials for updated practice.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-medieval-01 · Medieval arguments about existence and dependence
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 499 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add distinct units on ethical and epistemological debates and historical context.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-indian-01 · Nyāya inference and the regulation of testimony
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 521 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add dissenting Buddhist and Mīmāṃsā accounts of inference and testimony.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-african-01 · Personhood, community and moral standing
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 454 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Expand beyond the personhood dispute with Kwasi Wiredu on conceptual decolonization and questions of consensus.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-logic-07 · Semantic tableaux and the model behind an open branch
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 659 prose words; 3 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Add universal and existential scope drills, countermodels with identity, and a fair-search completeness argument.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-ancient-02 · Aristotle, Stoicism and Epicurean value
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 499 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Extend to Presocratic context, ancient skepticism and interpretive debate about Aristotle’s function argument.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.
+
+### adv-bioethics-02 · Healthcare justice, confidentiality and disability inclusion
+
+- **Stage:** Pending full-text scholarly editorial review.
+- **Current inventory:** 513 prose words; 2 active questions; 0 archived items.
+- **Initial inventory concern (not a new full review):** Extend to end-of-life, reproductive ethics and criticisms of capability measures in health allocation.
+- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
+- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
+- **Assessment work:** Existing bank retained; pending every-option philosophical review.
+- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
+- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Independent scholarly review:** Not performed.

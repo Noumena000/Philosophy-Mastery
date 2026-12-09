@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 global.window = {};
-for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "rewrites", "experiments", "study"]) {
+for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "rewrites", "editorial", "experiments", "study"]) {
   require("../" + file + ".js");
 }
 
@@ -22,7 +22,7 @@ test("seven volumes each contain stable, unique chapter IDs", () => {
   for (const chapter of baseline) {
     const published = chapters.find(c => c.id === chapter.id);
     for (const original of chapter.checks) {
-      const current = published.checks.find(q => q.id === original.id);
+      const current = [...published.checks, ...(published.retiredChecks || [])].find(q => q.id === original.id);
       assert.equal(current.answer, original.answer);
       assert.deepEqual(current.options.slice(0, 3), original.options.slice(0, 3));
     }
@@ -115,4 +115,36 @@ test("chapter evidence distinguishes first success from a successful retry", () 
   assert.equal(facts.firstCorrect, 0);
   assert.equal(facts.retryCorrect, 1);
   assert.equal(facts.retained, 0);
+});
+
+test("editorial replacements retain immutable prior questions without counting them toward current mastery", () => {
+  const legacyIds = new Set();
+  for (const c of chapters) for (const retired of c.retiredChecks || []) {
+    assert.ok(!legacyIds.has(retired.id));
+    legacyIds.add(retired.id);
+    assert.ok(!chapters.some(ch => ch.checks.some(q => q.id === retired.id)));
+    const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id].checks.find(q => q.id === retired.id);
+    assert.deepEqual(retired, old);
+    const saved = { done: {}, answers: { [retired.id]: retired.answer },
+      attempts: { [retired.id]: [{ at: 100, choice: retired.answer, correct: true, confidence: 3 }] },
+      questionBookmarks: { [retired.id]: true } };
+    const restored = restore({}, { format: "philosophy-mastery", version: 1, state: saved });
+    assert.deepEqual(restored.attempts, saved.attempts);
+    assert.deepEqual(restored.questionBookmarks, saved.questionBookmarks);
+    assert.equal(evidence(c, restored).answered, 0);
+  }
+  assert.ok(legacyIds.size >= 15);
+  for (const id of ["intro-01", "intro-02", "intro-03", "adv-metaethics-01"]) {
+    const c = chapters.find(c => c.id === id);
+    assert.ok(c.checks.length >= 15);
+    assert.ok(c.sections.length >= window.PHILOSOPHY_PRE_EDITORIAL[id].sections.length);
+  }
+});
+
+test("the editorial countervaluation really preserves both premises and falsifies the conclusion", () => {
+  const c = chapters.find(c => c.id === "intro-04");
+  const item = c.checks.find(q => q.id === "intro-04-ed1-consequent");
+  const valuations = [[true, true], [true, false], [false, true], [false, false]];
+  const countermodels = valuations.flatMap(([k, t], i) => ((!k || t) && t && !k) ? [i] : []);
+  assert.deepEqual(countermodels, [item.answer]);
 });

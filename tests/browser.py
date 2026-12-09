@@ -19,6 +19,7 @@ LEGACY = {
     "done": {"intro-04": True},
     "bookmarks": {"intro-04": True},
     "answers": {"intro-04-a": 1},
+    "questionBookmarks": {"intro-04-a": True},
     "theme": "dark",
     "readingFont": "sans",
     "lastChapter": "intro-04",
@@ -61,7 +62,13 @@ def run(base, browser):
             expect(page.locator("#" + route.split("/")[-1])).to_be_visible()
 
     go(page, base, "intro-04", "Arguments")
-    expect(page.get_by_text("This answer was saved before assessment history was introduced.", exact=False)).to_be_visible()
+    expect(page.locator("#question-intro-04-a")).to_have_count(0)
+    go(page, base, "records", "Progress and backups")
+    page.get_by_text("Earlier assessment records", exact=True).click()
+    old_question = page.locator('[data-archived-question="intro-04-a"]')
+    old_question.locator("summary").click()
+    expect(old_question.get_by_text("Recorded answer 1: We should visit.", exact=True)).to_be_visible()
+    expect(old_question.get_by_text("Previously bookmarked question", exact=True)).to_be_visible()
     go(page, base, "adv-logic-02/section-2", "Natural deduction")
     expect(page.locator("#section-2")).to_be_visible()
     q = page.locator("#question-adv-logic-02-scope")
@@ -94,6 +101,8 @@ def run(base, browser):
         page.get_by_role("button", name="Download progress backup").click()
     backup = json.loads(Path(event.value.path()).read_text())
     assert backup["state"]["map"] == LEGACY["map"]
+    assert backup["state"]["answers"]["intro-04-a"] == 1
+    assert backup["state"]["questionBookmarks"]["intro-04-a"] is True
     assert backup["state"]["readingNotes"] == LEGACY["readingNotes"]
     assert backup["state"]["attempts"]["adv-logic-02-scope"][0]["confidence"] == 3
     backup["state"]["notes"]["adv-law-01"] = "Restored note"

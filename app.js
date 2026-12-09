@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const key = "philosophy-mastery:v1";
-  const release = "2026.12-r3";
+  const release = "2026.12-editorial-1";
   const study = window.PHILOSOPHY_STUDY;
   const revisions = window.PHILOSOPHY_REVISIONS || {};
   const lessons = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
@@ -315,7 +315,7 @@
     toc.setAttribute("aria-label", "Chapter sections");
     chapter.sections.forEach(([title], i) => link((i + 1) + ". " + title, readingRoute(chapter, i), toc));
     link("Chapter assessment", "#practice/chapter/" + chapter.id, toc);
-    const obj = el("ul", "", main);
+    const obj = el("ul", "", details("Topics in this chapter", main));
     obj.setAttribute("aria-label", "Learning objectives");
     chapter.objectives.forEach(o => el("li", o, obj));
     chapter.sections.forEach(([title, prose], i) => {
@@ -613,6 +613,27 @@
     lessons.filter(c => state.bookmarks[c.id]).forEach(c => link(c.title, readingRoute(c), el("li", "", bookmarks)));
     if (!bookmarks.children.length) el("p", "No bookmarked chapters yet.", main);
     legacyNotes(details("Previously saved notes and maps", main));
+    const archive = details("Earlier assessment records", main);
+    el("p", "Questions replaced during editorial revision are retained here when they have saved answers or bookmarks. They are excluded from current practice and mastery totals. Your original records remain in backups.", archive);
+    let archivedCount = 0;
+    for (const chapter of lessons) for (const q of chapter.retiredChecks || []) {
+      const attempts = state.attempts[q.id] || [];
+      const previous = state.answers[q.id];
+      if (!attempts.length && !Number.isInteger(previous) && !state.questionBookmarks[q.id]) continue;
+      archivedCount++;
+      const record = details(chapter.title + " · " + q.question, archive);
+      record.dataset.archivedQuestion = q.id;
+      if (state.questionBookmarks[q.id]) el("p", "Previously bookmarked question", record);
+      const entries = attempts.length ? attempts : Number.isInteger(previous) ? [{ choice: previous }] : [];
+      for (const [i, attempt] of entries.entries()) {
+        const label = q.options[attempt.choice] ?? "Unavailable choice";
+        el("p", "Recorded answer " + (i + 1) + ": " + label, record);
+        if (state.showScores !== false && typeof attempt.correct === "boolean")
+          el("p", "Originally recorded as " + (attempt.correct ? "correct" : "incorrect") + ".", record);
+      }
+      el("p", "Original explanation: " + q.feedback[q.answer], record);
+    }
+    if (!archivedCount) el("p", "No saved records for replaced questions.", archive);
   }
 
   function legacyNotes(parent) {

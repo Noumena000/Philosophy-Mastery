@@ -1,11 +1,27 @@
-# Continuation record
+# Editorial continuation record
 
-Development edition 2026.12-r3 contains 57 chapters and 240 keyed questions across seven volumes. All 25 original baseline chapters received prose replacements with guided readings and new practice. Twelve additional units cover Bayesian confirmation, reference, precedent, normative theory, temporal and causal metaphysics, AI governance, medieval debates, Nyāya African personhood, semantic tableaux, ancient ethical schools, and healthcare justice. The platform has three additional embedded experiments, 12 study pathways, concept evidence and direct volume downloads.
+Development edition **2026.12-editorial-1** retains 57 chapters and seven volumes. Its active bank has **299 questions**; **20 replaced items** remain available as immutable historical records when the learner has saved answers or bookmarks. This is not an academic Version 1.0 completion claim.
 
-## Resume here
+## Completed in this editorial pass
 
-1. Start in [the chapter register](INSTRUCTIONAL_REVIEW.md). Begin the next depth pass with **adv-metaethics-01**, **adv-normative-01** and **adv-language-02**. Develop each into a complete seminar with primary-passage reconstruction, serious objections and replies, and at least 12 cumulative items including unfamiliar transfer. Preserve existing identifiers and answer indices.
-2. Close core gaps in [the completion inventory](COMPLETION.md), beginning with **metalogic and nonmonotonic consequence** in Volume II, **Presocratic thought and ancient skepticism** in Volume III, and **end-of-life and research ethics** in Volume V.
-3. Expand subject banks using controlled scenarios and distinct arguments. Audit each original check against the section it points to after the prose changes.
-4. Re-run the structural and browser regressions. Regenerate volume files and validate them with the editions test. Copy verified PDFs and EPUBs into downloads/ and check the deployed files against their checksums.
-5. Use the completion audit before freezing Version 1.0. Independent scholarly review, Apple Books and manual screen-reader testing remain external.
+- Synchronized the two preceding public commits, including the philosophy-centered introduction; did not overwrite that revision.
+- Read all twelve foundation chapters and the metaethics chapter in full, including active questions, options and feedback.
+- Rewrote intro-02 (1,957 prose words), intro-03 (1,908), intro-04 (1,857), and adv-metaethics-01 (3,391) as connected philosophical exposition. Each has primary reading, objections/replies and an explanatory comparison table. The three foundation rewrites have 15 new items each; metaethics has 20.
+- Retained intro-01's 1,610-word philosophy-centered prose, retired two generic questions, kept six newer items and added nine, for 15 active questions.
+- Corrected the similarity/indiscriminability assessment in intro-07 under a new ID. Corrected testimony versus a priori warrant in intro-11. Removed writing-directed language from the guides in intro-05 and adv-method-02 and the closing passage in adv-mind-01. Those two advanced wording corrections are not full editorial reviews.
+- Collapsed optional objectives; added a read-only historical assessment archive. Old answers, attempts, confidence values and bookmarks remain in storage/backups. Current mastery excludes retired items.
+- Added the chapter-by-chapter EDITORIAL_REVIEW.md with honest pending statuses and updated the instructional counts.
+
+## Resume without repeating completed work
+
+1. Read AGENTS.md, PEDAGOGICAL_STANDARDS.md and EDITORIAL_REVIEW.md. Runtime order is lessons → advanced-lessons → revisions → rewrites → editorial; edit the final override for an already overlaid chapter. curriculum.js remains authoritative for the 57 IDs and volume order.
+2. **Next foundational rewrites: intro-05 and intro-08.** Their full read-through deficiencies are already recorded. Begin intro-05 with Plato's Laches rather than a clinical obedience scenario; work through elenchus, aporia and the problem of positive knowledge. Begin intro-08 with the Republic's connected arguments (sun, line, cave, return), not a generic information-silo lesson. Aim for substantive 1,500–3,000-word chapters and 15–25 explained questions, without padding.
+3. Continue across volumes with **adv-method-01**, **adv-logic-03**, **adv-language-02**, **adv-normative-01** and **adv-research-01**, reading each complete rendered chapter and every question before editing. Their brief current treatments still need sustained philosophical exposition. Then follow the pending entries across all volumes; **44 advanced chapters still await full reading under this directive**. Eight foundation chapters still need major depth work even though they have now been read; targeted corrections are not complete rewrites.
+4. Do not add chapters merely to increase coverage totals before repairing these existing treatments. The prior completion inventory remains relevant, but the current editorial directive governs priority.
+5. For materially altered questions, append the old object unchanged to retiredChecks and assign a new ID. Preserve original answer positions for retained questions. Test visible archive behavior and backup restoration. Never count archived correctness as evidence for a replacement.
+6. Run node --test tests/*.cjs and tests/browser.py with Playwright/Chromium. Build all seven release-labelled volume editions and affected individual chapters with scripts/build_editions.py. Validate via tests/editions.py; copy only volume PDF/EPUB files into downloads and update SHA256SUMS.
+7. Publish with a lease against the current remote main, preserving intervening changes. Verify GitHub Pages serves exact changed assets and all 14 volume binary checksums; do not infer deployment from a successful commit alone.
+
+## Limits that remain
+
+This session did not complete the requested full-library scholarly review. Most advanced chapters remain short and under-assessed. The edited metaethics chapter is a substantial survey, not an exhaustive treatment of every contemporary variant. Independent scholarly review, physical-device/Apple Books testing and manual screen-reader review remain external. Reference HTTP availability and internal interpretation checks must not be described as peer review. The Gettier DOI resolved to the correct publisher route but returned HTTP 403 to automated access; retain the canonical citation and do not claim unrestricted full-text availability.

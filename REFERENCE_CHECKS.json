@@ -1,0 +1,209 @@
+{
+  "checked_date": "2026-12-09",
+  "scope": "Sources linked from chapters substantively reviewed or corrected in editorial-1. HTTP reachability is not scholarly or licensing verification.",
+  "results": [
+    {
+      "url": "https://plato.stanford.edu/entries/socrates/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/socrates/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/analysis/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/analysis/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/metaphysics/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/metaphysics/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/epistemology/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/1656",
+      "http_status": "200",
+      "final_url": "https://www.gutenberg.org/ebooks/1656",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/1657",
+      "http_status": "200",
+      "final_url": "https://www.gutenberg.org/ebooks/1657",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/epistemology-social/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/epistemology-social/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/1642",
+      "http_status": "200",
+      "final_url": "https://www.gutenberg.org/ebooks/1642",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://doi.org/10.1093/analys/23.6.121",
+      "http_status": "403",
+      "final_url": "https://academic.oup.com/analysis/article-lookup/doi/10.1093/analys/23.6.121",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/reflective-equilibrium/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/reflective-equilibrium/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/transcendental-arguments/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/transcendental-arguments/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/experimental-philosophy/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/experimental-philosophy/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/hermeneutics/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/hermeneutics/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://classics.mit.edu/Aristotle/prior.1.i.html",
+      "http_status": "200",
+      "final_url": "https://classics.mit.edu/Aristotle/prior.1.i.html",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://davidhume.org/texts/e/4",
+      "http_status": "200",
+      "final_url": "https://davidhume.org/texts/e/4",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/logical-consequence/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/logical-consequence/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/induction-problem/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/induction-problem/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/rationalism-empiricism/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/rationalism-empiricism/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/apriori/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/apriori/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/53430",
+      "http_status": "200",
+      "final_url": "https://www.gutenberg.org/ebooks/53430",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://davidhume.org/texts/t/3/full",
+      "http_status": "200",
+      "final_url": "https://davidhume.org/texts/t/3/full",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/moral-realism/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/moral-realism/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/moral-anti-realism/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/moral-anti-realism/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/naturalism-moral/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/naturalism-moral/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/moral-cognitivism/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/moral-cognitivism/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/moral-motivation/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/moral-motivation/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/constructivism-metaethics/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/constructivism-metaethics/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/supervenience-ethics/",
+      "http_status": "200",
+      "final_url": "https://plato.stanford.edu/entries/supervenience-ethics/",
+      "transport_ok": true,
+      "error": null
+    },
+    {
+      "url": "https://www.penguin.co.uk/books/13498/ethics-by-mackie-jl/9780140135589",
+      "http_status": "200",
+      "final_url": "https://www.penguin.co.uk/books/13498/ethics-by-mackie-jl/9780140135589",
+      "transport_ok": true,
+      "error": null
+    }
+  ]
+}

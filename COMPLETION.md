@@ -1,6 +1,6 @@
 # Version 1.0 completion audit
 
-Release 2026.12-r3 is a development edition. The bounded target is seven coherent academic volumes covering the units below. Additional chapters are warranted where an existing unit cannot teach a distinct essential argument at sufficient depth. The authoritative chapter list, depth and assessment statistics appear in [the curriculum manifest](curriculum.js) and [the instructional review register](INSTRUCTIONAL_REVIEW.md).
+Release 2026.12-editorial-1 is a development edition. The scholarly editorial initiative takes priority over adding chapters: all twelve foundation chapters and metaethics received a full read-through in this pass, four received complete new prose, and the other advanced chapters still require this review. See EDITORIAL_REVIEW.md; previous prose replacements do not establish academic adequacy. The bounded target is seven coherent academic volumes covering the units below. Additional chapters are warranted where an existing unit cannot teach a distinct essential argument at sufficient depth. The authoritative chapter list, depth and assessment statistics appear in [the curriculum manifest](curriculum.js) and [the instructional review register](INSTRUCTIONAL_REVIEW.md).
 
 | Volume | Implemented coverage | Essential work remaining for 1.0 |
 |---|---|---|
@@ -15,7 +15,7 @@ Release 2026.12-r3 is a development edition. The bounded target is seven coheren
 ## Completion criteria
 
 - All 25 baseline chapters have new exposition, worked cases and additional questions with full rationales. Every baseline rewrite contains a guided primary reading. Most advanced units still need seminar-length treatment and larger assessment banks.
-- The bank includes 240 questions, with original identifiers and choices preserved. Chapter, part, volume and pathway practice are available, including filters for unanswered cumulative items. Assessment coverage falls short of the target densities in most units.
+- The active bank includes 299 questions. Twenty replaced historical items remain archived with immutable identifiers and choices; saved records survive and current mastery excludes those retired items. Chapter, part, volume and pathway practice are available, including filters for unanswered cumulative items. Assessment coverage falls short of the target densities in most units.
 - Rewrites distinguish entailment, textual evidence, hypotheses and controversy. See [verification](TEST_REPORT.md) for reference checking and its limits. Full independent scholarly review remains external.
 - Chapter-integrated experiments cover two-atom valuations, modal accessibility and Bayesian updating. Earlier reasoning, knowledge and argument-map resources and flashcards remain available. Richer interactive proof search and more varied delayed-recall items remain possible after the essential teaching and assessments are complete.
 - Online and generated HTML use the same data as the downloadable PDFs and EPUB 3 files. Browser and structural tests are separate from physical-device, Apple Books and manual assistive-technology checks.
