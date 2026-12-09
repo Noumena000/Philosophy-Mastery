@@ -174,14 +174,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### adv-method-02 · Conceptual analysis and counterexamples
 
-- **Stage:** Pending full-text scholarly editorial review.
-- **Current inventory:** 883 prose words; 5 active questions; 0 archived items.
-- **Initial inventory concern (not a new full review):** Develop Carnapian explication, ameliorative purpose and disputes over intuitions.
-- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
-- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
-- **Assessment work:** Existing bank retained; pending every-option philosophical review.
-- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive advanced rewrite; internal editorial check, not independent review.
+- **Current inventory:** 4407 prose words; 21 active questions; 5 archived items.
+- **Initial deficiencies:** 883 words and five active questions; insufficient distinction between explanatory definition, linguistic analysis, explication and ameliorative inquiry.
+- **Content reviewed / corrections:** Read complete existing overlay and all active items. Developed the aims and scope of analysis, necessary and sufficient conditions, actual and modal coextension, explanatory priority in Euthyphro 5d–6e and 9d–11b, Gettier's Case II and the methodology of repair, Moore's open-question argument and informative identities, Carnapian explication, Haslanger's ameliorative project and the evidential significance of experimental case judgments. Added an accessible comparison table.
+- **Primary-source verification:** Consulted numbered Euthyphro passages and Moore's Principia Ethica §13; checked Gettier's publisher record (1963, 121–123) and indexed text. Verified the bibliographic records for Carnap (1950) and Haslanger (2000) and consulted relevant secondary literature on their methods and on experimental philosophy. Full original Carnap and Haslanger texts and every reference link not independently inspected in this increment; no extended copyrighted passages reproduced.
+- **Assessment work:** 21 new explained single-answer questions; five previously active objects retired unchanged. Questions discriminate extensional, semantic, metaphysical, normative and methodological failures rather than grading agreement with a philosophical conclusion.
+- **Remaining limitations:** Extended direct primary comparison of Carnap, Haslanger and the experimental literature; independent scholarly review and full release verification outstanding.
+- **Technical verification:** Runtime integrity, exact preservation of other revision objects and all 60 historical objects, and synthetic restoration/mastery-exclusion checks passed. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### adv-method-03 · Reflective equilibrium and theory choice

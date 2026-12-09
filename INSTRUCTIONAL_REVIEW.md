@@ -1,6 +1,6 @@
 # Instructional review register
 
-Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 420 active questions and 55 archived historical items after the foundational and Volume II content-only increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
+Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 436 active questions and 60 archived historical items after the foundational and Volume II content-only increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
 
 This register covers the public curriculum in [curriculum.js](curriculum.js). Counts include instructional prose and keyed assessment items. The source column records the presence of a guided primary reading, and the figure column records chapter figures or the three integrated modeling experiments. Internal editorial review is distinct from independent review, which remains outstanding. See [completion inventory](COMPLETION.md) and [verification record](TEST_REPORT.md) for cross-course coverage and unresolved requirements.
 
@@ -27,12 +27,12 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 
 ## Philosophical Method and Formal Logic
 
-10 chapters · 75 active questions
+10 chapters · 91 active questions
 
 | Chapter | Prose words | Questions | Primary guide | Figure or lab | Editorial status | Next academic check |
 |---|---:|---:|---|---|---|---|
 | [adv-method-01](https://noumena000.github.io/Philosophy-Mastery/#adv-method-01) · Argument reconstruction and interpretive charity | 4504 | 21 | Yes | Yes | Substantive editorial revision | Direct primary comparison with Davidson and Gadamer; independent review and edition regeneration pending. |
-| [adv-method-02](https://noumena000.github.io/Philosophy-Mastery/#adv-method-02) · Conceptual analysis and counterexamples | 883 | 5 | Yes | Pending | Prose rewrite | Develop Carnapian explication, ameliorative purpose and disputes over intuitions. |
+| [adv-method-02](https://noumena000.github.io/Philosophy-Mastery/#adv-method-02) · Conceptual analysis and counterexamples | 4407 | 21 | Yes | Yes | Substantive editorial revision | Direct primary comparison of Carnap and Haslanger; independent review and edition regeneration pending. |
 | [adv-method-03](https://noumena000.github.io/Philosophy-Mastery/#adv-method-03) · Reflective equilibrium and theory choice | 817 | 5 | Yes | Pending | Prose rewrite | Compare Rawls and Daniels with motivated-coherence and debunking objections. |
 | [adv-logic-01](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01) · Semantic consequence and countermodels | 661 | 5 | Pending | Yes | Prior expansion | Add a formal source reading and proof of functional completeness. |
 | [adv-logic-02](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-02) · Natural deduction and conditional proof | 3063 | 19 | Yes | Yes | Prior expansion | Extend comparative rule systems and seek independent review of the proof and rule treatments. |
