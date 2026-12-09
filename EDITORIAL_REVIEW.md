@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapters 5–8
+## Continuation · chapters 5–9
 
-The December 9 content-only increment below supersedes the earlier intro-05 through intro-08 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increment below supersedes the earlier intro-05 through intro-09 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -114,14 +114,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-09 · The Nature of Knowledge
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 484 prose words; 4 active questions; 0 archived items.
-- **Initial deficiencies:** 484 words; correct local Gettier distinctions but too little account of justification or repair theories.
-- **Content reviewed / corrections:** Full prose/question read-through; no substantive prose edit. Identified the safety item’s trivial distractors and need for stronger modal comparisons.
-- **Primary-source verification:** Gettier Case II source and citation checked alongside intro-03; stopped-clock and barn cases distinguished from Gettier’s original case.
-- **Assessment work:** All questions read; further revision remains necessary.
-- **Remaining limitations:** Expand knowledge, warrant, luck, safety and sensitivity; replace simplistic answer alternatives.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 2960 prose words; 17 active questions; 4 archived items.
+- **Initial deficiencies:** 484 words and four active questions; insufficient account of justification, epistemic luck and repair theories.
+- **Content reviewed / corrections:** Read final overlay and all active questions. Develops the varieties of knowledge, historical comparison with Plato, factivity and fallibility, propositional and doxastic justification, both Gettier cases and their logical scope, no-false-lemma and defeater approaches, environmental luck, sensitivity and safety, reliabilism, competence and knowledge-first theories. Distinguishes original illustrations from historical cases.
+- **Primary-source verification:** Verified Gettier article identity, publication and pagination against publisher listing; Case II checked against indexed text; consulted SEP Analysis of Knowledge for modal and repair-theory distinctions. Plato passages and original works by Nozick, Sosa and Williamson not independently checked in full in this increment. Supplementary links not all rechecked; no quoted passages.
+- **Assessment work:** 17 new explained single-answer questions; four previously active objects retired unchanged.
+- **Remaining limitations:** Detailed contemporary primary-paper analysis and independent scholarly review; foundational chapter rather than comprehensive treatment of all contemporary epistemological theories.
+- **Technical verification:** Runtime integrity and exact historical-object comparison; synthetic restore and mastery-exclusion tests passed for all 39 archived items. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### intro-10 · Skepticism and Certainty
