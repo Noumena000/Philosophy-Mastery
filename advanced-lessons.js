@@ -1150,5 +1150,619 @@ window.PHILOSOPHY_ADVANCED = [
         "https://plato.stanford.edu/entries/implicature/"
       ]
     ]
+  },
+  {
+    "id": "adv-ancient-01",
+    "title": "Plato: justice, psychic order and the city",
+    "objectives": [
+      "Reconstruct the city–soul analogy",
+      "Evaluate the argument that justice benefits its possessor"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "Glaucon's challenge in Republic II is not just whether justice is socially useful. He asks whether being just is good for the person even when injustice brings rewards and escapes detection. This separates prudential reasons from reputation and sanction."
+      ],
+      [
+        "Core theory",
+        "Socrates examines justice in the city before returning to the individual. In Republic IV he distinguishes reason, spirit and appetite; justice is associated with each part performing its proper function under appropriate order. The political analogy supplies a model, not an independently established identity between cities and persons."
+      ],
+      [
+        "Worked analysis",
+        "Imagine a successful deceiver whose desires conflict and whose judgments are governed by immediate appetite. A Platonic argument can claim that external success fails to establish flourishing because internal disorder impairs the person's good. But the argument needs a substantive account of flourishing and evidence that injustice entails disorder."
+      ],
+      [
+        "Objections and replies",
+        "A critic may imagine a coherent, disciplined wrongdoer. Does psychic harmony guarantee moral justice, or merely effective self-control? A defender must explain why reason properly understood is oriented toward the good rather than merely instrumental success."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-ancient-01-q1",
+        "question": "What does Glaucon's challenge isolate?",
+        "options": [
+          "The value of justice apart from its external rewards",
+          "The historical origin of democracy",
+          "The validity of every law"
+        ],
+        "feedback": [
+          "Correct: justice's benefit to its possessor is at issue.",
+          "Not the central challenge.",
+          "Legality and justice differ."
+        ]
+      },
+      {
+        "id": "adv-ancient-01-q2",
+        "question": "What must the city–soul analogy establish?",
+        "options": [
+          "Literal identity between city and soul",
+          "That all citizens have the same desires",
+          "Relevant structural similarity"
+        ],
+        "feedback": [
+          "Analogies need not assert identity.",
+          "The analogy distinguishes functions.",
+          "Correct: the explanatory analogy depends on relevant similarities."
+        ]
+      }
+    ],
+    "reflection": "Construct the strongest argument for psychic justice and test it against a calculating wrongdoer.",
+    "model": "Distinguish instrumental coordination from normative order. A Platonic reply can argue that genuine rational governance concerns the good, but must defend that conception rather than assume it.",
+    "references": [
+      [
+        "Plato’s Ethics and Politics in The Republic — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/plato-ethics-politics/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Plato, Republic II, 357a–367e; IV, 435b–444a",
+      "prompt": "Mark the transition from Glaucon's challenge to Socrates' account of justice. Identify the premise that links psychic organization to flourishing.",
+      "url": "https://www.gutenberg.org/ebooks/1497"
+    }
+  },
+  {
+    "id": "adv-phenomenology-01",
+    "title": "Husserl: intentionality, epoché and constitution",
+    "objectives": [
+      "Distinguish intentionality from deliberate intention",
+      "Explain the role of phenomenological bracketing"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "Looking at a cube, you see only some faces but experience it as a three-dimensional object. Phenomenology asks how the object is given in experience, including horizons of possible further appearances."
+      ],
+      [
+        "Core theory",
+        "Intentionality concerns the directedness of experience toward something; it is not limited to purposeful action. Husserl's epoché suspends the ordinary unexamined commitment to the world's existence for methodological inquiry into how objects are experienced. It is not a straightforward denial that the world exists."
+      ],
+      [
+        "Worked analysis",
+        "Rotate the cube. Its visual profile changes while the object is experienced as the same. Describe the difference between the currently given profile and the anticipated unseen sides. The exercise concerns structures of experience rather than a causal theory of visual processing."
+      ],
+      [
+        "Objections and replies",
+        "A naturalist may argue that cognitive science explains the same phenomenon. The phenomenologist can distinguish empirical causal explanation from description of how meaning and objectivity are given. Whether those approaches are complementary or competing is itself a philosophical question."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-phenomenology-01-q1",
+        "question": "What does epoché require?",
+        "options": [
+          "Belief that no external world exists",
+          "Refusal to describe experience",
+          "Methodological suspension of the natural attitude"
+        ],
+        "feedback": [
+          "This overstates the method.",
+          "Description is central.",
+          "Correct; suspension is not simple denial."
+        ]
+      },
+      {
+        "id": "adv-phenomenology-01-q2",
+        "question": "What does intentionality mean here?",
+        "options": [
+          "Certainty of the object's existence",
+          "Directedness of experience",
+          "Only intentional action"
+        ],
+        "feedback": [
+          "Intentional experiences need not have existing objects.",
+          "Correct; perception and imagination can be intentional.",
+          "This is a narrower ordinary sense."
+        ]
+      }
+    ],
+    "reflection": "Describe hearing a melody as a unified object; distinguish the current note, retained past and anticipated continuation.",
+    "model": "The experienced melody is not exhausted by an isolated present sound. A description can reveal temporal structure without claiming to explain its neural causes.",
+    "references": [
+      [
+        "Phenomenology — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/phenomenology/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Edmund Husserl, Ideas I, §§30–32",
+      "prompt": "Identify the natural attitude and what the epoché changes about inquiry. Do not equate bracketing with skepticism about existence."
+    }
+  },
+  {
+    "id": "adv-religion-01",
+    "title": "The logical and evidential problems of evil",
+    "objectives": [
+      "Separate incompatibility from probabilistic support",
+      "Evaluate defenses and theodicies"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "The problem of evil asks how suffering bears on belief in a perfectly good, powerful and knowledgeable God. The mere conjunction of theism and suffering is not visibly contradictory without further premises about what such a being would permit."
+      ],
+      [
+        "Core theory",
+        "A logical argument aims to establish incompatibility. An evidential argument instead claims that certain suffering lowers the probability of theism. A defense proposes a possible reconciliatory account; a theodicy attempts to identify actual justifying reasons. The latter has a greater explanatory burden."
+      ],
+      [
+        "Worked analysis",
+        "Suppose a critic argues that a good agent prevents severe harm whenever prevention is feasible and no comparable good would be lost. To apply this to divine action requires defending both the moral principle and the claim that some actual suffering lacks sufficient justification. Free-will defenses address some harms but need further work concerning natural suffering."
+      ],
+      [
+        "Objections and replies",
+        "Skeptical theism questions whether humans can reliably judge the absence of divine reasons. It faces a challenge about whether such skepticism undermines ordinary moral reasoning. Distinguish the claim that we do not know a reason from the claim that there is no reason, and from the claim that evidence favors one hypothesis over another."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-religion-01-q1",
+        "question": "What does a successful logical defense need to show?",
+        "options": [
+          "That suffering is unreal",
+          "A genuinely possible reconciliation",
+          "The actual reason for every instance of suffering"
+        ],
+        "feedback": [
+          "The defense need not deny suffering.",
+          "Correct: logical compatibility is the target.",
+          "That is a stronger theodical project."
+        ]
+      },
+      {
+        "id": "adv-religion-01-q2",
+        "question": "What distinguishes evidential arguments?",
+        "options": [
+          "They assess the evidential force of suffering rather than requiring contradiction",
+          "They assume God exists",
+          "They cannot be challenged"
+        ],
+        "feedback": [
+          "Correct; the claim is probabilistic or comparative.",
+          "No such assumption is required.",
+          "Their premises and evidence can be contested."
+        ]
+      }
+    ],
+    "reflection": "Formulate an evidential argument and a skeptical-theist reply; state which premise the reply challenges.",
+    "model": "Distinguish the observation of apparently unjustified suffering from the inference to genuinely gratuitous suffering. Consider whether background beliefs alter the force of the inference.",
+    "references": [
+      [
+        "The Problem of Evil — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/evil/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "J. L. Mackie, Evil and Omnipotence (1955); William Rowe, The Problem of Evil and Some Varieties of Atheism (1979)",
+      "prompt": "Compare the modal burden of Mackie's argument with Rowe's evidential strategy. Identify which premise is meant to connect suffering to theism."
+    }
+  },
+  {
+    "id": "adv-aesthetics-01",
+    "title": "Art, aesthetic value and institutional theories",
+    "objectives": [
+      "Distinguish art status from artistic merit",
+      "Compare functional and institutional definitions"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "Two visually identical objects appear in a gallery and a warehouse. Could one be art while the other is not? The question suggests that perceptible properties alone may not settle art status."
+      ],
+      [
+        "Core theory",
+        "Functional approaches emphasize aesthetic or other characteristic purposes; institutional approaches appeal to practices and roles in the artworld; historical approaches invoke relations to earlier art. A definition of art is not necessarily a theory of good art."
+      ],
+      [
+        "Worked analysis",
+        "Imagine a mundane object selected for an exhibition to challenge expectations about artistic production. An aesthetic-function theory must explain whether the relevant function can be conceptual rather than beautiful. An institutional theory must explain how the relevant status is conferred and what constrains it."
+      ],
+      [
+        "Objections and replies",
+        "Institutional theories risk circularity if artworld membership is defined only by participation in art; historical theories face questions about first art. Functional theories face works whose point seems to resist aesthetic appreciation. Compare explanatory scope rather than demanding all theories give the same account of every borderline case."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-aesthetics-01-q1",
+        "question": "What follows from classifying an object as art?",
+        "options": [
+          "Not necessarily that it is good art",
+          "That it is beautiful",
+          "That its creator is famous"
+        ],
+        "feedback": [
+          "Correct: classification and evaluation differ.",
+          "Beauty is not required on many theories.",
+          "Fame is irrelevant to classification."
+        ]
+      },
+      {
+        "id": "adv-aesthetics-01-q2",
+        "question": "What is one challenge to institutional definitions?",
+        "options": [
+          "Explaining why paintings have color",
+          "Proving that museums exist",
+          "Explaining the artworld without vicious circularity"
+        ],
+        "feedback": [
+          "Color is not the central challenge.",
+          "Existence of museums does not establish a definition.",
+          "Correct: the status-conferring institution needs an account."
+        ]
+      }
+    ],
+    "reflection": "Compare a human-made and AI-generated conceptual artwork under two theories; separate authorship, art status and merit.",
+    "model": "Institutional recognition might establish art status even if agency is disputed. A functional approach might focus on the intended experience. Neither alone settles authorship or value.",
+    "references": [
+      [
+        "The Definition of Art — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/art-definition/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Arthur Danto, The Artworld (1964); George Dickie, Art and the Aesthetic (1974)",
+      "prompt": "Identify whether the account explains what makes an object art, how it is interpreted, or how good it is."
+    }
+  },
+  {
+    "id": "adv-education-01",
+    "title": "Education, indoctrination and epistemic autonomy",
+    "objectives": [
+      "Distinguish persuasion from indoctrination",
+      "Evaluate autonomy as an educational aim"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "A student accepts a true ethical conclusion solely because a professor requires agreement. The belief may be true, yet the educational process may fail to cultivate the student's ability to reason independently."
+      ],
+      [
+        "Core theory",
+        "Epistemic autonomy is not intellectual isolation: competent inquiry relies on testimony and expertise. It includes capacities to evaluate reasons, recognize uncertainty and revise beliefs. Accounts of indoctrination differ over whether problematic content, methods, intentions or effects are decisive."
+      ],
+      [
+        "Worked analysis",
+        "Compare a teacher who presents an argument for a controversial moral claim, invites objections and grades reasoning, with one who rewards the conclusion regardless of argument. Both influence belief; only the second systematically discourages independent assessment in the stipulated case."
+      ],
+      [
+        "Objections and replies",
+        "A critic may argue that all teaching begins with some unexamined trust and that complete neutrality is impossible. A response distinguishes appropriate provisional reliance from insulating claims against criticism. Autonomy also needs subject knowledge and guided practice; unrestricted choice is not sufficient."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-education-01-q1",
+        "question": "Does epistemic autonomy require rejecting all authority?",
+        "options": [
+          "Yes, by definition",
+          "Only in ethics",
+          "No; critical reliance can be rational"
+        ],
+        "feedback": [
+          "This confuses autonomy with isolation.",
+          "The issue spans disciplines.",
+          "Correct: expertise and independent assessment can coexist."
+        ]
+      },
+      {
+        "id": "adv-education-01-q2",
+        "question": "Which grading practice better supports philosophical autonomy?",
+        "options": [
+          "Avoiding all substantive feedback",
+          "Assessing arguments regardless of whether conclusions agree with the instructor",
+          "Rewarding agreement regardless of reasoning"
+        ],
+        "feedback": [
+          "Feedback can support independent reasoning.",
+          "Correct; disagreement can be well reasoned.",
+          "This rewards conformity."
+        ]
+      }
+    ],
+    "reflection": "Design an applied ethics assessment that protects autonomy while maintaining intellectual standards.",
+    "model": "Specify evidence, inferential clarity and engagement with objections as criteria; distinguish legitimate disciplinary standards from requiring a particular controversial conclusion.",
+    "references": [
+      [
+        "Philosophy of Education — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/education-philosophy/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "John Dewey, Democracy and Education (1916), chapters 11–12",
+      "prompt": "Analyze how experience and thinking interact in inquiry. Compare Dewey's account with a purely information-transmission model.",
+      "url": "https://www.gutenberg.org/ebooks/852"
+    }
+  },
+  {
+    "id": "adv-socialep-01",
+    "title": "Testimony, expertise and epistemic injustice",
+    "objectives": [
+      "Distinguish reductionist and nonreductionist accounts of testimony",
+      "Identify credibility deficits without assuming all disagreement is unjust"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "Most of what we know depends on other people. A student learns a historical fact from a textbook without personally examining the archives. The question is whether testimonial justification requires independent evidence of reliability or can be a basic source of warrant."
+      ],
+      [
+        "Core theory",
+        "Reductionists require relevant support from other epistemic sources; nonreductionists allow testimonial warrant without such independent positive evidence under appropriate conditions. Both can acknowledge defeaters. Fricker's notion of testimonial injustice concerns credibility deficits associated with identity prejudice."
+      ],
+      [
+        "Worked analysis",
+        "Two equally qualified speakers provide comparable evidence; a hearer discounts one because of a prejudicial stereotype. Contrast this with withholding assent because a source has a documented record of fabrication. The first is a candidate for testimonial injustice; the second may be justified calibration."
+      ],
+      [
+        "Objections and replies",
+        "A credibility judgment can be mistaken without being unjust in the specific sense, and epistemic injustice extends beyond testimony. Hermeneutical injustice concerns structural disadvantages in making sense of social experience. A good account of trust must protect both epistemic accuracy and fair participation."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-socialep-01-q1",
+        "question": "What can both major approaches to testimony accept?",
+        "options": [
+          "Independent verification of every claim is mandatory",
+          "Defeaters can undermine warrant",
+          "Testimony is always true"
+        ],
+        "feedback": [
+          "Nonreductionists deny this general requirement.",
+          "Correct; the dispute concerns the positive basis of warrant.",
+          "Neither entails infallibility."
+        ]
+      },
+      {
+        "id": "adv-socialep-01-q2",
+        "question": "What makes the stipulated credibility deficit unjust?",
+        "options": [
+          "It is driven by identity prejudice rather than relevant evidence",
+          "The hearer disagrees",
+          "The speaker feels certain"
+        ],
+        "feedback": [
+          "Correct; the source of the deficit matters.",
+          "Disagreement alone is insufficient.",
+          "Confidence is not evidence of injustice."
+        ]
+      }
+    ],
+    "reflection": "Evaluate an academic integrity inquiry in which testimony, technical evidence and possible bias interact; distinguish fair skepticism from prejudicial discounting.",
+    "model": "Specify evidence quality, comparable treatment, opportunities to respond and alternative explanations. Do not infer wrongdoing from a credibility deficit alone.",
+    "references": [
+      [
+        "Epistemological Problems of Testimony — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/testimony-episprob/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Miranda Fricker, Epistemic Injustice (2007), chapters 1 and 7",
+      "prompt": "Distinguish testimonial injustice from hermeneutical injustice; identify the role of structural conditions."
+    }
+  },
+  {
+    "id": "adv-politics-01",
+    "title": "Rawls: the original position and justice as fairness",
+    "objectives": [
+      "Explain the purpose of the veil of ignorance",
+      "Distinguish the device of representation from actual consent"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "Suppose a group designs institutions without knowing which social position each person will occupy. Rawls uses a carefully specified hypothetical choice situation to model fair terms of cooperation, not to report an historical contract."
+      ],
+      [
+        "Core theory",
+        "The original position restricts knowledge of particular identities and social circumstances while allowing relevant general information. Rawls argues for equal basic liberties, fair equality of opportunity and a difference principle governing inequalities, with priority relations among the principles."
+      ],
+      [
+        "Worked analysis",
+        "Consider two institutional schemes: one raises average wealth but leaves the least advantaged worse off; another has a lower average but improves their prospects. The difference principle evaluates inequalities by their effects on the least advantaged within the broader priority structure. It is not a general command to equalize every outcome."
+      ],
+      [
+        "Objections and replies",
+        "A utilitarian may argue that the parties should maximize expected welfare rather than adopt Rawlsian principles. Rawls's reasoning depends on the specified choice situation, the stakes of basic liberties and the conditions for stable agreement. Critique the assumptions rather than treating the veil as a proof by itself."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-politics-01-q1",
+        "question": "What is the original position?",
+        "options": [
+          "A hypothetical device for representing fairness",
+          "A recorded historical agreement",
+          "A survey of existing preferences"
+        ],
+        "feedback": [
+          "Correct; it models fair choice conditions.",
+          "It is not historical.",
+          "It abstracts away from certain preferences and positions."
+        ]
+      },
+      {
+        "id": "adv-politics-01-q2",
+        "question": "Does the difference principle prohibit all inequality?",
+        "options": [
+          "Yes, always",
+          "Only when inequality is legal",
+          "No; it permits inequalities meeting its conditions"
+        ],
+        "feedback": [
+          "It is not strict equality.",
+          "Legality does not settle distributive justice.",
+          "Correct; inequality can be justified by benefit to the least advantaged, subject to prior principles."
+        ]
+      }
+    ],
+    "reflection": "Compare two educational funding systems under Rawlsian and utilitarian criteria; identify what additional facts are needed.",
+    "model": "Specify fair opportunity, the least advantaged group's prospects and aggregate welfare. Do not infer an institutional ranking without information about outcomes and rights.",
+    "references": [
+      [
+        "Original Position — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/original-position/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "John Rawls, A Theory of Justice, revised edition (1999), §§3–4, 11, 24–26",
+      "prompt": "Trace the assumptions of the original position separately from the principles claimed to follow."
+    }
+  },
+  {
+    "id": "adv-earlymodern-01",
+    "title": "Descartes: methodic doubt, the cogito and certainty",
+    "objectives": [
+      "Distinguish methodological from settled skepticism",
+      "Evaluate the epistemic status of the cogito"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "Descartes seeks a secure starting point by withholding assent from beliefs vulnerable to doubt. The project is methodological: doubting a belief for inquiry is not the same as proving it false."
+      ],
+      [
+        "Core theory",
+        "The dream argument challenges reliance on present sensory experience; the powerful deceiver scenario extends the doubt. In Meditation II, the act of thinking or doubting establishes the thinker’s existence at the time of thinking, at least in the relevant first-person sense. Interpretations differ about whether this is an inference or immediate insight."
+      ],
+      [
+        "Worked analysis",
+        "Suppose a deceiver produces every appearance you experience. The claim that you are currently thinking cannot be made false simply by deceiving you about the objects of thought. But the move from present thinking to a persisting immaterial substance requires further argument."
+      ],
+      [
+        "Objections and replies",
+        "A critic may grant that thinking occurs while questioning whether a substantial self follows. A defender must distinguish immediate self-awareness from a metaphysical theory of selfhood. Compare this with the no-self seminar without assuming the two traditions ask exactly the same question."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-earlymodern-01-q1",
+        "question": "Does methodic doubt establish that all doubted beliefs are false?",
+        "options": [
+          "Yes",
+          "Only sensory beliefs",
+          "No; it suspends assent for inquiry"
+        ],
+        "feedback": [
+          "This confuses epistemic status and truth.",
+          "The distinction applies generally.",
+          "Correct; vulnerability to doubt is not falsity."
+        ]
+      },
+      {
+        "id": "adv-earlymodern-01-q2",
+        "question": "What does the cogito not establish by itself?",
+        "options": [
+          "The first-person certainty of existence while thinking",
+          "A complete theory of an enduring immaterial substance",
+          "That thinking occurs"
+        ],
+        "feedback": [
+          "This is central on the standard reading.",
+          "Correct; additional metaphysical reasoning is required.",
+          "Thinking is central to the starting point."
+        ]
+      }
+    ],
+    "reflection": "Compare the cogito with a Buddhist no-self argument. Distinguish immediate experience from commitments about enduring identity.",
+    "model": "One may accept the occurrence of thought without accepting a permanent independent self. Examine whether first-person reference entails substance metaphysics; do not erase differences in aims.",
+    "references": [
+      [
+        "Descartes’ Epistemology — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/descartes-epistemology/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "René Descartes, Meditations on First Philosophy (1641), Meditations I–II",
+      "prompt": "Identify exactly what survives each stage of doubt and what remains unestablished after the cogito."
+    }
+  },
+  {
+    "id": "adv-logic-04",
+    "title": "Modal logic: necessity, possibility and accessibility",
+    "objectives": [
+      "Evaluate modal formulas in a Kripke model",
+      "Distinguish reflexive from arbitrary accessibility"
+    ],
+    "sections": [
+      [
+        "The philosophical problem",
+        "Classical truth tables evaluate truth-functional connectives at a valuation. Modal logic introduces operators for necessity and possibility; their semantics depend on a model containing worlds, accessibility relations and valuations."
+      ],
+      [
+        "Core theory",
+        "At world w, □P holds if P holds at every world accessible from w; ◇P holds if P holds at some accessible world. The accessibility relation represents the relevant modal structure. Under standard classical semantics, ◇P is equivalent to ¬□¬P."
+      ],
+      [
+        "Worked analysis",
+        "Let w access v but not itself. Let P be true at v and false at w. Then □P is true at w while P is false there. Thus □P → P is not valid on arbitrary frames. If accessibility is reflexive, every world accesses itself, so the implication holds at every world."
+      ],
+      [
+        "Objections and replies",
+        "The axiom T corresponds to reflexivity in standard normal modal semantics. The philosophical plausibility of T depends on the modality: metaphysical necessity ordinarily entails actuality, while what an idealized agent believes need not be true. Formal validity relative to a class of frames does not settle which modality a model captures."
+      ]
+    ],
+    "checks": [
+      {
+        "id": "adv-logic-04-q1",
+        "question": "In the given two-world model, what is true at w?",
+        "options": [
+          "Neither □P nor ¬P",
+          "□P and ¬P",
+          "□P and P"
+        ],
+        "feedback": [
+          "Both specified claims hold.",
+          "Correct; only v is accessible and P is false at w.",
+          "P is false at w."
+        ]
+      },
+      {
+        "id": "adv-logic-04-q2",
+        "question": "What frame property guarantees □P → P?",
+        "options": [
+          "Reflexivity",
+          "Symmetry alone",
+          "Having exactly two worlds"
+        ],
+        "feedback": [
+          "Correct; w accesses itself.",
+          "Symmetry does not ensure self-access.",
+          "Size alone is insufficient."
+        ]
+      }
+    ],
+    "reflection": "Construct a two-world reflexive model where P is true at w but □P is false at w. Explain the philosophical difference between actuality and necessity.",
+    "model": "Let w access itself and v, with P true at w and false at v; also give v self-access. P holds actually but fails in an accessible alternative.",
+    "references": [
+      [
+        "Modal Logic — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/logic-modal/"
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Saul Kripke, Semantical Considerations on Modal Logic (1963)",
+      "prompt": "Identify the role of the accessibility relation in semantic evaluation. Distinguish frame conditions from valuations."
+    }
   }
 ];
