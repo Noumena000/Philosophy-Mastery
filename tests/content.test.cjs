@@ -1,2 +1,96 @@
-const test=require("node:test"),assert=require("node:assert/strict");global.window={};require("../lessons.js");const lessons=window.PHILOSOPHY_LESSONS;test("stable unique lesson and question IDs",()=>{const ids=lessons.flatMap(l=>[l.id,...l.checks.map(q=>q.id)]);assert.equal(new Set(ids).size,ids.length);assert.equal(lessons.length,12)});test("all lessons have objectives, practice and references",()=>{for(const l of lessons){assert.ok(l.objectives.length);assert.ok(l.sections.length>=6);assert.equal(l.checks.length,2);assert.ok(l.reflection&&l.model&&l.references.length);for(const q of l.checks){assert.ok(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.options.length);assert.equal(q.feedback.length,q.options.length);assert.ok(q.feedback.every(Boolean))}}});
-require('../learning-tools.js');test('flashcards have unique IDs and valid lesson links',()=>{const cards=window.PHILOSOPHY_CARDS;assert.equal(cards.length,24);assert.equal(new Set(cards.map(c=>c[0])).size,cards.length);for(const c of cards){assert.equal(c.length,4);assert.ok(c.every(Boolean));assert.ok(lessons.some(l=>l.id===c[3]))}});
+const test = require("node:test");
+const assert = require("node:assert/strict");
+global.window = {};
+for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "study"]) {
+  require("../" + file + ".js");
+}
+
+const baseline = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED];
+const chapters = [...baseline, ...window.PHILOSOPHY_NEW_CHAPTERS].map(c => ({
+  ...c, ...window.PHILOSOPHY_REVISIONS[c.id]
+}));
+const books = window.PHILOSOPHY_VOLUMES;
+const { merge, restore, schedule, evidence } = window.PHILOSOPHY_STUDY;
+
+test("seven volumes each contain stable, unique chapter IDs", () => {
+  assert.equal(books.length, 7);
+  assert.equal(books.at(-1).title, "Philosophical Research and Scholarship");
+  assert.equal(baseline.length, 39);
+  const ids = books.flatMap(b => b.parts.flatMap(p => p.chapters));
+  assert.deepEqual(ids.toSorted(), chapters.map(c => c.id).toSorted());
+  assert.equal(new Set(ids).size, ids.length);
+  for (const chapter of baseline) {
+    const published = chapters.find(c => c.id === chapter.id);
+    for (const original of chapter.checks) {
+      const current = published.checks.find(q => q.id === original.id);
+      assert.equal(current.answer, original.answer);
+      assert.deepEqual(current.options.slice(0, 3), original.options.slice(0, 3));
+    }
+  }
+});
+
+test("every question has a valid key, section, hint and four or five explained choices", () => {
+  const ids = new Set();
+  for (const c of chapters) {
+    assert.ok(c.objectives.length && c.sections.length >= 3 && c.references.length);
+    for (const q of c.checks) {
+      assert.ok(!ids.has(q.id), q.id);
+      ids.add(q.id);
+      assert.ok(q.question.trim() && q.hint.trim(), q.id);
+      assert.ok([4, 5].includes(q.options.length), q.id);
+      assert.equal(new Set(q.options).size, q.options.length, q.id);
+      assert.equal(q.feedback.length, q.options.length, q.id);
+      assert.ok(q.options.concat(q.feedback).every(t => t.trim()), q.id);
+      assert.ok(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, q.id);
+      assert.ok(Number.isInteger(q.section) && q.section >= 0 && q.section < c.sections.length, q.id);
+      assert.ok(["foundational", "intermediate", "advanced"].includes(q.difficulty), q.id);
+    }
+    for (const [, url] of c.references) assert.equal(new URL(url).protocol, "https:");
+    for (const visual of c.visuals || []) {
+      assert.ok(visual.alternative && visual.caption && visual.section < c.sections.length);
+      assert.ok(visual.rows.every(row => row.length === visual.columns.length));
+    }
+  }
+});
+
+test("glossary and flashcard links point to existing chapters", () => {
+  assert.equal(window.PHILOSOPHY_CARDS.length, 24);
+  assert.equal(new Set(window.PHILOSOPHY_CARDS.map(c => c[0])).size, 24);
+  for (const card of window.PHILOSOPHY_CARDS) {
+    assert.equal(card.length, 4);
+    assert.ok(card.every(Boolean));
+    assert.ok(chapters.some(c => c.id === card[3]));
+  }
+});
+
+test("backup restoration retains previous notes, scores and preferences and de-duplicates attempts", () => {
+  const a = { at: 2000, choice: 0, correct: true, confidence: 1 };
+  const b = { at: 1000, choice: 1, correct: false, confidence: 3 };
+  const previous = { notes: { a: "older note" }, readingNotes: { c: "reading" }, theme: "dark",
+    map: { p1: "A premise" }, cards: { old: { due: 123 } }, attempts: { q: [a] } };
+  const backup = { format: "philosophy-mastery", version: 1, state: {
+    notes: { b: "imported note" }, bookmarks: { b: true }, attempts: { q: [a, b] }
+  }};
+  const result = restore(previous, backup);
+  assert.deepEqual(result.notes, { a: "older note", b: "imported note" });
+  assert.deepEqual(result.readingNotes, previous.readingNotes);
+  assert.deepEqual(result.map, previous.map);
+  assert.deepEqual(result.cards, previous.cards);
+  assert.equal(result.theme, "dark");
+  assert.equal(result.bookmarks.b, true);
+  assert.deepEqual(result.attempts.q, [b, a]);
+  assert.deepEqual(restore(result, backup).attempts.q, [b, a]);
+  assert.throws(() => restore(previous, { ...backup, state: { notes: [] } }));
+  assert.throws(() => restore(previous, { ...backup, state: { attempts: { q: [{ ...a, choice: 12 }] } } }));
+});
+
+test("rapid retries cannot advance the schedule or demonstrate retention", () => {
+  const day = 86_400_000;
+  const a = { at: 100, correct: true };
+  assert.deepEqual(schedule([a, { ...a, at: day - 1 }]), { due: day + 100, retained: false });
+  assert.deepEqual(schedule([a, { ...a, at: day + 100 }]), { due: 4 * day + 100, retained: true });
+  assert.deepEqual(schedule([a, { correct: false, at: 200 }]), { due: 200, retained: false });
+  const state = merge({ done: { "intro-01": true }, answers: { "intro-01-q1": 0 }, attempts: {} }, {});
+  assert.deepEqual(evidence(chapters[0], state),
+    { exposed: true, answered: 0, latestCorrect: 0, applied: 0, retained: 0 });
+});

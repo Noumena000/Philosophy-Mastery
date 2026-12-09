@@ -1,0 +1,219 @@
+// Ordered chapter IDs are permanent. Append within a part to preserve numbering.
+window.PHILOSOPHY_VOLUMES = [
+  {
+    "id": "foundations",
+    "title": "Foundations of Philosophical Inquiry",
+    "subtitle": "An optional refresher in philosophical concepts and reasoning.",
+    "parts": [
+      {
+        "title": "Foundational concepts",
+        "chapters": [
+          "intro-01",
+          "intro-02",
+          "intro-03",
+          "intro-04",
+          "intro-05",
+          "intro-06",
+          "intro-07",
+          "intro-08",
+          "intro-09",
+          "intro-10",
+          "intro-11",
+          "intro-12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reasoning",
+    "title": "Philosophical Method and Formal Logic",
+    "subtitle": "Reconstruct arguments, test theories and reason with precision.",
+    "parts": [
+      {
+        "title": "Philosophical methodology",
+        "chapters": [
+          "adv-method-01",
+          "adv-method-02",
+          "adv-method-03"
+        ]
+      },
+      {
+        "title": "Formal logic",
+        "chapters": [
+          "adv-logic-01",
+          "adv-logic-02",
+          "adv-logic-03",
+          "adv-logic-04",
+          "adv-logic-05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "title": "History and Traditions of Philosophy",
+    "subtitle": "Read philosophical traditions in their historical and intellectual contexts.",
+    "parts": [
+      {
+        "title": "Ancient philosophy",
+        "chapters": [
+          "adv-ancient-01"
+        ]
+      },
+      {
+        "title": "Early modern philosophy",
+        "chapters": [
+          "adv-earlymodern-01"
+        ]
+      },
+      {
+        "title": "Kant and German idealism",
+        "chapters": [
+          "adv-kant-01"
+        ]
+      },
+      {
+        "title": "Phenomenology",
+        "chapters": [
+          "adv-phenomenology-01"
+        ]
+      },
+      {
+        "title": "Comparative philosophy",
+        "chapters": [
+          "adv-comparative-01"
+        ]
+      },
+      {
+        "title": "Chinese philosophy",
+        "chapters": [
+          "adv-chinese-01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knowledge",
+    "title": "Knowledge, Reality and Mind",
+    "subtitle": "Investigate truth, justification, being, consciousness and meaning.",
+    "parts": [
+      {
+        "title": "Epistemology",
+        "chapters": [
+          "adv-epistemology-01"
+        ]
+      },
+      {
+        "title": "Social epistemology",
+        "chapters": [
+          "adv-socialep-01"
+        ]
+      },
+      {
+        "title": "Metaphysics",
+        "chapters": [
+          "adv-metaphysics-01"
+        ]
+      },
+      {
+        "title": "Philosophy of mind",
+        "chapters": [
+          "adv-mind-01"
+        ]
+      },
+      {
+        "title": "Philosophy of language",
+        "chapters": [
+          "adv-language-01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "value",
+    "title": "Ethics, Law and Political Philosophy",
+    "subtitle": "Examine normativity, practical reason, authority and justice.",
+    "parts": [
+      {
+        "title": "Metaethics",
+        "chapters": [
+          "adv-metaethics-01"
+        ]
+      },
+      {
+        "title": "Normative ethics",
+        "chapters": [
+          "adv-normative-01"
+        ]
+      },
+      {
+        "title": "Philosophy of law",
+        "chapters": [
+          "adv-law-01"
+        ]
+      },
+      {
+        "title": "Political philosophy",
+        "chapters": [
+          "adv-politics-01"
+        ]
+      },
+      {
+        "title": "Applied ethics and bioethics",
+        "chapters": [
+          "adv-bioethics-01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "special",
+    "title": "Special Topics in Philosophy",
+    "subtitle": "Explore scientific inquiry, art, religion, education and artificial intelligence.",
+    "parts": [
+      {
+        "title": "Philosophy of science",
+        "chapters": [
+          "adv-science-01"
+        ]
+      },
+      {
+        "title": "Philosophy of religion",
+        "chapters": [
+          "adv-religion-01"
+        ]
+      },
+      {
+        "title": "Aesthetics and philosophy of art",
+        "chapters": [
+          "adv-aesthetics-01"
+        ]
+      },
+      {
+        "title": "Philosophy of education",
+        "chapters": [
+          "adv-education-01"
+        ]
+      },
+      {
+        "title": "Philosophy of AI",
+        "chapters": [
+          "adv-ai-01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "research",
+    "title": "Philosophical Research and Scholarship",
+    "subtitle": "Evaluate philosophical arguments, methods, sources and interpretations.",
+    "parts": [
+      {
+        "title": "Methods of scholarship",
+        "chapters": [
+          "adv-research-01"
+        ]
+      }
+    ]
+  }
+];

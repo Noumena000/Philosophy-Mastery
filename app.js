@@ -1,10 +1,753 @@
-(()=>{"use strict"; const introductory=window.PHILOSOPHY_LESSONS, advanced=window.PHILOSOPHY_ADVANCED||[], lessons=[...introductory,...advanced], key="philosophy-mastery:v1";let state={done:{},notes:{},answers:{},bookmarks:{},cards:{},map:{},theme:"light"};try{const saved=JSON.parse(localStorage.getItem(key)||"null");if(saved&&typeof saved==="object")state={...state,...saved};}catch{} const save=()=>{try{localStorage.setItem(key,JSON.stringify(state));}catch{document.getElementById("progress").textContent="Browser storage unavailable; changes may not persist."}}; const main=document.getElementById("main"), nav=document.getElementById("chapters");function el(tag,text,parent){const n=document.createElement(tag);if(text)n.textContent=text;if(parent)parent.append(n);return n}function link(label,href,parent){const a=el("a",label,parent);a.href=href;return a}function button(label,parent,fn){const b=el("button",label,parent);b.type="button";b.addEventListener("click",fn);return b}const seminarGroups=[["Philosophical methodology","method"],["Formal logic","logic"],["Epistemology","epistemology"],["Metaphysics","metaphysics"],["Kant and German idealism","kant"],["Philosophy of language","language"],["Philosophy of mind","mind"],["Metaethics","metaethics"],["Normative ethics","normative"],["Philosophy of law and politics","law"],["Philosophy of science","science"],["Philosophy of AI","ai"],["Comparative philosophy","comparative"],["Original research workshop","research"],["Ancient philosophy","ancient"],["Phenomenology","phenomenology"],["Philosophy of religion","religion"],["Aesthetics and philosophy of art","aesthetics"],["Philosophy of education","education"],["Social epistemology","socialep"],["Political philosophy","politics"],["Early modern philosophy","earlymodern"]];
-const books=[{"id":"foundations","title":"Foundations of Philosophical Inquiry","subtitle":"An optional refresher in philosophical concepts and reasoning.","parts":[["Foundational concepts",["intro"]]]},{"id":"reasoning","title":"Philosophical Method and Formal Logic","subtitle":"Reconstruct arguments, test theories and reason with precision.","parts":[["Philosophical methodology",["method"]],["Formal logic",["logic"]]]},{"id":"history","title":"History and Traditions of Philosophy","subtitle":"Read philosophical traditions in their historical and intellectual contexts.","parts":[["Ancient philosophy",["ancient"]],["Early modern philosophy",["earlymodern"]],["Kant and German idealism",["kant"]],["Phenomenology",["phenomenology"]],["Comparative philosophy",["comparative"]]]},{"id":"knowledge","title":"Knowledge, Reality and Mind","subtitle":"Investigate truth, justification, being, consciousness and meaning.","parts":[["Epistemology",["epistemology"]],["Social epistemology",["socialep"]],["Metaphysics",["metaphysics"]],["Philosophy of mind",["mind"]],["Philosophy of language",["language"]]]},{"id":"value","title":"Ethics, Law and Political Philosophy","subtitle":"Examine normativity, practical reason, authority and justice.","parts":[["Metaethics",["metaethics"]],["Normative ethics",["normative"]],["Philosophy of law",["law"]],["Political philosophy",["politics"]]]},{"id":"special","title":"Special Topics in Philosophy","subtitle":"Explore scientific inquiry, art, religion, education and artificial intelligence.","parts":[["Philosophy of science",["science"]],["Philosophy of religion",["religion"]],["Aesthetics and philosophy of art",["aesthetics"]],["Philosophy of education",["education"]],["Philosophy of AI",["ai"]]]},{"id":"research","title":"Philosophical Research and Writing","subtitle":"Develop original theses, investigate scholarship and write defensible arguments.","parts":[["Research workshop",["research"]]]}];
-const roman=["I","II","III","IV","V","VI","VII","VIII","IX","X"];
-function bookParts(book){return book.parts.map(([title,slugs],i)=>({title,number:i+1,chapters:lessons.filter(l=>slugs.some(slug=>slug==="intro"?l.id.startsWith("intro-"):l.id.startsWith("adv-"+slug+"-")))}))}
-function bookChapters(book){return bookParts(book).flatMap(p=>p.chapters)}
-function chapterInfo(lesson){for(const book of books){for(const part of bookParts(book)){const i=part.chapters.indexOf(lesson);if(i>=0)return {book,part,number:part.number+"."+(i+1)}}}return null}
-function contents(book,parent){bookParts(book).forEach(part=>{const h=el("h3","Part "+(roman[part.number-1]||part.number)+" · "+part.title,parent);h.className="part-heading";const ol=el("ol","",parent);ol.className="chapter-list";part.chapters.forEach((l,i)=>{const li=el("li","",ol);link(part.number+"."+(i+1)+"  "+l.title,"#"+l.id,li);if(state.done[l.id])el("span"," · Complete",li).className="muted";});});}
-function bookPage(book){el("p","PHILOSOPHY MASTERY · VOLUME "+(roman[books.indexOf(book)]||books.indexOf(book)+1),main).className="eyebrow";el("h2",book.title,main).className="book-title";el("p",book.subtitle,main).className="book-subtitle";const chapters=bookChapters(book);el("p",chapters.filter(l=>state.done[l.id]).length+" of "+chapters.length+" chapters marked complete · Development edition",main).className="muted";const actions=el("div","",main);actions.className="book-actions";const resume=chapters.find(l=>l.id===state.lastChapter)||chapters.find(l=>!state.done[l.id])||chapters[0];if(resume)link("Open textbook","#"+resume.id,actions).className="primary-link";link("All volumes","#library",actions);el("h3","How to use this volume",main);el("p","Read in order or select a chapter. Work through the examples, answer the untimed checks, then compare your independent reasoning with the model analysis. Chapter completion is self-reported, not a credential.",main);el("h3","Table of contents",main);contents(book,main);}
-function library(){el("p","NOUMENA LEARNING · DEVELOPMENT EDITION",main).className="eyebrow";el("h2","Philosophy Mastery",main).className="book-title";el("p","A comprehensive, philosophy-informed textbook library for advanced independent study.",main).className="book-subtitle";el("p","Choose a volume, read in sequence, or study across disciplines. Foundational review is optional. All exercises are untimed.",main);const last=lessons.find(l=>l.id===state.lastChapter);if(last)link("Continue reading: "+last.title,"#"+last.id,main).className="primary-link";const shelf=el("div","",main);shelf.className="book-shelf";books.forEach((book,i)=>{const item=el("section","",shelf);item.className="volume-card";el("p","VOLUME "+roman[i],item).className="eyebrow";const h=el("h3","",item);link(book.title,"#book-"+book.id,h);el("p",book.subtitle,item);const ch=bookChapters(book);el("p",ch.length+" chapters · "+ch.filter(l=>state.done[l.id]).length+" complete",item).className="muted";link("Contents →","#book-"+book.id,item);});el("p","Original instructional material developed with AI assistance; independent scholarly review remains outstanding. Notes and progress stay in this browser.",main).className="muted";}
-function refresh(){document.getElementById("progress").textContent=lessons.filter(l=>state.done[l.id]).length+" / "+lessons.length+" chapters marked complete";nav.replaceChildren();link("All volumes","#library",nav);const active=lessons.find(l=>"#"+l.id===location.hash);books.forEach((book,i)=>{const group=el("details","",nav);group.open=location.hash==="#book-"+book.id||bookChapters(book).includes(active);el("summary","Vol. "+roman[i]+" · "+book.title,group);link("Volume contents","#book-"+book.id,group);bookParts(book).forEach(part=>{const sub=el("details","",group);sub.open=part.chapters.includes(active);el("summary","Part "+roman[part.number-1]+" · "+part.title,sub);part.chapters.forEach((l,j)=>{const a=link((state.done[l.id]?"✓ ":"")+(state.bookmarks[l.id]?"★ ":"")+part.number+"."+(j+1)+" "+l.title,"#"+l.id,sub);if(l===active)a.setAttribute("aria-current","page")})})});}function render(){main.replaceChildren();const id=location.hash.slice(1),lesson=lessons.find(l=>l.id===id);main.classList.toggle("chapter-page",Boolean(lesson));if(!lesson){if(["","home","library","catalog","advanced"].includes(id)){library();return;}const book=books.find(b=>id==="book-"+b.id);if(book){bookPage(book);return;}if(window.PHILOSOPHY_TOOLS({el,link,button,main,state,save,render,id}))return;if(id==="advanced"){el("h2","Advanced Philosophy Mastery",main);el("p","Graduate-level independent study: untimed practice, formal reasoning, research and competing philosophical perspectives.",main);seminarGroups.forEach(([name,slug])=>{el("h3",name,main);advanced.filter(l=>l.id.startsWith("adv-"+slug+"-")).forEach(l=>{const p=el("p","",main);link(l.title,"#"+l.id,p)})});el("p",advanced.length+" lessons are available across "+seminarGroups.length+" seminars. These are starting lessons; independent scholarly review remains outstanding.",main);el("h3","Suggested breadth-first study route",main);el("p","Begin with one lesson in each seminar, then return to the deeper methodology and logic sequences. Choose any seminar in any order; all assessments are untimed.",main);link("Full curriculum roadmap","https://github.com/Noumena000/Philosophy-Mastery/blob/main/ADVANCED_CURRICULUM.md",main);}else if(id==="search"){el("h2","Search the course",main);const label=el("label","Find a term or topic",main),input=el("input","",label);input.type="search";const results=el("div","",main);function search(){results.replaceChildren();const term=input.value.trim().toLowerCase();if(!term){el("p","Enter a term to search titles and lesson text.",results);return}const matches=lessons.filter(l=>(l.title+" "+l.sections.flat().join(" ")).toLowerCase().includes(term));el("p",matches.length+" matching lessons",results);matches.forEach(l=>{const p=el("p","",results);link(l.title,"#"+l.id,p)})}input.addEventListener("input",search);search()}else if(id==="readings"){el("h2","Primary-text reading room",main);el("p","Read the linked editions, then use the prompts to distinguish textual evidence from your interpretation.",main);[["Plato: Apology","https://www.gutenberg.org/ebooks/1656","Consider Socrates' account of examining a life. What reasons does he offer? How could a critic respond?","intro-02"],["Plato: Republic, Book VII","https://www.gutenberg.org/ebooks/1497","Read the cave narrative and its explanation. Identify one detail that supports a claim about education, and explain how it supports it.","intro-08"]].forEach(([title,url,prompt,chapter])=>{el("h3",title,main);link("Read the external edition",url,main);el("p",prompt,main);link("Related lesson","#"+chapter,main)})}else if(id==="lab"){el("h2","Reasoning laboratory",main);el("p","Change one feature of an imagined case and consider whether your judgment changes. These are exploratory activities, not tests of agreement.",main);el("h3","Intention and responsibility",main);const lab=el("label","Choose a circumstance",main),sel=el("select","",lab);[["accident","An unavoidable accident"],["careless","A foreseeable risk ignored"],["deliberate","Deliberate damage"]].forEach(([v,t])=>{const o=el("option",t,sel);o.value=v});const result=el("p","",main);result.setAttribute("role","status");function compare(){result.textContent={accident:"A vase breaks despite reasonable care. Consider whether harm alone establishes blame.",careless:"The same vase breaks because a person ignored a foreseeable risk. What responsibility follows from failing to take reasonable care?",deliberate:"The same vase is deliberately broken. Does the intention change your judgment even though the physical harm is the same?"}[sel.value]}sel.addEventListener("change",compare);compare();link("Study thought experiments","#intro-06",main);el("h3","Argument reconstruction",main);el("p","The library provides a quiet study space, so the city has a reason to maintain it.",main);const labels=["Stated premise","Conclusion","Possible implicit premise"];labels.forEach(t=>{const l=el("label",t,main);el("textarea","",l)});const d=el("details","",main);el("summary","Reveal model reconstruction",d);el("p","Premise: the library provides quiet study space. Conclusion: the city has a reason to maintain it. Implicit premise: providing useful public study space counts in favor of maintaining a resource. This is a supporting reason, not a proof that maintenance outweighs all alternatives.",d);link("Study arguments","#intro-04",main)}else if(id==="catalog"){el("h2","Course series",main);el("p","Introduction to Philosophy: twelve foundational lessons available.",main);link("Explore "+advanced.length+" advanced lessons across "+seminarGroups.length+" seminars","#advanced",main);el("p","The remaining foundational courses are planned.",main);["Critical Thinking and Argumentation","Formal Logic","Introduction to Ethics","Ancient Philosophy","Medieval Philosophy","Early Modern Philosophy","Nineteenth-Century Philosophy","Twentieth-Century Philosophy","Comparative and Global Philosophy","Metaphysics","Epistemology","Philosophy of Mind","Philosophy of Language","Political and Social Philosophy","Philosophy of Science","Advanced Moral Philosophy and Metaethics","Applied and Professional Ethics","Philosophy of Religion","Philosophy of Artificial Intelligence"].forEach(t=>el("p",t+" — planned",main));}else if(id==="glossary"){el("h2","Glossary",main);const terms={"Argument":"Claims organized so that reasons support a conclusion.","Premise":"A claim offered as a reason.","Conclusion":"The claim an argument seeks to support.","Counterexample":"A case conflicting with a general claim.","Normative":"Concerning what ought to be or what is valuable.","Justification":"Support for accepting a belief or claim.","Deductive validity":"No possibility of all premises being true while the conclusion is false.","Intellectual humility":"Recognition of the limits of one's knowledge."};Object.entries(terms).forEach(([t,d])=>{el("h3",t,main);el("p",d,main)});}else{el("h2","Learn to philosophize",main);el("p","Begin with everyday questions and develop the ability to clarify concepts, reconstruct arguments and examine competing answers. No prior philosophy training is required. All activities are untimed.",main);el("p","This development edition contains "+introductory.length+" foundational and "+advanced.length+" advanced lessons. Independent academic review remains outstanding.",main);link("Begin Introduction to Philosophy","#intro-01",main);el("p","Already familiar with philosophy? Begin the graduate-level track.",main);link("Explore advanced seminars","#advanced",main);}return;}const meta=chapterInfo(lesson);state.lastChapter=lesson.id;save();if(meta){const crumb=el("nav","",main);crumb.className="breadcrumbs";crumb.setAttribute("aria-label","Book location");link("Library","#library",crumb);link(meta.book.title,"#book-"+meta.book.id,crumb);el("p","PART "+roman[meta.part.number-1]+" · "+meta.part.title,main).className="eyebrow";}el("h2",(meta?meta.number+" · ":"")+lesson.title,main).className="chapter-title";const mark=button(state.bookmarks[lesson.id]?"Remove bookmark":"Bookmark lesson",main,()=>{state.bookmarks[lesson.id]=!state.bookmarks[lesson.id];save();mark.textContent=state.bookmarks[lesson.id]?"Remove bookmark":"Bookmark lesson";refresh()});button("Print chapter",main,()=>window.print());const jump=el("nav","",main);jump.className="chapter-jump";jump.setAttribute("aria-label","Within this chapter");function jumpTo(label,node){button(label,jump,()=>{node.scrollIntoView({block:"start"});node.focus({preventScroll:true})})}const obj=el("h3","Learning objectives",main);obj.tabIndex=-1;jumpTo("Objectives",obj);const ul=el("ul","",main);lesson.objectives.forEach(o=>el("li",o,ul));lesson.sections.forEach(([h,p],i)=>{const heading=el("h3",(i+1)+". "+h,main);heading.tabIndex=-1;jumpTo(h,heading);const section=el("p",p,main);if(h.startsWith("Worked"))section.className="example";if(i===2||i===lesson.sections.length-1){const q=lesson.checks[i===2?0:1];const f=el("fieldset","",main);el("legend",q.question,f);const feedback=el("p","",f);feedback.className="feedback";feedback.setAttribute("role","status");q.options.forEach((opt,j)=>{const label=el("label","",f),radio=el("input","",label);radio.type="radio";radio.name=q.id;radio.checked=state.answers[q.id]===j;label.append(document.createTextNode(" "+opt));radio.addEventListener("change",()=>{state.answers[q.id]=j;save();feedback.textContent=q.feedback[j];});});if(Number.isInteger(state.answers[q.id]))feedback.textContent=q.feedback[state.answers[q.id]]||"";}});const refl=el("section","",main);refl.className="reflection";const reflHead=el("h3","Independent application",refl);reflHead.tabIndex=-1;jumpTo("Practice",reflHead);el("p",lesson.reflection,refl);const lab=el("label","Your reflection",refl);const ta=el("textarea","",lab);ta.value=state.notes[lesson.id]||"";ta.addEventListener("input",()=>{state.notes[lesson.id]=ta.value;save()});const details=el("details","",refl);el("summary","Reveal one model analysis",details);el("p",lesson.model,details);if(lesson.primaryReading){const reading=el("section","",main);reading.className="reflection";el("h3","Guided primary-source reading",reading);el("p",lesson.primaryReading.citation,reading);if(lesson.primaryReading.url)link("Read an external edition",lesson.primaryReading.url,reading);else el("p","Consult a library or a legitimate edition of this work; full text is not hosted here.",reading);el("p",lesson.primaryReading.prompt,reading);const label=el("label","Reading notes: textual evidence, reconstruction and objections",reading),note=el("textarea","",label);state.readingNotes=state.readingNotes||{};note.value=state.readingNotes[lesson.id]||"";note.addEventListener("input",()=>{state.readingNotes[lesson.id]=note.value;save()});}if(lesson.id.startsWith("adv-")){const section=el("section","",main);section.className="reflection";el("h3","Confidence reflection",section);el("p","Rate how independently you could explain this lesson. This is self-report, not a correctness score.",section);const label=el("label","Current confidence",section),sel=el("select","",label);[["","Not rated"],["1","1 — Need a refresher"],["2","2 — Can follow a worked example"],["3","3 — Can explain the main argument"],["4","4 — Can apply independently"],["5","5 — Can defend against objections"]].forEach(([v,t])=>{el("option",t,sel).value=v});state.confidence=state.confidence||{};sel.value=state.confidence[lesson.id]||"";sel.addEventListener("change",()=>{state.confidence[lesson.id]=sel.value;save()});}const sources=el("h3","Further reading",main);sources.tabIndex=-1;jumpTo("Sources",sources);lesson.references.forEach(([t,u])=>{const p=el("p","",main);link(t,u,p)});button(state.done[lesson.id]?"Unmark completion":"Mark lesson complete",main,()=>{state.done[lesson.id]=!state.done[lesson.id];save();refresh();render()});const track=meta?bookChapters(meta.book):(lesson.id.startsWith("adv-")?advanced:introductory);const i=track.indexOf(lesson);const turn=el("nav","",main);turn.className="page-turn";turn.setAttribute("aria-label","Chapter navigation");if(i>0)link("← Previous: "+track[i-1].title,"#"+track[i-1].id,turn);if(meta)link("Contents","#book-"+meta.book.id,turn);if(i+1<track.length)link("Next: "+track[i+1].title+" →","#"+track[i+1].id,turn);else link("All volumes →","#library",turn);}function applyReading(){document.documentElement.dataset.readingFont=state.readingFont==="sans"?"sans":"serif";document.documentElement.style.setProperty("--reading-size",(Math.min(25,Math.max(15,Number(state.readingSize)||18)))+"px");document.getElementById("readingfont").textContent=state.readingFont==="sans"?"Serif":"Sans";}applyReading();document.getElementById("smaller").addEventListener("click",()=>{state.readingSize=Math.max(15,(Number(state.readingSize)||18)-1);applyReading();save()});document.getElementById("larger").addEventListener("click",()=>{state.readingSize=Math.min(25,(Number(state.readingSize)||18)+1);applyReading();save()});document.getElementById("readingfont").addEventListener("click",()=>{state.readingFont=state.readingFont==="sans"?"serif":"sans";applyReading();save()});const toggle=document.getElementById("navtoggle"),sidebar=document.getElementById("sidebar");document.querySelector(".skip").addEventListener("click",event=>{event.preventDefault();main.focus();main.scrollIntoView({block:"start"})});function setContents(open){sidebar.classList.toggle("contents-open",open);toggle.setAttribute("aria-expanded",String(open))}toggle.addEventListener("click",()=>setContents(toggle.getAttribute("aria-expanded")!=="true"));document.documentElement.dataset.theme=state.theme;document.getElementById("theme").addEventListener("click",()=>{state.theme=state.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=state.theme;save()});window.addEventListener("hashchange",()=>{setContents(false);refresh();render();main.focus();window.scrollTo(0,0)});refresh();render();})();
+(() => {
+  "use strict";
+  const key = "philosophy-mastery:v1";
+  const study = window.PHILOSOPHY_STUDY;
+  const revisions = window.PHILOSOPHY_REVISIONS || {};
+  const lessons = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
+    ...(window.PHILOSOPHY_NEW_CHAPTERS || [])].map(l => ({ ...l, ...revisions[l.id] }));
+  const byId = new Map(lessons.map(l => [l.id, l]));
+  const roman = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+  const books = window.PHILOSOPHY_VOLUMES.map((book, index) => ({
+    ...book, numeral: roman[index],
+    parts: book.parts.map((part, index) => ({
+      ...part, number: index + 1, chapters: part.chapters.map(id => byId.get(id))
+    }))
+  }));
+  const chapterInfo = new Map();
+  for (const book of books) for (const part of book.parts) {
+    part.chapters.forEach((chapter, i) => chapterInfo.set(chapter.id,
+      { book, part, number: part.number + "." + (i + 1) }));
+  }
+  const bank = lessons.flatMap(chapter => chapter.checks.map((q, i) => {
+    const section = q.section ?? (i === 0 ? 2 : chapter.sections.length - 1);
+    return { ...q, section, chapter, concept: q.concept || chapter.sections[section][0],
+      difficulty: q.difficulty || "foundational" };
+  }));
+  const questionLookup = new Map(bank.map(q => [q.id, q]));
+  const selected = chapters => chapters.flatMap(c => c.checks.map(q => questionLookup.get(q.id)));
+  const allChapters = book => book.parts.flatMap(p => p.chapters);
+  const defaults = { done: {}, notes: {}, answers: {}, bookmarks: {}, cards: {}, map: {},
+    readingNotes: {}, confidence: {}, attempts: {}, questionBookmarks: {}, theme: "light" };
+  const state = study.merge(defaults, {});
+  let storageError = false;
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if (saved && typeof saved === "object" && !Array.isArray(saved)) Object.assign(state, study.merge(defaults, saved));
+  } catch {
+    storageError = true;
+  }
+
+  const main = document.getElementById("main");
+  const nav = document.getElementById("chapters");
+  const notice = document.getElementById("storage-notice");
+  let persisted = JSON.stringify(state);
+  function save(replaceUnreadable = false) {
+    try {
+      let latest;
+      try {
+        latest = JSON.parse(localStorage.getItem(key));
+      } catch (error) {
+        if (!replaceUnreadable) throw error;
+      }
+      const previous = JSON.parse(persisted);
+      const delta = study.changes(previous, state);
+      const next = study.merge(latest || previous, delta);
+      localStorage.setItem(key, JSON.stringify(next));
+      Object.assign(state, next);
+      persisted = JSON.stringify(next);
+      storageError = false;
+      notice.textContent = "";
+      return true;
+    } catch {
+      notice.textContent = "Progress could not be saved. Download a backup before closing this page.";
+      return false;
+    }
+  }
+  if (storageError) notice.textContent = "Saved progress could not be read. The original browser record was preserved.";
+
+  function el(tag, text, parent) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (parent) parent.append(node);
+    return node;
+  }
+
+  function link(label, href, parent) {
+    const anchor = el("a", label, parent);
+    anchor.href = href;
+    return anchor;
+  }
+
+  function button(label, parent, handle) {
+    const control = el("button", label, parent);
+    control.type = "button";
+    control.addEventListener("click", handle);
+    return control;
+  }
+
+  function heading(title, parent = main, level = "h1") {
+    return el(level, title, parent);
+  }
+
+  function paragraphs(content, parent) {
+    (Array.isArray(content) ? content : [content]).forEach(p => el("p", p, parent));
+  }
+
+  function select(label, options, parent) {
+    const menu = el("select", "", el("label", label + " ", parent));
+    for (const [value, title] of options) el("option", title, menu).value = value;
+    return menu;
+  }
+
+  function details(label, parent) {
+    const node = el("details", "", parent);
+    el("summary", label, node);
+    return node;
+  }
+
+  function download(filename, contents, type) {
+    const url = URL.createObjectURL(new Blob([contents], { type }));
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = filename;
+    anchor.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function readingRoute(chapter, section) {
+    return "#" + chapter.id + (section == null ? "" : "/section-" + (section + 1));
+  }
+
+  function chapterLabel(chapter) {
+    return chapterInfo.get(chapter.id).number + " · " + chapter.title;
+  }
+
+  function renderVisual(visual, parent) {
+    const figure = el("figure", "", parent);
+    const table = el("table", "", figure);
+    el("caption", visual.caption, table);
+    const headers = el("tr", "", el("thead", "", table));
+    for (const column of visual.columns) el("th", column, headers).scope = "col";
+    const body = el("tbody", "", table);
+    for (const row of visual.rows) {
+      const tr = el("tr", "", body);
+      row.forEach((cell, i) => {
+        const node = el(i ? "td" : "th", cell, tr);
+        if (!i) node.scope = "row";
+      });
+    }
+    el("figcaption", visual.alternative, figure);
+  }
+
+  function sources(chapter, parent, level = "h2") {
+    if (chapter.primaryReading) {
+      const r = chapter.primaryReading;
+      heading("Guided primary reading", parent, level);
+      const p = el("p", r.citation + " ", parent);
+      if (r.url) link("Read the text", r.url, p);
+      paragraphs(chapter.readingAnalysis || r.prompt, parent);
+    }
+    heading("References", parent, level);
+    const list = el("ul", "", parent);
+    chapter.references.forEach(([title, href]) => link(title, href, el("li", "", list)));
+  }
+
+  function explanatoryList(q, parent) {
+    const list = el("ol", "", parent);
+    list.type = "A";
+    q.feedback.forEach((reason, i) => {
+      const item = el("li", "", list);
+      el("strong", (i === q.answer ? "Correct. " : "") + q.options[i] + " ", item);
+      item.append(document.createTextNode(reason));
+    });
+  }
+
+  function question(q, parent) {
+    const wrapper = el("section", "", parent);
+    wrapper.className = "assessment-item";
+    wrapper.id = "question-" + q.id;
+    const form = el("form", "", wrapper);
+    const fields = el("fieldset", "", form);
+    el("legend", q.question, fields);
+    el("p", q.concept + " · " + q.difficulty, fields).className = "muted";
+    const past = state.attempts[q.id] || [];
+    const last = past.at(-1);
+    const chosen = last?.choice ?? state.answers[q.id];
+    const controls = [];
+    q.options.forEach((option, i) => {
+      const label = el("label", "", fields);
+      const radio = el("input", "", label);
+      radio.type = "radio";
+      radio.name = q.id;
+      radio.value = String(i);
+      radio.required = true;
+      radio.checked = chosen === i;
+      controls.push(radio);
+      el("span", option, label);
+    });
+    const confidence = select("Confidence before checking (optional)",
+      [["0", "Unrated"], ["1", "Low"], ["2", "Moderate"], ["3", "High"]], fields);
+    confidence.value = String(last?.confidence || 0);
+    if (q.hint) el("p", q.hint, details("Hint", fields));
+    const submit = el("button", "Check answer", fields);
+    submit.type = "submit";
+    const retry = button("Retry", fields, () => {
+      for (const radio of controls) { radio.disabled = false; radio.checked = false; }
+      submit.disabled = confidence.disabled = false;
+      confidence.value = "0";
+      retry.hidden = true;
+      explanation.hidden = true;
+      explanation.replaceChildren();
+      status.textContent = "";
+      controls[0].focus();
+    });
+    const mark = button("", fields, () => {
+      state.questionBookmarks[q.id] = !state.questionBookmarks[q.id];
+      save();
+      paintBookmark();
+    });
+    function paintBookmark() {
+      mark.textContent = state.questionBookmarks[q.id] ? "Remove question bookmark" : "Bookmark question";
+      mark.setAttribute("aria-pressed", String(Boolean(state.questionBookmarks[q.id])));
+    }
+    paintBookmark();
+    const p = el("p", "", fields);
+    link("Review the teaching section", readingRoute(q.chapter, q.section), p);
+    const status = el("p", "", fields);
+    status.setAttribute("role", "status");
+    const explanation = details("Explanations for every option", fields);
+    const summary = explanation.firstChild;
+    function evaluate(choice, announce) {
+      for (const radio of controls) radio.disabled = true;
+      confidence.disabled = submit.disabled = true;
+      retry.hidden = explanation.hidden = false;
+      explanation.replaceChildren(summary);
+      explanation.open = announce;
+      status.textContent = (choice === q.answer ? "Correct. " : "Incorrect. ") + q.feedback[choice] +
+        (last || announce ? "" : " This answer was saved before assessment history was introduced.");
+      explanatoryList(q, explanation);
+    }
+    retry.hidden = explanation.hidden = true;
+    if (Number.isInteger(chosen) && chosen >= 0 && chosen < q.options.length) evaluate(chosen, false);
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const checked = controls.find(radio => radio.checked);
+      if (!checked || submit.disabled) return;
+      const choice = Number(checked.value);
+      state.answers[q.id] = choice;
+      state.attempts[q.id] = [...(state.attempts[q.id] || []), { at: Date.now(), choice,
+        correct: choice === q.answer, confidence: Number(confidence.value) }];
+      save();
+      evaluate(choice, true);
+      retry.focus();
+    });
+  }
+
+  function renderChapter(chapter, sectionTarget) {
+    const { book, part } = chapterInfo.get(chapter.id);
+    state.lastChapter = chapter.id;
+    if (!storageError) save();
+    const breadcrumb = el("nav", "", main);
+    breadcrumb.className = "breadcrumbs";
+    breadcrumb.setAttribute("aria-label", "Book location");
+    link("Library", "#library", breadcrumb);
+    link(book.title, "#book-" + book.id, breadcrumb);
+    el("p", "PART " + roman[part.number - 1] + " · " + part.title, main).className = "eyebrow";
+    heading(chapterLabel(chapter)).className = "chapter-title";
+    const actions = el("div", "", main);
+    actions.className = "book-actions";
+    const pin = button("", actions, () => {
+      state.bookmarks[chapter.id] = !state.bookmarks[chapter.id];
+      save();
+      updatePin();
+      refresh();
+    });
+    function updatePin() {
+      pin.textContent = state.bookmarks[chapter.id] ? "Remove bookmark" : "Bookmark chapter";
+      pin.setAttribute("aria-pressed", String(Boolean(state.bookmarks[chapter.id])));
+    }
+    updatePin();
+    button("Download HTML", actions, () => exportEdition(chapter.title, [chapter], chapter.id));
+    button("Print / Save PDF", actions, () => window.print());
+    const jump = details("Chapter contents", main);
+    const toc = el("nav", "", jump);
+    toc.setAttribute("aria-label", "Chapter sections");
+    chapter.sections.forEach(([title], i) => link((i + 1) + ". " + title, readingRoute(chapter, i), toc));
+    link("Chapter assessment", "#practice/chapter/" + chapter.id, toc);
+    const obj = el("ul", "", main);
+    obj.setAttribute("aria-label", "Learning objectives");
+    chapter.objectives.forEach(o => el("li", o, obj));
+    chapter.sections.forEach(([title, prose], i) => {
+      const section = el("section", "", main);
+      const h = heading((i + 1) + ". " + title, section, "h2");
+      h.id = "section-" + (i + 1);
+      h.tabIndex = -1;
+      paragraphs(prose, section);
+      for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
+      for (const q of selected([chapter]).filter(q => q.section === i && !q.cumulative)) question(q, section);
+    });
+    const cumulative = selected([chapter]).filter(q => q.cumulative);
+    if (cumulative.length) {
+      heading("Cumulative checks", main, "h2");
+      cumulative.forEach(q => question(q, main));
+    }
+    sources(chapter, main);
+    link("Practice this chapter", "#practice/chapter/" + chapter.id, main);
+    const status = el("section", "", main);
+    heading("Reading progress", status, "h2");
+    const progress = el("p", "", status);
+    const metrics = study.evidence(chapter, state);
+    progress.textContent = metrics.answered + "/" + chapter.checks.length + " questions attempted · " +
+      metrics.latestCorrect + " correct on latest attempts · " + metrics.applied +
+      " advanced items correct · " + metrics.retained + " recalled after a scheduled delay";
+    const read = button("", status, () => {
+      state.done[chapter.id] = !state.done[chapter.id];
+      save();
+      updateRead();
+      refresh();
+    });
+    function updateRead() {
+      read.textContent = state.done[chapter.id] ? "Marked read · Undo" : "Mark chapter read";
+      read.setAttribute("aria-pressed", String(Boolean(state.done[chapter.id])));
+    }
+    updateRead();
+    const confidence = select("Chapter confidence (self-rating)", [
+      ["", "Unrated"], ["1", "Need a refresher"], ["2", "Can follow a worked example"],
+      ["3", "Can explain the main argument"], ["4", "Can apply independently"],
+      ["5", "Can defend against objections"]], status);
+    confidence.value = state.confidence[chapter.id] || "";
+    confidence.addEventListener("change", () => {
+      state.confidence[chapter.id] = confidence.value;
+      save();
+    });
+    const track = allChapters(book);
+    const i = track.indexOf(chapter);
+    const turn = el("nav", "", main);
+    turn.className = "page-turn";
+    turn.setAttribute("aria-label", "Chapter navigation");
+    if (i > 0) link("← " + track[i - 1].title, readingRoute(track[i - 1]), turn);
+    link("Volume contents", "#book-" + book.id, turn);
+    if (i + 1 < track.length) link(track[i + 1].title + " →", readingRoute(track[i + 1]), turn);
+    return sectionTarget && document.getElementById(sectionTarget);
+  }
+
+  function volume(book) {
+    el("p", "VOLUME " + book.numeral, main).className = "eyebrow";
+    heading(book.title).className = "book-title";
+    el("p", book.subtitle, main).className = "book-subtitle";
+    const chapters = allChapters(book);
+    const resume = chapters.find(c => c.id === state.lastChapter) || chapters.find(c => !state.done[c.id]) || chapters[0];
+    const actions = el("div", "", main);
+    actions.className = "book-actions";
+    link("Open " + resume.title, readingRoute(resume), actions).className = "primary-link";
+    link("Volume assessment", "#practice/volume/" + book.id, actions);
+    button("Download volume HTML", actions, () => exportEdition(book.title, chapters, book.id));
+    for (const part of book.parts) {
+      const group = details("Part " + roman[part.number - 1] + " · " + part.title, main);
+      group.open = true;
+      const list = el("ul", "", group);
+      list.className = "chapter-list";
+      part.chapters.forEach(c => {
+        const li = el("li", "", list);
+        link(chapterLabel(c), readingRoute(c), li);
+        if (state.done[c.id]) el("span", " · Read", li).className = "muted";
+      });
+      link("Part assessment", "#practice/part/" + book.id + "/" + part.number, group);
+    }
+  }
+
+  function library() {
+    heading("Philosophy Mastery").className = "book-title";
+    el("p", "An advanced textbook library for independent philosophical study.", main).className = "book-subtitle";
+    const actions = el("div", "", main);
+    actions.className = "book-actions";
+    const last = byId.get(state.lastChapter);
+    if (last) link("Continue " + last.title, readingRoute(last), actions).className = "primary-link";
+    link("Study pathways", "#pathways", actions);
+    link("Practice and review", "#practice", actions);
+    const shelf = el("div", "", main);
+    shelf.className = "book-shelf";
+    for (const book of books) {
+      const card = el("section", "", shelf);
+      card.className = "volume-card";
+      el("p", "VOLUME " + book.numeral, card).className = "eyebrow";
+      link(book.title, "#book-" + book.id, heading("", card, "h2"));
+      el("p", book.subtitle, card);
+      el("p", allChapters(book).length + " chapters", card).className = "muted";
+    }
+  }
+
+  const pathways = [
+    ["Comprehensive philosophical study", ["adv-method-01", "adv-logic-01", "adv-ancient-01", "adv-epistemology-01", "adv-law-01", "adv-science-01", "adv-research-01"]],
+    ["Formal logic and analytical reasoning", ["intro-04", "adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04"]],
+    ["History of philosophy", ["adv-ancient-01", "adv-earlymodern-01", "adv-kant-01", "adv-phenomenology-01", "adv-comparative-01"]],
+    ["Theoretical philosophy", ["intro-09", "adv-epistemology-01", "adv-metaphysics-01", "adv-mind-01", "adv-language-01"]],
+    ["Ethics and applied philosophy", ["adv-metaethics-01", "adv-method-03", "adv-normative-01", "adv-politics-01"]],
+    ["Philosophy of law", ["adv-method-01", "adv-law-01", "adv-politics-01", "adv-language-01"]],
+    ["Philosophy of AI", ["adv-mind-01", "adv-language-01", "adv-ai-01", "adv-socialep-01"]],
+    ["Advanced philosophical scholarship", ["adv-method-02", "adv-method-03", "adv-research-01", "adv-socialep-01"]]
+  ];
+
+  function routes() {
+    heading("Study pathways");
+    el("p", "Follow a sequence or open any chapter directly. The foundations volume offers optional refreshers.", main);
+    for (const [name, ids] of pathways) {
+      const group = details(name, main);
+      const list = el("ol", "", group);
+      ids.forEach(id => link(byId.get(id).title, "#" + id, el("li", "", list)));
+    }
+  }
+
+  function practice(parts) {
+    heading("Practice and review");
+    const attempts = q => state.attempts[q.id] || [];
+    const sets = [
+      ["diagnostic", "Optional diagnostic"], ["cross", "Cross-disciplinary practice"],
+      ["due", "Due for spaced review"], ["incorrect", "Review missed questions"], ["bookmarked", "Bookmarked questions"]
+    ];
+    if (!parts[0]) {
+      el("p", "Choose a practice set or open a chapter, part or volume assessment from its textbook.", main);
+      const list = el("ul", "", main);
+      for (const [id, title] of sets) link(title, "#practice/" + id, el("li", "", list));
+      const attempted = bank.filter(q => attempts(q).length);
+      el("p", attempted.length + " questions attempted · " +
+        attempted.filter(q => attempts(q).at(-1).correct).length +
+        " correct on the latest attempt · " + attempted.filter(q => study.schedule(attempts(q)).retained).length +
+        " recalled after a scheduled delay", main);
+      return;
+    }
+    const [mode, id, part] = parts;
+    const book = books.find(b => b.id === id);
+    const chapter = byId.get(id);
+    const bookPart = book?.parts.find(p => String(p.number) === part);
+    const mixed = () => bank.filter(q => q.cross);
+    const set = {
+      diagnostic: () => books.flatMap(b => selected(allChapters(b)).slice(0, 1)),
+      cross: mixed,
+      due: () => bank.filter(q => attempts(q).length && study.schedule(attempts(q)).due <= Date.now()),
+      incorrect: () => bank.filter(q => attempts(q).at(-1)?.correct === false),
+      bookmarked: () => bank.filter(q => state.questionBookmarks[q.id]),
+      chapter: () => chapter ? selected([chapter]) : [],
+      volume: () => book ? selected(allChapters(book)) : [],
+      part: () => bookPart ? selected(bookPart.chapters) : []
+    };
+    link("All practice sets", "#practice", main);
+    const name = sets.find(([slug]) => slug === mode)?.[1] || chapter?.title || bookPart?.title || book?.title;
+    heading(name || "Practice set", main, "h2");
+    const questions = Object.hasOwn(set, mode) ? set[mode]() : [];
+    if (!questions.length) {
+      el("p", "There are no questions in this set.", main);
+      return;
+    }
+    if (["due", "incorrect"].includes(mode)) {
+      const review = [...new Set(questions.map(q => q.concept))];
+      el("p", "Review concepts: " + review.slice(0, 8).join(", "), main);
+    }
+    const difficulty = select("Difficulty", [["all", "All levels"], ["foundational", "Foundational"],
+      ["intermediate", "Intermediate"], ["advanced", "Advanced"]], main);
+    const area = el("section", "", main);
+    let start = 0;
+    function show() {
+      area.replaceChildren();
+      const filtered = questions.filter(q => difficulty.value === "all" || q.difficulty === difficulty.value);
+      el("p", filtered.length ? (start + 1) + "–" + Math.min(start + 10, filtered.length) +
+        " of " + filtered.length + " questions" : "No items at this level.", area);
+      filtered.slice(start, start + 10).forEach(q => question(q, area));
+      const page = el("div", "", area);
+      function move(delta) {
+        start += delta;
+        show();
+        area.tabIndex = -1;
+        area.focus();
+      }
+      if (start) button("Previous questions", page, () => move(-10));
+      if (start + 10 < filtered.length) button("Next questions", page, () => move(10));
+    }
+    difficulty.addEventListener("change", () => { start = 0; show(); });
+    show();
+  }
+
+  function records() {
+    heading("Progress and backups");
+    el("p", "Records are stored in this browser. Restoring a backup combines records and uses the imported value when the same saved note or preference exists in both copies.", main);
+    button("Download progress backup", main, () => download("philosophy-mastery-progress.json",
+      JSON.stringify({ format: "philosophy-mastery", version: 1, state }, null, 2), "application/json"));
+    const file = el("input", "", el("label", "Choose a backup to restore ", main));
+    file.type = "file";
+    file.accept = ".json,application/json";
+    const status = el("p", "", main);
+    status.setAttribute("role", "status");
+    button("Restore selected backup", main, async () => {
+      if (!file.files[0]) { status.textContent = "Choose a backup file first."; return; }
+      try {
+        Object.assign(state, study.restore(state, JSON.parse(await file.files[0].text())));
+        const ok = save(true);
+        applyPreferences();
+        refresh();
+        render();
+        const latestStatus = document.getElementById("restore-feedback");
+        latestStatus.textContent = ok ? "Backup restored." : "Backup loaded for this session.";
+      } catch (error) {
+        status.textContent = error instanceof SyntaxError ? "This file is not valid JSON." : error.message;
+      }
+    });
+    status.id = "restore-feedback";
+    heading("Chapter bookmarks", main, "h2");
+    const bookmarks = el("ul", "", main);
+    lessons.filter(c => state.bookmarks[c.id]).forEach(c => link(c.title, readingRoute(c), el("li", "", bookmarks)));
+    if (!bookmarks.children.length) el("p", "No bookmarked chapters yet.", main);
+    legacyNotes(details("Previously saved notes and maps", main));
+  }
+
+  function legacyNotes(parent) {
+    let count = 0;
+    for (const chapter of lessons) {
+      const values = [state.notes[chapter.id], state.readingNotes[chapter.id]].filter(Boolean);
+      if (!values.length) continue;
+      count++;
+      const group = details(chapter.title, parent);
+      for (const value of values) el("p", String(value), group).className = "preserved-note";
+    }
+    const map = Object.entries(state.map);
+    if (map.length) {
+      const group = details("Saved argument map", parent);
+      const labels = { p1: "First premise", p2: "Second premise", conclusion: "Conclusion",
+        relation: "Premise relationship", objection: "Objection", reply: "Reply" };
+      const list = el("dl", "", group);
+      for (const [name, value] of map) {
+        el("dt", Object.hasOwn(labels, name) ? labels[name] : name, list);
+        el("dd", String(value), list).className = "preserved-note";
+      }
+    }
+    if (!count && !map.length) el("p", "No saved notes or maps.", parent);
+  }
+
+  function exportEdition(title, chapters, slug, emit = true) {
+    const page = document.implementation.createHTMLDocument(title);
+    el("meta", "", page.head).setAttribute("charset", "utf-8");
+    el("meta", "", page.head).setAttribute("name", "viewport");
+    page.head.querySelector('[name="viewport"]').content = "width=device-width, initial-scale=1";
+    page.documentElement.lang = "en";
+    el("style", `body{margin:2rem auto;padding:0 1rem;max-width:48rem;font:18px/1.65 Georgia,serif}
+      h1,h2,h3{line-height:1.25} a{color:#245d60} table{border-collapse:collapse;width:100%}
+      th,td{border:1px solid gray;text-align:left;padding:.3rem .5rem;overflow-wrap:anywhere}
+      caption,figcaption{padding:.4rem} figure{margin:1.5rem 0} @media print{
+      body{font-size:11pt} article{break-before:page} h2,h3{break-after:avoid}
+      figure,li{break-inside:avoid}} `, page.head);
+    heading(title, page.body);
+    const toc = el("nav", "", page.body);
+    toc.setAttribute("aria-label", "Table of contents");
+    heading("Contents", toc, "h2");
+    const list = el("ol", "", toc);
+    for (const chapter of chapters) link(chapterLabel(chapter), "#" + chapter.id, el("li", "", list));
+    link("Answer explanations", "#answer-explanations", el("li", "", list));
+    for (const chapter of chapters) {
+      const article = el("article", "", page.body);
+      heading(chapterLabel(chapter), article, "h2").id = chapter.id;
+      chapter.sections.forEach(([name, prose], i) => {
+        const h = heading((i + 1) + ". " + name, article, "h3");
+        h.id = chapter.id + "-section-" + (i + 1);
+        paragraphs(prose, article);
+        for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, article);
+      });
+      sources(chapter, article, "h3");
+      heading("Practice questions", article, "h3");
+      for (const q of selected([chapter])) {
+        el("p", q.question, article);
+        const options = el("ol", "", article);
+        options.type = "A";
+        q.options.forEach(choice => el("li", choice, options));
+        link("Answer and explanations", "#answer-" + q.id, article);
+      }
+    }
+    const answerHead = heading("Answer explanations", page.body, "h2");
+    answerHead.id = "answer-explanations";
+    for (const chapter of chapters) {
+      heading(chapterLabel(chapter), page.body, "h3");
+      for (const q of selected([chapter])) {
+        const stem = heading(q.question, page.body, "h4");
+        stem.id = "answer-" + q.id;
+        explanatoryList(q, page.body);
+        link("Review " + q.concept, "#" + chapter.id + "-section-" + (q.section + 1), page.body);
+      }
+    }
+    const html = "<!doctype html>\n" + page.documentElement.outerHTML;
+    if (emit) download(slug + ".html", html, "text/html;charset=utf-8");
+    return html;
+  }
+
+  window.PHILOSOPHY_EXPORT = id => {
+    const book = books.find(b => b.id === id);
+    const chapter = byId.get(id);
+    if (book) return exportEdition(book.title, allChapters(book), id, false);
+    if (chapter) return exportEdition(chapter.title, [chapter], id, false);
+    throw new Error("Unknown volume or chapter ID.");
+  };
+
+  function search() {
+    heading("Search textbooks");
+    const input = el("input", "", el("label", "Search chapter titles and text", main));
+    input.type = "search";
+    const status = el("p", "", main);
+    status.setAttribute("role", "status");
+    const results = el("ul", "", main);
+    input.addEventListener("input", () => {
+      results.replaceChildren();
+      const term = input.value.trim().toLocaleLowerCase();
+      if (!term) { status.textContent = ""; return; }
+      const matches = lessons.filter(c => [c.title, ...c.sections.flat(2), c.readingAnalysis, c.primaryReading?.citation]
+        .join(" ").toLocaleLowerCase().includes(term));
+      status.textContent = matches.length + " matching chapters";
+      for (const c of matches) {
+        const section = c.sections.findIndex(entry => entry.flat().join(" ").toLocaleLowerCase().includes(term));
+        link(c.title, readingRoute(c, section < 0 ? null : section), el("li", "", results));
+      }
+    });
+  }
+
+  function bibliography() {
+    heading("Readings and bibliography");
+    const primary = el("ul", "", main);
+    for (const c of lessons.filter(c => c.primaryReading)) {
+      const item = el("li", c.primaryReading.citation + " ", primary);
+      link("Chapter reading guide", readingRoute(c), item);
+    }
+    heading("Reference works", main, "h2");
+    const refs = new Map();
+    for (const c of lessons) for (const [title, url] of c.references) {
+      if (!refs.has(url)) refs.set(url, { title, chapters: [] });
+      refs.get(url).chapters.push(c);
+    }
+    const list = el("ul", "", main);
+    for (const [url, entry] of refs) {
+      const item = el("li", "", list);
+      link(entry.title, url, item);
+      const group = details("Related chapters", item);
+      entry.chapters.forEach(c => link(c.title, readingRoute(c), el("p", "", group)));
+    }
+  }
+
+  function glossary() {
+    heading("Philosophical glossary");
+    const list = el("dl", "", main);
+    for (const [, term, meaning, chapter] of window.PHILOSOPHY_CARDS) {
+      el("dt", term.replace(/^What (is an? |is |does )?/, "").replace(/\?$/, ""), list);
+      const item = el("dd", meaning + " ", list);
+      link("Related chapter", "#" + chapter, item);
+    }
+  }
+
+  function argumentLab(id) {
+    heading(id === "map" ? "Argument map" : "Reasoning laboratory");
+    const chapter = byId.get("adv-method-01");
+    const visual = chapter.visuals?.[0];
+    if (visual) renderVisual(visual, main);
+    const check = selected([chapter]).find(q => q.difficulty === "advanced") || selected([chapter])[0];
+    question(check, main);
+    if (Object.keys(state.map).length) link("Previously saved argument map", "#records", main);
+  }
+
+  const toggle = document.getElementById("navtoggle");
+  const sidebar = document.getElementById("sidebar");
+  function closeContents() {
+    sidebar.classList.remove("contents-open");
+    toggle.setAttribute("aria-expanded", "false");
+  }
+
+  function refresh() {
+    document.getElementById("progress").textContent = lessons.filter(c => state.done[c.id]).length +
+      " / " + lessons.length + " chapters marked read";
+    nav.replaceChildren();
+    link("All volumes", "#library", nav);
+    const [current] = location.hash.slice(1).split("/");
+    const active = byId.get(current);
+    for (const book of books) {
+      const group = details("Vol. " + book.numeral + " · " + book.title, nav);
+      group.open = current === "book-" + book.id || allChapters(book).includes(active);
+      link("Volume contents", "#book-" + book.id, group);
+      for (const part of book.parts) {
+        const sub = details("Part " + roman[part.number - 1] + " · " + part.title, group);
+        sub.open = part.chapters.includes(active);
+        for (const c of part.chapters) {
+          const a = link((state.done[c.id] ? "✓ " : "") + (state.bookmarks[c.id] ? "★ " : "") +
+            chapterLabel(c), readingRoute(c), sub);
+          if (c === active) a.setAttribute("aria-current", "page");
+        }
+      }
+    }
+  }
+
+  function render() {
+    const [id, ...parts] = location.hash.slice(1).split("/");
+    const chapter = byId.get(id);
+    const book = books.find(b => id === "book-" + b.id);
+    main.replaceChildren();
+    main.classList.toggle("chapter-page", Boolean(chapter));
+    if (chapter) return renderChapter(chapter, parts[0]);
+    if (book) return volume(book);
+    if (["", "home", "library", "catalog", "advanced"].includes(id)) return library();
+    if (id === "search") return search();
+    if (id === "practice") return practice(parts);
+    if (id === "pathways") return routes();
+    if (id === "records") return records();
+    if (id === "glossary") return glossary();
+    if (id === "readings") return bibliography();
+    if (id === "map" || id === "lab") return argumentLab(id);
+    if (window.PHILOSOPHY_TOOLS({ el, link, button, main, state, save, render, id })) return;
+    heading("Page unavailable");
+    link("Open the textbook library", "#library", main);
+  }
+
+  const size = () => Math.min(25, Math.max(15, Number(state.readingSize) || 18));
+  function applyPreferences() {
+    const sans = state.readingFont === "sans";
+    document.documentElement.dataset.readingFont = sans ? "sans" : "serif";
+    document.documentElement.dataset.theme = state.theme === "dark" ? "dark" : "light";
+    document.documentElement.style.setProperty("--reading-size", size() + "px");
+    const font = document.getElementById("readingfont");
+    font.textContent = sans ? "Serif" : "Sans";
+    font.setAttribute("aria-label", sans ? "Serif · Switch to serif" : "Sans · Switch to sans-serif");
+    document.getElementById("theme").setAttribute("aria-pressed", String(state.theme === "dark"));
+  }
+  function preference(id, change) {
+    document.getElementById(id).addEventListener("click", () => { change(); applyPreferences(); save(); });
+  }
+  preference("smaller", () => { state.readingSize = Math.max(15, size() - 1); });
+  preference("larger", () => { state.readingSize = Math.min(25, size() + 1); });
+  preference("readingfont", () => { state.readingFont = state.readingFont === "sans" ? "serif" : "sans"; });
+  preference("theme", () => { state.theme = state.theme === "dark" ? "light" : "dark"; });
+  toggle.addEventListener("click", () => {
+    const open = sidebar.classList.toggle("contents-open");
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  document.querySelector(".skip").addEventListener("click", event => {
+    event.preventDefault();
+    main.focus();
+    main.scrollIntoView({ block: "start" });
+  });
+  window.addEventListener("hashchange", () => {
+    closeContents();
+    refresh();
+    const target = render();
+    (target || main).focus({ preventScroll: true });
+    if (target) target.scrollIntoView({ block: "start" });
+    else window.scrollTo(0, 0);
+  });
+  window.addEventListener("storage", event => {
+    if (event.key !== key || !event.newValue) return;
+    try {
+      const remote = JSON.parse(event.newValue);
+      Object.assign(state, study.merge(remote, study.changes(JSON.parse(persisted), state)));
+      persisted = event.newValue;
+    } catch { return; }
+    applyPreferences();
+    refresh();
+  });
+  applyPreferences();
+  refresh();
+  const target = render();
+  if (target) target.scrollIntoView({ block: "start" });
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    navigator.serviceWorker.register("./offline.js").catch(() => {});
+  }
+})();

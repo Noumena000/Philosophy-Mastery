@@ -31,13 +31,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Soundness",
           "Validity if the resulting inference is valid",
-          "The author's intention"
+          "The author's intention",
+          "It establishes that every bridge with the same conclusion is equivalent."
         ],
         "feedback": [
           "No: truth of premises remains open.",
           "Correct: entailment is distinct from truth and attribution.",
-          "No: textual evidence is needed."
-        ]
+          "No: textual evidence is needed.",
+          "Different bridges can make different and unequivalent commitments."
+        ],
+        "hint": "Track the difference between making premises explicit, defending them and attributing them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-method-01-q2",
@@ -45,13 +52,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Recovering every historical detail",
           "Making an argument defensible",
-          "Proving the author correct"
+          "Proving the author correct",
+          "Maximizing verbal fidelity even when the intended inference remains obscure."
         ],
         "feedback": [
           "That is closer to exegesis.",
           "Correct; label departures from the text.",
-          "A defensible reconstruction may still fail."
-        ]
+          "A defensible reconstruction may still fail.",
+          "Rational reconstruction clarifies inferential commitments. Verbatim reproduction alone cannot do that."
+        ],
+        "hint": "Distinguish improving the argumentative structure from recovering the historical record.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Reconstruct a contested claim about academic integrity in two different ways; distinguish evidence for attribution from evidence for soundness.",
@@ -95,13 +109,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "G is necessary for F",
           "G is sufficient for F",
-          "Both necessarily"
+          "Both necessarily",
+          "Neither, since a biconditional can survive an exception in one direction."
         ],
         "feedback": [
           "Correct.",
           "This would require G without F.",
-          "Only necessity is shown to fail."
-        ]
+          "Only necessity is shown to fail.",
+          "A biconditional requires both directional conditionals."
+        ],
+        "hint": "Write the condition expressed by ‘necessary for’ as a conditional.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-method-02-q2",
@@ -109,13 +130,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "It proves all knowledge impossible",
           "It tests the sufficiency of the proposed conditions",
-          "It settles justification"
+          "It settles justification",
+          "It demonstrates that justification is sufficient without the truth condition."
         ],
         "feedback": [
           "Too strong.",
           "Correct, conditional on the case satisfying the conditions.",
-          "The case may leave justification disputed."
-        ]
+          "The case may leave justification disputed.",
+          "The case suggests insufficiency even when the truth condition is satisfied."
+        ],
+        "hint": "Identify what the thought experiment grants and what experienced verdict it challenges.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Propose necessary and sufficient conditions for academic authorship; construct a counterexample to each direction.",
@@ -159,13 +187,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Only principles",
           "Only judgments",
-          "Both"
+          "Both",
+          "Only judgments initially formed without reflection."
         ],
         "feedback": [
           "Too restrictive.",
           "Too restrictive.",
-          "Correct; neither is automatically immune."
-        ]
+          "Correct; neither is automatically immune.",
+          "Wide equilibrium can revise considered judgments when further evidence warrants it."
+        ],
+        "hint": "Determine whether any input is immune from revision by definition.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-method-03-q2",
@@ -173,13 +208,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Yes",
           "No",
-          "Only in ethics"
+          "Only in ethics",
+          "Yes, provided each proposition supports the others symmetrically."
         ],
         "feedback": [
           "Coherent false systems are possible.",
           "Correct; independent warrant remains a concern.",
-          "Ethics does not remove this difficulty."
-        ]
+          "Ethics does not remove this difficulty.",
+          "Mutual support may be found in more than one incompatible system."
+        ],
+        "hint": "Imagine two internally consistent theories making incompatible claims.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Compare two approaches to autonomy across three contrasting cases; document each revision and its rationale.",
@@ -223,13 +265,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "P true, Q false",
           "P false, Q true",
-          "Both true"
+          "Both true",
+          "P false, Q false."
         ],
         "feedback": [
           "First premise false.",
           "Correct: premises true, conclusion false.",
-          "Conclusion true."
-        ]
+          "Conclusion true.",
+          "The second premise Q is false."
+        ],
+        "hint": "A countervaluation must make every premise true.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-logic-01-q2",
@@ -237,13 +286,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Every derivable conclusion is semantically entailed",
           "Every true sentence is provable from no premises",
-          "Every valid argument has true premises"
+          "Every valid argument has true premises",
+          "Every countermodel determines a derivation of the argument's conclusion."
         ],
         "feedback": [
           "Correct.",
           "Contingent truths need not be theorems.",
-          "Validity does not establish premise truth."
-        ]
+          "Validity does not establish premise truth.",
+          "A countermodel rules out derivability of that inference in a sound calculus."
+        ],
+        "hint": "Recall which direction runs from derivations to semantic consequence.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Give a countervaluation to P ∨ Q, P ⊨ ¬Q and explain the role of inclusive disjunction.",
@@ -283,31 +339,45 @@ window.PHILOSOPHY_ADVANCED = [
     "checks": [
       {
         "id": "adv-logic-02-q1",
-        "question": "What licenses P → R in the example?",
+        "question": "A proof assumes P, uses P → Q and Q → R to derive R, and closes the subproof. What licenses P → R?",
         "options": [
           "Discharging P after deriving R",
           "Assuming R",
-          "Reversing a conditional"
+          "Reversing a conditional",
+          "Discharging Q after seeing it follow from P."
         ],
         "feedback": [
           "Correct.",
           "This does not establish the needed dependency.",
-          "Not a valid rule."
-        ]
+          "Not a valid rule.",
+          "Q is derived inside the subproof. P, the assumption introducing it, is discharged."
+        ],
+        "hint": "Identify the assumption that corresponds to the final antecedent.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-logic-02-q2",
-        "question": "Can R be asserted unconditionally after the subproof?",
+        "question": "From P → Q and Q → R, a learner assumes P in a subproof and derives R. Can that occurrence of R be cited unconditionally after closing the subproof?",
         "options": [
           "Yes",
           "No, not on this proof alone",
-          "Only if R is atomic"
+          "Only if R is atomic",
+          "Yes, provided the last line inside the subproof followed by a valid rule."
         ],
         "feedback": [
           "R depended on P.",
           "Correct.",
-          "Atomicity is irrelevant."
-        ]
+          "Atomicity is irrelevant.",
+          "The valid step can establish R only under the open assumption P."
+        ],
+        "hint": "Pay attention to which assumptions R depends on.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Derive P → (Q → P ∧ Q) with nested assumptions and state which assumption is discharged at each step.",
@@ -351,13 +421,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "∀x∃y Rxy",
           "∃y∀x Rxy",
-          "They are equivalent"
+          "They are equivalent",
+          "They are incompatible in any domain with more than one object."
         ],
         "feedback": [
           "It permits varying witnesses.",
           "Correct: a common witness supplies each individual witness.",
-          "The two-object model separates them."
-        ]
+          "The two-object model separates them.",
+          "A single common witness makes both true even in a large domain."
+        ],
+        "hint": "Determine whether the same witness must work for every x.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-logic-03-q2",
@@ -365,13 +442,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Each object has only itself as witness in a two-object domain",
           "Every pair satisfies R",
-          "No pair satisfies R"
+          "No pair satisfies R",
+          "In a one-object domain the object bears R only to itself."
         ],
         "feedback": [
           "Correct.",
           "Both claims then hold.",
-          "Both fail in a nonempty domain."
-        ]
+          "Both fail in a nonempty domain.",
+          "The one object would be a common witness for every x."
+        ],
+        "hint": "Look for different local witnesses and no shared witness.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Translate 'Every student admires a philosopher' and 'There is a philosopher every student admires' using S, F and A; construct a separating model.",
@@ -415,13 +499,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Justified true belief is sufficient for knowledge",
           "Truth is necessary for knowledge",
-          "Knowledge is impossible"
+          "Knowledge is impossible",
+          "Deductive validity is sufficient for logical consequence."
         ],
         "feedback": [
           "A justified true belief that is not knowledge defeats sufficiency.",
           "The case involves a true belief, so it does not challenge necessity.",
-          "A counterexample to an analysis is not global skepticism."
-        ]
+          "A counterexample to an analysis is not global skepticism.",
+          "Validity and the epistemic status of a belief concern different questions."
+        ],
+        "hint": "The case grants belief, truth and justification.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-epistemology-01-q2",
@@ -429,13 +520,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Subjective certainty",
           "Whether the belief is useful",
-          "Truth across relevant nearby belief-forming situations"
+          "Truth across relevant nearby belief-forming situations",
+          "Whether the believer can cite a cause of holding the belief."
         ],
         "feedback": [
           "Confidence can coexist with epistemic luck.",
           "Utility is a different evaluative dimension.",
-          "Safety concerns nearby error possibilities under the relevant method."
-        ]
+          "Safety concerns nearby error possibilities under the relevant method.",
+          "A causal report need not establish that nearby beliefs produced by that method would be true."
+        ],
+        "hint": "Consider small variations while holding the belief-forming method fixed.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 2
       }
     ],
     "reflection": "Construct a case involving AI-generated citations in which a true belief is epistemically lucky; compare safety and competence.",
@@ -479,13 +577,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "It always occurs earlier in time",
           "It is identical to correlation",
-          "It is proposed as constitutive or noncausal dependence"
+          "It is proposed as constitutive or noncausal dependence",
+          "It is always symmetric between levels of explanation."
         ],
         "feedback": [
           "Grounds need not precede what they ground.",
           "Correlation supplies no explanatory direction.",
-          "Correct; grounding is usually understood as noncausal determination."
-        ]
+          "Correct; grounding is usually understood as noncausal determination.",
+          "Standard accounts distinguish what grounds from what is grounded, though formal properties are disputed."
+        ],
+        "hint": "Consider what it is for one fact to hold in virtue of another.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-metaphysics-01-q2",
@@ -493,13 +598,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Only when both facts are necessary",
           "No",
-          "Yes, always"
+          "Yes, always",
+          "Yes, whenever all actual cases show covariance."
         ],
         "feedback": [
           "Necessity does not settle explanatory direction.",
           "Correct; covariation is not an asymmetric explanation.",
-          "Direction requires further argument."
-        ]
+          "Direction requires further argument.",
+          "Even modal covariance by itself leaves explanation and direction open."
+        ],
+        "hint": "Two patterns may vary together whichever is explanatorily prior.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Compare whether institutional authority grounds legal obligation or merely causes compliance.",
@@ -543,13 +655,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Finding a chronological cause",
           "Establishing that the proposed condition is necessary",
-          "Proving that every belief is true"
+          "Proving that every belief is true",
+          "Establishing what condition participants report noticing first."
         ],
         "feedback": [
           "Conditions of possibility are not simply earlier causes.",
           "Correct; the necessity premise bears the argumentative weight.",
-          "The argument need not establish all beliefs."
-        ]
+          "The argument need not establish all beliefs.",
+          "Report order does not establish a necessary condition of experience."
+        ],
+        "hint": "Ask whether the object of the argument could occur without the proposed condition.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-kant-01-q2",
@@ -557,13 +676,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Not on Kant's account",
           "Yes by definition",
-          "Only for mathematical objects"
+          "Only for mathematical objects",
+          "The two are compatible only if space applies to things in themselves."
         ],
         "feedback": [
           "Correct; the claims operate at different levels.",
           "This conflates empirical and transcendental idealism.",
-          "The distinction is not restricted to mathematics."
-        ]
+          "The distinction is not restricted to mathematics.",
+          "Kant pairs their compatibility with limiting spatial conditions to appearances."
+        ],
+        "hint": "Distinguish objects as experienced from how things are independently of our mode of cognition.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Reconstruct an argument from unified experience to necessary conditions of cognition; identify where a skeptic might object.",
@@ -607,13 +733,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "It can be explicitly cancelled in an ordinary context",
           "It is a logical consequence of some",
-          "It is always false"
+          "It is always false",
+          "The stronger reading can be heard only when the word ‘some’ is stressed."
         ],
         "feedback": [
           "Correct; cancellation is a useful diagnostic, not infallible.",
           "Existential quantification permits all.",
-          "The inference can be true or false."
-        ]
+          "The inference can be true or false.",
+          "Stress can affect salience. It does not determine the standing of the inference."
+        ],
+        "hint": "Consider whether further speech can remove the inference while preserving the original claim.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-language-01-q2",
@@ -621,13 +754,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Context never matters",
           "All interpretations are equally good",
-          "It may reveal previously unconsidered hypotheses"
+          "It may reveal previously unconsidered hypotheses",
+          "New evidence changes interpretations only by changing dictionaries."
         ],
         "feedback": [
           "Context often provides important evidence.",
           "Evidence can discriminate among candidates.",
-          "Correct; the candidate space can change."
-        ]
+          "Correct; the candidate space can change.",
+          "Interpretation can change when a text reveals a topic or an alternative hypothesis."
+        ],
+        "hint": "Separate the set of considered hypotheses from comparative support.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 2
       }
     ],
     "reflection": "Develop a precise version of contextual constraint and offer a counterexample to an unrestricted formulation.",
@@ -671,13 +811,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Mary gains a new practical skill",
           "Mary has never seen red",
-          "Mary acquires a previously unknown nonphysical fact"
+          "Mary acquires a previously unknown nonphysical fact",
+          "Mary finds her new experience surprising."
         ],
         "feedback": [
           "A skill gain can be consistent with physicalism.",
           "This sets up the case but does not establish the conclusion.",
-          "Correct; new knowledge must establish a new fact beyond physical facts."
-        ]
+          "Correct; new knowledge must establish a new fact beyond physical facts.",
+          "Surprise alone does not imply that a new nonphysical fact was learned."
+        ],
+        "hint": "What is needed to move from cognitive change to an ontological conclusion?",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-mind-01-q2",
@@ -685,13 +832,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Physical causes from chronological order",
           "A new way of representing a fact from a new fact",
-          "Color from sound only"
+          "Color from sound only",
+          "A fact inferred deductively from a fact established by induction."
         ],
         "feedback": [
           "This misses the epistemic issue.",
           "Correct; epistemic novelty need not entail ontological novelty.",
-          "This is not the central distinction."
-        ]
+          "This is not the central distinction.",
+          "Different ways of representing a fact need not correspond to those two methods."
+        ],
+        "hint": "Consider new concepts that let someone identify a fact already known under another description.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Write the knowledge argument as numbered premises and defend or challenge the premise about factual novelty.",
@@ -735,13 +889,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Moral realism",
           "Error theory",
-          "Every form of expressivism"
+          "Every form of expressivism",
+          "Noncognitivism understood as denying that moral judgments represent facts."
         ],
         "feedback": [
           "Realism affirms at least some moral truth.",
           "Correct.",
-          "Expressivist accounts differ and are not defined by systematic error."
-        ]
+          "Expressivist accounts differ and are not defined by systematic error.",
+          "That characterization rejects the asserted truth-apt structure needed by the stated error theory."
+        ],
+        "hint": "Ask which view construes judgments as assertions and rejects their presupposed facts.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-metaethics-01-q2",
@@ -749,13 +910,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "No",
           "Yes",
-          "Only if disagreement is sincere"
+          "Only if disagreement is sincere",
+          "Yes, whenever most people cannot agree on a shared procedure."
         ],
         "feedback": [
           "Correct; additional epistemic or metaphysical premises are needed.",
           "Disagreement is possible even about objective matters.",
-          "Sincerity does not establish metaphysical conclusions."
-        ]
+          "Sincerity does not establish metaphysical conclusions.",
+          "Lack of consensus about method underdetermines the metaphysical thesis."
+        ],
+        "hint": "Disagreement can be explained under competing accounts of moral facts.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Compare the three accounts of the claim that plagiarism is wrong; explain how each handles disagreement and inference.",
@@ -795,17 +963,24 @@ window.PHILOSOPHY_ADVANCED = [
     "checks": [
       {
         "id": "adv-normative-01-q1",
-        "question": "Reasonable rejectability is equivalent to what?",
+        "question": "In Scanlonian contractualism, how does reasonable rejectability relate to actual consent and majority rule?",
         "options": [
           "Neither actual consent nor majority approval",
           "Unanimous voting",
-          "Maximizing total welfare"
+          "Maximizing total welfare",
+          "Whatever a person has actually rejected in a survey."
         ],
         "feedback": [
           "Correct; it evaluates reasons for rejecting principles.",
           "Actual agreement is not the criterion.",
-          "This describes a different theoretical approach."
-        ]
+          "This describes a different theoretical approach.",
+          "Actual refusal does not establish that the person could reasonably reject the relevant principle."
+        ],
+        "hint": "Distinguish justificatory conditions from records of voting or consent.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-normative-01-q2",
@@ -813,13 +988,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Whether every person has identical beliefs",
           "Whether consequences exist",
-          "Whether many small benefits can outweigh one serious burden"
+          "Whether many small benefits can outweigh one serious burden",
+          "Whether interpersonal disagreement always defeats an obligation."
         ],
         "feedback": [
           "Agreement is not the central issue.",
           "Both theories can acknowledge consequences.",
-          "Correct; it tests how individual claims combine."
-        ]
+          "Correct; it tests how individual claims combine.",
+          "That is a different question from how complaints are combined."
+        ],
+        "hint": "Consider a conflict between one large burden and many smaller benefits.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 2
       }
     ],
     "reflection": "Analyze a scarce-resource case where contractualism and consequentialism might diverge; state the strongest response from each.",
@@ -863,13 +1045,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "That unjust laws can exist",
           "That law has social sources",
-          "A necessary dependence of legal validity on moral merit"
+          "A necessary dependence of legal validity on moral merit",
+          "That adjudication can ever require giving moral reasons."
         ],
         "feedback": [
           "Positivists can recognize unjust laws as valid.",
           "Social sources are central.",
-          "Correct, with qualifications across versions."
-        ]
+          "Correct, with qualifications across versions.",
+          "Positivist accounts can acknowledge moral reasoning in judicial practice, with competing explanations of its role."
+        ],
+        "hint": "Ask which thesis identifies a universal ground of legal validity.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-law-01-q2",
@@ -877,13 +1066,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Only if a judge agrees",
           "No",
-          "Yes"
+          "Yes",
+          "Yes whenever enforcement would be predictable."
         ],
         "feedback": [
           "Judicial agreement is not sufficient for moral authority.",
           "Correct; a separate normative account is needed.",
-          "Validity and legitimacy are distinct."
-        ]
+          "Validity and legitimacy are distinct.",
+          "A predictable sanction can give a prudential reason without establishing moral authority."
+        ],
+        "hint": "Distinguish consequences of disobedience from a moral duty to comply.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Analyze the park rule using two interpretive approaches and separate legal validity, legal content and moral obligation.",
@@ -927,13 +1123,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "A theory's popularity",
           "Correctness regarding observable phenomena in the relevant sense",
-          "Truth of every theoretical entity claim"
+          "Truth of every theoretical entity claim",
+          "Successful prediction of a single observation regardless of failures elsewhere."
         ],
         "feedback": [
           "Popularity is not the criterion.",
           "Correct; it is weaker than full truth.",
-          "That is a stronger commitment."
-        ]
+          "That is a stronger commitment.",
+          "Adequacy concerns the relevant observable phenomena, not an isolated predictive success."
+        ],
+        "hint": "Separate claims about observables from all assertions about theoretical entities.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-science-01-q2",
@@ -941,13 +1144,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Abductive",
           "Deductively valid without further premises",
-          "A definition"
+          "A definition",
+          "Induction by enumerating every predictive success science has had."
         ],
         "feedback": [
           "Correct; it appeals to explanatory success.",
           "Success alone does not entail truth.",
-          "It is an argument, not a stipulation."
-        ]
+          "It is an argument, not a stipulation.",
+          "The inference invokes the explanatory force of realism, rather than mere enumeration."
+        ],
+        "hint": "Ask what explanation of successful prediction the argument favors.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Compare two hypothetical AI-detection theories with equal accuracy but different claimed mechanisms; what evidence could discriminate?",
@@ -991,13 +1201,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "The sufficiency of formal symbol manipulation for understanding",
           "The possibility of computers performing arithmetic",
-          "Every use of technology in education"
+          "Every use of technology in education",
+          "The claim that adding sensor data can never improve discrimination."
         ],
         "feedback": [
           "Correct; the argument remains contested.",
           "Computational performance is not denied.",
-          "This is unrelated to the central claim."
-        ]
+          "This is unrelated to the central claim.",
+          "The thought experiment targets a sufficiency thesis about formal program execution."
+        ],
+        "hint": "Keep the target claim narrower than a verdict about every possible computational system.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-ai-01-q2",
@@ -1005,13 +1222,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Always",
           "Never, by definition",
-          "Not without a defended account of understanding"
+          "Not without a defended account of understanding",
+          "Yes whenever the answer is correct in one trial."
         ],
         "feedback": [
           "Usefulness alone is insufficient on many theories.",
           "This assumes a disputed conclusion.",
-          "Correct; the evidential and constitutive questions differ."
-        ]
+          "Correct; the evidential and constitutive questions differ.",
+          "One successful answer leaves mechanisms and criteria for understanding open."
+        ],
+        "hint": "The usefulness of output and the grounds for attributing understanding are separate.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 2
       }
     ],
     "reflection": "Develop an ethical policy for AI-assisted philosophical research that remains defensible under competing theories of machine understanding.",
@@ -1055,13 +1279,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Yes",
           "Only if memory exists",
-          "No"
+          "No",
+          "Yes, if changing properties all belong to one causal sequence."
         ],
         "feedback": [
           "The distinction is important in many accounts.",
           "Memory alone does not settle the issue.",
-          "Correct; conventional personhood can be distinguished from ultimate claims."
-        ]
+          "Correct; conventional personhood can be distinguished from ultimate claims.",
+          "Causal continuity may provide resources for conventional attribution without a permanent self."
+        ],
+        "hint": "Distinguish an independent self from conventional continuity.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-comparative-01-q2",
@@ -1069,13 +1300,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Reading primary texts",
           "Ignoring differences in aims and conceptual frameworks",
-          "Recognizing any resemblance"
+          "Recognizing any resemblance",
+          "Examining how each tradition explains memory or agency."
         ],
         "feedback": [
           "Primary texts help guard against distortion.",
           "Correct; comparisons require contextual fidelity.",
-          "Resemblances can be illuminating if qualified."
-        ]
+          "Resemblances can be illuminating if qualified.",
+          "That comparison can illuminate similarities and differences when aims stay visible."
+        ],
+        "hint": "Look for an assimilation that erases a relevant historical difference.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Compare causal continuity and numerical identity as possible grounds of responsibility; explain one limit of the cross-traditional comparison.",
@@ -1115,17 +1353,24 @@ window.PHILOSOPHY_ADVANCED = [
     "checks": [
       {
         "id": "adv-research-01-q1",
-        "question": "What is sufficient evidence of originality?",
+        "question": "Which assessment of the evidence for a paper’s originality is justified?",
         "options": [
           "A claim absent from one textbook",
           "Neither a new label nor an unsupported claim of novelty",
-          "A novel title"
+          "A novel title",
+          "Finding a new database category for an existing distinction."
         ],
         "feedback": [
           "One textbook cannot establish the state of the literature.",
           "Correct; originality requires literature comparison and a substantive contribution.",
-          "Naming is not substantive novelty."
-        ]
+          "Naming is not substantive novelty.",
+          "Reclassification is not by itself a new argument or distinction."
+        ],
+        "hint": "Try to identify what would count as originality beyond terminology.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-research-01-q2",
@@ -1133,13 +1378,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "It targets a consequential premise or inference",
           "It misstates the thesis",
-          "It merely expresses dislike"
+          "It merely expresses dislike",
+          "It shows the conclusion could be worded more elegantly."
         ],
         "feedback": [
           "Correct; a strong objection tests the argument.",
           "A straw man gives little evidence of robustness.",
-          "Disagreement without reasons is not an argument."
-        ]
+          "Disagreement without reasons is not an argument.",
+          "A stylistic improvement need not address the theory's warrant."
+        ],
+        "hint": "Locate the substantive change an objection would force.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Write a 250-word abstract with question, thesis, argument, strongest objection and contribution; identify search terms and three candidate readings.",
@@ -1183,13 +1435,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "The value of justice apart from its external rewards",
           "The historical origin of democracy",
-          "The validity of every law"
+          "The validity of every law",
+          "Whether punishment can deter a publicly identified offender."
         ],
         "feedback": [
           "Correct: justice's benefit to its possessor is at issue.",
           "Not the central challenge.",
-          "Legality and justice differ."
-        ]
+          "Legality and justice differ.",
+          "The examples remove or manipulate public accountability to isolate a different issue."
+        ],
+        "hint": "Identify the dimension left when reputation and punishment are held apart from conduct.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-ancient-01-q2",
@@ -1197,13 +1456,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Literal identity between city and soul",
           "That all citizens have the same desires",
-          "Relevant structural similarity"
+          "Relevant structural similarity",
+          "That civic order always predates personal motivation."
         ],
         "feedback": [
           "Analogies need not assert identity.",
           "The analogy distinguishes functions.",
-          "Correct: the explanatory analogy depends on relevant similarities."
-        ]
+          "Correct: the explanatory analogy depends on relevant similarities.",
+          "Temporal priority supplies no relevant analogy by itself."
+        ],
+        "hint": "Ask what similarity allows an inference from organization of the city to organization of the soul.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 2
       }
     ],
     "reflection": "Construct the strongest argument for psychic justice and test it against a calculating wrongdoer.",
@@ -1252,13 +1518,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Belief that no external world exists",
           "Refusal to describe experience",
-          "Methodological suspension of the natural attitude"
+          "Methodological suspension of the natural attitude",
+          "Proving the natural attitude is self-contradictory."
         ],
         "feedback": [
           "This overstates the method.",
           "Description is central.",
-          "Correct; suspension is not simple denial."
-        ]
+          "Correct; suspension is not simple denial.",
+          "Epoché can be practiced without a refutation of the attitude suspended."
+        ],
+        "hint": "A methodological attitude differs from an existential verdict.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-phenomenology-01-q2",
@@ -1266,13 +1539,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Certainty of the object's existence",
           "Directedness of experience",
-          "Only intentional action"
+          "Only intentional action",
+          "Correct representation of an actually present physical object."
         ],
         "feedback": [
           "Intentional experiences need not have existing objects.",
           "Correct; perception and imagination can be intentional.",
-          "This is a narrower ordinary sense."
-        ]
+          "This is a narrower ordinary sense.",
+          "Directed experience can concern absent, imaginary or misperceived objects."
+        ],
+        "hint": "An experience can be about something without establishing the object's existence.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Describe hearing a melody as a unified object; distinguish the current note, retained past and anticipated continuation.",
@@ -1320,13 +1600,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "That suffering is unreal",
           "A genuinely possible reconciliation",
-          "The actual reason for every instance of suffering"
+          "The actual reason for every instance of suffering",
+          "That the contemplated reconciliation is more probable than its rivals."
         ],
         "feedback": [
           "The defense need not deny suffering.",
           "Correct: logical compatibility is the target.",
-          "That is a stronger theodical project."
-        ]
+          "That is a stronger theodical project.",
+          "A logical defense targets incompatibility. Comparative likelihood concerns evidential arguments."
+        ],
+        "hint": "Ask what would suffice to block a claim of contradiction.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-religion-01-q2",
@@ -1334,13 +1621,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "They assess the evidential force of suffering rather than requiring contradiction",
           "They assume God exists",
-          "They cannot be challenged"
+          "They cannot be challenged",
+          "They require the logical impossibility of a morally sufficient reason."
         ],
         "feedback": [
           "Correct; the claim is probabilistic or comparative.",
           "No such assumption is required.",
-          "Their premises and evidence can be contested."
-        ]
+          "Their premises and evidence can be contested.",
+          "This raises the burden to the domain of logical incompatibility."
+        ],
+        "hint": "Determine whether the target is consistency or support given the evidence.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Formulate an evidential argument and a skeptical-theist reply; state which premise the reply challenges.",
@@ -1388,13 +1682,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Not necessarily that it is good art",
           "That it is beautiful",
-          "That its creator is famous"
+          "That its creator is famous",
+          "The object has equal value in all contexts."
         ],
         "feedback": [
           "Correct: classification and evaluation differ.",
           "Beauty is not required on many theories.",
-          "Fame is irrelevant to classification."
-        ]
+          "Fame is irrelevant to classification.",
+          "Classification by itself does not settle aesthetic or contextual value."
+        ],
+        "hint": "Distinguish membership in a category from evaluation within it.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-aesthetics-01-q2",
@@ -1402,13 +1703,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Explaining why paintings have color",
           "Proving that museums exist",
-          "Explaining the artworld without vicious circularity"
+          "Explaining the artworld without vicious circularity",
+          "Finding a price that all collectors accept."
         ],
         "feedback": [
           "Color is not the central challenge.",
           "Existence of museums does not establish a definition.",
-          "Correct: the status-conferring institution needs an account."
-        ]
+          "Correct: the status-conferring institution needs an account.",
+          "Agreement over price is not necessary to the definition of art."
+        ],
+        "hint": "Look for a problem that arises from defining art by reference to the artworld.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 2
       }
     ],
     "reflection": "Compare a human-made and AI-generated conceptual artwork under two theories; separate authorship, art status and merit.",
@@ -1456,13 +1764,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Yes, by definition",
           "Only in ethics",
-          "No; critical reliance can be rational"
+          "No; critical reliance can be rational",
+          "It requires accepting expert claims without assessing any defeaters."
         ],
         "feedback": [
           "This confuses autonomy with isolation.",
           "The issue spans disciplines.",
-          "Correct: expertise and independent assessment can coexist."
-        ]
+          "Correct: expertise and independent assessment can coexist.",
+          "Blind deference leaves out the critical part of rational reliance."
+        ],
+        "hint": "Ask whether independent judgment can involve evaluating sources.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-education-01-q2",
@@ -1470,13 +1785,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Avoiding all substantive feedback",
           "Assessing arguments regardless of whether conclusions agree with the instructor",
-          "Rewarding agreement regardless of reasoning"
+          "Rewarding agreement regardless of reasoning",
+          "Grading exclusively on use of the instructor's preferred vocabulary."
         ],
         "feedback": [
           "Feedback can support independent reasoning.",
           "Correct; disagreement can be well reasoned.",
-          "This rewards conformity."
-        ]
+          "This rewards conformity.",
+          "Jargon alone is not evidence of autonomous reasoning."
+        ],
+        "hint": "Look for a criterion concerned with quality of reasoning.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Design an applied ethics assessment that protects autonomy while maintaining intellectual standards.",
@@ -1525,13 +1847,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Independent verification of every claim is mandatory",
           "Defeaters can undermine warrant",
-          "Testimony is always true"
+          "Testimony is always true",
+          "All differences in relative expertise are epistemically irrelevant."
         ],
         "feedback": [
           "Nonreductionists deny this general requirement.",
           "Correct; the dispute concerns the positive basis of warrant.",
-          "Neither entails infallibility."
-        ]
+          "Neither entails infallibility.",
+          "Both broad approaches can recognize relevant expertise."
+        ],
+        "hint": "Ask what new information could defeat otherwise intelligible reliance.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-socialep-01-q2",
@@ -1539,13 +1868,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "It is driven by identity prejudice rather than relevant evidence",
           "The hearer disagrees",
-          "The speaker feels certain"
+          "The speaker feels certain",
+          "The statement is complex enough to prompt a clarifying question."
         ],
         "feedback": [
           "Correct; the source of the deficit matters.",
           "Disagreement alone is insufficient.",
-          "Confidence is not evidence of injustice."
-        ]
+          "Confidence is not evidence of injustice.",
+          "A request for clarity can be warranted on evidential grounds."
+        ],
+        "hint": "Look for an identity-based distortion of credibility.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Evaluate an academic integrity inquiry in which testimony, technical evidence and possible bias interact; distinguish fair skepticism from prejudicial discounting.",
@@ -1593,13 +1929,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "A hypothetical device for representing fairness",
           "A recorded historical agreement",
-          "A survey of existing preferences"
+          "A survey of existing preferences",
+          "An empirical model predicting actual election outcomes."
         ],
         "feedback": [
           "Correct; it models fair choice conditions.",
           "It is not historical.",
-          "It abstracts away from certain preferences and positions."
-        ]
+          "It abstracts away from certain preferences and positions.",
+          "The device represents constraints on reasoning about justice."
+        ],
+        "hint": "Separate a model of justification from an event or prediction.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 0
       },
       {
         "id": "adv-politics-01-q2",
@@ -1607,13 +1950,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Yes, always",
           "Only when inequality is legal",
-          "No; it permits inequalities meeting its conditions"
+          "No; it permits inequalities meeting its conditions",
+          "It permits any inequality that raises total wealth."
         ],
         "feedback": [
           "It is not strict equality.",
           "Legality does not settle distributive justice.",
-          "Correct; inequality can be justified by benefit to the least advantaged, subject to prior principles."
-        ]
+          "Correct; inequality can be justified by benefit to the least advantaged, subject to prior principles.",
+          "The relevant comparison concerns the least advantaged, subject to prior principles."
+        ],
+        "hint": "Consider whose position supplies the comparison.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 2
       }
     ],
     "reflection": "Compare two educational funding systems under Rawlsian and utilitarian criteria; identify what additional facts are needed.",
@@ -1661,13 +2011,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Yes",
           "Only sensory beliefs",
-          "No; it suspends assent for inquiry"
+          "No; it suspends assent for inquiry",
+          "Yes whenever a false belief is among them."
         ],
         "feedback": [
           "This confuses epistemic status and truth.",
           "The distinction applies generally.",
-          "Correct; vulnerability to doubt is not falsity."
-        ]
+          "Correct; vulnerability to doubt is not falsity.",
+          "One false belief does not determine truth values of all doubted beliefs."
+        ],
+        "hint": "Distinguish suspension of assent from assent to negation.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 2
       },
       {
         "id": "adv-earlymodern-01-q2",
@@ -1675,13 +2032,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "The first-person certainty of existence while thinking",
           "A complete theory of an enduring immaterial substance",
-          "That thinking occurs"
+          "That thinking occurs",
+          "The indubitability of existing while entertaining the doubt."
         ],
         "feedback": [
           "This is central on the standard reading.",
           "Correct; additional metaphysical reasoning is required.",
-          "Thinking is central to the starting point."
-        ]
+          "Thinking is central to the starting point.",
+          "This is among the immediate achievements on the standard reading."
+        ],
+        "hint": "Identify which step would need a theory beyond the immediate act of doubting.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 1
       }
     ],
     "reflection": "Compare the cogito with a Buddhist no-self argument. Distinguish immediate experience from commitments about enduring identity.",
@@ -1725,17 +2089,24 @@ window.PHILOSOPHY_ADVANCED = [
     "checks": [
       {
         "id": "adv-logic-04-q1",
-        "question": "In the given two-world model, what is true at w?",
+        "question": "World w accesses only v. P is true at v and false at w. What is true at w?",
         "options": [
           "Neither □P nor ¬P",
           "□P and ¬P",
-          "□P and P"
+          "□P and P",
+          "¬□P and ¬P."
         ],
         "feedback": [
           "Both specified claims hold.",
           "Correct; only v is accessible and P is false at w.",
-          "P is false at w."
-        ]
+          "P is false at w.",
+          "The sole accessible world makes P true, so □P holds."
+        ],
+        "hint": "Calculate the value at the accessible world and at the evaluation world separately.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "section": 2,
+        "answer": 1
       },
       {
         "id": "adv-logic-04-q2",
@@ -1743,13 +2114,20 @@ window.PHILOSOPHY_ADVANCED = [
         "options": [
           "Reflexivity",
           "Symmetry alone",
-          "Having exactly two worlds"
+          "Having exactly two worlds",
+          "Transitivity alone."
         ],
         "feedback": [
           "Correct; w accesses itself.",
           "Symmetry does not ensure self-access.",
-          "Size alone is insufficient."
-        ]
+          "Size alone is insufficient.",
+          "A one-way two-world relation can be transitive without any self-edge."
+        ],
+        "hint": "To infer P at w, ensure w appears among the worlds tested by the box.",
+        "difficulty": "foundational",
+        "cumulative": true,
+        "section": 3,
+        "answer": 0
       }
     ],
     "reflection": "Construct a two-world reflexive model where P is true at w but □P is false at w. Explain the philosophical difference between actuality and necessity.",

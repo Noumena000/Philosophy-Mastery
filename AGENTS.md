@@ -1,7 +1,7 @@
-# Development instructions
-Read PEDAGOGICAL_STANDARDS.md and PROGRESS.md before editing. Preserve stable lesson IDs, storage namespace and relative paths. Work in tested increments. Never report planned content as implemented or internal review as independent review. Use original or appropriately licensed content only. Keep the site static, accessible, untimed by default and free of tracking. Do not modify other repositories.
-## Advanced curriculum development
-Use breadth-first spiral development across the evolving seminar areas. Each substantial development round should normally deepen several different disciplines rather than exhaust one subject before reaching others. Prioritize depth, primary-text fidelity, cross-disciplinary synthesis and untimed mastery over arbitrary chapter counts. Preserve optional foundational refreshers and advanced learner autonomy. Keep public course content free of personal identifiers and private learner data.
+# Philosophy Mastery development instructions
 
-## Textbook architecture
-Maintain the seven-volume reading library and its part-local chapter numbering. Add new disciplines as appropriate parts of an existing volume; append new chapters within their parts, preserving existing IDs and bookmarks. Every published lesson must map to exactly one volume. Keep volume contents, chapter navigation, reader preferences, accessibility and mobile reading layout working. Preserve distinct instructional material and practice; do not inflate chapters to meet arbitrary targets.
+Read PEDAGOGICAL_STANDARDS.md and INSTRUCTIONAL_REVIEW.md before editing. Use curriculum.js as the authoritative volume, part and chapter order. Preserve IDs, existing links, relative paths, question choice indices and the philosophy-mastery:v1 storage key. Append new chapters inside their designated parts to preserve existing numbers. When replacing a question or reordering its choices, assign a new ID and retain historical records.
+
+Implement and validate substantive changes across several disciplines per development round. Keep the site static, local-first, accessible and free of tracking. Keep personal details out of public content. Do not modify Law School Mastery.
+
+Every learner-facing assessment is untimed, single-answer multiple choice. Historical writing, reading-note and argument-map records must survive changes and backup round trips. Keep optional refreshers and direct access to all advanced chapters. For each increment, run structural and browser tests, validate affected exports and update the review register with evidence and gaps. Distinguish automated tests, internal editorial review and independent scholarly review.
