@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapters 5–9
+## Continuation · chapters 5–10
 
-The December 9 content-only increment below supersedes the earlier intro-05 through intro-09 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increment below supersedes the earlier intro-05 through intro-10 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -126,14 +126,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-10 · Skepticism and Certainty
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 542 prose words; 4 active questions; 0 archived items.
-- **Initial deficiencies:** 542 words; compressed closure and contextualism treatments, with several implausible distractors.
-- **Content reviewed / corrections:** Full read-through of the argument and every choice. Closure is explicitly qualified by competent deduction, and the skeptical alternative is incompatible with P. These safeguards retained.
-- **Primary-source verification:** Moore and Descartes references inspected but editions/passage precision need further source work.
-- **Assessment work:** All questions read; further revision remains necessary.
-- **Remaining limitations:** Develop skeptical challenge, Moorean reversal and closure rejection through sustained arguments. Distinguish contextualism from subject-sensitive accounts.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 3781 prose words; 20 active questions; 4 archived items.
+- **Initial deficiencies:** 542 words and four active questions; compressed closure, Cartesian method and contextualism.
+- **Content reviewed / corrections:** Read final overlay and active questions. Develops historical Pyrrhonian and Cartesian approaches, stages of methodological doubt, limited scope of cogito, qualified epistemic closure and skeptical modus tollens, relevant alternatives and closure rejection, Moore's actual demonstration versus contemporary reversal, transmission of warrant, contextualism versus subject-sensitive invariantism, hinge epistemology and regress. Identifies disputed premises, objections, and differences between epistemic and psychological certainty.
+- **Primary-source verification:** Consulted Haldane/Ross Meditation I, Moore's concluding proof and three conditions for proof in Fieser's HTML excerpt, and his later clarification; consulted SEP Skepticism and Epistemic Closure. Other primary texts and all supplementary links not independently verified in full; no translated or copyrighted passages reproduced.
+- **Assessment work:** 20 new explained single-answer questions; four previously active objects retired unchanged.
+- **Remaining limitations:** Extended primary-paper comparison of tracking, contextualist, hinge and transmission theories remains for advanced epistemology; independent review outstanding.
+- **Technical verification:** Runtime integrity and exact historical-object comparison; synthetic restore and mastery-exclusion tests passed for all 43 archived items. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### intro-11 · Rationalism and Empiricism
