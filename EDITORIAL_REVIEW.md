@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapters 5–7
+## Continuation · chapters 5–8
 
-The December 9 content-only increment below supersedes the earlier intro-05 through intro-07 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increment below supersedes the earlier intro-05 through intro-08 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -102,14 +102,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-08 · Plato's Allegory of the Cave
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 448 prose words; 4 active questions; 0 archived items.
-- **Initial deficiencies:** 448 words; accurate central themes but scant treatment of the sun and divided line, with weak distractors.
-- **Content reviewed / corrections:** Read full chapter and questions. Checked Republic VII source/translation availability. No prose rewrite claimed.
-- **Primary-source verification:** Republic VII 514a–521b, Jowett source consulted; relationships with Book VI still require a sustained reading.
-- **Assessment work:** All questions read; further revision remains necessary.
-- **Remaining limitations:** Rewrite the cave as part of the Republic argument; develop epistemic, metaphysical, educational and political interpretations and objections.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 3172 prose words; 18 active questions; 4 archived items.
+- **Initial deficiencies:** 448 words and four questions; inadequate treatment of Book VI and competing interpretations.
+- **Content reviewed / corrections:** Read the final overlay and all active questions. New exposition situates the Cave within the Republic's justice and philosopher-ruler arguments, develops Sun and Line, differentiates hypotheses and dialectic, considers the equal middle subdivisions and interpretive uncertainty, explains ascent and turning, and reconstructs and critiques the normative obligation to return. Separates textual interpretation from contemporary examples and comparison with Descartes.
+- **Primary-source verification:** Consulted numbered Greek/English Republic VI–VII, including 511e, 514a–515b and 519c–520a, and the linked Book VI text. Broader passage references and supplementary bibliography not all independently rechecked in this increment; no translated passages reproduced.
+- **Assessment work:** 18 new explained single-answer questions; four previously active objects retired unchanged.
+- **Remaining limitations:** Detailed disputes over the metaphysics of the Good, precise Line/Cave correspondences, political interpretation and independent review remain open; the chapter is foundational, not a complete commentary on the Republic.
+- **Technical verification:** Runtime integrity and exact historical-object comparison; synthetic restore and mastery-exclusion tests passed for all 35 archived items. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### intro-09 · The Nature of Knowledge
