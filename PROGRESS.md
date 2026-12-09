@@ -3,3 +3,6 @@ Twelve introductory lessons, 24 formative questions, 12 reflection tasks, 24 fla
 
 ## Advanced track checkpoint
 Six advanced lessons integrated into navigation, search, bookmarks, notes, completion and existing untimed question renderer. Twelve new multiple-choice questions and six independent exercises. Introductory track and storage namespace retained. Advanced roadmap covers fourteen proposed seminars. Source inspection only; runtime/browser and deployment verification outstanding. Independent scholarly review outstanding.
+
+## Breadth-first checkpoint
+Added twelve initial advanced lessons, one in each previously uncovered seminar, for 18 advanced lessons across 14 seminars (30 lessons total). Added 24 formative questions and 12 independent exercises (60 and 30 total respectively). Seminar catalog and sidebar grouped by discipline. Next development rounds should expand across several disciplines, prioritizing primary-source work, deeper explanations and cross-seminar synthesis over arbitrary chapter counts. Source data checks only; browser deployment and independent scholarly review remain unverified.
