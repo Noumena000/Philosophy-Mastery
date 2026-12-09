@@ -1,6 +1,7 @@
 (() => {
   "use strict";
   const key = "philosophy-mastery:v1";
+  const release = "2026.12-r3";
   const study = window.PHILOSOPHY_STUDY;
   const revisions = window.PHILOSOPHY_REVISIONS || {};
   const lessons = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
@@ -262,9 +263,10 @@
 
   function showMetrics(chapter, parent) {
     const metrics = study.evidence(chapter, state);
-    parent.textContent = metrics.answered + "/" + chapter.checks.length + " questions attempted · " +
-      metrics.latestCorrect + " correct on latest attempts · " + metrics.applied +
-      " advanced items correct · " + metrics.retained + " recalled after a scheduled delay";
+    parent.textContent = state.showScores === false ? metrics.answered + " questions attempted." :
+      metrics.answered + "/" + chapter.checks.length + " attempted · " +
+      metrics.firstCorrect + " correct on first attempts · " + metrics.retryCorrect + "/" +
+      metrics.retried + " correct on latest retries · " + metrics.retained + " recalled after a scheduled delay";
   }
 
   const connections = {
@@ -322,6 +324,7 @@
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
       paragraphs(prose, section);
+      window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
       for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
       for (const q of selected([chapter]).filter(q => q.section === i && !q.cumulative)) question(q, section);
     });
@@ -383,6 +386,7 @@
     link("Open " + resume.title, readingRoute(resume), actions).className = "primary-link";
     link("Volume assessment", "#practice/volume/" + book.id, actions);
     button("Download volume HTML", actions, () => exportEdition(book.title, chapters, book.id));
+    editionLinks(book, main);
     for (const part of book.parts) {
       const group = details("Part " + roman[part.number - 1] + " · " + part.title, main);
       group.open = true;
@@ -406,6 +410,7 @@
     if (last) link("Continue " + last.title, readingRoute(last), actions).className = "primary-link";
     link("Study pathways", "#pathways", actions);
     link("Practice and review", "#practice", actions);
+    link("Download volumes", "#editions", actions);
     const shelf = el("div", "", main);
     shelf.className = "book-shelf";
     for (const book of books) {
@@ -418,24 +423,56 @@
     }
   }
 
+  function editions() {
+    heading("Download volumes");
+    el("p", "Development edition " + release, main).className = "muted";
+    el("p", "The PDF and EPUB 3 files contain the readings, figures and practice with explanations. HTML downloads are generated from the current reader.", main);
+    for (const book of books) {
+      const section = el("section", "", main);
+      heading(book.title, section, "h2");
+      editionLinks(book, section);
+      button("Download HTML", section, () => exportEdition(book.title, allChapters(book), book.id));
+    }
+  }
+
+  function editionLinks(book, parent) {
+    const group = el("div", "", parent);
+    group.className = "book-actions";
+    for (const [format, suffix] of [["PDF", "pdf"], ["EPUB 3", "epub"]]) {
+      const anchor = link("Download " + format, "./downloads/" + book.id + "." + suffix, group);
+      anchor.download = book.id + "." + suffix;
+      anchor.setAttribute("aria-label", "Download " + book.title + " in " + format);
+    }
+  }
+
   const pathways = [
-    ["Comprehensive philosophical study", ["adv-method-01", "adv-logic-01", "adv-ancient-01", "adv-epistemology-01", "adv-law-01", "adv-science-01", "adv-research-01"]],
-    ["Formal logic and analytical reasoning", ["intro-04", "adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04", "adv-logic-05"]],
-    ["History of philosophy", ["adv-ancient-01", "adv-earlymodern-01", "adv-kant-01", "adv-kant-02", "adv-phenomenology-01", "adv-comparative-01", "adv-chinese-01"]],
-    ["Theoretical philosophy", ["intro-09", "adv-epistemology-01", "adv-metaphysics-01", "adv-mind-01", "adv-language-01"]],
-    ["Ethics and applied philosophy", ["adv-metaethics-01", "adv-method-03", "adv-normative-01", "adv-bioethics-01", "adv-politics-01"]],
-    ["Philosophy of law", ["adv-method-01", "adv-law-01", "adv-politics-01", "adv-language-01"]],
-    ["Philosophy of AI", ["adv-mind-01", "adv-language-01", "adv-ai-01", "adv-socialep-01"]],
-    ["Advanced philosophical scholarship", ["adv-method-02", "adv-method-03", "adv-research-01", "adv-research-02", "adv-socialep-01"]]
+    ["comprehensive", "Comprehensive philosophical study", ["intro-03"], books.flatMap(allChapters).filter(c => !c.id.startsWith("intro-")).map(c => c.id)],
+    ["logic", "Formal logic and analytical reasoning", ["intro-04"], ["adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04", "adv-logic-05", "adv-logic-06", "adv-logic-07"]],
+    ["ethics", "Advanced ethics and metaethics", ["adv-method-03"], ["adv-metaethics-01", "adv-normative-02", "adv-normative-01", "adv-bioethics-01", "adv-bioethics-02", "adv-politics-01"]],
+    ["language", "Language and interpretation", ["adv-method-01"], ["adv-language-02", "adv-language-01", "adv-kant-02", "adv-law-02"]],
+    ["knowledge", "Epistemology and metaphysics", ["intro-09", "intro-12"], ["adv-epistemology-01", "adv-socialep-01", "adv-indian-01", "adv-logic-06", "adv-metaphysics-01", "adv-metaphysics-02"]],
+    ["law", "Law and legal reasoning", ["adv-method-01"], ["adv-law-01", "adv-law-02", "adv-language-02", "adv-politics-01"]],
+    ["governance", "AI ethics and governance", ["adv-socialep-01"], ["adv-ai-01", "adv-ai-02", "adv-bioethics-01", "adv-african-01"]],
+    ["mind", "Mind and artificial intelligence", ["intro-07"], ["adv-mind-01", "adv-phenomenology-01", "adv-language-02", "adv-ai-01"]],
+    ["history", "History of philosophy", ["intro-05"], ["adv-ancient-01", "adv-ancient-02", "adv-chinese-01", "adv-indian-01", "adv-medieval-01", "adv-earlymodern-01", "adv-kant-01", "adv-kant-02", "adv-phenomenology-01"]],
+    ["comparative", "Comparative philosophical traditions", ["adv-method-01"], ["adv-chinese-01", "adv-indian-01", "adv-comparative-01", "adv-medieval-01", "adv-african-01"]],
+    ["teaching", "College-level philosophy teaching", ["intro-06"], ["adv-education-01", "adv-method-02", "adv-socialep-01", "adv-aesthetics-01", "adv-research-02"]],
+    ["scholarship", "Advanced philosophical scholarship", ["adv-method-02"], ["adv-method-03", "adv-research-01", "adv-research-02", "adv-socialep-01"]]
   ];
 
   function routes() {
     heading("Study pathways");
-    el("p", "Follow a sequence or open any chapter directly. The foundations volume offers optional refreshers.", main);
-    for (const [name, ids] of pathways) {
+    el("p", "Open any chapter directly or follow a sequence. The first correct response schedules a one-day review. Correct responses at the scheduled times extend review to 3, 7, 14 and 30 days.", main);
+    for (const [slug, name, prerequisites, ids] of pathways) {
       const group = details(name, main);
+      const prep = el("p", "Optional preparation: ", group);
+      prerequisites.forEach((id, index) => {
+        if (index) prep.append(", ");
+        link(byId.get(id).title, "#" + id, prep);
+      });
       const list = el("ol", "", group);
       ids.forEach(id => link(byId.get(id).title, "#" + id, el("li", "", list)));
+      link("Practice this pathway", "#practice/pathway/" + slug, group);
     }
   }
 
@@ -444,6 +481,7 @@
     const attempts = q => state.attempts[q.id] || [];
     const sets = [
       ["diagnostic", "Optional diagnostic"], ["cross", "Cross-disciplinary practice"],
+      ["unfamiliar", "Unseen cumulative questions"],
       ["due", "Due for spaced review"], ["incorrect", "Review missed questions"], ["bookmarked", "Bookmarked questions"]
     ];
     if (!parts[0]) {
@@ -451,20 +489,27 @@
       const list = el("ul", "", main);
       for (const [id, title] of sets) link(title, "#practice/" + id, el("li", "", list));
       const attempted = bank.filter(q => attempts(q).length);
-      el("p", attempted.length + " questions attempted · " +
-        attempted.filter(q => attempts(q).at(-1).correct).length +
-        " correct on the latest attempt · " + attempted.filter(q => study.schedule(attempts(q)).retained).length +
-        " recalled after a scheduled delay", main);
+      const due = attempted.filter(q => study.schedule(attempts(q)).due <= Date.now());
+      if (due.length) link("Continue with due review", "#practice/due", main);
+      else link("Try unseen cumulative questions", "#practice/unfamiliar", main);
+      if (state.showScores !== false) conceptEvidence(attempted, attempts);
       return;
     }
     const [mode, id, part] = parts;
     const book = books.find(b => b.id === id);
+    const pathway = pathways.find(([slug]) => slug === id);
     const chapter = byId.get(id);
     const bookPart = book?.parts.find(p => String(p.number) === part);
     const mixed = () => bank.filter(q => q.cross);
     const set = {
-      diagnostic: () => books.flatMap(b => selected(allChapters(b)).slice(0, 1)),
+      diagnostic: () => books.flatMap(b => {
+        const chapters = allChapters(b);
+        const questions = selected(chapters.filter(c => !c.id.startsWith("intro-")));
+        return (questions.length ? questions : selected(chapters)).filter(q => q.cumulative).slice(0, 2);
+      }),
       cross: mixed,
+      unfamiliar: () => bank.filter(q => q.cumulative && !attempts(q).length && !Number.isInteger(state.answers[q.id])),
+      pathway: () => pathway ? selected(pathway[3].map(id => byId.get(id))).filter(q => q.cumulative) : [],
       due: () => bank.filter(q => attempts(q).length && study.schedule(attempts(q)).due <= Date.now()),
       incorrect: () => bank.filter(q => attempts(q).at(-1)?.correct === false),
       bookmarked: () => bank.filter(q => state.questionBookmarks[q.id]),
@@ -473,7 +518,7 @@
       part: () => bookPart ? selected(bookPart.chapters) : []
     };
     link("All practice sets", "#practice", main);
-    const name = sets.find(([slug]) => slug === mode)?.[1] || chapter?.title || bookPart?.title || book?.title;
+    const name = sets.find(([slug]) => slug === mode)?.[1] || pathway?.[1] || chapter?.title || bookPart?.title || book?.title;
     heading(name || "Practice set", main, "h2");
     const questions = Object.hasOwn(set, mode) ? set[mode]() : [];
     if (!questions.length) {
@@ -508,8 +553,38 @@
     show();
   }
 
+  function conceptEvidence(attempted, attempts) {
+    if (!attempted.length) return;
+    const concepts = new Map();
+    for (const q of attempted) {
+      const group = concepts.get(q.concept) || [];
+      group.push(q);
+      concepts.set(q.concept, group);
+    }
+    const section = details("Evidence by concept", main);
+    renderVisual({
+      caption: "Attempted questions, grouped by concept",
+      columns: ["Concept", "First attempt", "Latest retry", "Delayed recall"],
+      rows: [...concepts].sort(([a], [b]) => a.localeCompare(b)).map(([name, group]) => {
+        const histories = group.map(attempts);
+        const retries = histories.filter(a => a.length > 1);
+        return [name, histories.filter(a => a[0].correct).length + "/" + histories.length,
+          retries.length ? retries.filter(a => a.at(-1).correct).length + "/" + retries.length : "—",
+          String(histories.filter(a => study.schedule(a).retained).length)];
+      }),
+      alternative: "First attempts and the most recent retry are counted separately. Delayed recall requires a correct response after a scheduled wait."
+    }, section);
+  }
+
   function records() {
     heading("Progress and backups");
+    const display = el("input", "", el("label", "Show assessment scores ", main));
+    display.type = "checkbox";
+    display.checked = state.showScores !== false;
+    display.addEventListener("change", () => {
+      state.showScores = display.checked;
+      save();
+    });
     el("p", "Records are stored in this browser. Restoring a backup combines records and uses the imported value when the same saved note or preference exists in both copies.", main);
     button("Download progress backup", main, () => download("philosophy-mastery-progress.json",
       JSON.stringify({ format: "philosophy-mastery", version: 1, state }, null, 2), "application/json"));
@@ -576,6 +651,7 @@
       body{font-size:11pt} article{break-before:page} h2,h3{break-after:avoid}
       figure,li{break-inside:avoid}} `, page.head);
     heading(title, page.body);
+    el("p", "Development edition " + release, page.body);
     const toc = el("nav", "", page.body);
     toc.setAttribute("aria-label", "Table of contents");
     heading("Contents", toc, "h2");
@@ -758,6 +834,7 @@
     if (id === "search") return search();
     if (id === "practice") return practice(parts);
     if (id === "pathways") return routes();
+    if (id === "editions") return editions();
     if (id === "records") return records();
     if (id === "glossary") return glossary();
     if (id === "readings") return bibliography();

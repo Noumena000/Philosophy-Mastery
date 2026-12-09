@@ -44,7 +44,9 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-logic-02",
           "adv-logic-03",
           "adv-logic-04",
-          "adv-logic-05"
+          "adv-logic-05",
+          "adv-logic-06",
+          "adv-logic-07"
         ]
       }
     ]
@@ -57,7 +59,8 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Ancient philosophy",
         "chapters": [
-          "adv-ancient-01"
+          "adv-ancient-01",
+          "adv-ancient-02"
         ]
       },
       {
@@ -90,6 +93,24 @@ window.PHILOSOPHY_VOLUMES = [
         "chapters": [
           "adv-chinese-01"
         ]
+      },
+      {
+        "title": "Medieval philosophy",
+        "chapters": [
+          "adv-medieval-01"
+        ]
+      },
+      {
+        "title": "Indian philosophical traditions",
+        "chapters": [
+          "adv-indian-01"
+        ]
+      },
+      {
+        "title": "African philosophy",
+        "chapters": [
+          "adv-african-01"
+        ]
       }
     ]
   },
@@ -113,7 +134,8 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Metaphysics",
         "chapters": [
-          "adv-metaphysics-01"
+          "adv-metaphysics-01",
+          "adv-metaphysics-02"
         ]
       },
       {
@@ -125,7 +147,8 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Philosophy of language",
         "chapters": [
-          "adv-language-01"
+          "adv-language-01",
+          "adv-language-02"
         ]
       }
     ]
@@ -144,13 +167,15 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Normative ethics",
         "chapters": [
-          "adv-normative-01"
+          "adv-normative-01",
+          "adv-normative-02"
         ]
       },
       {
         "title": "Philosophy of law",
         "chapters": [
-          "adv-law-01"
+          "adv-law-01",
+          "adv-law-02"
         ]
       },
       {
@@ -162,7 +187,8 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Applied ethics and bioethics",
         "chapters": [
-          "adv-bioethics-01"
+          "adv-bioethics-01",
+          "adv-bioethics-02"
         ]
       }
     ]
@@ -199,7 +225,8 @@ window.PHILOSOPHY_VOLUMES = [
       {
         "title": "Philosophy of AI",
         "chapters": [
-          "adv-ai-01"
+          "adv-ai-01",
+          "adv-ai-02"
         ]
       },
       {

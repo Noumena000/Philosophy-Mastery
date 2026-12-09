@@ -136,6 +136,29 @@ def run(base, browser):
           .every(a => document.getElementById(a.hash.slice(1)))""")
         expect(export.get_by_role("heading", name="Answer explanations")).to_be_visible()
         export.close()
+    go(page, base, "adv-logic-06", "Probability")
+    experiment = page.locator("details.experiment")
+    experiment.locator("summary").click()
+    expect(experiment.get_by_role("status")).to_contain_text("9.17%")
+    experiment.get_by_label("Flag rate for an error").select_option("0")
+    experiment.get_by_label("Flag rate for a correct record").select_option("0")
+    expect(experiment.get_by_role("status")).to_contain_text("undefined")
+    go(page, base, "practice/pathway/language", "Practice and review")
+    expect(page.get_by_role("heading", name="Language and interpretation")).to_be_visible()
+    go(page, base, "records", "Progress and backups")
+    page.get_by_label("Show assessment scores").uncheck()
+    go(page, base, "practice", "Practice and review")
+    expect(page.get_by_text("Evidence by concept")).to_have_count(0)
+    go(page, base, "records", "Progress and backups")
+    page.get_by_label("Show assessment scores").check()
+    go(page, base, "practice", "Practice and review")
+    expect(page.get_by_text("Evidence by concept")).to_be_visible()
+    go(page, base, "editions", "Download volumes")
+    assert page.locator('main a[download]').count() == 14
+    for name in ("reasoning.pdf", "reasoning.epub"):
+        response = context.request.get(base + "downloads/" + name)
+        assert response.ok, name
+        assert response.body().startswith(b"%PDF-" if name.endswith(".pdf") else b"PK"), name
     assert not errors, errors
 
     page.wait_for_function("navigator.serviceWorker.controller !== null")

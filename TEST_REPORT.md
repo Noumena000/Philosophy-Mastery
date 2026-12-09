@@ -1,17 +1,17 @@
-# Verification record
+# Verification record · 2026.12-r3
 
-## Scope
+| Area | Result |
+|---|---|
+| Structural | Seven Node tests passed. They cover 57 stable chapter IDs, seven volumes, 240 questions, choices, answer keys, references, figures, import and scheduling, logic and probability models, and first-attempt versus retry evidence. |
+| Chromium regression | All chapters, section links and stable legacy routes passed. The suite exercises search focus, saved notes and prior answers, feedback, retries, bookmarks, backup restore, themes, 320- and 390-pixel viewports, offline reading, pathway practice, score visibility, model updates and representative edition downloads. |
+| Editions | Standalone HTML, tagged PDF and EPUB 3 were built and checked for 57 individual chapters and seven volumes. The EPUB check covers package version, manifest, spine, archive names and internal fragment targets. Volume binaries in downloads/ have SHA-256 checksums. |
+| Accessibility limits | Browser tests cover focused navigation and reading controls at simulated mobile widths. Apple Books, physical devices and manual screen-reader use remain unverified. |
+| Review scope | The 25 baseline prose rewrites and 12 new units received internal editing. Independent philosophical review remains outstanding. Depth, assessment coverage and remaining specialties are recorded per chapter and volume. |
 
-The structural suite covers all 45 chapters, seven volumes, question IDs, answer keys, explanations, section references, figures, storage restoration and spaced-review scheduling. The browser regression exercises all chapters and chapter links, a legacy data fixture, feedback, retries, bookmarks, confidence, restore, search, keyboard focus, mobile layout, themes and offline reading.
+## Reference verification
 
-Standalone HTML, tagged PDF and EPUB 3 were built for seven volumes and a sample chapter. EPUB archive structure, EPUB 3 package metadata, manifest, spine and internal fragment targets were checked. PDF tagging and extraction of logic notation were checked. Device testing in Apple Books and manual assistive-technology review remain open.
+The initial sweep requested 101 distinct source URLs, including 89 destinations that returned HTTP 200. Eleven redirected to destinations whose final response was not confirmed during the sweep. A nonresolving DOI resolver URL for Rowe was replaced with its JSTOR stable URL, which returned HTTP 200. Further checks of the ancient ethics and healthcare ethics references returned HTTP 200. Availability does not certify an edition’s interpretation, full-text access or scholarly authority. Some publisher links lead to a bibliographical page rather than freely available full text. Reading guides identify when to use a scholarly edition or a specific passage.
 
-An axe-core WCAG 2.0/2.1 A and AA scan covered the library, a logic chapter, cross-disciplinary practice, backups and Volume VII at 390 and 1260 CSS pixels in light and dark themes. Automated scanning covers only a subset of accessibility criteria.
+## Validation commands
 
-## Sources
-
-The baseline and revised external reading URLs were requested with redirects enabled. Most returned HTTP 200. Gettier, Grice and Hart DOI links reached publisher destinations that returned HTTP 403 to the automated request. Use their citations or a library for authorized access. Journal and publisher metadata were checked where available. Availability and metadata checks are distinct from reviewing each textual attribution or reading a full licensed edition.
-
-## Review status
-
-The course received internal editorial work. It has not been independently reviewed by philosophy scholars. [The instructional register](INSTRUCTIONAL_REVIEW.md) describes remaining depth, source and assessment work per chapter.
+Run the Node suite, Chromium suite and edition validator described in [README.md](README.md). The production deployment is through GitHub Pages.

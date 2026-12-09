@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 global.window = {};
-for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "study"]) {
+for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "rewrites", "experiments", "study"]) {
   require("../" + file + ".js");
 }
 
@@ -92,5 +92,27 @@ test("rapid retries cannot advance the schedule or demonstrate retention", () =>
   assert.deepEqual(schedule([a, { correct: false, at: 200 }]), { due: 200, retained: false });
   const state = merge({ done: { "intro-01": true }, answers: { "intro-01-q1": 0 }, attempts: {} }, {});
   assert.deepEqual(evidence(chapters[0], state),
-    { exposed: true, answered: 0, latestCorrect: 0, applied: 0, retained: 0 });
+    { exposed: true, answered: 0, latestCorrect: 0, applied: 0, retained: 0, firstCorrect: 0, retried: 0, retryCorrect: 0 });
+});
+
+test("chapter experiments implement their stated logical and probabilistic models", () => {
+  const { posterior, valuations, modal } = window.PHILOSOPHY_EXPERIMENTS;
+  assert.ok(Math.abs(posterior(0.01, 0.9, 0.09).probability - 10 / 109) < 1e-12);
+  assert.equal(posterior(0.01, 0, 0).probability, null);
+  assert.equal(posterior(0.5, 1, 0).probability, 1);
+  assert.equal([false, true].flatMap(p => [false, true].map(q => valuations(p, q)))
+    .filter(row => row.countermodel).length, 1);
+  assert.deepEqual(modal({ self: false, other: false }, false, true),
+    { box: true, diamond: false, atW: false });
+  assert.deepEqual(modal({ self: true, other: true }, false, true),
+    { box: false, diamond: true, atW: false });
+});
+
+test("chapter evidence distinguishes first success from a successful retry", () => {
+  const c = chapters.find(c => c.id === "intro-01");
+  const a = { at: 0, correct: false };
+  const facts = evidence(c, { done: {}, attempts: { [c.checks[0].id]: [a, { at: 100, correct: true }] } });
+  assert.equal(facts.firstCorrect, 0);
+  assert.equal(facts.retryCorrect, 1);
+  assert.equal(facts.retained, 0);
 });

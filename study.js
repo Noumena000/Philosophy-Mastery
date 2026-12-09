@@ -4,7 +4,7 @@
   const intervals = [1, 3, 7, 14, 30];
   const recordFields = ["done", "notes", "answers", "bookmarks", "cards", "map", "readingNotes",
     "confidence", "attempts", "questionBookmarks"];
-  const preferences = ["theme", "readingSize", "readingFont", "lastChapter"];
+  const preferences = ["theme", "readingSize", "readingFont", "lastChapter", "showScores"];
   const isRecord = value => Boolean(value && typeof value === "object" && !Array.isArray(value));
 
   function merge(current, incoming) {
@@ -70,6 +70,9 @@
   function evidence(chapter, state) {
     const attempts = chapter.checks.map(q => state.attempts[q.id] || []);
     return {
+      firstCorrect: attempts.filter(a => a[0]?.correct).length,
+      retried: attempts.filter(a => a.length > 1).length,
+      retryCorrect: attempts.filter(a => a.length > 1 && a.at(-1).correct).length,
       exposed: Boolean(state.done[chapter.id]),
       answered: attempts.filter(a => a.length).length,
       latestCorrect: attempts.filter(a => a.at(-1)?.correct).length,
