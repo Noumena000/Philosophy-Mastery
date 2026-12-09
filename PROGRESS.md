@@ -3,7 +3,8 @@
 ## December 9 · content-only foundation increment
 
 - Replaced intro-05 with 2158 prose words and 15 explained assessments; retained all four previous question objects unchanged in the archive. Runtime evaluation confirmed all other revision objects unchanged and new keys valid.
-- Next: intro-06, then intro-07 through intro-12 in curricular order before other volumes. Continue with primary texts and substantial exposition, not interface changes.
+- Replaced intro-06 with 2380 prose words and 15 explained assessments. All four historical question objects retained unchanged; runtime checks passed for the same preservation and integrity properties.
+- Next: intro-07 through intro-12 in curricular order before other volumes. Continue with primary texts and substantial exposition, not interface changes.
 - This connector-based increment did not run browser or backup round-trip tests, regenerate binary editions, or verify deployed binary checksums. Existing PDF/EPUB editions describe the preceding release; do not mark a new release complete until all editions and tests are verified.
 
 ## Preceding release

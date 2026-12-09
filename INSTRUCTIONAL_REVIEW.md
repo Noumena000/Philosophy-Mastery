@@ -1,6 +1,6 @@
 # Instructional review register
 
-Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 310 active questions and 24 archived historical items after the chapter 5 content-only increment; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
+Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 321 active questions and 28 archived historical items after the chapters 5–6 content-only increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
 
 This register covers the public curriculum in [curriculum.js](curriculum.js). Counts include instructional prose and keyed assessment items. The source column records the presence of a guided primary reading, and the figure column records chapter figures or the three integrated modeling experiments. Internal editorial review is distinct from independent review, which remains outstanding. See [completion inventory](COMPLETION.md) and [verification record](TEST_REPORT.md) for cross-course coverage and unresolved requirements.
 
@@ -8,7 +8,7 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 
 ## Foundations of Philosophical Inquiry
 
-12 chapters · 103 active questions
+12 chapters · 114 active questions
 
 | Chapter | Prose words | Questions | Primary guide | Figure or lab | Editorial status | Next academic check |
 |---|---:|---:|---|---|---|---|
@@ -17,7 +17,7 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 | [intro-03](https://noumena000.github.io/Philosophy-Mastery/#intro-03) · Philosophical Questions and Methods | 1908 | 15 | Yes | Yes | Substantive editorial revision | This is a foundational comparison, not a full treatment of each method; advanced chapters still need sustained primary-source work. |
 | [intro-04](https://noumena000.github.io/Philosophy-Mastery/#intro-04) · Arguments, Reasons and Justification | 1857 | 15 | Yes | Yes | Substantive editorial revision | Advanced proof systems and the epistemology of premise justification remain the responsibility of deeper chapters. |
 | [intro-05](https://noumena000.github.io/Philosophy-Mastery/#intro-05) · The Socratic Method | 2158 | 15 | Yes | Pending | Substantive editorial revision | Detailed original scholarship comparison; independent review and edition regeneration pending. |
-| [intro-06](https://noumena000.github.io/Philosophy-Mastery/#intro-06) · Philosophical Thought Experiments | 430 | 4 | Yes | Pending | Editorial read-through; see register | Develop authentic contrasting thought experiments, objections to intuition and scope of modal conclusions; strengthen all distractors. |
+| [intro-06](https://noumena000.github.io/Philosophy-Mastery/#intro-06) · Philosophical Thought Experiments | 2380 | 15 | Yes | Pending | Substantive editorial revision | Detailed original methodology scholarship; independent review and edition regeneration pending. |
 | [intro-07](https://noumena000.github.io/Philosophy-Mastery/#intro-07) · Appearance and Reality | 428 | 4 | Yes | Pending | Editorial read-through; see register | Expand sense-data, intentionalist and disjunctivist theories, the illusion/hallucination distinction and primary analysis. |
 | [intro-08](https://noumena000.github.io/Philosophy-Mastery/#intro-08) · Plato's Allegory of the Cave | 448 | 4 | Yes | Pending | Editorial read-through; see register | Rewrite the cave as part of the Republic argument; develop epistemic, metaphysical, educational and political interpretations and objections. |
 | [intro-09](https://noumena000.github.io/Philosophy-Mastery/#intro-09) · The Nature of Knowledge | 484 | 4 | Yes | Pending | Editorial read-through; see register | Expand knowledge, warrant, luck, safety and sensitivity; replace simplistic answer alternatives. |

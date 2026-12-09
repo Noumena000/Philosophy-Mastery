@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapter 5
+## Continuation · chapters 5–6
 
-The December 9 content-only increment below supersedes the earlier intro-05 record. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increment below supersedes the earlier intro-05 and intro-06 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -78,14 +78,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-06 · Philosophical Thought Experiments
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 430 prose words; 4 active questions; 0 archived items.
-- **Initial deficiencies:** 430 words; means/side-effect analysis is compressed and four questions do not cover the topic.
-- **Content reviewed / corrections:** Read full prose and all options. Existing distinctions between coherence, verdict and explanation retained; no substantive rewrite claimed.
-- **Primary-source verification:** Thomson reference inspected as a reference; full article/permission and passage comparison not reverified in this pass.
-- **Assessment work:** All questions read; further revision remains necessary.
-- **Remaining limitations:** Develop authentic contrasting thought experiments, objections to intuition and scope of modal conclusions; strengthen all distractors.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 2380 prose words; 15 active questions; 4 archived items.
+- **Initial deficiencies:** 430 words and four questions; generic examples with insufficient engagement with competing theories.
+- **Content reviewed / corrections:** Replaced the final overlay after reading all prose and questions. Develops historical roles (Gyges and natural philosophy), logical and modal burdens, Gettier, Thomson, rival explanations, the epistemology of thought experiments, and reflective equilibrium. Original lecturer and causal-model cases distinguished from primary texts.
+- **Primary-source verification:** Checked Gettier Case II, Thomson article identity and relevant cases against available indexed text, and SEP Thought Experiments. Full Thomson text and supplementary links not independently reverified in this increment; no verbatim passages reproduced.
+- **Assessment work:** 15 original single-answer questions, each with a hint and four explained alternatives. Prior four objects preserved unchanged under retiredChecks.
+- **Remaining limitations:** Detailed reading of Norton and Brown's original works and further discussion of the conceivability–possibility dispute belong in the advanced methodology chapter; independent review remains outstanding.
+- **Technical verification:** Runtime data evaluated in JavaScript; every other overlay unchanged, new keys/section pointers checked, archived objects exactly matched. Browser/backup round-trip and binary edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### intro-07 · Appearance and Reality
