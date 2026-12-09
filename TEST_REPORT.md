@@ -21,3 +21,9 @@ HTTP success demonstrates availability only. The new chapters distinguish histor
 Browser tests simulate viewports; they are not physical-device tests. Apple Books and manual screen-reader use were not tested. Automated accessibility checks are partial evidence and do not certify universal accessibility. The platform remains a development edition.
 
 Run the commands in README.md. PHILOSOPHY_CHROMIUM may select an installed Chrome/Chromium executable. Build outputs are generated outside the repository; only the seven volume PDF/EPUB pairs and their checksums are published in downloads/. Online publication is verified separately against these assets after the deployment completes.
+
+## Published verification
+
+GitHub Pages deployed content commit e20ae662974159af050e32e35c9c685e2a8ee338 successfully (workflow 48307456858). Public HTTPS downloads matched local SHA-256 hashes for editorial.js, app.js, index.html, offline.js, the checksum manifest and all 14 volume PDF/EPUB files. See DEPLOYMENT_VERIFICATION.json. PDF text extraction and EPUB contents retained representative logical notation (K → T and Γ ⊨ φ) and the new philosophical sections.
+
+The live Chromium run passed the new chapter/count assertions and the full navigation, interaction, backup, mobile, theme and export regression before its service-worker wait encountered the execution proxy's certificate handling. A separate live check using a fresh browser with the proxy certificate bypass confirmed service-worker control and reloaded the published metaethics chapter offline with all 20 questions. The bypass was confined to the test browser; the website was not changed. Curl checksum verification used normal certificate checks. No physical device or Apple Books testing is implied.

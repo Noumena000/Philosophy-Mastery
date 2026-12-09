@@ -1,6 +1,6 @@
 # Editorial continuation record
 
-Development edition **2026.12-editorial-1** retains 57 chapters and seven volumes. Its active bank has **299 questions**; **20 replaced items** remain available as immutable historical records when the learner has saved answers or bookmarks. This is not an academic Version 1.0 completion claim.
+Development edition **2026.12-editorial-1** retains 57 chapters and seven volumes. Its active bank has **299 questions**; **20 replaced items** remain available as immutable historical records when the learner has saved answers or bookmarks. This is not an academic Version 1.0 completion claim. The content was published at e20ae662974159af050e32e35c9c685e2a8ee338 and verified live; see DEPLOYMENT_VERIFICATION.json and TEST_REPORT.md.
 
 ## Completed in this editorial pass
 

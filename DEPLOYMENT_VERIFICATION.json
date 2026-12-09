@@ -1,0 +1,107 @@
+{
+  "edition": "2026.12-editorial-1",
+  "content_commit": "e20ae662974159af050e32e35c9c685e2a8ee338",
+  "verified_date": "2026-12-09",
+  "pages_workflow": 48307456858,
+  "workflow_conclusion": "success",
+  "public_url": "https://noumena000.github.io/Philosophy-Mastery/",
+  "method": "SHA-256 comparison of public HTTPS downloads against locally tested files; all seven volume PDF/EPUB pairs included.",
+  "files": [
+    {
+      "path": "editorial.js",
+      "match": true,
+      "sha256": "4c793ec19204f30ef6b0c050974a30593a8e6d36f0425407a5a4367c53bf54a5"
+    },
+    {
+      "path": "app.js",
+      "match": true,
+      "sha256": "6487126e81a83ddfe1e20358fcf587e075e628daf7dbd2ec14cbf8f5d0bf9ef4"
+    },
+    {
+      "path": "index.html",
+      "match": true,
+      "sha256": "27773fa7f7a40ef09c78113638f295395be50ffceca3067e3ae1be8e2006a86e"
+    },
+    {
+      "path": "offline.js",
+      "match": true,
+      "sha256": "a98746230982d16608613b151b32a87a7596722ea5a68e612063b10ec51a2d76"
+    },
+    {
+      "path": "downloads/SHA256SUMS",
+      "match": true,
+      "sha256": "6fe8aec60f29945014172a96cf3f4cb83bf4b5fad08c13e65089952d05fb6755"
+    },
+    {
+      "path": "downloads/reasoning.epub",
+      "match": true,
+      "sha256": "1c7cd99b7124c05ad45935fbe0cf229856bd871123e5d93938c42d97eb674ad5"
+    },
+    {
+      "path": "downloads/history.pdf",
+      "match": true,
+      "sha256": "b98a79173b2aa2632282c9e3c894abe390bf35f54e5df5a76db002ba7185b065"
+    },
+    {
+      "path": "downloads/knowledge.epub",
+      "match": true,
+      "sha256": "d71e2ed43db98edcb22c4eeb285fbe2b2729d9a3cb20e951e2609595d1770d18"
+    },
+    {
+      "path": "downloads/research.epub",
+      "match": true,
+      "sha256": "3724189fca537a3b7d98270b55700003dbbd06649b37a7b16b70064d2e0ce4a2"
+    },
+    {
+      "path": "downloads/foundations.epub",
+      "match": true,
+      "sha256": "6b4545869b9be73bea93a28bb1831c0eb747abb6def0592d7a709cf43f815b98"
+    },
+    {
+      "path": "downloads/knowledge.pdf",
+      "match": true,
+      "sha256": "7596f3d17fba3b1a18d531090ceb9b067ea5831be3a3d548472e6be935d40ad8"
+    },
+    {
+      "path": "downloads/value.pdf",
+      "match": true,
+      "sha256": "fa3850f2157d9d31e3c1bf4ed4f4cb570cb93b76af65286fab6c56d18e46cf63"
+    },
+    {
+      "path": "downloads/foundations.pdf",
+      "match": true,
+      "sha256": "5c0e0c033161b0991640bff9d568526217777e3f7d40895014ed86e906965a5f"
+    },
+    {
+      "path": "downloads/reasoning.pdf",
+      "match": true,
+      "sha256": "b436e210491cd60196335b390b7f46e0fd03a2c81349cfd9905bdb73104c7ed2"
+    },
+    {
+      "path": "downloads/special.epub",
+      "match": true,
+      "sha256": "106f33243972b060bf24d5b3db57935b02d84045439ad9bfca0a63d9f74798d3"
+    },
+    {
+      "path": "downloads/value.epub",
+      "match": true,
+      "sha256": "c2fe66072a1a96eda1a9aad902c9cdf167c7044ad7dd1db38e8512a4f3a3de02"
+    },
+    {
+      "path": "downloads/research.pdf",
+      "match": true,
+      "sha256": "ce0bc128f61d56df8246c85e0eb887d984bf711b8fb2abccd18d6687215f5198"
+    },
+    {
+      "path": "downloads/history.epub",
+      "match": true,
+      "sha256": "de8c36db6be16d03989570febf43d3c15ee921d4289eba65076b6d30d8c7dc2a"
+    },
+    {
+      "path": "downloads/special.pdf",
+      "match": true,
+      "sha256": "5cd19ddd43a11217438f61a4d6993ea504c2e5cbe618a508b4f95b6385c9f5a2"
+    }
+  ],
+  "browser_verification": "Live chapter/count checks and regression through navigation, interactions, backup, themes, mobile and exports passed. A separate proxy-configured live browser verified service-worker control and offline reload of metaethics with 20 questions."
+}
