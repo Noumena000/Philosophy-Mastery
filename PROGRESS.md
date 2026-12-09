@@ -6,3 +6,6 @@ Six advanced lessons integrated into navigation, search, bookmarks, notes, compl
 
 ## Breadth-first checkpoint
 Added twelve initial advanced lessons, one in each previously uncovered seminar, for 18 advanced lessons across 14 seminars (30 lessons total). Added 24 formative questions and 12 independent exercises (60 and 30 total respectively). Seminar catalog and sidebar grouped by discipline. Next development rounds should expand across several disciplines, prioritizing primary-source work, deeper explanations and cross-seminar synthesis over arbitrary chapter counts. Source data checks only; browser deployment and independent scholarly review remain unverified.
+
+## Breadth-first checkpoint 2
+Nine added advanced lessons (eight new seminar areas and modal logic), 27 advanced and 12 introductory lessons, 22 advanced seminar areas, 78 formative questions and 39 independent exercises. Nine guided primary reading assignments, reading notes and separate confidence self-ratings; collapsible sidebar. Source structural checks passed; browser execution, live deployment and independent scholarly review remain unverified. Next: philosophy of mathematics, medieval philosophy, existentialism, Hegel, philosophy of technology, philosophy of time, and deeper reading guides and assessments for existing lessons.
