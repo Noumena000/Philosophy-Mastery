@@ -186,14 +186,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### adv-method-03 · Reflective equilibrium and theory choice
 
-- **Stage:** Pending full-text scholarly editorial review.
-- **Current inventory:** 817 prose words; 5 active questions; 0 archived items.
-- **Initial inventory concern (not a new full review):** Compare Rawls and Daniels with motivated-coherence and debunking objections.
-- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
-- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
-- **Assessment work:** Existing bank retained; pending every-option philosophical review.
-- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive advanced rewrite; internal editorial check, not independent review.
+- **Current inventory:** 4696 prose words; 22 active questions; 5 archived items.
+- **Initial deficiencies:** 817 words and five active questions; administrative example dominated the treatment; limited historical and epistemological analysis.
+- **Content reviewed / corrections:** Read full existing overlay and active items. Developed the distinction between method, equilibrium and warrant; Goodman on rules and instances; Rawls's original position and considered judgments (§§4 and 9); Daniels on the three levels, relative independence and wider theoretical comparison; an original extended rights/aggregate-welfare comparison; Brandt's warrant objection, circularity, coherence versus truth, modest foundationalism, bias, underdetermination, theoretical virtues, overlapping consensus, realism, constructivism and public justification. Added accessible table of levels and critical tests.
+- **Primary-source verification:** Checked indexed excerpts of Rawls §§4 and 9 and the 1999 edition bibliographic record; verified Daniels's 1979 publication, DOI and pages 256–282 and consulted indexed description of the three-level account. Consulted SEP Reflective Equilibrium, Original Position, Rawls and Goodman entries and Daniels's chapter record on Brandt. Rawls publisher access and DOI full-text access were restricted; full original books and paper not independently read in this increment. No extended copyrighted passages reproduced.
+- **Assessment work:** 22 new explained single-answer questions; five previously active objects retired unchanged. Questions test methodology, not adherence to a preferred moral theory.
+- **Remaining limitations:** Extended direct primary comparison of Rawls, Daniels, Goodman and Brandt; further discussion of proposed formal models of equilibrium; independent scholarly review and full release verification outstanding.
+- **Technical verification:** Runtime integrity, exact preservation of other revision objects and all 65 historical objects, and synthetic restoration/mastery-exclusion checks passed. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### adv-logic-01 · Semantic consequence and countermodels

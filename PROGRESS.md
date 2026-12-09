@@ -16,7 +16,10 @@
 - Current recomputed inventory: 57 chapters, 66,782 instructional words, 420 active questions and 55 archived items. Volume II: 12,826 words, 75 active questions.
 - Volume II: Replaced adv-method-02 with 4407 prose words and 21 explained assessments; retained five historical objects unchanged. All 60 archived objects passed synthetic restore and mastery-exclusion tests.
 - Current recomputed inventory: 57 chapters, 70,306 instructional words, 436 active questions and 60 archived items. Volume II: 16,350 words, 91 active questions.
-- Next: adv-method-03, Reflective equilibrium and theory choice, then formal logic in curricular order. Continue with primary texts and substantial exposition, not interface changes.
+- Volume II: Replaced adv-method-03 with 4696 prose words and 22 explained assessments; retained five historical objects unchanged. All 65 archived objects passed synthetic restore and mastery-exclusion tests.
+- Methodology milestone: all three existing philosophical methodology chapters have received substantive advanced rewrites (13,607 prose words; 64 current questions). Independent review and complete release verification remain outstanding.
+- Current recomputed inventory: 57 chapters, 74,185 instructional words, 453 active questions and 65 archived items. Volume II: 20,229 words, 108 active questions.
+- Next: adv-logic-01, Semantic consequence and countermodels; then assess the previously expanded adv-logic-02 and revise remaining formal logic chapters in curricular order. Continue with primary texts and substantial exposition, not interface changes.
 - This connector-based increment did not run browser or backup round-trip tests, regenerate binary editions, or verify deployed binary checksums. Existing PDF/EPUB editions describe the preceding release; do not mark a new release complete until all editions and tests are verified.
 
 ## Preceding release
