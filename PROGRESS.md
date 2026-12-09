@@ -9,3 +9,6 @@ Added twelve initial advanced lessons, one in each previously uncovered seminar,
 
 ## Breadth-first checkpoint 2
 Nine added advanced lessons (eight new seminar areas and modal logic), 27 advanced and 12 introductory lessons, 22 advanced seminar areas, 78 formative questions and 39 independent exercises. Nine guided primary reading assignments, reading notes and separate confidence self-ratings; collapsible sidebar. Source structural checks passed; browser execution, live deployment and independent scholarly review remain unverified. Next: philosophy of mathematics, medieval philosophy, existentialism, Hegel, philosophy of technology, philosophy of time, and deeper reading guides and assessments for existing lessons.
+
+## Textbook library checkpoint
+All 39 existing chapters organized into seven volumes with numbered parts and part-local chapter numbering; no lesson or question identifiers changed. Library and volume contents, within-chapter navigation, previous/next chapters, last-read resume, persistent reading font/size and theme preferences, mobile contents panel, print stylesheet. JavaScript syntax checks passed for all four scripts and every chapter maps to exactly one volume. Visual/browser and live deployment verification outstanding. No PDF/EPUB or standalone full-volume export yet.
