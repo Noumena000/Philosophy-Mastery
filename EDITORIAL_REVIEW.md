@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapters 5–6
+## Continuation · chapters 5–7
 
-The December 9 content-only increment below supersedes the earlier intro-05 and intro-06 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increment below supersedes the earlier intro-05 through intro-07 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -90,14 +90,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-07 · Appearance and Reality
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 428 prose words; 4 active questions; 1 archived items.
-- **Initial deficiencies:** 428 words; an assessment inferred introspective indiscriminability from mere subjective similarity.
-- **Content reviewed / corrections:** Retired intro-07-indiscriminate unchanged. New item stipulates introspective indiscriminability and tests its limited epistemic implication without inferring common experiential nature.
-- **Primary-source verification:** Cartesian passage references inspected; new assessment is an original construction. Dedicated edition comparison remains outstanding.
-- **Assessment work:** One ambiguous question replaced under a new identifier; original preserved.
-- **Remaining limitations:** Expand sense-data, intentionalist and disjunctivist theories, the illusion/hallucination distinction and primary analysis.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
+- **Current inventory:** 2685 prose words; 16 active questions; 4 archived items.
+- **Initial deficiencies:** 428 words, four active items; limited explanation of theories of perception.
+- **Content reviewed / corrections:** Read final overlay and all active/retired questions. New exposition separates phenomenology, metaphysics and epistemology; analyzes the wax and dreaming, illusion, sense-data, intentionalism, relational naive realism, hallucination, metaphysical and epistemological disjunctivism, and local versus global doubt.
+- **Primary-source verification:** Consulted Haldane/Ross Meditation II at Wikisource and indexed primary text of the Meditations; verified SEP problem-of-perception and disjunctivism entries. Berkeley and Russell links not separately checked in this increment. No translated passages reproduced.
+- **Assessment work:** 15 new items and the earlier corrected indiscriminability item retained unchanged at section 5. Three active legacy objects moved unchanged to archive; earlier archived item also unchanged.
+- **Remaining limitations:** Detailed contemporary primary-paper analysis and independent scholarly review; this chapter is a foundation, not a complete advanced theory of perception.
+- **Technical verification:** Runtime integrity and exact comparison of all 31 historical objects with the original snapshot; synthetic restore and mastery exclusion checks passed for all archived items. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### intro-08 · Plato's Allegory of the Cave
