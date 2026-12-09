@@ -1,8 +1,8 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
-## Continuation · chapters 5–12
+## Continuation · foundations 5–12 and Volume II
 
-The December 9 content-only increment below supersedes the earlier intro-05 through intro-12 records. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
+The December 9 content-only increments below supersede the earlier intro-05 through intro-12 records and advance the Volume II review, beginning with adv-method-01. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
 ## Scope and standards
 
@@ -162,14 +162,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### adv-method-01 · Argument reconstruction and interpretive charity
 
-- **Stage:** Pending full-text scholarly editorial review.
-- **Current inventory:** 530 prose words; 4 active questions; 0 archived items.
-- **Initial inventory concern (not a new full review):** Add a sustained primary-text comparison on interpretive charity.
-- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
-- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
-- **Assessment work:** Existing bank retained; pending every-option philosophical review.
-- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive advanced rewrite; internal editorial check, not independent review.
+- **Current inventory:** 4504 prose words; 21 active questions; 4 archived items.
+- **Initial deficiencies:** 530 words and four active questions; station-closure scenario dominated the chapter; no primary reading.
+- **Content reviewed / corrections:** Read full existing overlay and four active items. Replaced with sustained treatment of assertion, inferential commitments and interpretive repairs; exegesis versus rational reconstruction; Republic I 338c–341a, including explicit predicate-logical reconstruction and the difference between Clitophon's belief-based response and Thrasymachus' strict-sense ruling response; Davidson's radical interpretation and charity; historical context and philosophical hermeneutics; layered normative reasoning, Hume's is/ought transition, scope, modal and defeasible inference, and internal critique. Added an accessible comparison table for the Republic passage. Clarified an assessment about inconsistent premises to ask for a direct derivation without explosion.
+- **Primary-source verification:** Consulted numbered Republic I passage in Shorey translation via Perseus and Platonic Foundation/Ad Fontes search results; consulted Hume's numbered Treatise 3.1.1 and SEP discussions of Thrasymachus, Davidson, analysis and hermeneutics. Davidson's 1973 article identity, pagination and DOI verified with publisher; full primary article, Kant's Groundwork 4:428–429, and Gadamer's primary text not independently inspected in full. No copyrighted translations or extended quotations reproduced.
+- **Assessment work:** 21 new explained single-answer questions, including predicate, quantifier and modal inference and competing interpretive repairs. Four previously active objects retired unchanged.
+- **Remaining limitations:** Extended direct primary comparison with Davidson and Gadamer and independent scholarly review; full edition and browser verification outstanding.
+- **Technical verification:** Runtime integrity, exact preservation of other revision objects and all 55 historical objects, and synthetic restoration/mastery-exclusion tests passed. Browser tests and edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
 
 ### adv-method-02 · Conceptual analysis and counterexamples

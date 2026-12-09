@@ -12,7 +12,9 @@
 - Replaced intro-12 with 2336 prose words and 18 explained assessments. Four historical objects retained unchanged; synthetic restore and mastery-exclusion checks passed for all 51 archived objects. Corrected Quine's inherited bibliographic link.
 - Foundational editorial milestone: all 12 chapters have now received substantive philosophy-centered treatment or retained earlier revised prose. First pass through chapters 5–12 complete; independent review and full release verification remain outstanding.
 - Current recomputed inventory: 57 chapters, 62,808 instructional words, 403 active questions and 51 archived items. Foundations: 30,210 words, 196 active questions.
-- Next: begin Volume II in curricular order with adv-method-01, then adv-method-02 and subsequent chapters; continue to prioritize depth in existing chapters before adding new material. Continue with primary texts and substantial exposition, not interface changes.
+- Volume II: Replaced adv-method-01 with 4504 prose words and 21 explained assessments; retained four historical objects unchanged. All 55 archived objects passed synthetic restore and mastery-exclusion tests.
+- Current recomputed inventory: 57 chapters, 66,782 instructional words, 420 active questions and 55 archived items. Volume II: 12,826 words, 75 active questions.
+- Next: adv-method-02, Conceptual analysis and counterexamples, then adv-method-03 and formal logic in curricular order. Continue with primary texts and substantial exposition, not interface changes.
 - This connector-based increment did not run browser or backup round-trip tests, regenerate binary editions, or verify deployed binary checksums. Existing PDF/EPUB editions describe the preceding release; do not mark a new release complete until all editions and tests are verified.
 
 ## Preceding release
