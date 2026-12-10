@@ -2,7 +2,7 @@
 
 ## December 10 · current textbook continuation
 
-Chapter 1 is the first benchmark increment under the comprehensive textbook directive. See the current entry at the top of EDITORIAL_REVIEW.md for scope, verified checks and remaining gaps. Next: Chapter 2, then the remainder of the foundations before advanced volumes. This supersedes the older continuation priorities below. Shared glossary data, explicit definition anchors, optional notes and summary now render across web and static editions. All 18 replaced Chapter 1 questions remain in the historical archive.
+Chapter 1 is the first benchmark increment under the comprehensive textbook directive. See the current entry at the top of EDITORIAL_REVIEW.md for scope, verified checks and remaining gaps. Next: Chapter 2, then the remainder of the foundations before advanced volumes. This supersedes the older continuation priorities below. Shared glossary data, explicit definition anchors, optional notes and summary now render across web and static editions. All 18 replaced Chapter 1 questions remain in the historical archive. A verified follow-up fixes native printing of closed supporting notes and restores their collapsed state after printing.
 
 ## December 10 · Round 2: foundations question banks and navigation (branch editorial/foundations-round-2)
 
