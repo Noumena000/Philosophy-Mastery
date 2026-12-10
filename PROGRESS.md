@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 9 · textbook-first Chapter 2
+
+- Rewrote intro-02 in seven continuous philosophical sections (2,427 words), opening with the distinction between means and ends and closing with a transition into philosophical methods. Developed the Apology and Crito, contextualized the oracle narrative, and distinguished the value of examination from the moral worth of a person.
+- Preserved all 16 active questions, 17 retired question objects, objectives, primary reading, visual and seven section indices. Isolated before/after runtime evaluation established that only intro-02 changed; question indices, answer choices and feedback remained valid. Added a link to the actual next chapter, retaining Chapter 5 as further study.
+- Chapter 2 content committed to main (9e90af04e195ac683daea741e0829aa69a8c6c04). Full browser and live deployment checks, independent scholarly review and PDF/EPUB regeneration remain outstanding. Next: intro-03.
+
 ## December 9 · textbook-first opening chapter
 
 - Rewrote intro-01 as eight connected, substantive textbook sections (approximately 2,200 words), removing competency-style headings and adding a natural transition into Socrates' examined life. Existing section order and IDs remain stable.
