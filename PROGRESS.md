@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 10 · textbook-first Chapter 8
+
+- Rewrote intro-08 in seven connected sections (3,735 prose words), opening with the prisoners' experience and situating the Cave within the Republic's inquiry into justice. Developed the Sun, Divided Line, ascent, education as reorientation, return and political obligation, and contemporary interpretive limits. Explained Greek terms in context and preserved the disputed geometric feature of the Line. Added a transition into epistemology.
+- Isolated runtime evaluation confirmed that only intro-08 changed. All 18 active questions, four archived question objects, objectives, primary reading and seven section indices were preserved; answer and feedback indexing checked.
+- Content committed to main (ddb6f5c2f4a235503a51141e028374141b893ab8). Full browser tests, live deployment verification, independent scholarly review and PDF/EPUB regeneration remain pending. Next: intro-09.
+
 ## December 10 · textbook-first Chapter 7
 
 - Rewrote intro-07 in six connected sections (3,355 prose words), beginning with ordinary perceptual experience and developing Descartes' wax example, illusion and sense-data, intentionalism and direct realism, hallucination and disjunctivism, and perceptual justification. Introduced specialized terminology in context; added a transition to Plato's Cave.
