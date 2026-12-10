@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 10 · textbook-first Chapter 9
+
+- Rewrote intro-09 in seven connected sections (4,095 prose words), moving from ordinary correct belief and Plato's Meno to justification, Gettier, environmental luck, sensitivity and safety, reliabilism, virtue epistemology and knowledge-first approaches. Explained notation and terminology in context; connected the chapter to skepticism.
+- Isolated runtime evaluation confirmed that only intro-09 changed. All 17 active questions, four archived question objects, objectives, primary reading and seven section indices were preserved; answer and feedback indexing checked.
+- Content committed to main (be6c454817b964a3f154ad4f39c4d2b27d1eaa4e). Full browser tests, live deployment verification, independent scholarly review and PDF/EPUB regeneration remain pending. Next: intro-10.
+
 ## December 10 · textbook-first Chapter 8
 
 - Rewrote intro-08 in seven connected sections (3,735 prose words), opening with the prisoners' experience and situating the Cave within the Republic's inquiry into justice. Developed the Sun, Divided Line, ascent, education as reorientation, return and political obligation, and contemporary interpretive limits. Explained Greek terms in context and preserved the disputed geometric feature of the Line. Added a transition into epistemology.
