@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 9 · textbook-first Chapter 6
+
+- Rewrote intro-06 in six connected sections (3,322 prose words), developing the philosophical significance of imagination, kinds of possibility, Gettier's counterexamples, Thomson's trolley cases, epistemology of thought experiments and competing explanations. Retained the original lecturer and rescue examples, explained technical vocabulary in context, and connected the chapter to the discussion of perception in intro-07.
+- Isolated runtime evaluation confirmed that only intro-06 changed. All 15 active questions, four archived question objects, objectives, primary reading and six section indices were preserved; answer and feedback indexing checked. Added a next-chapter reference.
+- Content committed to main (813cf12bcc7a4af0ee60645b8318a1eea6d88233). Browser tests, live deployment verification, independent scholarly review and PDF/EPUB regeneration remain pending. Next: intro-07.
+
 ## December 9 · textbook-first Chapter 5
 
 - Rewrote intro-05 in six connected sections (2,708 prose words), using Plato's Laches as a sustained philosophical narrative. Developed the educational context, accounts of courage as standing firm and endurance, the elenchus and its limits, Nicias' knowledge-based proposal, and the philosophical significance of aporia. Distinguished modern explanatory reconstructions from Plato's text; connected the chapter to Aristotle and the following discussion of thought experiments.
