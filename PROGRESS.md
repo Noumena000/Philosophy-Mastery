@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 9 · textbook-first Chapter 5
+
+- Rewrote intro-05 in six connected sections (2,708 prose words), using Plato's Laches as a sustained philosophical narrative. Developed the educational context, accounts of courage as standing firm and endurance, the elenchus and its limits, Nicias' knowledge-based proposal, and the philosophical significance of aporia. Distinguished modern explanatory reconstructions from Plato's text; connected the chapter to Aristotle and the following discussion of thought experiments.
+- Isolated runtime evaluation confirmed that only intro-05 changed. All 17 active questions, 13 archived question objects, objectives, primary reading, visual and six section indices were preserved; answer and feedback indexing checked.
+- Content committed to main (e8d85dad22b2896255a26ead192634e9a69a35fa). Full browser tests, live deployment verification, independent scholarly review and PDF/EPUB regeneration remain pending. Next: intro-06.
+
 ## December 9 · textbook-first Chapter 4
 
 - Rewrote intro-04 in seven connected sections (2,886 prose words), developing the distinction between conviction and argument, implicit premises, deduction, conditionals, induction, abduction and the scope of objections. Introduced notation after ordinary-language reasoning and retained the small existing symbol set. Connected Aristotle, Hume and Peirce to the substantive philosophical discussion and ended with a transition to the Laches.
