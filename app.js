@@ -151,6 +151,12 @@
     heading("References", parent, level);
     const list = el("ul", "", parent);
     chapter.references.forEach(([title, href]) => link(title, href, el("li", "", list)));
+    // Links to other chapters of this library are navigation, not scholarship: keep them out of the bibliography.
+    if (chapter.navigation?.length) {
+      heading("Continue reading", parent, level);
+      const next = el("ul", "", parent);
+      chapter.navigation.forEach(([title, href]) => link(title, href, el("li", "", next)));
+    }
   }
 
   function optionOrder(q) {

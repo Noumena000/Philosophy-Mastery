@@ -1494,4 +1494,369 @@ The primary readings display two different ambitions. Aristotle specifies a nece
     chapter.references = [...chapter.references, ["Next chapter: Rationalism and Empiricism", "https://noumena000.github.io/Philosophy-Mastery/#intro-11"]];
   }
   // END textbook-first intro-10
+  // BEGIN editorial revision intro-03 (December 10)
+  // One consolidated revision of Chapter 3 after a rendered-text review. It replaces the section prose,
+  // the guided reading, the method table and the reference list, separates chapter navigation from the
+  // bibliography, and replaces the question set. Superseded questions move unchanged into retiredChecks;
+  // replacements carry new "-ed3-" IDs. The one retained item (intro-03-ed2-sufficient) keeps its ID, key and
+  // choices; only its feedback is expanded. Everything rendered before this block is kept in
+  // PHILOSOPHY_PRE_TEXTBOOK["intro-03"] for comparison or restoration.
+  {
+    const id = "intro-03";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_TEXTBOOK = window.PHILOSOPHY_PRE_TEXTBOOK || {};
+    window.PHILOSOPHY_PRE_TEXTBOOK[id] = JSON.parse(JSON.stringify(chapter));
+    const sections = [
+      ["Different questions, different ways of knowing",
+`In the last chapter we looked at Socrates' conviction that a good life requires examining what we believe and value. But wanting to examine a belief does not tell us how to do it. There are many ways of discovering that we have misunderstood something, and which one fits depends partly on what we are trying to understand.
+
+Take the ordinary experience of making a promise. We might want to know whether a friend really did say, yesterday, that she would come. We might wonder what separates a promise from a prediction about our own behavior. Or we might ask whether a promise should be kept when keeping it would harm someone else. All three questions concern the same familiar activity, but they do not ask for the same kind of knowledge.
+
+The first is descriptive. Testimony, records or memory might settle whether those words were said, although whether saying them amounted to a promise is already a different kind of question. The second is conceptual: we want to understand the nature of the commitment we call a promise. The third is normative: we want reasons for thinking that one course of action is justified. The three inquiries are not sealed off from one another. We cannot judge whether breaking a particular promise is permissible without knowing something about the circumstances in which it was made. But facts about what happened do not, by themselves, settle what ought to happen.
+
+A philosophical method is a way of investigating a question and evaluating possible answers. Socrates' conversations are one example, and the history of philosophy contains many more. Some philosophers study concepts. Some ask what would follow if things were otherwise than they are. Others try to understand how our judgments about particular cases relate to more general principles, or try to recover what a difficult text from another age is actually claiming. What makes these methods interesting is not only that there are many of them, but that each yields a different kind of understanding.
+
+The first task, then, is to work out what sort of question we are asking. Philosophical disagreements sometimes last because people are answering different questions without noticing. Clarifying what is being investigated can change a disagreement before anyone has proposed a solution.`],
+      ["Conceptual analysis: what makes something what it is?",
+`When Socrates asks Euthyphro what piety is, Euthyphro first points to what he is doing that very day: prosecuting a wrongdoer, even though the wrongdoer is his own father. Socrates is not satisfied. He does not deny that the prosecution might be pious; he wants to know what it is about pious actions, all of them, that makes them pious (Euthyphro 5d–6e). Recognizing an instance of something is different from understanding what that thing is. The difference is one of the oldest themes in philosophy.
+
+Conceptual analysis investigates a concept, often by asking under what conditions it applies. It can help us understand what we mean when we speak of knowledge, justice, responsibility or identity. Sometimes philosophers want to clarify how a concept is ordinarily used. Sometimes they want a deeper account of what the phenomenon itself consists in. The two aims overlap without being the same.
+
+Suppose someone proposes that a promise is a statement predicting one's own future conduct. The proposal has some plausibility. When we promise to do something, we usually say what we will do. But a friend who says "I'll be home at seven" may be offering only a forecast of her movements, much as she might forecast the weather. If both people understand the remark that way, and not as an undertaking, we have a confident prediction of one's own conduct without a promise. That is a counterexample: a case that conflicts with a general claim.
+
+Two distinctions help us say exactly what the counterexample shows, and they will return throughout this book. A necessary condition is something that must be present for something else to hold. Truth is normally taken to be necessary for knowledge: if a proposition is false, you cannot know it. A sufficient condition is something whose presence guarantees the result. Truth is not sufficient for knowledge: countless truths are known by no one, and even believing a truth can fall short, because someone can arrive at a true belief by a lucky guess. Truth is required, then, but it does not by itself make a belief knowledge.
+
+Now we can see what went wrong with the account of promising. The friend's forecast meets the proposed condition without being a promise, so predicting one's conduct is not sufficient for promising. Notice what has not been shown. We have not shown that promises never involve predictions, and we have not shown what promising is instead. Perhaps the essential feature is that the speaker undertakes an obligation to the hearer. That is a plausible suggestion, but at this point it is only a candidate. It needs its own reasons and its own testing against further cases.
+
+Context matters here. The words "I'll be home at seven" can work as a prediction in one conversation and as an assurance in another. If the example left unclear what the speaker meant and what the two people understood, it would be a weaker counterexample. Philosophers often spend a long time clarifying such details, because the force of an objection depends on what the case actually contains.
+
+The discussion also shows how a philosophical distinction can arise from ordinary language without being merely a question about words. The difference between predicting and undertaking affects what we owe each other. In later chapters the distinction between necessary and sufficient conditions will help us examine theories of knowledge, moral responsibility and much else.`],
+      ["Thought experiments and imagined cases",
+`Some philosophical questions become clearer when we consider circumstances that do not actually obtain. A thought experiment is an imagined case through which we explore a philosophical question. We do not produce a physical event and watch what happens; we consider what would follow, or what we would judge, if certain circumstances held.
+
+Plato's Republic contains one of the most famous. In Book II, Glaucon tells the story of Gyges, a shepherd who finds a ring that makes its wearer invisible and who uses it to seize power (Republic 359c–360d). Glaucon is not reporting his own considered view. He is restating, as forcefully as he can, the popular opinion that people act justly only because they fear being caught, and he asks Socrates to answer it. The ring does two things. It removes the risk that injustice will be detected and punished, and it gives the wearer power to act on any desire without being checked. What it leaves untouched are the wearer's desires. Glaucon then imagines two such rings, one for a just person and one for an unjust person, and predicts that the two would end up acting alike (360b–c). That isolates the question he wants answered. Is justice worth having for its own sake, or only for the reputation and safety it brings? The story does not settle that question. It sharpens it, and much of the rest of the Republic is Socrates' attempt to reply.
+
+Thought experiments need not be so dramatic. Imagine two people who each borrow a valuable book from a friend and leave it on a garden table for an hour, where a sudden downpour ruins it. One had checked the forecast, which promised a dry afternoon. The other had ignored a storm warning. The damage, and the way it came about, are the same, and neither meant to damage the book. If we judge the second borrower more blameworthy, the contrast suggests that blame depends on more than the harm done: it depends, at least partly, on how much care the person took.
+
+The comparison is informative because the damage stays fixed while the degree of care varies. Had the careless borrower also caused much greater damage, a difference in our judgments could come from the difference in care, the difference in harm, or both. Now add a third borrower who tears out the pages on purpose, causing the same damage again. Comparing this person with the careless one investigates something different. The question is no longer care but intention: one person meant the damage, the other was negligent. Even this comparison changes more than one thing at once, since whoever acts on purpose also foresees the damage. Separating what a person aims at from what they merely foresee would need yet another case, and Chapter 6 returns to such distinctions.
+
+Imagined cases do several kinds of work. Some, like the borrowed book, isolate a factor by holding everything else fixed. Some, like the ring, sharpen a question without answering it. Some serve as counterexamples to a general claim, and others motivate a theory by making one of its features look compelling. It is worth asking, of any thought experiment, which of these it is being used to do.
+
+Even a convincing case has limits. The book example tells against the idea that the amount of harm alone settles blame, but it does not give us a theory of moral responsibility. And being able to describe a situation in words does not guarantee that it is genuinely possible: its assumptions may conflict, or the description may leave out something that matters to our judgment. When readers disagree about what a coherent case shows, that disagreement calls for further inquiry. It is not settled in favor of whichever response came to mind first.`],
+      ["When principles and judgments come into conflict",
+`A philosophical problem does not have to come from being unable to define a concept. Sometimes we understand our commitments well enough to discover that they conflict. A principle that seems compelling in the abstract may lead to a conclusion that is hard to accept in a particular case.
+
+Consider the moral importance of promises. The principle that we must always keep our promises seems to express something valuable about trust and the obligations we take on. But suppose someone on the way to meet a friend comes across a person who needs to be rescued at once. Missing the appointment is the only way to help, and there is good reason to think the rescue matters more.
+
+There are several possible responses. We might defend the principle and deny that breaking the promise is permissible. We might drop the principle altogether. Or we might conclude that the mistake lies in supposing that a promise always overrides every other moral consideration.
+
+The third response keeps an important part of the original conviction. The promise still gives a reason to keep the appointment; the rescue gives a stronger one. Both are what philosophers call pro tanto reasons, from the Latin for "to that extent": each genuinely counts in favor of an action without necessarily settling what one ought to do all things considered. W. D. Ross's account of prima facie duties expresses a closely related idea. A pro tanto reason that has been outweighed has not vanished. That is why the person who misses the appointment to perform a rescue may still owe the friend an explanation or an apology. Being justified in breaking the promise does not make it as though the promise had never been made.
+
+The method of moral inquiry at work here was given its name by John Rawls in A Theory of Justice (1971, §§4 and 9): reflective equilibrium. We bring our considered judgments about particular cases and our more general principles into a defensible relationship by revising each in the light of the other. Neither our first reaction to an example nor our loyalty to a general theory is treated as beyond criticism. We may find reasons to revise either one, or both.
+
+The rescue example shows the movement. Now consider someone who misses the appointment to watch television. The revised principle must explain why a trivial preference differs morally from an urgent rescue. An exception invented only to fit one favored example teaches us little about the underlying reasons. A satisfactory principle should shed light on cases beyond the one that prompted it.
+
+There is a further difficulty. Our beliefs could fit together beautifully and still reflect prejudice or false assumptions about the world. Wide reflective equilibrium therefore brings in alternative moral theories and relevant background beliefs. Rawls anticipates the idea in A Theory of Justice and draws the contrast between narrow and wide equilibrium explicitly in a later paper, "The Independence of Moral Theory" (1974); Norman Daniels developed the wide version at length. We might ask why promises bind us in the first place, whether their force depends on the trust or reliance they invite, and how rival theories explain our duties to strangers. These questions supply criticism from outside the beliefs we started with, not merely a check on whether those beliefs are consistent with each other.
+
+Reflective equilibrium is valuable as a model of inquiry in which no single conviction is an unquestionable starting point. Its aim is not simply to feel consistent. It is to arrive at a more defensible understanding of the reasons that connect our judgments.`],
+      ["Reading philosophers: interpretation and understanding",
+`Another kind of difficulty appears when what we are studying is a philosophical text. Before deciding whether an argument convinces us, we need to understand what its author is claiming. That can be hard when the work comes from an unfamiliar historical or intellectual world.
+
+In the last chapter we considered two readings of Socrates' claim that the unexamined life is not worth living. On one, explicit philosophical examination is essential to every worthwhile human life. On the other, which gives more weight to the setting of the Apology, Socrates is defending the importance of his own philosophical vocation before a jury. That one reading seems easier to defend today does not show that it is the better reading of Plato's text.
+
+Historical interpretation investigates a position in its textual and intellectual context. What did the author mean by the terms used? What problem was the author responding to? What assumptions could the intended audience be expected to share? Questions like these keep us from reading our own interests into a work that is addressing something rather different.
+
+Argument reconstruction is a related but separate activity. We restate a philosopher's reasons and conclusion more clearly, especially when they are scattered through a long discussion. Sometimes we can make an argument stronger by supplying a premise the author never stated. But if the text gives too little evidence that the author accepted that premise, the result should be labeled a reconstruction or a proposed improvement. It should not be presented as the author's historical position.
+
+Interpretive charity means making a fair effort to find the strongest plausible reading of a position while staying answerable to the evidence. It does not oblige us to agree. A reader who understands an argument accurately and finds it unconvincing may have succeeded at interpretation and also found a real philosophical difficulty. Some traditions treat the careful description of experience, or interpretation itself, as a philosophical method in its own right; Volume III takes up the first of these in Husserl's phenomenology.
+
+There is real pleasure in returning to a philosophical text after developing new interests or distinctions. A passage once thought obscure may begin to show an argument we had missed, and a passage we once admired may become less convincing. Such changes can be signs of growing understanding, so long as we keep distinguishing what the text says from what we wish it said.`],
+      ["The unity and limits of philosophical methods",
+`The methods in this chapter are neither mutually exclusive nor interchangeable. A philosopher investigating moral responsibility might clarify the concept, consider imagined cases, examine how particular judgments relate to general principles, and read earlier philosophers who faced similar problems. Different approaches can serve a single inquiry.
+
+Sometimes philosophical work refines our concepts instead of just describing how they are already used. Take responsibility. It can mean causing an event, or deserving blame for it, and a person can cause harm without deserving blame. Drawing that distinction precisely can show why an apparent disagreement persists. A refinement of this kind should be judged by the purpose it serves and by whether it keeps the distinctions that matter. Volume II returns to conceptual refinement in a more systematic form.
+
+Understanding a problem is also different from resolving it. A counterexample to the definition of courage as acting without fear may undermine that definition, if the case is coherent and the act genuinely courageous. It does not show that fear is necessary for courage. Nor does it show that whichever rival definition we favor is correct. A positive account still needs positive reasons.
+
+In the same way, coherence among our judgments does not guarantee their truth, and an accurate interpretation of a philosopher is not an argument for accepting that philosopher's conclusions. Each method has its own kind of achievement. Seeing its limits lets us appreciate what it has really contributed.
+
+We can now return to the promise we started with. The distinction between a prediction and an undertaking concerns the nature of promising. The comparison between an ordinary appointment and an urgent rescue concerns the strength of the reasons a promise creates. A third question arises in Plato's Crito. Socrates, condemned to death, refuses his friends' plan for his escape, and part of his case is a speech he imagines the personified Laws of Athens making to him. The Laws argue that by living in the city for seventy years, when he was free to leave, Socrates has in effect agreed to abide by its judgments (Crito 50a–53a). He made no explicit promise. So before we can evaluate the argument we must interpret it: what kind of agreement do the Laws claim, how does conduct come to constitute it, and how does the argument fit Socrates' earlier insistence that one must never do injustice (49a–e)? Readers still disagree about the answers. Interpreting and evaluating are distinct tasks, but here, as often, the first must come before the second.
+
+All these inquiries have something in common. Whenever a philosopher proposes a definition, defends a principle, interprets a text or raises an objection, we eventually want to know the reasons for accepting the claim. What makes those reasons adequate? How can we tell a conclusion that really follows from its premises from one that only sounds convincing? These questions lead to the subject of the next chapter: the nature of philosophical argument.`]
+    ];
+    if (sections.length !== chapter.sections.length) throw new Error("Chapter 3 revision changed the section count");
+    chapter.sections = sections.map(([title, prose]) => [title, prose.split(/\n\s*\n/)]);
+
+    chapter.primaryReading = {
+      citation: "Plato, Republic II, 357a–360d, focusing on the ring of Gyges at 359c–360d (Benjamin Jowett translation; use a numbered edition to locate the Stephanus references).",
+      url: "https://www.gutenberg.org/ebooks/1497"
+    };
+    chapter.readingAnalysis = [
+      "Begin at 357b–358a, where Glaucon distinguishes goods valued for their own sake, goods valued for their consequences, and goods valued for both, and asks Socrates where justice belongs. Socrates places it in the highest class. Glaucon then sets out, at 358b–359b, the view he wants Socrates to defeat: that people value justice only as a compromise, because they cannot commit injustice without suffering it in return. He says plainly that this is not his own conviction.",
+      "The ring story at 359c–360d is offered in support of that view. As you read it, ask three questions. What does the ring change? It removes the prospect of being seen, and therefore of being punished or losing one's reputation, and with it every check on what the wearer can do. What does the story hold fixed? The wearer's desires remain those of an ordinary person, and at 360b–c Glaucon gives one ring to a just person and one to an unjust person to show that, so equipped, they would act alike. And what question does the change isolate? Whether anyone would still choose justice if injustice carried no risk.",
+      "Notice what the story does not do. It is offered as evidence, but it does not prove that justice is merely a convention; Glaucon presents it as what people would say, and the rest of the Republic is an extended reply. A thought experiment can sharpen a question by stripping away a variable, as this one does, without answering it. Understanding the challenge well enough to state it at full strength is also different from accepting it.",
+      "The Jowett translation is a historical public-domain English edition; any numbered translation will let you find the Stephanus references. The forecast, borrowed-book and rescue cases in the chapter were written for this book."
+    ].join("\n\n");
+
+    chapter.visuals = [{
+      section: 5,
+      caption: "Methods and what each can contribute",
+      columns: ["Question", "Method", "What it can contribute"],
+      rows: [
+        ["What makes this a promise?", "Conceptual analysis", "A distinction between a forecast and an undertaking"],
+        ["Does a general claim admit an exception?", "Counterexample", "A reason to revise or restrict the claim, not by itself a replacement"],
+        ["What would follow, or what would we judge, if circumstances differed?", "Thought experiment", "An isolated factor, a sharpened question, a counterexample or support for a theory, depending on its use"],
+        ["How do judgments and principles fit?", "Reflective equilibrium", "A more defensible relationship among commitments, open to outside criticism"],
+        ["What is the author arguing?", "Interpretation and reconstruction", "A clearer understanding of the position, kept separate from evaluating it"]
+      ],
+      alternative: "Conceptual analysis clarifies concepts. Counterexamples give reasons to revise general claims without supplying replacements. Thought experiments can isolate a factor, sharpen a question, serve as counterexamples or support a theory. Reflective equilibrium adjusts judgments and principles in the light of each other and of outside views. Interpretation and reconstruction clarify an author's position, separately from evaluating it."
+    }];
+
+    chapter.references = [
+      ["Plato, Euthyphro (primary; Jowett translation, public domain)", "https://www.gutenberg.org/ebooks/1642"],
+      ["Plato, Republic, Book II (primary; Jowett translation, public domain)", "https://www.gutenberg.org/ebooks/1497"],
+      ["Plato, Crito (primary; Jowett translation, public domain)", "https://www.gutenberg.org/ebooks/1657"],
+      ["John Rawls, A Theory of Justice (1971; revised edition 1999), §§4 and 9 (primary; publisher's page)", "https://www.hup.harvard.edu/books/9780674000780"],
+      ["Norman Daniels, Justice and Justification: Reflective Equilibrium in Theory and Practice (1996) (secondary)", "https://doi.org/10.1017/CBO9780511624988"],
+      ["Reflective Equilibrium — Stanford Encyclopedia of Philosophy (secondary)", "https://plato.stanford.edu/entries/reflective-equilibrium/"],
+      ["Thought Experiments — Stanford Encyclopedia of Philosophy (secondary)", "https://plato.stanford.edu/entries/thought-experiment/"]
+    ];
+    chapter.navigation = [
+      ["Next chapter: Arguments, Reasons and Justification (Chapter 4)", "https://noumena000.github.io/Philosophy-Mastery/#intro-04"],
+      ["Further study: Philosophical Thought Experiments (Chapter 6)", "https://noumena000.github.io/Philosophy-Mastery/#intro-06"],
+      ["Optional deeper study: Argument reconstruction and interpretive charity (Volume II)", "https://noumena000.github.io/Philosophy-Mastery/#adv-method-01"],
+      ["Optional deeper study: Conceptual analysis and counterexamples (Volume II)", "https://noumena000.github.io/Philosophy-Mastery/#adv-method-02"],
+      ["Optional deeper study: Reflective equilibrium and theory choice (Volume II)", "https://noumena000.github.io/Philosophy-Mastery/#adv-method-03"]
+    ];
+
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed3-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const kept = chapter.checks.find(q => q.id === "intro-03-ed2-sufficient");
+    const keptRevised = { ...kept, feedback: [
+      "The case shows only that truth can be present without knowledge; it leaves truth's role intact.",
+      "The guess is itself a true belief, so the case cannot show that knowledge never involves one.",
+      "A necessary condition fails only if there is knowledge without truth, and the guess is not knowledge.",
+      "The guess has truth but lacks knowledge, so truth alone does not guarantee knowledge."
+    ] };
+    const fresh = [
+      mk("question", 0, "foundational", "Kinds of question",
+        "Someone asks whether a promise should be kept when keeping it would harm a third party. What kind of question is this primarily?", 2,
+        ["A descriptive question about what people usually do in such conflicts.",
+         "A conceptual question about whether the utterance was really a promise.",
+         "A normative question about what the person ought to do.",
+         "A historical question about how the practice of promising arose."],
+        ["What people usually do is evidence about behavior; it does not settle what anyone should do.",
+         "That would matter if it were unclear whether a promise was made, but the question assumes one was.",
+         "The question asks which action is justified, so it seeks reasons rather than facts or definitions.",
+         "The origins of a practice do not by themselves settle a particular moral question about it."],
+        "Ask whether it is about what happens, what something is, or what ought to happen."),
+      mk("match", 0, "foundational", "Choosing a method",
+        "A philosopher wants to know what distinguishes a promise from a confident forecast of one's own conduct. Which investigation bears most directly on that question?", 0,
+        ["Comparing cases of each and asking what one involves that the other lacks.",
+         "Surveying how often people who make forecasts do what they forecast.",
+         "Asking whether a promise may be broken when keeping it would cause harm.",
+         "Checking which of the two words appears more often in ordinary speech."],
+        ["The question is conceptual, so contrasting cases is the direct way to find the distinguishing feature.",
+         "Forecasts can be reliable without being promises, so accuracy does not mark the difference.",
+         "That is a further normative question, and it presupposes we already know what a promise is.",
+         "How common a word is tells us nothing about what separates the two kinds of statement."],
+        "Pick the method that fits the difference between making a commitment and making a prediction."),
+      mk("necessary", 1, "foundational", "Necessary conditions",
+        "Suppose truth is a necessary condition for knowledge. Which situation does that claim rule out?", 1,
+        ["Someone believes something true but does not know it.",
+         "Someone knows something that is in fact false.",
+         "Someone has good evidence for a belief that turns out false.",
+         "Someone knows something without being able to prove it."],
+        ["The claim says knowledge requires truth; it does not say every true belief is knowledge.",
+         "If truth is required, knowledge cannot be present where truth is absent, so this is excluded.",
+         "A well-supported false belief is not knowledge, so the claim is untouched; it concerns knowledge, not evidence.",
+         "The claim is about truth, not proof, so knowing without a proof is left open."],
+        "If something is required for knowledge, what happens to knowledge when it is missing?"),
+      keptRevised,
+      mk("repair", 1, "foundational", "Scope of a counterexample",
+        "\"I'll be home at seven,\" understood by both people as a forecast rather than an undertaking, defeats the account \"a promise is a statement predicting one's own conduct.\" What has the case shown?", 1,
+        ["That promises never include a prediction of the speaker's conduct.",
+         "That predicting one's conduct is not enough, by itself, for promising.",
+         "That a commitment to the hearer is what makes a statement a promise.",
+         "That predicting one's conduct is not required for making a promise."],
+        ["One prediction without a promise is compatible with many promises that also predict.",
+         "The forecast meets the proposed condition without being a promise, so the condition is not sufficient.",
+         "Defeating one account does not establish a rival; the commitment proposal still needs its own support.",
+         "That would need a promise that predicts nothing. The forecast shows the opposite gap."],
+        "An objection shows a problem. It doesn't hand you the replacement."),
+      mk("candidate", 1, "foundational", "Testing a proposed account",
+        "After the forecast case, someone proposes that a promise is a statement by which the speaker undertakes an obligation to the hearer. How should the proposal be treated?", 2,
+        ["As established, since it avoids the counterexample that defeated its rival.",
+         "As idle, since one counterexample shows promising cannot be defined at all.",
+         "As a live proposal that has passed one test and still faces others.",
+         "As equivalent to the rival, since both mention the speaker's future conduct."],
+        ["Surviving one case is not proof; other cases may still tell against the new account.",
+         "A failed definition shows that one account is wrong, not that every account must fail.",
+         "The proposal answers the objection so far, but it needs its own reasons and further testing.",
+         "The two accounts differ precisely on whether an obligation is undertaken, which is the point at issue."],
+        "Avoiding one objection is a start, not a proof."),
+      mk("euthyphro", 1, "intermediate", "Instance and account",
+        "At Euthyphro 5d–6e, Euthyphro offers his prosecution of his father as an example of piety. Why is Socrates dissatisfied?", 1,
+        ["Because examples are no evidence at all when one is defining a concept.",
+         "Because even a correct example does not say what makes pious acts pious.",
+         "Because he has concluded that the prosecution is impious, so the example fails.",
+         "Because a definition must use terms that Euthyphro's accusers would accept."],
+        ["Examples can test and constrain a definition; Socrates' point is that one example is not yet a definition.",
+         "Socrates wants the feature that all pious acts share and in virtue of which they are pious.",
+         "Socrates does not deny that the prosecution is pious; his complaint concerns the kind of answer given.",
+         "The dialogue does not make agreement with opponents a condition of an adequate definition."],
+        "Separate getting a case right from giving a general account."),
+      mk("compare", 2, "foundational", "Controlled comparison",
+        "Which pair of cases best tests whether a borrower's degree of care affects blame, apart from the amount of damage?", 1,
+        ["A careless borrower ruins the book; a careful one only creases a page.",
+         "Two borrowers cause identical damage; only one took reasonable care.",
+         "Two equally careful borrowers cause very different amounts of damage.",
+         "Two borrowers cause identical damage and take identical care."],
+        ["Care and damage both vary, so a difference in blame could come from either.",
+         "Holding the damage fixed and varying only care isolates the factor in question.",
+         "This varies damage while holding care fixed, so it tests the other factor.",
+         "Nothing varies between these cases, so they cannot show that anything makes a difference."],
+        "Keep the damage the same and change only the factor you want to study."),
+      mk("intention", 2, "intermediate", "Intention and negligence",
+        "Holding damage fixed, compare the careless borrower with a third borrower who tears out the pages on purpose. What is the main difference this comparison introduces?", 1,
+        ["Causation: only the deliberate borrower actually caused the damage.",
+         "Intention: one borrower meant the damage, the other was negligent.",
+         "Harm: the deliberate borrower left the book in a worse condition.",
+         "Care: the deliberate borrower took precautions and the other did not."],
+        ["Both borrowers caused the damage; the difference lies in their states of mind, not in causation.",
+         "Right, though acting on purpose also brings foresight with it, so a further case would be needed to separate aim from foresight.",
+         "The comparison stipulates identical damage, so harm is held fixed.",
+         "Neither borrower took care of the book; the deliberate one aimed at the damage."],
+        "Ask which factor the case changes and which it holds fixed."),
+      mk("limits", 2, "foundational", "Limits of thought experiments",
+        "A thought experiment seems to support a theory, but on inspection its description contains assumptions that cannot all hold together. What follows?", 0,
+        ["It no longer supports the theory, since it does not describe a genuine possibility.",
+         "Nothing important, since imagined cases need not resemble real events.",
+         "The theory is false, since it was supported by an incoherent case.",
+         "The case still counts, since anything that can be described can be imagined."],
+        ["An incoherent case cannot show what would be true in a possible situation, so its support lapses.",
+         "Imagined cases need not be real, but they must be coherent if they are to show what is possible.",
+         "Losing one piece of support does not refute a theory; other reasons may still support it.",
+         "Being able to describe a scenario in words does not show that the scenario is possible."],
+        "Ask whether the imagined situation can be described without contradicting itself."),
+      mk("gyges", 2, "intermediate", "The ring of Gyges",
+        "In Glaucon's story of the ring of Gyges (Republic 359c–360d), what does the ring change about the wearer's situation?", 0,
+        ["It removes the risk that unjust acts will be detected and punished.",
+         "It changes what the wearer wants, so injustice loses its attraction.",
+         "It establishes that anyone who wore it would in fact behave unjustly.",
+         "It shows that justice has no value apart from its consequences."],
+        ["Invisibility strips away detection and its consequences, and with them any check on the wearer's power.",
+         "The story keeps the wearer's ordinary desires fixed; that is what makes the case a test.",
+         "Glaucon does offer it as evidence, but for a view he is presenting rather than holding, and evidence for a claim is not proof of it.",
+         "The story sharpens the question of justice's value; much of the rest of the Republic is Socrates' answer."],
+        "Ask what invisibility takes away and what it leaves in place."),
+      mk("equilibrium", 3, "intermediate", "Reflective equilibrium",
+        "A moral principle conflicts with a carefully considered judgment about an urgent rescue. How does reflective equilibrium approach the conflict?", 2,
+        ["Keep the principle and explain the conflicting judgment away as a bias.",
+         "Keep the judgment and drop the principle, since cases are more reliable.",
+         "Weigh the reasons for each and revise whichever the reasons tell against.",
+         "Suspend judgment on both until a theory with no conflicting cases appears."],
+        ["The method treats principles as revisable; they do not automatically win.",
+         "Particular judgments are revisable too; the method gives neither side automatic priority.",
+         "Judgments and principles are adjusted in the light of each other, according to the reasons for each.",
+         "The method works through conflicts; it does not wait for a theory that faces none."],
+        "Neither the principle nor the judgment is automatically safe from revision."),
+      mk("cases", 3, "intermediate", "Testing a revision",
+        "Having allowed a broken appointment for an urgent rescue, a philosopher asks whether skipping it to watch television is also allowed. Why ask?", 1,
+        ["To show that admitting one exception commits us to admitting the next.",
+         "To check that the revised principle tracks the weight of the rival reason.",
+         "To show that the original promise created no obligation in either case.",
+         "To confirm that the two cases deserve the same moral verdict."],
+        ["The point of the comparison is that some exceptions are warranted and others are not.",
+         "A good revision should distinguish serious competing reasons from trivial ones, not just fit one case.",
+         "Both cases assume the promise created a real reason; the question is what can outweigh it.",
+         "The cases are chosen because they differ in the weight of the competing consideration."],
+        "Ask whether the reason for the first exception also applies to the second case."),
+      mk("protanto", 3, "intermediate", "Pro tanto reasons",
+        "The rescuer was justified in missing the appointment but still owes the friend an apology. Which idea best explains both judgments?", 0,
+        ["The promise gave a pro tanto reason that was outweighed, not erased.",
+         "The promise lapsed once the rescue became necessary, so nothing remains owed.",
+         "The rescuer acted wrongly after all, which is why an apology is owed.",
+         "The apology is mere courtesy, owed whether or not any promise was made."],
+        ["An outweighed reason still has force, which is why something remains owed to the friend.",
+         "If the promise had simply lapsed, there would be no residue to explain the apology.",
+         "The case stipulates that missing the appointment was justified; whether the friend was nonetheless wronged is debated, but the apology does not show the act was impermissible.",
+         "The apology is owed because of the broken promise; without it there would be nothing to apologize for."],
+        "Distinguish a reason's presence from its decisiveness."),
+      mk("wide", 3, "intermediate", "Wide reflective equilibrium",
+        "Why might a set of moral beliefs that fit together perfectly still fall short of what wide reflective equilibrium aims at?", 1,
+        ["Because coherence among beliefs is irrelevant to whether they are justified.",
+         "Because a coherent set may encode prejudice that rival views would expose.",
+         "Because coherence is reached only by giving up considered judgments.",
+         "Because equilibrium forbids revising the judgments one started with."],
+        ["Coherence matters to the method; the point is that it is not enough on its own.",
+         "Bringing in rival theories and background beliefs supplies criticism from outside the starting set.",
+         "Coherence can be reached by revising principles as well as judgments; nothing must be given up wholesale.",
+         "The method allows initial judgments to be revised; that is part of its point, not something it forbids."],
+        "Ask how the inquiry exposes a coherent prejudice to criticism."),
+      mk("interpretation", 4, "intermediate", "Interpretation and evaluation",
+        "A reader explains Socrates' position accurately and then finds a serious objection to it. What follows?", 1,
+        ["The interpretation must have been inaccurate, or the objection would not arise.",
+         "The reader has understood the position and found a reason to doubt it.",
+         "The reader should revise the interpretation until the objection disappears.",
+         "The objection is unfair, since interpretive charity requires agreement."],
+        ["An accurately understood argument can still fail; objections are not evidence of misreading.",
+         "Understanding a view and evaluating it are separate achievements, and both have occurred.",
+         "Charity seeks the strongest reading the evidence supports, not a reading immune to objection.",
+         "Charity asks for a fair reading, not for assent to the author's conclusions."],
+        "Understanding a view and agreeing with it are different achievements."),
+      mk("reconstruct", 4, "intermediate", "Reconstruction and attribution",
+        "An editor adds a premise that strengthens an ancient argument but has no support in the text. How should the result be presented?", 1,
+        ["As the author's position, since charity favors the strongest reading.",
+         "As a reconstruction, kept separate from what the author argued.",
+         "As a translation, since it renders the author's argument more clearly.",
+         "As a refutation of the author, since the original argument was weaker."],
+        ["Charity is answerable to the textual evidence, and here the evidence is lacking.",
+         "The improvement may be valuable, but its status as a reconstruction must be clear.",
+         "Adding a premise goes beyond translating what the author wrote.",
+         "A stronger version of an argument does not refute the original; it is a different argument."],
+        "Separate the merit of an argument from evidence of its origin."),
+      mk("crito", 5, "intermediate", "Interpreting before evaluating",
+        "In the Crito, the Laws argue that by living in Athens when he was free to leave, Socrates agreed to abide by its judgments. What must a reader settle before evaluating this argument?", 0,
+        ["What kind of agreement the Laws claim, since none was made in words.",
+         "Whether Athenian law was just, since only just laws can bind citizens.",
+         "Whether modern readers find social-contract theories persuasive.",
+         "Whether the argument is valid, since validity fixes what it means."],
+        ["The Laws appeal to an agreement shown by conduct, so its nature must be understood before it is assessed.",
+         "That is a question of evaluation, and it presupposes we know what the Laws are claiming.",
+         "Modern opinion may matter to evaluation, but it does not tell us what the text argues.",
+         "Validity is assessed once the argument's premises are understood; it does not fix their meaning."],
+        "Ask what the argument claims before asking whether it succeeds."),
+      mk("transfer", 5, "intermediate", "Cumulative methodological judgment",
+        "A philosopher holds that courage is acting without fear. A colleague describes a firefighter who enters a burning house while terrified. If the case is coherent and the act courageous, what has been shown?", 1,
+        ["That fear is a necessary condition of courage.",
+         "That acting without fear is not necessary for courage.",
+         "That courage is best defined as acting well despite fear.",
+         "That courage cannot be given any general definition."],
+        ["One courageous act with fear does not show that every courageous act involves fear.",
+         "The definition made the absence of fear a requirement; a courageous act with fear shows it is not one.",
+         "The case defeats one definition but does not establish this rival, which needs its own reasons.",
+         "A failed definition shows that one account is wrong, not that none can succeed."],
+        "Ask what a counterexample shows about a general claim, and what it leaves open.", true),
+      mk("scope", 5, "intermediate", "Refuting and establishing",
+        "A counterexample defeats one theory of courage, and its author favors a rival. What is still needed to establish the rival?", 0,
+        ["Positive reasons for the rival beyond the defeat of the first theory.",
+         "More counterexamples to the first theory, to make its refutation final.",
+         "Nothing further, since the rival is the only alternative on the table.",
+         "A demonstration that the counterexample was not merely imagined."],
+        ["Defeating one theory leaves several alternatives open; the rival must earn its place.",
+         "The first theory's refutation is not the issue; the rival's support is.",
+         "Other definitions remain possible even if no one has yet proposed them.",
+         "Imagined cases can be legitimate counterexamples if they are coherent."],
+        "Eliminating one option need not leave only one.")
+    ];
+    const retiring = chapter.checks.filter(q => q.id !== "intro-03-ed2-sufficient");
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...retiring];
+    window.PHILOSOPHY_PRE_EDITORIAL_FEEDBACK = window.PHILOSOPHY_PRE_EDITORIAL_FEEDBACK || {};
+    window.PHILOSOPHY_PRE_EDITORIAL_FEEDBACK[kept.id] = kept.feedback;
+    chapter.checks = fresh;
+  }
+  // END editorial revision intro-03
 })();
