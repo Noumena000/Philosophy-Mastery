@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const key = "philosophy-mastery:v1";
-  const release = "2026.12-editorial-1";
+  const release = "2026.12-audit-2";
   const study = window.PHILOSOPHY_STUDY;
   const revisions = window.PHILOSOPHY_REVISIONS || {};
   const lessons = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
@@ -426,7 +426,7 @@
   function editions() {
     heading("Download volumes");
     el("p", "Development edition " + release, main).className = "muted";
-    el("p", "The PDF and EPUB 3 files contain the readings, figures and practice with explanations. HTML downloads are generated from the current reader.", main);
+    el("p", "HTML downloads include the current readings and practice. PDF and EPUB downloads are the earlier 2026.12-editorial-1 edition and do not include the latest chapter revisions.", main);
     for (const book of books) {
       const section = el("section", "", main);
       heading(book.title, section, "h2");
@@ -438,6 +438,7 @@
   function editionLinks(book, parent) {
     const group = el("div", "", parent);
     group.className = "book-actions";
+    el("p", "Earlier edition: these PDFs and EPUBs do not include the latest revisions. Use the online reader or Download HTML for current content.", parent).className = "muted";
     for (const [format, suffix] of [["PDF", "pdf"], ["EPUB 3", "epub"]]) {
       const anchor = link("Download " + format, "./downloads/" + book.id + "." + suffix, group);
       anchor.download = book.id + "." + suffix;

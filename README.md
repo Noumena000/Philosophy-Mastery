@@ -17,6 +17,8 @@ Progress, preferences, assessment attempts, bookmarks, and prior notes are store
 
 ## Editions
 
+PDF/EPUB downloads currently represent **2026.12-editorial-1** and are labelled as earlier editions. The reader and generated HTML contain the newer **2026.12-audit-2** content. Browser and binary-release verification for this increment remain pending.
+
 The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for all seven volumes. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
 
 ```sh

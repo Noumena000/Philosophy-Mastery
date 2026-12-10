@@ -4,6 +4,10 @@
 
 The December 9 content-only increments below supersede the earlier intro-05 through intro-12 records and advance the Volume II review, beginning with adv-method-01. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.
 
+## Current audit-response increment
+
+Reader 2026.12-audit-2 expands semantic consequence and grounding; replaces nine questions with 37 newly identified questions; preserves all historical objects. Inventory: 77,440 instructional words, 481 current questions, 74 archived items. The corresponding records below supersede their pending-review statuses. Other historical scope notes describe earlier passes. Browser and binary-release verification remain pending.
+
 ## Scope and standards
 
 The published inventory remains 57 chapters in seven volumes. This pass read all twelve foundation chapters and the metaethics chapter in full, including their active assessments. Four chapters received complete new prose; the preceding philosophy-centered Chapter 1 rewrite was retained and its assessment expanded. Two further foundation chapters received precise corrections. Other chapters are explicitly pending, not implicitly approved by earlier rewrite labels. Targeted removal of writing language in two advanced chapters is not counted as full review.
@@ -198,14 +202,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### adv-logic-01 · Semantic consequence and countermodels
 
-- **Stage:** Pending full-text scholarly editorial review.
-- **Current inventory:** 661 prose words; 5 active questions; 0 archived items.
-- **Initial inventory concern (not a new full review):** Add a formal source reading and proof of functional completeness.
-- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
-- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
-- **Assessment work:** Existing bank retained; pending every-option philosophical review.
-- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Full internal reading followed by substantive expansion; advanced treatment remains incomplete.
+- **Current inventory:** 2823 prose words; 22 active questions; 5 archived items.
+- **Initial deficiencies:** 661 words and five questions; minimal historical analysis, no constructive functional-completeness account.
+- **Content reviewed / corrections:** Read all previous prose, questions, feedback and visual data. Replaced with nine connected sections on Aristotle's necessity criterion, valuation and scope, countermodels, exhaustive search, equivalence, inconsistency, monotonicity, proof versus semantics, normal-form construction and limits of formalization. New worked cases and accessible countervaluation table.
+- **Primary-source verification:** Consulted Aristotle Prior Analytics I.1 in Jenkinson's older translation, standard locator 24b18–20. Checked forall x: Calgary chapters 12, 22 and 46. Original exposition and examples; no extended quotations.
+- **Assessment work:** 22 new single-answer items with option-specific feedback, concepts, hints and section links. All five prior active objects archived unchanged.
+- **Remaining limitations:** This 2823-word chapter is below the substantial advanced-chapter guideline. Further work should develop competing conceptions of consequence and a fuller primary comparison; no claim of scholarly completion.
+- **Technical verification:** Native structural and targeted semantic tests; exact cross-increment history and unrelated-chapter comparison. Browser, rebuilt binary editions and live deployment checks remain outstanding.
 - **Independent scholarly review:** Not performed.
 
 ### adv-logic-02 · Natural deduction and conditional proof
@@ -246,14 +250,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### adv-metaphysics-01 · Grounding, dependence and explanation
 
-- **Stage:** Pending full-text scholarly editorial review.
-- **Current inventory:** 467 prose words; 4 active questions; 0 archived items.
-- **Initial inventory concern (not a new full review):** Expand the grounding/essence relationship and evaluate formal properties of grounding.
-- **Content reviewed / corrections:** No full read-through under this directive yet. Previous implementation work is not being reclassified as scholarly completion.
-- **Primary-source verification:** Pending passage and edition checks for this editorial pass. Existing reference links are not evidence of completed source analysis.
-- **Assessment work:** Existing bank retained; pending every-option philosophical review.
-- **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Full internal reading followed by substantive expansion; intermediate treatment, not a completed advanced chapter.
+- **Current inventory:** 1560 prose words; 15 active questions; 4 archived items.
+- **Initial deficiencies:** 467 words and four questions; administrative examples dominated; implausible distractors; an exercise promoted a merely sufficient condition to a full ground without an explicit constitutive premise.
+- **Content reviewed / corrections:** Read all previous prose and every question/option. Replaced with six connected sections on constituent grounding, covariance, partial/full grounds, explicit constitutive assumptions, formal properties, infinite descent, Schaffer's framing, explanatory unity and essence. Retained formal qualifications around disputed principles.
+- **Primary-source verification:** Checked the publisher abstract for Schaffer's existence–fundamentality contrast and the Rutgers publication list for the 2009 citation, pp. 347–383. Author PDF access was blocked; full paper not verified. Discussion beyond that framing is original introductory analysis, not an attributed reconstruction of the unread paper.
+- **Assessment work:** Replaced all four questions under new IDs with 15 explained items using competing philosophical claims. All four prior objects archived unchanged.
+- **Remaining limitations:** Full source comparison, essence-based theories, grounding skepticism, relata, necessitarianism and competing accounts of well-foundedness need sustained advanced treatment. No independent review.
+- **Technical verification:** Native structural and cross-increment preservation checks; shared semantic comparisons tested where truth-functional. Browser and rebuilt editions pending.
 - **Independent scholarly review:** Not performed.
 
 ### adv-kant-01 · Transcendental idealism and empirical realism

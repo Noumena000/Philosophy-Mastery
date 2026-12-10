@@ -1,3 +1,14 @@
+# Current verification · 2026.12-audit-2
+
+- Native `node --test tests/*.cjs`: **13 passed, 0 failed**. Includes exhaustive truth-functional checks for the new worked arguments, the rendered truth-table data, archive restoration, and activation-time removal of obsolete offline caches.
+- A separate before/after comparison against main at fb47a4028a4d23986381d5e0e98b6a21ebdab66f verified that all unrelated revision objects are unchanged and that every previously active or archived question in the two changed chapters survives exactly, including answer positions.
+- Current inventory: 57 chapters, 77,440 instructional words, 481 current questions, 74 archived questions. Internal editorial scope is the two revised chapters and every new question/feedback option; independent scholarly review was not performed.
+- Browser validation **blocked**: the environment lacks the Playwright browser binary; the installed Chromium wrapper points to a missing executable. Attempted Playwright installation returned HTTP 403 from the browser download host. No current mobile, visible archive, screen-reader or browser export success is claimed.
+- Binary editions **not regenerated**. PDF/EPUB links now explicitly identify their earlier edition; current generated HTML continues to use the reader data. Full browser testing, affected chapter/all-volume rebuilds, edition validation and deployed checksum checks remain required before a verified release.
+- New source inspection: Aristotle Prior Analytics I.1 (Jenkinson), forall x: Calgary chapters 12/22/46, Schaffer publisher abstract and Rutgers bibliographic entry. Schaffer's full paper was not accessible; the limited source scope is recorded in EDITORIAL_REVIEW.md.
+
+The following record is historical evidence for the earlier release, not validation of the present changes.
+
 # Verification record · 2026.12-editorial-1
 
 ## Current automated and internal checks

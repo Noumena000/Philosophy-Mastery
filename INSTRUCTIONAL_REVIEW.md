@@ -1,6 +1,6 @@
 # Instructional review register
 
-Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 453 active questions and 65 archived historical items after the foundational and Volume II content-only increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
+Updated for reader 2026.12-audit-2: 57 chapters, 77,440 instructional prose words, 481 active questions and 74 archived historical items. PDF/EPUB editions remain 2026.12-editorial-1 and are labelled accordingly. Counts exclude assessments and reading lists.
 
 This register covers the public curriculum in [curriculum.js](curriculum.js). Counts include instructional prose and keyed assessment items. The source column records the presence of a guided primary reading, and the figure column records chapter figures or the three integrated modeling experiments. Internal editorial review is distinct from independent review, which remains outstanding. See [completion inventory](COMPLETION.md) and [verification record](TEST_REPORT.md) for cross-course coverage and unresolved requirements.
 
@@ -27,14 +27,14 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 
 ## Philosophical Method and Formal Logic
 
-10 chapters · 108 active questions
+10 chapters · 125 active questions
 
 | Chapter | Prose words | Questions | Primary guide | Figure or lab | Editorial status | Next academic check |
 |---|---:|---:|---|---|---|---|
 | [adv-method-01](https://noumena000.github.io/Philosophy-Mastery/#adv-method-01) · Argument reconstruction and interpretive charity | 4504 | 21 | Yes | Yes | Substantive editorial revision | Direct primary comparison with Davidson and Gadamer; independent review and edition regeneration pending. |
 | [adv-method-02](https://noumena000.github.io/Philosophy-Mastery/#adv-method-02) · Conceptual analysis and counterexamples | 4407 | 21 | Yes | Yes | Substantive editorial revision | Direct primary comparison of Carnap and Haslanger; independent review and edition regeneration pending. |
 | [adv-method-03](https://noumena000.github.io/Philosophy-Mastery/#adv-method-03) · Reflective equilibrium and theory choice | 4696 | 22 | Yes | Yes | Substantive editorial revision | Direct primary comparison and formal models of equilibrium; independent review and edition regeneration pending. |
-| [adv-logic-01](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01) · Semantic consequence and countermodels | 661 | 5 | Pending | Yes | Prior expansion | Add a formal source reading and proof of functional completeness. |
+| [adv-logic-01](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01) · Semantic consequence and countermodels | 2823 | 22 | Yes | Yes | Substantive expansion; advanced development incomplete | Extend primary-source comparison and seek independent review; see EDITORIAL_REVIEW.md. |
 | [adv-logic-02](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-02) · Natural deduction and conditional proof | 3063 | 19 | Yes | Yes | Prior expansion | Extend comparative rule systems and seek independent review of the proof and rule treatments. |
 | [adv-logic-03](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-03) · Quantifier scope and first-order models | 648 | 5 | Pending | Yes | Prior expansion | Add an extended account of substitution, multiple quantifiers and identity elimination. |
 | [adv-logic-04](https://noumena000.github.io/Philosophy-Mastery/#adv-logic-04) · Modal logic: necessity, possibility and accessibility | 495 | 5 | Yes | Yes | Prior expansion | Add fuller correspondence proofs and contrast epistemic, deontic and metaphysical models. |
@@ -62,13 +62,13 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 
 ## Knowledge, Reality and Mind
 
-7 chapters · 31 active questions
+7 chapters · 42 active questions
 
 | Chapter | Prose words | Questions | Primary guide | Figure or lab | Editorial status | Next academic check |
 |---|---:|---:|---|---|---|---|
 | [adv-epistemology-01](https://noumena000.github.io/Philosophy-Mastery/#adv-epistemology-01) · Knowledge, epistemic luck and safety | 888 | 6 | Yes | Yes | Prior expansion | Compare several published formulations of anti-luck conditions and expand knowledge-first objections. |
 | [adv-socialep-01](https://noumena000.github.io/Philosophy-Mastery/#adv-socialep-01) · Testimony, expertise and epistemic injustice | 651 | 5 | Yes | Pending | Prose rewrite | Add explicit peer disagreement, collective reliability and social roles of expertise. |
-| [adv-metaphysics-01](https://noumena000.github.io/Philosophy-Mastery/#adv-metaphysics-01) · Grounding, dependence and explanation | 467 | 4 | Yes | Yes | Prior expansion | Expand the grounding/essence relationship and evaluate formal properties of grounding. |
+| [adv-metaphysics-01](https://noumena000.github.io/Philosophy-Mastery/#adv-metaphysics-01) · Grounding, dependence and explanation | 1560 | 15 | Yes | Yes | Substantive expansion; advanced development incomplete | Extend primary-source comparison and seek independent review; see EDITORIAL_REVIEW.md. |
 | [adv-metaphysics-02](https://noumena000.github.io/Philosophy-Mastery/#adv-metaphysics-02) · Persistence, time and causal dependence | 690 | 3 | Yes | Pending | Initial unit | Add space, counterfactual accounts of laws and a comparison with powers theories. |
 | [adv-mind-01](https://noumena000.github.io/Philosophy-Mastery/#adv-mind-01) · Physicalism and the knowledge argument | 732 | 5 | Yes | Pending | Prose rewrite | Compare phenomenal concepts with higher-order and global-workspace approaches. |
 | [adv-language-01](https://noumena000.github.io/Philosophy-Mastery/#adv-language-01) · Meaning, implicature and contextual constraint | 671 | 5 | Yes | Yes | Prior expansion | Expand the grammar–pragmatics debate, projection and rival treatments of embedded implicature. |

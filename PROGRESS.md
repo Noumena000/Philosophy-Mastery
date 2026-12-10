@@ -1,5 +1,14 @@
 # Editorial continuation record
 
+## Current checkpoint · December 9 audit response
+
+- Reader 2026.12-audit-2: 57 chapters, 77,440 instructional words, 481 active questions, 74 archived items.
+- Expanded adv-logic-01 to 2,823 words and 22 questions; expanded adv-metaphysics-01 to 1,560 words and 15 questions. Full previous chapter data and every active option were read before replacement. Nine replaced items remain unchanged in the archive.
+- Added semantic example verification and cross-increment archive checks; native Node results are recorded in TEST_REPORT.md.
+- Updated the offline cache version and labelled PDF/EPUB links as the earlier edition. Current HTML exports retain the current reader data. Browser installation was attempted but blocked by HTTP 403; binary editions were not rebuilt. This is a content increment, not a fully verified release.
+- Next: review adv-logic-02 in full, then expand adv-logic-03 in curricular order. Grounding still needs full primary-text comparison and deeper coverage of essence, grounding skepticism and well-foundedness. History and the remaining theoretical disciplines remain high priorities.
+
+
 ## December 9 · content-only foundation increment
 
 - Replaced intro-05 with 2158 prose words and 15 explained assessments; retained all four previous question objects unchanged in the archive. Runtime evaluation confirmed all other revision objects unchanged and new keys valid.
@@ -20,7 +29,7 @@
 - Methodology milestone: all three existing philosophical methodology chapters have received substantive advanced rewrites (13,607 prose words; 64 current questions). Independent review and complete release verification remain outstanding.
 - Current recomputed inventory: 57 chapters, 74,185 instructional words, 453 active questions and 65 archived items. Volume II: 20,229 words, 108 active questions.
 - Post-commit content verification: all nine existing synchronous tests in tests/content.test.cjs passed in a V8 evaluation with local test, assertion, module-loading and HTTPS URL-validation adapters (not the native Node runner). Verified stable curriculum IDs, question shape and reference URL format, flashcard links, synthetic backup restoration, scheduling, experiment computations, evidence accounting, historical questions and the editorial countervaluation. Browser, native Node, export and live-asset verification remain outstanding; local Git DNS lookup and remote web retrieval of editorial.js were unavailable.
-- Next: adv-logic-01, Semantic consequence and countermodels; then assess the previously expanded adv-logic-02 and revise remaining formal logic chapters in curricular order. Continue with primary texts and substantial exposition, not interface changes.
+- Historical checkpoint (superseded above): adv-logic-01, Semantic consequence and countermodels; then assess the previously expanded adv-logic-02 and revise remaining formal logic chapters in curricular order. Continue with primary texts and substantial exposition, not interface changes.
 - This connector-based increment did not run browser or backup round-trip tests, regenerate binary editions, or verify deployed binary checksums. Existing PDF/EPUB editions describe the preceding release; do not mark a new release complete until all editions and tests are verified.
 
 ## Preceding release
@@ -40,8 +49,8 @@ Development edition **2026.12-editorial-1** retains 57 chapters and seven volume
 ## Resume without repeating completed work
 
 1. Read AGENTS.md, PEDAGOGICAL_STANDARDS.md and EDITORIAL_REVIEW.md. Runtime order is lessons → advanced-lessons → revisions → rewrites → editorial; edit the final override for an already overlaid chapter. curriculum.js remains authoritative for the 57 IDs and volume order.
-2. **Next foundational rewrites: intro-05 and intro-08.** Their full read-through deficiencies are already recorded. Begin intro-05 with Plato's Laches rather than a clinical obedience scenario; work through elenchus, aporia and the problem of positive knowledge. Begin intro-08 with the Republic's connected arguments (sun, line, cave, return), not a generic information-silo lesson. Aim for substantive 1,500–3,000-word chapters and 15–25 explained questions, without padding.
-3. Continue across volumes with **adv-method-01**, **adv-logic-03**, **adv-language-02**, **adv-normative-01** and **adv-research-01**, reading each complete rendered chapter and every question before editing. Their brief current treatments still need sustained philosophical exposition. Then follow the pending entries across all volumes; **44 advanced chapters still await full reading under this directive**. Eight foundation chapters still need major depth work even though they have now been read; targeted corrections are not complete rewrites.
+2. Foundations 1–12 and methodology 1–3 have already received substantive revision; do not repeat those rewrites based on older checkpoint notes.
+3. Review adv-logic-02, then expand adv-logic-03 and the remaining logic sequence. Continue across history, knowledge, mind, language and value using the current chapter-level review register. The grounding expansion remains an intermediate treatment, not a completed advanced chapter.
 4. Do not add chapters merely to increase coverage totals before repairing these existing treatments. The prior completion inventory remains relevant, but the current editorial directive governs priority.
 5. For materially altered questions, append the old object unchanged to retiredChecks and assign a new ID. Preserve original answer positions for retained questions. Test visible archive behavior and backup restoration. Never count archived correctness as evidence for a replacement.
 6. Run node --test tests/*.cjs and tests/browser.py with Playwright/Chromium. Build all seven release-labelled volume editions and affected individual chapters with scripts/build_editions.py. Validate via tests/editions.py; copy only volume PDF/EPUB files into downloads and update SHA256SUMS.
