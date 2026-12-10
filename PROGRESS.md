@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 10 · current textbook continuation
+
+Chapter 1 is the first benchmark increment under the comprehensive textbook directive. See the current entry at the top of EDITORIAL_REVIEW.md for scope, verified checks and remaining gaps. Next: Chapter 2, then the remainder of the foundations before advanced volumes. This supersedes the older continuation priorities below. Shared glossary data, explicit definition anchors, optional notes and summary now render across web and static editions. All 18 replaced Chapter 1 questions remain in the historical archive.
+
 ## December 10 · Round 2: foundations question banks and navigation (branch editorial/foundations-round-2)
 
 - **Deployment of round 1.** PR #6 merged into main (6d196bc). The live site serves offline cache edition-8, so the round-1 release is deployed. Download checksums were not compared against the live files because this session cannot reach github.io directly.

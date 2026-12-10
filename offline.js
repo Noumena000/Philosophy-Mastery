@@ -1,7 +1,7 @@
 // Bump after any change to an asset so a complete edition is installed atomically.
-const cacheName = "philosophy-mastery-edition-9";
+const cacheName = "philosophy-mastery-edition-10";
 const assets = ["./index.html", "./styles.css", "./lessons.js", "./advanced-lessons.js",
-  "./learning-tools.js", "./curriculum.js", "./revisions.js", "./rewrites.js", "./editorial.js", "./editorial-logic.js", "./experiments.js", "./study.js", "./app.js"];
+  "./learning-tools.js", "./curriculum.js", "./revisions.js", "./rewrites.js", "./editorial.js", "./editorial-logic.js", "./experiments.js", "./study.js", "./textbook.js", "./app.js"];
 const shell = new URL("./index.html", self.registration.scope).href;
 const assetURLs = new Set(assets.map(file => new URL(file, self.registration.scope).href));
 self.addEventListener("install", event => event.waitUntil(caches.open(cacheName)

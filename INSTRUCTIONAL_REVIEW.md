@@ -1,5 +1,7 @@
 # Instructional review register
 
+Current December 10 textbook increment: 57 chapters, 489 active questions and 212 archived questions; foundations has 215 active questions. Chapter 1 has 2,256 narrative words, 18 active questions and 33 archived items, plus a separate summary and optional notes. This supersedes earlier counts below; see the leading EDITORIAL_REVIEW.md entry for the current continuation and evidence.
+
 Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 466 active questions and 121 archived historical items after the foundational, Volume II, and opening-chapter scaffolding increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
 
 This register covers the public curriculum in [curriculum.js](curriculum.js). Counts include instructional prose and keyed assessment items. The source column records the presence of a guided primary reading, and the figure column records chapter figures or the three integrated modeling experiments. Internal editorial review is distinct from independent review, which remains outstanding. See [completion inventory](COMPLETION.md) and [verification record](TEST_REPORT.md) for cross-course coverage and unresolved requirements.

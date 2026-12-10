@@ -2565,4 +2565,135 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     }
   }
   // END navigation separated from references
+  // BEGIN textbook benchmark intro-01 · December 10, 2026
+  {
+    const chapter = revisions['intro-01'];
+    window.PHILOSOPHY_PRE_TEXTBOOK = window.PHILOSOPHY_PRE_TEXTBOOK || {};
+    window.PHILOSOPHY_PRE_TEXTBOOK['intro-01'] = JSON.parse(JSON.stringify(chapter));
+    chapter.sections[0][1][0] = "An old friend reminds you of a promise you would rather forget. You remember making it; there is no dispute about the words you used. Yet a question remains: why should something you said last week govern what you do today? Perhaps your friend relied on you. Perhaps you freely undertook an obligation. Or perhaps the promise should give way to something more important. Knowing what happened does not yet tell us what to make of it.";
+    chapter.sections[0][1][1] = "Similar puzzles arise elsewhere. We see the world every day, but what justifies our belief that it exists independently of us? We think of ourselves as the same people we were years ago, although our bodies, projects and beliefs have changed. Philosophy often begins where familiarity outruns understanding. Additional facts may help, but we also need to examine what we mean and which reasons support our answers.";
+    chapter.sections[2][1][1] = "Almost everything about you changes over time, yet you still think you are the same person. What makes that so? Having the same body, remembering the same experiences, or maintaining some other connection? Metaphysics investigates the nature of reality, including what it means for something to persist through change. The problem of personal identity asks what makes a person the same person over time. Questions about time, causation, existence and possibility also belong to metaphysics.";
+    chapter.sections[2][1][2] = "Someone guesses the right answer to a hard question. The belief is true, but we hesitate to call a lucky guess knowledge. What separates knowing from merely being right? Epistemology studies knowledge and justified belief, including their sources and limits. The question gets sharper when we notice how much of what we believe rests on other people, memory or perception.";
+    chapter.sections[2][1][3] = "If all human beings are mortal and Socrates is a human being, then Socrates is mortal. What matters about this familiar example is that the conclusion must be true if the premises are true. The premises are the claims offered as reasons; the conclusion is the claim they support. Logic studies these relationships between claims and the standards for judging reasoning. It helps us distinguish whether a conclusion follows from whether it happens to be true.";
+    chapter.sections[2][1][4] = "When is it right to keep a promise despite the cost? What makes a life good? Ethics investigates moral value, right action and the good life. Three familiar areas help organize its questions, although their boundaries are disputed. Normative ethics asks about standards of right action and goodness. Applied ethics investigates particular moral questions, such as what informed consent requires. Metaethics asks about the nature and status of morality, including whether moral judgments can be true or false. Political philosophy examines shared institutions: when is authority legitimate, and what does justice demand of a society?";
+    chapter.sections[3][1][0] = "We can watch philosophy at work in Plato's Euthyphro. Socrates meets Euthyphro outside an Athenian court. Socrates faces an accusation of impiety, or disrespect toward the gods; Euthyphro has come to prosecute his own father. Piety here means religiously appropriate conduct or devotion, although precisely what makes conduct appropriate is the question at issue. Euthyphro is confident that he understands it well enough to justify his unusual decision.";
+    chapter.sections[3][1][2] = "After an earlier proposal about what the gods love runs into the problem of divine disagreement, Euthyphro proposes that the pious is what all the gods love (9e). Socrates asks: do the gods love the pious because it is pious, or is it pious because the gods love it (10a)? The two options reverse the direction of explanation. In the first, piety explains the gods' love. In the second, the gods' love explains piety. These are claims about what makes something the way it is, not necessarily about which event happens earlier.";
+    chapter.sections[5][1][1] = "Someone might say that promises generally ought to be kept because others reasonably rely on them. An argument, in the philosophical sense, offers reasons in support of a conclusion. Here reliance supplies the reason and the obligation to keep a promise is the conclusion. Is reliance really what gives promises their force? Can it explain a promise that no one acts on? These questions invite the argument's defender to explain the connection more fully.";
+    chapter.vocabularyIntroductions = {
+      'Philosophy': 'Philosophy is the systematic',
+      'Metaphysics': 'Metaphysics investigates',
+      'Personal identity': 'personal identity asks',
+      'Epistemology': 'Epistemology studies',
+      'Logic': 'Logic studies',
+      'Ethics': 'Ethics investigates',
+      'Normative ethics': 'Normative ethics asks',
+      'Applied ethics': 'Applied ethics investigates',
+      'Metaethics': 'Metaethics asks',
+      'Political philosophy': 'Political philosophy examines',
+      'Aesthetics': 'aesthetics (art',
+      'Philosophy of mind': 'philosophy of mind (consciousness',
+      'Philosophy of language': 'philosophy of language (meaning',
+      'Piety': 'Piety here means',
+      'Descriptive questions': 'Descriptive questions ask',
+      'Conceptual questions': 'Conceptual questions ask',
+      'Normative questions': 'Normative questions ask',
+      'Argument': 'argument, in the philosophical sense',
+      'Conceptual analysis': 'Conceptual analysis asks',
+      'Counterexample': 'counterexample: a case',
+      'Thought experiment': 'thought experiment is an imagined',
+      'Intellectual humility': 'Intellectual humility means'
+    };
+    chapter.textbookNotes = [
+      { section: 3, title: 'Philosopher profile · Plato and the voice of Socrates', prose: [
+        'Plato (c. 427–347 BCE) wrote dialogues in which philosophy unfolds through exchanges between speakers. Socrates, his teacher, left no philosophical writings of his own. The Socrates we meet here is a character in a work by Plato: we should distinguish what the dialogue presents from what we can establish about the historical person.',
+        'That literary form matters. A speaker can offer a proposal that the discussion later unsettles. Reading a dialogue requires following who accepts which claim, rather than treating every speech as a statement of Plato’s own doctrine.'
+      ] },
+      { section: 5, title: 'Key distinction · A sign and an explanation', prose: [
+        'A prize may help us recognize an excellent performance without making it excellent. Likewise, agreement about which actions are pious need not settle what piety consists in. Socrates seeks an explanatory account, not merely a dependable way to pick out examples. This distinction does not show that recognition is useless; it shows that recognition and explanation do different jobs.'
+      ] },
+      { section: 6, title: 'Objection and reply · Is criticism enough?', prose: [
+        'An objection: finding faults in answers is a modest achievement if philosophy promises wisdom about living. We may still have to act before we possess a satisfactory theory.',
+        'A reply: criticism can remove a misleading reason for acting and identify what a better account must explain. That is useful, but it does not supply the missing positive guidance. A fair assessment asks both what a criticism establishes and what constructive work remains. Chapter 2 takes up the relation between examination and living well.'
+      ] }
+    ];
+    chapter.summary = [
+      'Philosophy examines fundamental questions by making possible answers answerable to reasons. Its branches overlap: a question about a promise can concern what it is, how we know it was made, and whether it ought to be kept. Describing a practice, explaining a concept and justifying an action are connected tasks, but success at one does not automatically settle the others.',
+      'The Euthyphro shows how an apparently adequate answer can conceal a further question about explanation. An example is not yet a general account; a reliable sign is not necessarily what makes a thing the kind of thing it is. Arguments, counterexamples and thought experiments help us test such accounts. Identifying a precise failure can advance inquiry while leaving the final answer open.'
+    ];
+    chapter.primaryReading = {
+      citation: 'Plato, Euthyphro 5d–6e, 9e–11b; H. N. Fowler translation (1914), numbered text. Begin at 5d–6e for the request for a definition, then compare 10a–11b for the direction of explanation.',
+      url: 'https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg001.perseus-eng2:5/'
+    };
+    chapter.readingAnalysis = 'At 5d–6e, distinguish Euthyphro’s example from the general feature Socrates asks him to identify. At 9e, notice that the proposal concerns all the gods: the next objection therefore needs more than divine disagreement. At 10a–11b, follow the contrast between being loved and what explains that response. The judge-and-prize comparison in this chapter is a modern illustration, not an example taken from Plato. Consider whether the argument shows that the proposal cannot pick out pious acts, or that it fails to explain their piety. The single-answer review questions below let you test that distinction. Fowler and Jowett use older English; “holy” translates the term discussed here as “pious.” The numbers and letters are standard Stephanus references, which let you locate a passage across translations.';
+    chapter.references = [
+      ['Plato, Euthyphro 5d–6e and 9e–11b (primary; Fowler, 1914; numbered text)', chapter.primaryReading.url],
+      ['Plato, Euthyphro (primary; Benjamin Jowett; older English, without standard passage numbers)', 'https://www.gutenberg.org/ebooks/1642'],
+      ['Aristotle, Metaphysics I.2, 982b (primary; W. D. Ross translation; online text uses Part 2)', 'https://classics.mit.edu/Aristotle/metaphysics.1.i.html'],
+      ['Bertrand Russell, The Problems of Philosophy (1912), chapter XV, “The Value of Philosophy” (primary)', 'https://www.gutenberg.org/ebooks/5827'],
+      ['Paul Woodruff, “Plato’s Shorter Ethical Works,” §§2–3 and 13 (secondary; Stanford Encyclopedia of Philosophy)', 'https://plato.stanford.edu/entries/plato-ethics-shorter/']
+    ];
+    const mk = (slug, section, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: 'intro-01-ed3-' + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty: section < 4 ? 'foundational' : 'intermediate', cumulative, cross: cumulative
+    });
+    const fresh = [
+      mk('promise', 0, 'Philosophical questions', 'You know exactly what was said when a promise was made. Which further question asks about its moral force?', 1,
+        ['Did the hearer remember the words accurately?', 'Why should that undertaking govern what happens now?', 'How did the speaker acquire the habit of promising?', 'What consequences followed when similar promises were broken?'],
+        ['This checks the evidence for what was said, rather than why it obligates.', 'This seeks the grounds of an obligation beyond establishing that the promise occurred.', 'A history of learning explains a practice without yet justifying its authority.', 'These facts may inform moral judgment, but the question itself describes outcomes.'], 'Separate establishing an event from explaining its authority.'),
+      mk('wonder', 0, 'Wonder and inquiry', 'What makes the familiar promise puzzling in the opening of this chapter?', 2,
+        ['The words have acquired an unfamiliar meaning.', 'The speaker has forgotten the original conversation.', 'The event is clear but its binding force needs explanation.', 'The hearer and speaker remember different commitments.'],
+        ['The opening stipulates agreement about the words rather than a linguistic change.', 'The speaker remembers making the promise; the puzzle concerns its present authority.', 'Familiarity with making promises can coexist with uncertainty about why they obligate.', 'A disagreement over the facts would pose a different problem from this one.'], 'Identify what the opening leaves unsettled.'),
+      mk('traditions', 1, 'Historical comparison', 'Two traditions discuss the self. What is the best starting point for comparing their arguments?', 0,
+        ['Establish what each question means in its own setting.', 'Translate their key terms using a single shared definition.', 'Arrange their answers as stages of one historical problem.', 'Compare their conclusions before considering their premises.'],
+        ['Context helps establish whether similar words actually address a sufficiently shared question.', 'A common definition may erase the very differences the comparison should investigate.', 'A single developmental story needs historical evidence rather than being assumed beforehand.', 'Similar conclusions can rest on different reasons and serve different philosophical purposes.'], 'Consider what must be established before calling two views rivals.'),
+      mk('identity', 2, 'Metaphysics', 'Which investigation primarily concerns personal identity in the metaphysical sense introduced here?', 3,
+        ['Whether it is fair to punish a changed person.', 'How reliably a witness remembers someone’s appearance.', 'Which neural processes allow recognition of a familiar face.', 'What makes someone persist as one person through change.'],
+        ['This asks about justified treatment, though an account of identity may inform it.', 'This concerns the reliability of evidence about a person rather than their persistence.', 'This investigates recognition mechanisms, which differ from what constitutes being the same person.', 'This asks what persistence consists in, one of the metaphysical questions introduced here.'], 'Distinguish persistence from recognizing or treating a person.'),
+      mk('knowledge', 2, 'Epistemology', 'A guess happens to be correct. Which question targets the epistemological puzzle?', 1,
+        ['Was the person fortunate to receive that question?', 'What is missing that would turn being right into knowing?', 'Should the person receive credit for the correct answer?', 'How often does this person guess correctly on similar tasks?'],
+        ['This asks about good fortune in receiving a question, rather than the status of belief.', 'The puzzle concerns what knowledge requires beyond arriving at a true belief by luck.', 'Credit and fairness concern evaluation of treatment, rather than directly defining knowledge.', 'Frequency supplies evidence about performance but does not itself state the knowledge question.'], 'Focus on the status of the belief.'),
+      mk('logic', 2, 'Logic', 'The chapter’s mortality example illustrates which question about a deductive argument?', 0,
+        ['Could its premises be true while its conclusion is false?', 'Does its conclusion describe an actual state of affairs?', 'What observation first led someone to accept its premises?', 'Does its conclusion explain why its premises are true?'],
+        ['This tests whether the reasons guarantee the conclusion, the relation illustrated by the example.', 'Truth matters, but a true conclusion can also be supported by defective reasoning.', 'The origin of a belief differs from whether a conclusion follows from it.', 'An argument supports its conclusion; it need not explain its own premises in reverse.'], 'Distinguish the connection between claims from their separate truth.'),
+      mk('ethics', 2, 'Branches of ethics', 'Which pair best distinguishes normative ethics from metaethics?', 2,
+        ['What people approve; what their approval causes.', 'What consent requires; how hospitals record consent.', 'What makes conduct right; whether moral judgments can be true.', 'What counts as knowledge; whether thoughts depend on brains.'],
+        ['Both questions describe moral psychology rather than distinguish ethical standards from their status.', 'The first is applied ethics; the second describes an institutional practice rather than metaethics.', 'The first asks about standards of conduct and the second about moral judgments themselves.', 'These concern epistemology and philosophy of mind, rather than the requested ethical distinction.'], 'Ask whether the issue concerns a standard or the status of morality.'),
+      mk('definition', 3, 'Examples and definitions', 'Why does Socrates ask for more after Euthyphro names his own prosecution as a pious action?', 1,
+        ['He needs evidence that the prosecution actually occurred.', 'He seeks what the proposed example shares with other pious acts.', 'He wants a less controversial example before discussing piety.', 'He needs to establish whether the gods know about the case.'],
+        ['The philosophical request is for an account of piety, not verification of a court event.', 'A particular example does not yet identify what makes the whole class pious.', 'A less controversial example could still leave the general question about piety unanswered.', 'Divine awareness is not the missing element in the request for a general account.'], 'Compare identifying an instance with explaining a kind.'),
+      mk('direction', 3, 'Direction of explanation', 'A judge gives a prize because a performance is excellent. What does the example distinguish?', 3,
+        ['A performance’s artistic merit from its moral worth.', 'An early assessment from a later correction of it.', 'A sincere judgment from a judgment made for advantage.', 'A response to excellence from what makes it excellent.'],
+        ['The example does not compare artistic merit with moral worth; it examines explanation.', 'No correction is described; the difference is explanatory rather than a change of verdict.', 'The judge’s sincerity is not in dispute; even accurate recognition leaves a further question.', 'The award responds to the quality, so receiving it need not constitute that quality.'], 'Identify the job done by the award in the explanation.'),
+      mk('scope', 3, 'Limits of an objection', 'Euthyphro accepts that the gods love pious acts because they are pious. Which conclusion does Socrates then press?', 0,
+        ['Being loved describes a response rather than explaining piety.', 'Divine disagreement prevents us from identifying pious actions.', 'Piety is whatever the best human judge approves of.', 'The gods love those acts because their commands create piety.'],
+        ['Given the accepted direction, the response depends on the piety it was supposed to explain.', 'The proposal at this point concerns all the gods, so disagreement is not this objection.', 'A difficulty for divine approval does not establish human approval as the correct account.', 'This reverses the explanation Euthyphro has just accepted rather than following from it.'], 'Track the explanation accepted in this stage of the exchange.'),
+      mk('types', 4, 'Kinds of question', 'Which question asks about a concept rather than a frequency or a moral verdict?', 2,
+        ['How often do people keep promises to strangers?', 'When is it permissible to break a promise to a stranger?', 'What distinguishes a promise from a prediction?', 'Which words do speakers use most often when making promises?'],
+        ['A frequency describes a pattern of conduct rather than what constitutes a promise.', 'This asks for a moral standard governing conduct, a normative question.', 'This investigates what makes an undertaking a promise rather than another kind of speech.', 'Common wording is evidence about usage, but its frequency does not itself define promising.'], 'Separate the nature of an act from its incidence or permissibility.'),
+      mk('approval', 4, 'Facts and moral reasons', 'A speaker infers that a practice is right because most people approve of it. What would address the gap identified in the chapter?', 3,
+        ['A larger survey confirming the strength of that approval.', 'A history showing why the practice became popular.', 'A description of the social effects of expressing approval.', 'An argument for treating approval as a source of moral authority.'],
+        ['This strengthens the descriptive claim but leaves the link to rightness undefended.', 'A causal history explains the approval without yet justifying what people approve.', 'Effects may matter morally, but they need a defended connection to the claimed verdict.', 'This addresses the missing moral connection, though its conclusion would still need evaluation.'], 'Distinguish strengthening a premise from defending the connection.'),
+      mk('science', 4, 'Philosophy and science', 'Research links pain experiences with neural activity. Which issue remains conceptually distinct from establishing that link?', 1,
+        ['Which brain regions show the strongest measured association.', 'Whether the experience is identical to the associated activity.', 'How the association varies with different forms of treatment.', 'Whether the pattern recurs when the study is repeated.'],
+        ['This refines the empirical description of the association rather than interpreting identity.', 'Correlation and identity are different claims; interpreting their relation requires further argument.', 'Variation with treatment is an empirical question that could inform later philosophical reasoning.', 'Replication tests the reliability of the finding, not whether an association constitutes identity.'], 'Ask what a correlation establishes and what identity would add.'),
+      mk('counterexample', 5, 'Testing an account', 'Someone defines courage as absence of fear. A frightened rescuer acts courageously. If the case is accepted, what is wrong with the definition?', 0,
+        ['It excludes a case that should count as courage.', 'It includes a case that should count as cowardice.', 'It mistakes public recognition for the cause of courage.', 'It confuses a prediction about conduct with a promise.'],
+        ['The rescuer has courage without the condition the definition says courage requires.', 'That would require absence of fear without courage, a different kind of counterexample.', 'Recognition and explanatory direction matter elsewhere, but no public praise figures in this case.', 'The promise comparison illustrates a different conceptual distinction from courage and fear.'], 'Check which feature the rescuer has and which is absent.'),
+      mk('memories', 5, 'Thought experiments', 'You continue to exist while another person has memories indistinguishable from yours. What does the imagined case directly put under pressure?', 2,
+        ['The proposal that memories can provide evidence of identity.', 'The proposal that bodily continuity contributes to persistence.', 'The proposal that matching memories suffice for being you.', 'The proposal that people remember earlier experiences imperfectly.'],
+        ['Evidence can be useful without being sufficient; the case targets the stronger identity claim.', 'The case does not by itself establish or defeat the role of bodily continuity.', 'The duplication challenges treating matching memories as enough to establish numerical identity.', 'The thought experiment stipulates matching memories rather than investigating ordinary memory errors.'], 'Identify the account tested by adding the second person.'),
+      mk('progress', 6, 'Progress through criticism', 'A counterexample defeats a proposed account of courage. Which achievement can the critic claim without offering a replacement?', 1,
+        ['The critic’s preferred rival has gained a successful proof.', 'Later accounts must answer this case or dispute its description.', 'Courage has been shown to resist any general explanation.', 'The remaining accounts have equal support after this result.'],
+        ['A rival might share other defects; refuting one proposal does not establish another.', 'The criticism identifies an explanatory demand that later proposals must take seriously.', 'A local failure does not show that general explanation is impossible in principle.', 'Untested accounts can differ in support; this objection does not equalize their merits.'], 'Separate a constraint on future answers from a finished answer.'),
+      mk('humility', 6, 'Intellectual humility', 'Which response best illustrates the intellectual humility defended in the chapter?', 3,
+        ['Give rival positions equal weight whenever their supporters disagree.', 'Withhold judgment until the whole philosophical community reaches agreement.', 'Accept one’s inherited view until someone conclusively disproves it.', 'Defend the better-supported view while remaining open to objections.'],
+        ['Disagreement does not establish equal support; humility still permits comparative evaluation.', 'Agreement may remain unavailable even where there are good reasons to prefer a position.', 'Inherited confidence can itself need justification rather than shifting the burden entirely to critics.', 'Acknowledging limits is compatible with judgment and a willingness to revise its grounds.'], 'Consider how openness to correction relates to giving reasons.'),
+      mk('praise', 7, 'Cumulative application', 'A critic says public praise constitutes courage. Which case most directly challenges that claim?', 0,
+        ['An unobserved rescue undertaken despite fear for a worthy end.', 'A courageous rescue that receives widespread public admiration.', 'A newspaper report that correctly describes a rescue as courageous.', 'A change in public opinion about whether a rescue occurred.'],
+        ['If this is courage without praise, praise cannot be a necessary constitutive feature.', 'Courage together with praise is compatible with the account and therefore does not defeat it.', 'Accurate recognition can coexist with courage without explaining what makes the act courageous.', 'Changing beliefs about whether an event occurred does not directly separate courage from praise.'], 'Look for a case that separates the proposed property from the response.', true)
+    ];
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...chapter.checks];
+    chapter.checks = fresh;
+  }
+  // END textbook benchmark intro-01
 })();

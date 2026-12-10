@@ -1,0 +1,73 @@
+// Shared vocabulary data and explicit introduction matching for every edition.
+(() => {
+  "use strict";
+  const terms = [
+    ["Philosophy","Reasoned inquiry into fundamental questions about reality, knowledge, reasoning and value.","intro-01"],
+    ["Metaphysics","The study of fundamental features of reality, including existence, identity and possibility.","intro-01"],
+    ["Epistemology","The study of knowledge, justified belief and their sources and limits.","intro-01"],
+    ["Logic","The study of inference and the standards by which reasoning is evaluated.","intro-01"],
+    ["Normative ethics","The study of standards of right action, goodness and moral obligation.","intro-01"],
+    ["Applied ethics","The philosophical investigation of particular moral questions and practices.","intro-01"],
+    ["Metaethics","The study of the nature, meaning and status of moral judgments and properties.","intro-01"],
+    ["Political philosophy","The philosophical study of political authority, legitimacy, justice and freedom.","intro-01"],
+    ["Aesthetics","The philosophical study of art and aesthetic experience and value.","intro-01"],
+    ["Philosophy of mind","The study of the nature of mental phenomena, including consciousness.","intro-01"],
+    ["Philosophy of language","The study of meaning, reference and linguistic communication.","intro-01"],
+    ["Piety","In the context of Plato's Euthyphro, religiously appropriate conduct or devotion; its nature is disputed in the dialogue.","intro-01"],
+    ["Descriptive questions","Questions about what is the case.","intro-01"],
+    ["Conceptual questions","Questions about the meaning, structure or application of concepts.","intro-01"],
+    ["Normative questions","Questions about what ought to be the case or what is justified or valuable.","intro-01"],
+    ["Conceptual analysis","Investigation of the meaning, structure or conditions of application of a concept.","intro-01"],
+    ["Counterexample","A case that falsifies a universal claim or exposes a problem in a proposed account.","intro-01"],
+    ["Thought experiment","An imagined scenario designed to investigate a philosophical question.","intro-01"],
+    ["Intellectual humility","Recognition of the limits of one's knowledge and openness to rational correction.","intro-01"],
+    ["Ethics","The philosophical study of morality, right action, value and the good life.","intro-01"],
+    ["Argument","A set of claims offered as reasons for a conclusion.","intro-01"],
+    ["Personal identity","The philosophical problem of what makes a person the same person over time.","intro-01"],
+    ["Abduction", "Reasoning that favors a hypothesis because of its comparative explanatory merits.", "intro-04"],
+    ["Accessibility relation", "A binary relation determining which points count as alternatives to a world in a Kripke model.", "adv-logic-04"],
+    ["Autonomous authorization", "Permission given through an appropriately informed and voluntary exercise of choice.", "adv-bioethics-01"],
+    ["Countermodel", "A model satisfying the premises and falsifying the conclusion under the specified semantics.", "adv-logic-01"],
+    ["Deductive validity", "The impossibility, relative to the intended interpretation, of all premises being true and the conclusion false.", "adv-logic-01"],
+    ["Discharge", "A proof operation that closes an assumption's scope while licensing a conclusion that accounts for its dependency.", "adv-logic-02"],
+    ["Empirical adequacy", "Correct representation of observable phenomena in the relevant sense of an account such as constructive empiricism.", "adv-science-01"],
+    ["Epistemic injustice", "A wrong affecting someone in their capacity as a knower. Testimonial and hermeneutical injustice are prominent examples.", "adv-socialep-01"],
+    ["Error theory", "In metaethics, a family of views holding that ordinary moral judgments aim to state truths yet systematically fail in the relevant respect.", "adv-metaethics-01"],
+    ["Explosion", "The property of a consequence relation in which a contradictory pair entails an arbitrary conclusion.", "adv-logic-05"],
+    ["Grounding", "A proposed relation of metaphysical dependence through which a fact obtains in virtue of others.", "adv-metaphysics-01"],
+    ["Immanent critique", "A criticism that locates pressure within the commitments and practices of the standpoint under investigation.", "adv-kant-02"],
+    ["Implicature", "Something communicated beyond what is said, often inferred from the speaker's choice among relevant utterances.", "adv-language-01"],
+    ["Internal point of view", "Hart's standpoint of those who use rules as standards for action and criticism.", "adv-law-01"],
+    ["Metatheoretical completeness", "The property that every consequence licensed by a specified semantics is derivable in the calculus.", "adv-logic-01"],
+    ["Metatheoretical soundness", "The property that every derivability claim in the calculus expresses a genuine entailment under the specified semantics.", "adv-logic-01"],
+    ["Pro tanto reason", "A genuine consideration in favor of something that may be outweighed by competing considerations.", "adv-method-01"],
+    ["Quantifier scope", "The syntactic region in which a quantifier binds occurrences of its variable.", "adv-logic-03"],
+    ["Reflective equilibrium", "Mutual adjustment of judgments, principles and, on wide accounts, background theories to achieve considered coherence.", "adv-method-03"],
+    ["Rule of recognition", "On Hart's theory, the fundamental social rule supplying the criteria for recognizing valid law in a system.", "adv-law-01"],
+    ["Safety", "An anti-luck condition under which the same way of forming a belief does not easily lead to false belief in nearby cases.", "adv-epistemology-01"],
+    ["Sound argument", "A deductively valid argument whose premises are actually true.", "intro-04"],
+    ["Supervenience", "A family of covariation theses under which differences of one kind require differences in a specified base.", "adv-metaphysics-01"],
+    ["Underdetermination", "The condition in which a given body or class of evidence is compatible with more than one theory.", "adv-science-01"]
+  ];
+  function introductions(chapter, prose, seen) {
+    const anchors = chapter.vocabularyIntroductions || {};
+    const hits = [];
+    for (const term of terms.filter(t => t[2] === chapter.id)) {
+      if (seen.has(term[0]) || !anchors[term[0]]) continue;
+      // An editor selects the defining phrase, not the first incidental mention.
+      const anchor = anchors[term[0]];
+      const index = prose.toLowerCase().indexOf(anchor.toLowerCase());
+      if (index < 0) continue;
+      hits.push({ index, text: prose.slice(index, index + term[0].length), term });
+    }
+    hits.sort((a,b) => a.index - b.index || b.text.length - a.text.length);
+    let end = -1;
+    return hits.filter(hit => {
+      if (hit.index < end) return false;
+      end = hit.index + hit.text.length;
+      seen.add(hit.term[0]);
+      return true;
+    });
+  }
+  window.PHILOSOPHY_TEXTBOOK = { terms, introductions };
+})();
