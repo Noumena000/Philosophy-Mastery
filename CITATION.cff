@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this textbook, please cite it as below."
+title: "Philosophy Mastery"
+abstract: "A free, seven-volume philosophy textbook library for advanced independent study, with optional foundational refreshers and untimed multiple-choice practice. Development edition."
+authors:
+  - family-names: "Moss"
+    given-names: "Benjamin"
+repository-code: "https://github.com/Noumena000/Philosophy-Mastery"
+url: "https://noumena000.github.io/Philosophy-Mastery/"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - philosophy
+  - textbook
+  - open educational resource
