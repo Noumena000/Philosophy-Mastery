@@ -26,6 +26,7 @@ The global historical survey remains an orientation, not a verified comparative 
 - `tests/textbook_browser.py`: passes at 390/1280 pixels in both themes; all 22 definitions work with Enter/Space/Escape, controls retain focus, notes open, glossary filters/no-results work, static exports have matching bold terms/glossary/notes/summary, and a replaced Chapter 1 question remains visible in the records archive.
 - Axe-core automated WCAG 2/2.1 A/AA checks: no violations in eight chapter/glossary × theme × viewport combinations, with definitions and notes expanded. This is not a manual accessibility certification. Desktop light and phone dark opening screenshots visually inspected.
 - All seven volume HTML/tagged PDF/EPUB sets plus individual Chapter 1 rebuilt and validated for EPUB packaging, spine and internal links, matching HTML/PDF, and PDF tagging. Fourteen volume downloads and SHA256SUMS updated. The service worker cache version includes the shared vocabulary asset.
+- Native-print follow-up: a real Chromium print-media check found that closed supporting notes were omitted by the web reader. Added beforeprint/afterprint handling that opens those notes for printing and restores their prior state. The benchmark browser test covers this behavior; all seven generated HTML sources remain byte-identical to the validated builds, so their PDF/EPUB downloads are unchanged.
 - Publication/deployment verification is recorded separately in DEPLOYMENT_VERIFICATION.json. Do not infer deployed success from local checks or a commit alone.
 
 ### Next substantive work

@@ -342,6 +342,17 @@
     }
   }
 
+  let printNotes = [];
+  window.addEventListener("beforeprint", () => {
+    if (printNotes.length) return;
+    printNotes = [...document.querySelectorAll(".textbook-note details:not([open])")];
+    printNotes.forEach(note => { note.open = true; });
+  });
+  window.addEventListener("afterprint", () => {
+    printNotes.forEach(note => { note.open = false; });
+    printNotes = [];
+  });
+
   function chapterSummary(chapter, parent, level = "h2") {
     if (!chapter.summary) return;
     heading("Chapter summary", parent, level);
