@@ -127,8 +127,9 @@ The regression suite checks every chapter/section route and the existing learnin
 ### intro-10 · Skepticism and Certainty
 
 - **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
-- **Current inventory:** 3781 prose words; 20 active questions; 4 archived items.
+- **Current inventory:** 5262 prose words (textbook-first revision, December 10); 20 active questions; 4 archived items.
 - **Initial deficiencies:** 542 words and four active questions; compressed closure, Cartesian method and contextualism.
+- **Textbook-first revision (December 10):** Prose rewritten as connected exposition in the plain register, same eight sections and questions; earlier text kept in PHILOSOPHY_PRE_TEXTBOOK. Attributions were checked against SEP closure, contextualism and ancient-skepticism entries and the Fieser Moore excerpt; unsupported Moore details were removed. Descartes passages, transmission-failure and hinge-reading attributions, Alston and Wittgenstein wording remain unverified against the primary and secondary sources. Chapter is longer than its neighbors and may need trimming.
 - **Content reviewed / corrections:** Read final overlay and active questions. Develops historical Pyrrhonian and Cartesian approaches, stages of methodological doubt, limited scope of cogito, qualified epistemic closure and skeptical modus tollens, relevant alternatives and closure rejection, Moore's actual demonstration versus contemporary reversal, transmission of warrant, contextualism versus subject-sensitive invariantism, hinge epistemology and regress. Identifies disputed premises, objections, and differences between epistemic and psychological certainty.
 - **Primary-source verification:** Consulted Haldane/Ross Meditation I, Moore's concluding proof and three conditions for proof in Fieser's HTML excerpt, and his later clarification; consulted SEP Skepticism and Epistemic Closure. Other primary texts and all supplementary links not independently verified in full; no translated or copyrighted passages reproduced.
 - **Assessment work:** 20 new explained single-answer questions; four previously active objects retired unchanged.

@@ -165,10 +165,8 @@ test("foundational argument lesson introduces examples before symbols and does n
 
 test("opening lessons build from a concrete question to examples, interpretation and cumulative application", () => {
   const a = chapters.find(c => c.id === "intro-01"), b = chapters.find(c => c.id === "intro-02");
-  assert.ok(a.sections[0][0].startsWith("Start here"));
-  assert.ok(b.sections[0][0].startsWith("Start here"));
-  assert.ok(a.sections[2][1].join(" ").includes("Epistemology studies knowledge"));
-  assert.ok(b.sections[2][1].join(" ").includes("Intellectual humility means"));
+  // The textbook-first rewrites replaced the "Start here" scaffolding prose, so wording is no longer pinned.
+  // What must survive is structure, practice progression and the preserved assessment history.
   for (const c of [a,b]) {
     assert.ok(c.checks.length >= 15);
     assert.ok(c.checks.every((q,i)=>i===0 || c.checks[i-1].section<=q.section));
@@ -185,9 +183,6 @@ test("opening lessons build from a concrete question to examples, interpretation
 
 test("foundational methods chapter teaches conditions and method selection without premature symbolic logic", () => {
   const c=chapters.find(c=>c.id==="intro-03");
-  assert.ok(c.sections[0][0].startsWith("Start here"));
-  assert.ok(c.sections[1][1].join(" ").includes("A necessary condition is something required"));
-  assert.ok(c.sections[1][1].join(" ").includes("A sufficient condition is something enough"));
   assert.ok(c.sections[3][1].join(" ").includes("reflective equilibrium"));
   assert.ok(c.sections.flat(2).every(t=>!/[→¬∧∨⊨⊢∀∃]/.test(t)));
   assert.ok(c.checks.every(q=>![q.question,...q.options,...q.feedback,q.hint].some(t=>/[→¬∧∨⊨⊢∀∃]/.test(t))));
@@ -201,16 +196,32 @@ test("foundational methods chapter teaches conditions and method selection witho
 
 test("Socratic method chapter builds a guided refutation and distinguishes its limits", () => {
   const c=chapters.find(c=>c.id==="intro-05");
-  assert.ok(c.sections[0][0].startsWith("Start here"));
-  assert.ok(c.sections[2][1].join(" ").includes("Here is a simplified reconstruction"));
-  assert.ok(c.sections[2][1].join(" ").includes("cannot all be true together"));
   assert.ok(c.sections[3][1].join(" ").includes("equivocation"));
   assert.ok(c.sections[5][1].join(" ").includes("aporia"));
   assert.ok(c.sections.flat(2).every(t=>!/[→¬∧∨⊨⊢∀∃]/.test(t)));
   assert.ok(c.checks.every((q,i)=>i===0||c.checks[i-1].section<=q.section));
   assert.ok(c.checks.some(q=>q.id==="intro-05-ed2-diagnosis"&&q.answer===2));
   assert.ok(c.checks.some(q=>q.cross&&q.cumulative));
-  assert.ok(c.references.some(r=>r[0].startsWith("Next step: Philosophical Thought")));
+  assert.ok(c.references.some(r=>/^Next (step|chapter): Philosophical Thought/.test(r[0])));
   const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
   for(const old of [...prior.checks,...prior.retiredChecks]) assert.deepEqual([...c.checks,...c.retiredChecks].find(q=>q.id===old.id),old);
+});
+
+test("skepticism chapter keeps its questions, section map and history through the textbook-first rewrite", () => {
+  const c = chapters.find(c => c.id === "intro-10");
+  const before = window.PHILOSOPHY_PRE_TEXTBOOK["intro-10"];
+  assert.equal(c.sections.length, 8);
+  assert.equal(before.length, c.sections.length);
+  assert.notDeepEqual(before, c.sections);
+  assert.equal(c.checks.length, 20);
+  assert.deepEqual(c.retiredChecks.map(q => q.id), ["intro-10-a", "intro-10-b", "intro-10-closure", "intro-10-context"]);
+  assert.ok(c.checks.every(q => q.section >= 0 && q.section < c.sections.length));
+  assert.ok(c.checks.every((q, i) => i === 0 || c.checks[i - 1].section <= q.section));
+  const text = c.sections.flatMap(s => s[1]).join(" ");
+  // Notation is defined before the argument that assesses it.
+  assert.ok(text.indexOf("Write Kp for") < text.indexOf("modus tollens"));
+  for (const term of ["modus ponens", "transmission", "contextualism", "hinge", "factive", "sensitive"]) {
+    assert.ok(text.includes(term), term);
+  }
+  assert.ok(c.references.some(r => r[0].startsWith("Next chapter: Rationalism and Empiricism")));
 });
