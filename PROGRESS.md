@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 10 · textbook-first Chapter 7
+
+- Rewrote intro-07 in six connected sections (3,355 prose words), beginning with ordinary perceptual experience and developing Descartes' wax example, illusion and sense-data, intentionalism and direct realism, hallucination and disjunctivism, and perceptual justification. Introduced specialized terminology in context; added a transition to Plato's Cave.
+- Isolated runtime evaluation confirmed that only intro-07 changed. All 16 active questions, four archived question objects, objectives, primary reading and six section indices were preserved; answer and feedback indexing checked.
+- Content committed to main (c01d153aa4da11ff7f269a820674a6b9ef371151). Full browser tests, live deployment verification, independent scholarly review and PDF/EPUB regeneration remain pending. Next: intro-08.
+
 ## December 9 · textbook-first Chapter 6
 
 - Rewrote intro-06 in six connected sections (3,322 prose words), developing the philosophical significance of imagination, kinds of possibility, Gettier's counterexamples, Thomson's trolley cases, epistemology of thought experiments and competing explanations. Retained the original lecturer and rescue examples, explained technical vocabulary in context, and connected the chapter to the discussion of perception in intro-07.
