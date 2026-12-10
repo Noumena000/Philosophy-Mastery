@@ -87,7 +87,9 @@
     ["Classical Logic — Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/entries/logic-classical/"],
     ["Logical Consequence — Stanford Encyclopedia of Philosophy (secondary)", "https://plato.stanford.edu/entries/logical-consequence/"],
     ["Bolzano's Logic — Stanford Encyclopedia of Philosophy (secondary)", "https://plato.stanford.edu/entries/bolzano-logic/"],
-    ["Conditionals — Stanford Encyclopedia of Philosophy (secondary)", "https://plato.stanford.edu/entries/conditionals/"],
+    ["Conditionals — Stanford Encyclopedia of Philosophy (secondary)", "https://plato.stanford.edu/entries/conditionals/"]
+  ],
+  "navigation": [
     ["Next chapter: Natural deduction and conditional proof", "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-02"]
   ],
   "visuals": [
@@ -554,6 +556,7 @@
       primaryReading: D.primaryReading,
       readingAnalysis: D.readingAnalysis,
       references: D.references,
+      navigation: D.navigation,
       visuals: D.visuals,
       retiredChecks: [...(previous.retiredChecks || []), ...previous.checks],
       checks: D.questions.map(q => ({

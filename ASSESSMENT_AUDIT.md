@@ -4,18 +4,17 @@ Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled 
 
 ## Whole bank
 
-- Active questions: 485 in 57 chapters.
-- Correct option is the unique longest: 335 (69.1%). If length were unrelated to correctness, roughly 123 (about 23%) would be expected.
-- Correct option at least 25% longer than every distractor: 256 (52.8%).
-- Absolute-language cue (correct option unqualified by absolutes while the distractors use them): 166.
-- Feedback lines under seven words (likely restating rather than explaining): 617 of 1940.
-- Source-order answer positions 0–4: 123 / 140 / 127 / 95 / 0. The reader shuffles display order per question ID, so this is informational.
+- Active questions: 489 in 57 chapters.
+- Correct option is the unique longest: 303 (62.0%). If length were unrelated to correctness, roughly 124 (about 23%) would be expected.
+- Correct option at least 25% longer than every distractor: 219 (44.8%).
+- Absolute-language cue (correct option unqualified by absolutes while the distractors use them): 153.
+- Feedback lines under seven words (likely restating rather than explaining): 540 of 1956.
+- Source-order answer positions 0–4: 119 / 150 / 132 / 88 / 0. The reader shuffles display order per question ID, so this is informational.
 
 ## By chapter (worst length cue first)
 
 | Chapter | Questions | Correct = unique longest | Expected by chance | ≥25% longer | Absolute cue | Short feedback |
 |---|---:|---:|---:|---:|---:|---:|
-| intro-08 | 18 | 18 | 4.5 | 14 | 8 | 21/72 |
 | adv-ancient-02 | 2 | 2 | 0.5 | 2 | 2 | 2/8 |
 | adv-kant-02 | 2 | 2 | 0.5 | 2 | 1 | 1/8 |
 | adv-chinese-01 | 2 | 2 | 0.5 | 2 | 1 | 4/8 |
@@ -28,8 +27,6 @@ Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled 
 | adv-ai-02 | 3 | 3 | 0.8 | 2 | 1 | 5/12 |
 | adv-math-01 | 2 | 2 | 0.5 | 1 | 0 | 0/8 |
 | adv-method-03 | 22 | 21 | 5.5 | 19 | 10 | 30/88 |
-| intro-11 | 17 | 16 | 4.3 | 13 | 8 | 26/68 |
-| intro-02 | 16 | 15 | 4 | 10 | 4 | 30/64 |
 | adv-metaethics-01 | 20 | 18 | 5 | 12 | 13 | 21/80 |
 | intro-07 | 16 | 14 | 4 | 13 | 7 | 27/64 |
 | adv-method-01 | 21 | 18 | 5.3 | 14 | 8 | 33/84 |
@@ -66,9 +63,12 @@ Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled 
 | adv-ancient-01 | 5 | 2 | 1.3 | 1 | 2 | 6/20 |
 | adv-socialep-01 | 5 | 2 | 1.3 | 1 | 2 | 9/20 |
 | adv-language-01 | 5 | 2 | 1.3 | 1 | 2 | 5/20 |
+| intro-02 | 18 | 6 | 4.5 | 0 | 2 | 0/72 |
 | adv-logic-05 | 3 | 1 | 0.8 | 1 | 0 | 5/12 |
 | adv-research-02 | 3 | 1 | 0.8 | 1 | 1 | 2/12 |
+| intro-08 | 19 | 6 | 4.8 | 0 | 3 | 0/76 |
 | adv-logic-02 | 19 | 6 | 4.8 | 3 | 0 | 17/76 |
+| intro-11 | 18 | 5 | 4.5 | 0 | 2 | 0/72 |
 | intro-03 | 20 | 4 | 5 | 0 | 3 | 0/80 |
 | adv-logic-03 | 5 | 1 | 1.3 | 0 | 0 | 8/20 |
 | adv-logic-01 | 22 | 1 | 5.5 | 0 | 2 | 0/88 |
