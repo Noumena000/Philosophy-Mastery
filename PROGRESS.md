@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 9 · textbook-first Chapter 4
+
+- Rewrote intro-04 in seven connected sections (2,886 prose words), developing the distinction between conviction and argument, implicit premises, deduction, conditionals, induction, abduction and the scope of objections. Introduced notation after ordinary-language reasoning and retained the small existing symbol set. Connected Aristotle, Hume and Peirce to the substantive philosophical discussion and ended with a transition to the Laches.
+- Isolated runtime evaluation confirmed that only intro-04 changed; all 19 active questions, 17 archived question objects, existing visual, objectives, primary reading and seven section indices remain unchanged. Checked answer and feedback indexing. Added the actual next-chapter link.
+- Content committed to main (6f011ddd9b3a5c41761f9281307cf5522a75e296). Browser tests, live deployment verification, independent scholarly review and PDF/EPUB regeneration remain pending. Next: intro-05.
+
 ## December 9 · textbook-first Chapter 3
 
 - Rewrote intro-03 in six connected sections (2,686 prose words), covering the relationship between questions and methods, conceptual analysis, necessary and sufficient conditions, thought experiments, reflective equilibrium and interpretation. Added the Ring of Gyges as a substantive historical example and a natural transition into Chapter 4.
