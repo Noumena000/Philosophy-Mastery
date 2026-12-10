@@ -198,3 +198,19 @@ test("foundational methods chapter teaches conditions and method selection witho
   const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
   for(const old of [...prior.checks,...prior.retiredChecks]) assert.deepEqual([...c.checks,...c.retiredChecks].find(q=>q.id===old.id),old);
 });
+
+test("Socratic method chapter builds a guided refutation and distinguishes its limits", () => {
+  const c=chapters.find(c=>c.id==="intro-05");
+  assert.ok(c.sections[0][0].startsWith("Start here"));
+  assert.ok(c.sections[2][1].join(" ").includes("Here is a simplified reconstruction"));
+  assert.ok(c.sections[2][1].join(" ").includes("cannot all be true together"));
+  assert.ok(c.sections[3][1].join(" ").includes("equivocation"));
+  assert.ok(c.sections[5][1].join(" ").includes("aporia"));
+  assert.ok(c.sections.flat(2).every(t=>!/[→¬∧∨⊨⊢∀∃]/.test(t)));
+  assert.ok(c.checks.every((q,i)=>i===0||c.checks[i-1].section<=q.section));
+  assert.ok(c.checks.some(q=>q.id==="intro-05-ed2-diagnosis"&&q.answer===2));
+  assert.ok(c.checks.some(q=>q.cross&&q.cumulative));
+  assert.ok(c.references.some(r=>r[0].startsWith("Next step: Philosophical Thought")));
+  const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
+  for(const old of [...prior.checks,...prior.retiredChecks]) assert.deepEqual([...c.checks,...c.retiredChecks].find(q=>q.id===old.id),old);
+});

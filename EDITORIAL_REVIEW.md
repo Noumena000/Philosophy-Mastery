@@ -66,14 +66,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-05 · The Socratic Method
 
-- **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
-- **Current inventory:** 2158 prose words; 15 active questions; 4 archived items.
-- **Initial deficiencies:** 448 words, generic examples, four questions.
-- **Content reviewed / corrections:** Read the final overlay and all active questions. Replaced with connected exposition of Laches, the search for definition, endurance, Nicias, elenchus, positive warrant and structured aporia; distinguishes ancient texts from contemporary formal reconstruction. Includes a comparison with Meno and Aristotle.
-- **Primary-source verification:** Checked numbered Laches text at 190d–193d and 194d–199e and SEP account of shorter ethical works; secondary references provided. Meno and Aristotle comparison references not separately link-verified in this increment.
-- **Assessment work:** 15 original single-answer questions, each with a hint and four explained alternatives. Prior four objects preserved unchanged under retiredChecks.
-- **Remaining limitations:** More detailed comparison of Vlastos and Benson's original scholarship, Greek terminology and independent scholarly review remain outstanding.
-- **Technical verification:** Runtime data evaluated in JavaScript; all other overlays unchanged, new keys/section pointers checked, archived objects exactly matched. Browser/backup round-trip and binary edition regeneration not performed; existing PDF/EPUB editions are the previous snapshot.
+- **Stage:** Second editorial pass focused on guided questioning, cumulative skill recovery and progressive difficulty; independent review pending.
+- **Current inventory:** 1763 prose words; 17 active questions; 13 archived items.
+- **Initial deficiencies:** The prior 2158-word scholarly rewrite moved rapidly from definitions and formal reconstruction to specialist disagreements about the epistemic reach of elenchus, historical terminology and the unity of the virtues.
+- **Content reviewed / corrections:** Reorganized six connected sections around the purpose of questioning, Laches' first definition, a worked question-and-answer reconstruction of the endurance argument, the exact scope of refutation, Nicias' knowledge-based proposal and productive aporia. Reviews necessary/sufficient conditions, means/ends and argument evaluation from earlier chapters without requiring symbolic notation. Defines elenchus, contradiction, equivocation and aporia in context; distinguishes genuine assent from agreement under pressure. Added accessible five-move comparison table, cumulative application to knowledge and justice, and optional advanced pathways. Prior exposition remains in the pre-scaffolding snapshot and source history.
+- **Primary-source verification:** Rechecked Lamb's numbered Laches translation (190d–193d, 194d–199e) and alternate numbered text; clearly labels modern teaching reconstruction. Focused core reading on the first two proposals, with Nicias' later argument as a deeper extension. Optional Aristotle reference retained; no full link-access audit.
+- **Assessment work:** Eleven new explained single-answer questions; six suitable prior items retained verbatim; nine newly retired items preserved verbatim. Questions distinguish following an inference, identifying a conflict and choosing a justified revision.
+- **Remaining limitations:** Actual reader/browser usability, direct learner comprehension, independent scholarly review and downloadable edition regeneration remain outstanding.
+- **Technical verification:** All thirteen synchronous content tests passed in adapted V8 evaluation. New test checks guided refutation, its limits, section order and preservation. All other chapter revision objects unchanged; all 121 historical objects passed exact comparison and synthetic restoration/mastery-exclusion checks. Native Node, browser, deployment and exports not verified.
 - **Independent scholarly review:** Not performed.
 
 ### intro-06 · Philosophical Thought Experiments
