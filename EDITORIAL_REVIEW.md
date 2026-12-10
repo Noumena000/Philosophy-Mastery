@@ -18,26 +18,26 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-01 · What Is Philosophy?
 
-- **Stage:** Internal full-text read-through; partial correction or retained draft.
-- **Current inventory:** 1610 prose words; 15 active questions; 2 archived items.
-- **Initial deficiencies:** Prior register described an obsolete policy-scenario version. Two generic legacy questions remained.
-- **Content reviewed / corrections:** Retained the preceding philosophy-centered rewrite after full reading; replaced two generic questions and added nine philosophical questions. Corrected register and collapsed objectives.
-- **Primary-source verification:** Plato, Euthyphro 5d–6e, 10a–11b; public-domain Jowett edition link. The brief global-history survey is introductory, not a detailed history.
-- **Assessment work:** Nine new questions; two legacy items archived; six prior philosophical questions retained.
-- **Remaining limitations:** Compare the concise historical survey against the later history chapters; diversify future passage comparisons. No declaration of philosophical completeness.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Second editorial pass focused on accessibility, skill recovery and progressive understanding; independent review pending.
+- **Current inventory:** 1564 prose words; 18 active questions; 15 archived items.
+- **Initial deficiencies:** The prior 1610-word introduction moved rapidly among historical schools, epistemic luck, explanatory dependence, formal consequence and technical methods; several assessments assumed distinctions not yet developed.
+- **Content reviewed / corrections:** Reorganized eight sections to move from familiar philosophical questions to a concise global context, a map of branches, a guided Euthyphro example, descriptive/conceptual/normative distinctions, basic methods and the limits of an objection. Added an accessible branch-comparison table and concrete analogies. Defers detailed technical methodologies and historical disputes to subsequent lessons, with optional links to advanced study. Retains the fuller previous chapter in the pre-scaffolding snapshot and source history; it is not presented as an additional required reader section.
+- **Primary-source verification:** Retained previously checked Plato Euthyphro and Russell chapter XV reading references; guided reading now emphasizes understanding the question, example and objection. No full new edition or link-access audit in this pass.
+- **Assessment work:** Sixteen new explained single-answer questions; two suitable previous items retained verbatim; thirteen newly retired questions preserved verbatim. Section-order practice progresses from recognizing basic concepts to cumulative application.
+- **Remaining limitations:** Actual reader/browser usability and independent academic review remain outstanding. Historical survey is an orientation, not a global history textbook.
+- **Technical verification:** All eleven synchronous content tests passed in adapted V8 evaluation, including stable IDs, exact preservation, synthetic restoration, mastery exclusion and opening-lesson sequencing. No native Node, browser, deployment or edition regeneration in this increment.
 - **Independent scholarly review:** Not performed.
 
 ### intro-02 · Philosophical Inquiry and the Examined Life
 
-- **Stage:** Substantive revision and internal academic review; remaining limits below.
-- **Current inventory:** 1957 prose words; 15 active questions; 4 archived items.
-- **Initial deficiencies:** A 436-word outline centered professional recognition rather than the examined life.
-- **Content reviewed / corrections:** Complete new exposition: Socratic problem, Athenian setting, oracle, ethical priority, Crito, universal/vocational readings, practical understanding and epistemic dependence. Original comparison table.
-- **Primary-source verification:** Apology 21b–23b, 29d–30b, 38a; Crito 49a–d and 50a–54d; Jowett edition identities/links checked. Numbered scholarly edition recommended.
-- **Assessment work:** Entire bank replaced under new identifiers; originals preserved.
-- **Remaining limitations:** Expand comparisons with other traditions of philosophical living in the relevant history chapters; independent interpretation review outstanding.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Second editorial pass focused on accessibility, skill recovery and progressive understanding; independent review pending.
+- **Current inventory:** 1545 prose words; 16 active questions; 17 archived items.
+- **Initial deficiencies:** The previous 1957-word chapter introduced epistemic position, authority, causal and ethical priority, and interpretive controversies at a pace more appropriate for advanced ancient philosophy.
+- **Content reviewed / corrections:** Reorganized seven sections around ends and means, historical context, the oracle and intellectual humility, care of the soul, a worked Socratic questioning example, Crito's distinction between principle and application, and competing readings of the examined life. Explains unfamiliar terms in ordinary language and preserves substantive objections about material goods and opportunities for reflection. Added accessible guided questioning table and optional deeper readings. Retains the fuller earlier version in the pre-scaffolding snapshot and source history.
+- **Primary-source verification:** Retained previously checked Apology 21b–23b, 29d–30b and 38a, and Crito 49a–d and 50a–54d references. Reading guidance narrows the core task and makes the additional comparison optional. No full new edition or link-access audit in this pass.
+- **Assessment work:** Fourteen new explained single-answer questions; two previous items retained verbatim; thirteen newly retired questions preserved verbatim. Questions test understanding, application and comparison without requiring agreement with Socrates.
+- **Remaining limitations:** Actual reader/browser usability, direct comparison of further ancient traditions and independent academic review remain outstanding.
+- **Technical verification:** All eleven adapted content tests passed; all 104 historical objects passed exact comparison and synthetic restoration/mastery-exclusion checks. No native Node, browser, deployment or edition regeneration in this increment.
 - **Independent scholarly review:** Not performed.
 
 ### intro-03 · Philosophical Questions and Methods

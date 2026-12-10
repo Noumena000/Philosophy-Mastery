@@ -162,3 +162,23 @@ test("foundational argument lesson introduces examples before symbols and does n
   assert.equal(c.retiredChecks.find(q=>q.id==="intro-04-ed1-systems").answer,1);
   assert.ok(c.sections.flat(2).every(t=>!/[⊨⊢Γ]/.test(t)));
 });
+
+test("opening lessons build from a concrete question to examples, interpretation and cumulative application", () => {
+  const a = chapters.find(c => c.id === "intro-01"), b = chapters.find(c => c.id === "intro-02");
+  assert.ok(a.sections[0][0].startsWith("Start here"));
+  assert.ok(b.sections[0][0].startsWith("Start here"));
+  assert.ok(a.sections[2][1].join(" ").includes("Epistemology studies knowledge"));
+  assert.ok(b.sections[2][1].join(" ").includes("Intellectual humility means"));
+  for (const c of [a,b]) {
+    assert.ok(c.checks.length >= 15);
+    assert.ok(c.checks.every((q,i)=>i===0 || c.checks[i-1].section<=q.section));
+    assert.ok(c.checks.some(q=>q.cross && q.cumulative));
+    assert.ok(c.checks.some(q=>q.difficulty==="foundational"));
+    assert.ok(c.references.some(r=>r[0].startsWith("Optional deeper study")));
+    const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
+    for (const old of [...prior.checks,...prior.retiredChecks]) {
+      const current=[...c.checks,...c.retiredChecks].find(q=>q.id===old.id);
+      assert.deepEqual(current,old);
+    }
+  }
+});
