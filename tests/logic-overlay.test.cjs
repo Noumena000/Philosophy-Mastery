@@ -88,7 +88,7 @@ const counters = (n, premises, conclusion) => rows(n).filter(v => premises.every
 test("logical claims used in the text hold", () => {
   assert.equal(counters(2, [(p, q) => imp(p, q), p => p], (p, q) => q).length, 0);
   assert.deepEqual(counters(2, [(p, q) => imp(p, q), (p, q) => q], p => p), [[false, true]]);
-  assert.deepEqual(counters(3, [(p, q, r) => imp(p && q, r), (p, q, r) => !r], (p, q) => !p && !q), [[true, false, false], [false, true, false]]);
+  assert.deepEqual(counters(3, [(p, q, r) => imp(p && q, r), (p, q, r) => !r], (p, q) => !p && !q).map(String).sort(), [[false, true, false], [true, false, false]].map(String));
   assert.equal(counters(3, [(p, q, r) => imp(p || q, r), (p, q, r) => !r], (p, q) => !p && !q).length, 0);
   assert.equal(counters(2, [(p, q) => p || q, p => !p], (p, q) => q).length, 0);
   assert.equal(counters(2, [p => p, p => !p], (p, q) => q).length, 0);
