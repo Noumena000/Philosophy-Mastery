@@ -182,3 +182,19 @@ test("opening lessons build from a concrete question to examples, interpretation
     }
   }
 });
+
+test("foundational methods chapter teaches conditions and method selection without premature symbolic logic", () => {
+  const c=chapters.find(c=>c.id==="intro-03");
+  assert.ok(c.sections[0][0].startsWith("Start here"));
+  assert.ok(c.sections[1][1].join(" ").includes("A necessary condition is something required"));
+  assert.ok(c.sections[1][1].join(" ").includes("A sufficient condition is something enough"));
+  assert.ok(c.sections[3][1].join(" ").includes("reflective equilibrium"));
+  assert.ok(c.sections.flat(2).every(t=>!/[→¬∧∨⊨⊢∀∃]/.test(t)));
+  assert.ok(c.checks.every(q=>![q.question,...q.options,...q.feedback,q.hint].some(t=>/[→¬∧∨⊨⊢∀∃]/.test(t))));
+  assert.ok(c.checks.every((q,i)=>i===0||c.checks[i-1].section<=q.section));
+  assert.ok(c.checks.some(q=>q.cross&&q.cumulative));
+  assert.ok(c.references.some(r=>r[0].startsWith("Next step: Arguments")));
+  assert.ok(c.retiredChecks.some(q=>q.id==="intro-03-ed1-sufficient"));
+  const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
+  for(const old of [...prior.checks,...prior.retiredChecks]) assert.deepEqual([...c.checks,...c.retiredChecks].find(q=>q.id===old.id),old);
+});

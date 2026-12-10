@@ -42,14 +42,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-03 · Philosophical Questions and Methods
 
-- **Stage:** Substantive revision and internal academic review; remaining limits below.
-- **Current inventory:** 1908 prose words; 15 active questions; 4 archived items.
-- **Initial deficiencies:** A 412-word outline dominated by departmental promise and compliance examples.
-- **Content reviewed / corrections:** Complete new exposition: analytic directions, counterexamples, modal burdens, experimental inquiry, reflective equilibrium, transcendental argument, phenomenology, interpretation and conceptual revision.
-- **Primary-source verification:** Euthyphro 5d–6e and 10a–11b; Gettier Case II and bibliographical details. Secondary SEP entries checked for methodological distinctions.
-- **Assessment work:** Entire bank replaced under new identifiers; originals preserved.
-- **Remaining limitations:** This is a foundational comparison, not a full treatment of each method; advanced chapters still need sustained primary-source work.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Second editorial pass focused on method selection, accessibility and progressive skill recovery; independent review pending.
+- **Current inventory:** 1758 prose words; 18 active questions; 12 archived items.
+- **Initial deficiencies:** The prior 1908-word chapter introduced symbolic conditionals, modal relevance, explanatory coextension, experimental philosophy and multiple advanced methodologies before the basic argument lesson. Some questions assumed notation or technical terms not adequately taught.
+- **Content reviewed / corrections:** Reorganized six connected sections around identifying the question, conceptual analysis, thought experiments, reflective equilibrium, interpretation and synthesis. Introduced necessary and sufficient conditions in ordinary language using truth and knowledge; applied counterexamples to forecasts and commitments. Used a controlled book-damage comparison and promise/rescue case to teach the purpose and limits of methods. Explained pro tanto reasons before assessing them. Distinguished interpretation from reconstruction and evaluation. Made technical methods optional and provided links to the three revised advanced methodology units, thought experiments and Chapter 4. Added an accessible method-selection comparison table. Earlier fuller treatment remains in the pre-scaffolding snapshot and source history.
+- **Primary-source verification:** Retained previously checked Euthyphro 5d–6e and 10a–11b reading references and guided a focused reading of one proposed account and objection. Gettier's article remains an optional linked resource, to be developed in Chapter 9 and Volume II. No fresh full-text, edition or link-access audit in this pass.
+- **Assessment work:** Eleven new explained single-answer questions; seven suitable prior items retained verbatim; eight newly retired items preserved verbatim. Questions progress by section and test method selection, application, and scope of conclusions without requiring symbolic notation.
+- **Remaining limitations:** Actual reader/browser usability, direct testing of learner comprehension, independent scholarly review and downloadable edition regeneration remain outstanding.
+- **Technical verification:** All twelve synchronous content tests passed in adapted V8 evaluation. New test checks ordinary-language conditions, absence of premature symbolic notation in prose and assessments, alignment, progression, links and historical records. All other revision objects unchanged; all 112 historical questions passed exact comparison and synthetic restoration/mastery-exclusion checks. Native Node, browser, deployment and exports not verified.
 - **Independent scholarly review:** Not performed.
 
 ### intro-04 · Arguments, Reasons and Justification
