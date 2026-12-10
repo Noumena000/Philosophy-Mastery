@@ -326,14 +326,16 @@
       paragraphs(prose, section);
       window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
       for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
-      for (const q of selected([chapter]).filter(q => q.section === i && !q.cumulative)) question(q, section);
     });
-    const cumulative = selected([chapter]).filter(q => q.cumulative);
-    if (cumulative.length) {
-      heading("Cumulative checks", main, "h2");
-      cumulative.forEach(q => question(q, main));
-    }
     sources(chapter, main);
+    const assessment = el("section", "", main);
+    heading("Optional chapter assessment", assessment, "h2");
+    el("p", "Continue reading whenever you like, or revisit the ideas in this chapter with untimed multiple-choice questions.", assessment);
+    const questions = selected([chapter]);
+    if (questions.length) {
+      const review = details("Show " + questions.length + " questions and explanations", assessment);
+      questions.forEach(q => question(q, review));
+    }
     if (connections[chapter.id]) {
       const list = el("ul", "", details("Related chapters and optional refreshers", main));
       connections[chapter.id].forEach(id => link(byId.get(id).title, "#" + id, el("li", "", list)));
