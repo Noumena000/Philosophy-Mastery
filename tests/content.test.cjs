@@ -173,7 +173,7 @@ test("opening lessons build from a concrete question to examples, interpretation
     assert.ok(c.checks.every((q,i)=>i===0 || c.checks[i-1].section<=q.section));
     assert.ok(c.checks.some(q=>q.cross && q.cumulative));
     assert.ok(c.checks.some(q=>q.difficulty==="foundational"));
-    assert.ok(c.references.some(r=>r[0].startsWith("Optional deeper study")));
+    assert.ok(c.navigation.some(r=>r[0].startsWith("Optional deeper study")));
     const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
     for (const old of [...prior.checks,...prior.retiredChecks]) {
       const current=[...c.checks,...c.retiredChecks].find(q=>q.id===old.id);
@@ -203,7 +203,7 @@ test("Socratic method chapter builds a guided refutation and distinguishes its l
   assert.ok(c.checks.every((q,i)=>i===0||c.checks[i-1].section<=q.section));
   assert.ok(c.checks.some(q=>q.id==="intro-05-ed2-diagnosis"&&q.answer===2));
   assert.ok(c.checks.some(q=>q.cross&&q.cumulative));
-  assert.ok(c.references.some(r=>/^Next (step|chapter): Philosophical Thought/.test(r[0])));
+  assert.ok(c.navigation.some(r=>/^Next (step|chapter): Philosophical Thought/.test(r[0])));
   const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
   for(const old of [...prior.checks,...prior.retiredChecks]) assert.deepEqual([...c.checks,...c.retiredChecks].find(q=>q.id===old.id),old);
 });
@@ -224,5 +224,21 @@ test("skepticism chapter keeps its questions, section map and history through th
   for (const term of ["modus ponens", "transmission", "contextualism", "hinge", "factive", "sensitive"]) {
     assert.ok(text.includes(term), term);
   }
-  assert.ok(c.references.some(r => r[0].startsWith("Next chapter: Rationalism and Empiricism")));
+  assert.ok(c.navigation.some(r => r[0].startsWith("Next chapter: Rationalism and Empiricism")));
 });
+
+test("links to other chapters are navigation, never bibliography", () => {
+  const site = "https://noumena000.github.io/Philosophy-Mastery/#";
+  const ids = new Set(chapters.map(c => c.id));
+  for (const c of chapters) {
+    assert.ok(c.references.every(([, url]) => !url.startsWith(site)), c.id);
+    for (const [label, url] of c.navigation || []) {
+      assert.ok(url.startsWith(site) && ids.has(url.slice(site.length).split("/")[0]), c.id + " " + url);
+      if (label.startsWith("Next chapter:")) {
+        const target = chapters.find(t => t.id === url.slice(site.length).split("/")[0]);
+        assert.ok(label.includes(target.title.replace("'", "’")) || label.includes(target.title), c.id + " " + label);
+      }
+    }
+  }
+});
+
