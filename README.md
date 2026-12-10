@@ -8,6 +8,7 @@
 - [Instructional review](INSTRUCTIONAL_REVIEW.md) records the academic revision stage and remaining coverage.
 - [Pedagogical standards](PEDAGOGICAL_STANDARDS.md) govern future chapters and assessments.
 - [Verification record](TEST_REPORT.md) documents tests and their scope.
+- [License](#license): textbook content under CC BY 4.0, code under MIT.
 
 ## Reading and practice
 
@@ -34,3 +35,16 @@ python -m http.server 8000
 node --test tests/*.cjs
 python tests/browser.py
 ```
+
+## License
+
+- **Textbook content** (chapter text, assessment questions, feedback, hints, glossary and flashcards, the review and planning documents, and the PDF and EPUB editions built from them) is licensed under [Creative Commons Attribution 4.0 International](LICENSE-CONTENT) (CC BY 4.0). You may share and adapt it for any purpose, including commercially, if you give credit, link to the license and indicate whether you made changes.
+- **Code** (the reader application, service worker, stylesheet, and the build and test scripts) is licensed under the [MIT License](LICENSE).
+
+Much of the textbook content is stored as data inside JavaScript files such as `lessons.js`, `advanced-lessons.js`, `revisions.js`, `rewrites.js`, `editorial.js` and `learning-tools.js`. The license follows the kind of material, not the file extension: instructional text is CC BY 4.0 and program logic is MIT. Both ask for attribution.
+
+Suggested attribution: "Philosophy Mastery by Benjamin Moss, https://github.com/Noumena000/Philosophy-Mastery, licensed under CC BY 4.0."
+
+Works that chapters link to, such as Stanford Encyclopedia of Philosophy entries and public-domain translations hosted elsewhere, are not included here and remain under their own terms.
+
+Much of the drafting and editing in this repository was done with AI assistants, including Claude, under the author's direction. This is a development edition. [EDITORIAL_REVIEW.md](EDITORIAL_REVIEW.md) records what has and has not been checked, and no independent scholarly review has been performed.
