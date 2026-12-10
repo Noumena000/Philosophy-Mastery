@@ -1,5 +1,11 @@
 # Editorial continuation record
 
+## December 9 · textbook-first Chapter 3
+
+- Rewrote intro-03 in six connected sections (2,686 prose words), covering the relationship between questions and methods, conceptual analysis, necessary and sufficient conditions, thought experiments, reflective equilibrium and interpretation. Added the Ring of Gyges as a substantive historical example and a natural transition into Chapter 4.
+- Isolated runtime evaluation confirmed that only intro-03 changed; all 18 active questions, 12 archived question objects, existing visual, objectives, primary reading and six section indices are preserved. Checked answer and feedback indexing. Added a Republic reading link; no new link-access audit.
+- Content committed to main (9da3d92519d0e3d6f4b81473792e479a9bf11c50). Full browser tests, live deployment verification, independent scholarly review and PDF/EPUB regeneration remain pending. Next: intro-04.
+
 ## December 9 · textbook-first Chapter 2
 
 - Rewrote intro-02 in seven continuous philosophical sections (2,427 words), opening with the distinction between means and ends and closing with a transition into philosophical methods. Developed the Apology and Crito, contextualized the oracle narrative, and distinguished the value of examination from the moral worth of a person.
