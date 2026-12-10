@@ -290,6 +290,59 @@
     "adv-research-02": ["adv-method-02", "adv-research-01"]
   };
 
+  // Vocabulary belongs to the reading, not to an additional lesson. Highlight only the first occurrence.
+  function textbookTerms(chapter) {
+    return glossaryItems.filter(item => item[2] === chapter.id);
+  }
+
+  function textbookParagraphs(content, parent, terms, seen, interactive = true) {
+    const candidates = terms.slice().sort((a,b) => b[0].length - a[0].length);
+    for (const prose of Array.isArray(content) ? content : [content]) {
+      const p = el("p", "", parent);
+      const doc = parent.ownerDocument;
+      const pattern = candidates.map(item => item[0].replace(/[.*+?^${}()|[\]\\]/g, "\\  function renderChapter(")).join("|");
+      if (!pattern) { p.textContent = prose; continue; }
+      const regex = new RegExp("\\b(?:" + pattern + ")\\b", "gi");
+      let offset = 0;
+      for (const match of prose.matchAll(regex)) {
+        const term = candidates.find(item => item[0].toLowerCase() === match[0].toLowerCase());
+        if (!term || seen.has(term[0])) continue;
+        p.append(doc.createTextNode(prose.slice(offset, match.index)));
+        const strong = el("strong", match[0], p);
+        if (interactive) {
+          const trigger = el("button", "", strong);
+          trigger.type = "button";
+          trigger.className = "textbook-term";
+          trigger.textContent = match[0];
+          strong.firstChild.remove();
+          trigger.setAttribute("aria-expanded", "false");
+          trigger.addEventListener("click", () => {
+            const open = trigger.getAttribute("aria-expanded") === "true";
+            if (open) { trigger.nextElementSibling.remove(); trigger.setAttribute("aria-expanded", "false"); }
+            else {
+              const definition = el("span", " — " + term[1], strong);
+              definition.className = "textbook-definition";
+              trigger.setAttribute("aria-expanded", "true");
+            }
+          });
+        }
+        seen.add(term[0]);
+        offset = match.index + match[0].length;
+      }
+      p.append(doc.createTextNode(prose.slice(offset)));
+    }
+  }
+
+  function chapterVocabulary(terms, seen, parent, level = "h2") {
+    const relevant = terms.filter(item => seen.has(item[0]));
+    if (!relevant.length) return;
+    heading("Key terms", parent, level);
+    const list = el("dl", "", parent);
+    for (const [term, meaning] of relevant.sort((a,b) => a[0].localeCompare(b[0]))) {
+      el("dt", term, list); el("dd", meaning, list);
+    }
+  }
+
   function renderChapter(chapter, sectionTarget) {
     const { book, part } = chapterInfo.get(chapter.id);
     state.lastChapter = chapter.id;
@@ -324,15 +377,17 @@
     const obj = el("ul", "", details("Topics in this chapter", main));
     obj.setAttribute("aria-label", "Learning objectives");
     chapter.objectives.forEach(o => el("li", o, obj));
+    const terms = textbookTerms(chapter), seen = new Set();
     chapter.sections.forEach(([title, prose], i) => {
       const section = el("section", "", main);
       const h = heading((i + 1) + ". " + title, section, "h2");
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
-      paragraphs(prose, section);
+      textbookParagraphs(prose, section, terms, seen);
       window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
       for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
     });
+    chapterVocabulary(terms, seen, main);
     sources(chapter, main);
     const assessment = el("section", "", main);
     heading("Optional chapter assessment", assessment, "h2");
@@ -690,12 +745,14 @@
     for (const chapter of chapters) {
       const article = el("article", "", page.body);
       heading(chapterLabel(chapter), article, "h2").id = chapter.id;
+      const terms = textbookTerms(chapter), seen = new Set();
       chapter.sections.forEach(([name, prose], i) => {
         const h = heading((i + 1) + ". " + name, article, "h3");
         h.id = chapter.id + "-section-" + (i + 1);
-        paragraphs(prose, article);
+        textbookParagraphs(prose, article, terms, seen, false);
         for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, article);
       });
+      chapterVocabulary(terms, seen, article, "h3");
       sources(chapter, article, "h3");
       heading("Practice questions", article, "h3");
       for (const q of selected([chapter])) {
@@ -774,6 +831,28 @@
   }
 
   const glossaryItems = [
+    ["Philosophy","Reasoned inquiry into fundamental questions about reality, knowledge, reasoning and value.","intro-01"],
+    ["Metaphysics","The study of fundamental features of reality, including existence, identity and possibility.","intro-01"],
+    ["Epistemology","The study of knowledge, justified belief and their sources and limits.","intro-01"],
+    ["Logic","The study of inference and the standards by which reasoning is evaluated.","intro-01"],
+    ["Normative ethics","The study of standards of right action, goodness and moral obligation.","intro-01"],
+    ["Applied ethics","The philosophical investigation of particular moral questions and practices.","intro-01"],
+    ["Metaethics","The study of the nature, meaning and status of moral judgments and properties.","intro-01"],
+    ["Political philosophy","The philosophical study of political authority, legitimacy, justice and freedom.","intro-01"],
+    ["Aesthetics","The philosophical study of art and aesthetic experience and value.","intro-01"],
+    ["Philosophy of mind","The study of the nature of mental phenomena, including consciousness.","intro-01"],
+    ["Philosophy of language","The study of meaning, reference and linguistic communication.","intro-01"],
+    ["Piety","In the context of Plato's Euthyphro, religiously appropriate conduct or devotion; its nature is disputed in the dialogue.","intro-01"],
+    ["Descriptive questions","Questions about what is the case.","intro-01"],
+    ["Conceptual questions","Questions about the meaning, structure or application of concepts.","intro-01"],
+    ["Normative questions","Questions about what ought to be the case or what is justified or valuable.","intro-01"],
+    ["Conceptual analysis","Investigation of the meaning, structure or conditions of application of a concept.","intro-01"],
+    ["Counterexample","A case that falsifies a universal claim or exposes a problem in a proposed account.","intro-01"],
+    ["Thought experiment","An imagined scenario designed to investigate a philosophical question.","intro-01"],
+    ["Intellectual humility","Recognition of the limits of one's knowledge and openness to rational correction.","intro-01"],
+    ["Ethics","The philosophical study of morality, right action, value and the good life.","intro-01"],
+    ["Argument","A set of claims offered as reasons for a conclusion.","intro-01"],
+    ["Personal identity","The philosophical problem of what makes a person the same person over time.","intro-01"],
     ["Abduction", "Reasoning that favors a hypothesis because of its comparative explanatory merits.", "intro-04"],
     ["Accessibility relation", "A binary relation determining which points count as alternatives to a world in a Kripke model.", "adv-logic-04"],
     ["Autonomous authorization", "Permission given through an appropriately informed and voluntary exercise of choice.", "adv-bioethics-01"],
@@ -803,11 +882,19 @@
   function glossary() {
     heading("Philosophical glossary");
     const list = el("dl", "", main);
-    for (const [term, meaning, chapter] of glossaryItems) {
+    const filter = el("input", "", main);
+    filter.type = "search"; filter.placeholder = "Search philosophical terms"; filter.setAttribute("aria-label", "Search philosophical terms");
+    main.insertBefore(filter, list);
+    function paint() {
+    list.replaceChildren();
+    for (const [term, meaning, chapter] of glossaryItems.slice().sort((a,b) => a[0].localeCompare(b[0]))) {
+      if (!(term + " " + meaning).toLowerCase().includes(filter.value.toLowerCase())) continue;
       el("dt", term, list);
       const item = el("dd", meaning + " ", list);
       link("Read " + byId.get(chapter).title, "#" + chapter, item);
     }
+    }
+    filter.addEventListener("input", paint); paint();
     link("Open recall flashcards", "#flashcards", main);
   }
 
