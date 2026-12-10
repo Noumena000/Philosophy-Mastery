@@ -123,7 +123,8 @@ test("editorial replacements retain immutable prior questions without counting t
     assert.ok(!legacyIds.has(retired.id));
     legacyIds.add(retired.id);
     assert.ok(!chapters.some(ch => ch.checks.some(q => q.id === retired.id)));
-    const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id);
+    const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id)
+      || window.PHILOSOPHY_PRE_TEXTBOOK?.[c.id]?.checks?.find(q => q.id === retired.id);
     assert.deepEqual(retired, old);
     const saved = { done: {}, answers: { [retired.id]: retired.answer },
       attempts: { [retired.id]: [{ at: 100, choice: retired.answer, correct: true, confidence: 3 }] },
@@ -188,7 +189,7 @@ test("foundational methods chapter teaches conditions and method selection witho
   assert.ok(c.checks.every(q=>![q.question,...q.options,...q.feedback,q.hint].some(t=>/[→¬∧∨⊨⊢∀∃]/.test(t))));
   assert.ok(c.checks.every((q,i)=>i===0||c.checks[i-1].section<=q.section));
   assert.ok(c.checks.some(q=>q.cross&&q.cumulative));
-  assert.ok(c.references.some(r=>r[0].startsWith("Next step: Arguments")));
+  assert.ok(c.navigation.some(r=>r[0].startsWith("Next chapter: Arguments")));
   assert.ok(c.retiredChecks.some(q=>q.id==="intro-03-ed1-sufficient"));
   const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];
   for(const old of [...prior.checks,...prior.retiredChecks]) assert.deepEqual([...c.checks,...c.retiredChecks].find(q=>q.id===old.id),old);

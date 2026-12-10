@@ -52,7 +52,8 @@ def run(base, browser):
             for chapter in part["chapters"]:
                 go(page, base, chapter, "·")
                 expect(page.locator("main textarea")).to_have_count(0)
-                expect(page.locator("main .assessment-item").first).to_be_visible()
+                # Assessments sit in a collapsed "Optional chapter assessment" group so reading comes first.
+                expect(page.locator("main .assessment-item").first).to_be_attached()
                 for href in page.locator("main a[href^='#']").evaluate_all("(nodes) => nodes.map(n => n.hash.slice(1))"):
                     routes.add(href)
     for route in sorted(routes):
@@ -71,6 +72,7 @@ def run(base, browser):
     expect(old_question.get_by_text("Previously bookmarked question", exact=True)).to_be_visible()
     go(page, base, "adv-logic-02/section-2", "Natural deduction")
     expect(page.locator("#section-2")).to_be_visible()
+    page.locator("main summary", has_text="questions and explanations").first.click()
     q = page.locator("#question-adv-logic-02-scope")
     expect(q.get_by_role("radio")).to_have_count(4)
     q.get_by_text("Hint", exact=True).click()
