@@ -12,18 +12,38 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 
 | Chapter | Prose words | Questions | Primary guide | Figure or lab | Editorial status | Next academic check |
 |---|---:|---:|---|---|---|---|
-| [intro-01](https://noumena000.github.io/Philosophy-Mastery/#intro-01) · What Is Philosophy? | 1564 | 18 | Yes | Yes | Substantive scaffolding pass | Browser/learner review; retain optional advanced paths. |
-| [intro-02](https://noumena000.github.io/Philosophy-Mastery/#intro-02) · Philosophical Inquiry and the Examined Life | 1545 | 16 | Yes | Yes | Substantive scaffolding pass | Browser/learner review; further ancient philosophy in later volumes. |
-| [intro-03](https://noumena000.github.io/Philosophy-Mastery/#intro-03) · Philosophical Questions and Methods | 1758 | 18 | Yes | Yes | Substantive scaffolding pass | Browser/learner review; retain optional advanced paths and develop method applications in later chapters. |
-| [intro-04](https://noumena000.github.io/Philosophy-Mastery/#intro-04) · Arguments, Reasons and Justification | 1990 | 19 | Yes | Yes | Substantive revision and scaffolding pass | Browser/learner review; defer proof-system metatheory, nonclassical logic and quantitative confirmation to advanced chapters. |
-| [intro-05](https://noumena000.github.io/Philosophy-Mastery/#intro-05) · The Socratic Method | 1763 | 17 | Yes | Yes | Substantive scaffolding pass | Browser/learner review; retain optional advanced paths and develop thought-experiment practice next. |
-| [intro-06](https://noumena000.github.io/Philosophy-Mastery/#intro-06) · Philosophical Thought Experiments | 2380 | 15 | Yes | Pending | Substantive editorial revision | Detailed original methodology scholarship; independent review and edition regeneration pending. |
-| [intro-07](https://noumena000.github.io/Philosophy-Mastery/#intro-07) · Appearance and Reality | 2685 | 16 | Yes | Pending | Substantive editorial revision | Detailed contemporary primary-paper comparison; independent review and edition regeneration pending. |
-| [intro-08](https://noumena000.github.io/Philosophy-Mastery/#intro-08) · Plato's Allegory of the Cave | 3172 | 18 | Yes | Pending | Substantive editorial revision | Detailed interpretive scholarship; independent review and edition regeneration pending. |
-| [intro-09](https://noumena000.github.io/Philosophy-Mastery/#intro-09) · The Nature of Knowledge | 2960 | 17 | Yes | Pending | Substantive editorial revision | Detailed original contemporary primary works; independent review and edition regeneration pending. |
-| [intro-10](https://noumena000.github.io/Philosophy-Mastery/#intro-10) · Skepticism and Certainty | 3781 | 20 | Yes | Pending | Substantive editorial revision | Detailed original contemporary primary works; independent review and edition regeneration pending. |
-| [intro-11](https://noumena000.github.io/Philosophy-Mastery/#intro-11) · Rationalism and Empiricism | 3406 | 17 | Yes | Pending | Substantive editorial revision | Detailed primary-source verification; independent review and edition regeneration pending. |
-| [intro-12](https://noumena000.github.io/Philosophy-Mastery/#intro-12) · The Nature of Reality | 2336 | 18 | Yes | Pending | Substantive editorial revision | Detailed original contemporary primary works; independent review and edition regeneration pending. |
+| [intro-01](https://noumena000.github.io/Philosophy-Mastery/#intro-01) · What Is Philosophy? | 2158 | 18 | Yes | Yes | Substantive scaffolding pass + plain-language wording pass | Browser/learner review; retain optional advanced paths. |
+| [intro-02](https://noumena000.github.io/Philosophy-Mastery/#intro-02) · Philosophical Inquiry and the Examined Life | 2291 | 16 | Yes | Yes | Substantive scaffolding pass + plain-language wording pass | Browser/learner review; further ancient philosophy in later volumes. |
+| [intro-03](https://noumena000.github.io/Philosophy-Mastery/#intro-03) · Philosophical Questions and Methods | 2612 | 18 | Yes | Yes | Substantive scaffolding pass + plain-language wording pass | Browser/learner review; retain optional advanced paths and develop method applications in later chapters. |
+| [intro-04](https://noumena000.github.io/Philosophy-Mastery/#intro-04) · Arguments, Reasons and Justification | 2758 | 19 | Yes | Yes | Substantive revision and scaffolding pass + plain-language wording pass | Browser/learner review; defer proof-system metatheory, nonclassical logic and quantitative confirmation to advanced chapters. |
+| [intro-05](https://noumena000.github.io/Philosophy-Mastery/#intro-05) · The Socratic Method | 2610 | 17 | Yes | Yes | Substantive scaffolding pass + plain-language wording pass | Browser/learner review; retain optional advanced paths and develop thought-experiment practice next. |
+| [intro-06](https://noumena000.github.io/Philosophy-Mastery/#intro-06) · Philosophical Thought Experiments | 3268 | 15 | Yes | Pending | Substantive editorial revision + plain-language wording pass | Detailed original methodology scholarship; independent review and edition regeneration pending. |
+| [intro-07](https://noumena000.github.io/Philosophy-Mastery/#intro-07) · Appearance and Reality | 3343 | 16 | Yes | Pending | Substantive editorial revision + plain-language wording pass | Detailed contemporary primary-paper comparison; independent review and edition regeneration pending. |
+| [intro-08](https://noumena000.github.io/Philosophy-Mastery/#intro-08) · Plato's Allegory of the Cave | 3705 | 18 | Yes | Pending | Substantive editorial revision + plain-language wording pass | Detailed interpretive scholarship; independent review and edition regeneration pending. |
+| [intro-09](https://noumena000.github.io/Philosophy-Mastery/#intro-09) · The Nature of Knowledge | 4089 | 17 | Yes | Pending | Substantive editorial revision + plain-language wording pass | Detailed original contemporary primary works; independent review and edition regeneration pending. |
+| [intro-10](https://noumena000.github.io/Philosophy-Mastery/#intro-10) · Skepticism and Certainty | 3856 | 20 | Yes | Pending | Substantive editorial revision + plain-language wording pass | Detailed original contemporary primary works; independent review and edition regeneration pending. |
+| [intro-11](https://noumena000.github.io/Philosophy-Mastery/#intro-11) · Rationalism and Empiricism | 3524 | 17 | Yes | Pending | Substantive editorial revision + plain-language wording pass | Detailed primary-source verification; independent review and edition regeneration pending. |
+| [intro-12](https://noumena000.github.io/Philosophy-Mastery/#intro-12) · The Nature of Reality | 2394 | 18 | Yes | Pending | Substantive editorial revision + plain-language wording pass | Detailed original contemporary primary works; independent review and edition regeneration pending. |
+
+### Plain-language wording pass (intro-01 to intro-12)
+
+Scope: wording only. Every chapter keeps its section count, section order, headings, names, citations and formulas. Question stems, choices, answers, feedback and question IDs are unchanged, so no IDs were retired or reissued. The new prose and hints are an appended block at the end of [editorial.js](editorial.js); the previous text is kept in `window.PHILOSOPHY_PRE_PLAIN` and the previous hints in `window.PHILOSOPHY_PRE_PLAIN_HINTS`. The prose word counts in the table above were recomputed from the rendered chapter text after this pass, so they replace earlier figures that used a different count.
+
+Measured reading level (Flesch–Kincaid grade, before → after): intro-07 12.9 → 9.7, intro-08 13.1 → 9.8, intro-09 12.4 → 10.2, intro-10 14.1 → 11.4, intro-11 14.5 → 11.6, intro-12 14.5 → 11.6. Chapters 01–06 were done in the earlier increment. The remaining level in 10–12 comes mostly from notation and technical terms that the chapters need.
+
+Hints: 190 of 209 Foundations hints rewritten (average 12.8 words, longest 20) so that each defines or avoids the jargon it used. Because only hints changed, the questions were treated as not materially changed and kept their IDs. Retiring about 200 questions would have reset learners' stored answer history.
+
+Evidence (automated and internal only):
+- Structural diff of all rendered data against the previous commit: 51 chapters, 39 identical, 12 changed. Only sections (intro-07 to intro-12) and hints differ; no headings, question fields other than hints, retired items or other chapters changed.
+- `node --test tests/content.test.cjs`: 10 of 13 pass; tests 11–13 fail identically before and after this pass (stale assertions that the first section heading starts with "Start here").
+- Real-browser render check of intro-01 to intro-12 at desktop and phone width: every heading, all 1,098 paragraphs and all 418 hint instances (209 × 2 widths) appeared verbatim; no page errors.
+- `tests/browser.py` fails identically on the previous commit and on this one (first question block sits inside a collapsed details element, so the visibility assertion fails). It therefore does not currently exercise later pages.
+
+Gaps:
+- Hints for 19 questions pinned by the `PHILOSOPHY_PRE_SCAFFOLDING` equality tests (intro-01: ed1-wonder, ed1-science; intro-02: ed1-ends, ed1-craft; intro-03: ed1-plato, ed1-forecast, ed1-control, ed1-reason, ed1-wide, ed1-interpret, ed1-scope; intro-04: ed1-roles, ed1-explain; intro-05: ed1-authority, ed1-necessity, ed1-sufficiency, ed1-repair, ed1-equivocation, ed1-transfer) were left as they were.
+- Question stems and options in intro-07 to intro-12 remain technical. Simplifying them is a material change and needs new IDs.
+- This was an internal editorial pass checked for meaning preservation by automated comparison of names, numbers and citations plus a read of each rewrite. No independent scholarly or learner review has taken place.
+- Edition regeneration is still pending; see the release note in the pull request.
 
 ## Philosophical Method and Formal Logic
 
