@@ -75,3 +75,9 @@ figure th,figure td{text-align:left;vertical-align:top;border:1px solid var(--li
 @media print{.assessment-item [role=status],.assessment-item details,.assessment-item label:has(select),.book-actions,.storage-notice{display:none}fieldset,figure{break-inside:avoid}}
 main dt{font-weight:700;margin-top:1rem}
 main dd{margin:.15rem 0 .7rem}
+
+/* Textbook vocabulary: unobtrusive inline disclosure. */
+button.textbook-term { display:inline; font:inherit; font-weight:700; color:inherit; background:none; border:0; border-bottom:1px dotted currentColor; padding:0; margin:0; border-radius:0; cursor:pointer; min-height:0; }
+button.textbook-term:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+.textbook-definition { font-weight:400; font-size:.94em; }
+@media print { button.textbook-term { border:0; color:inherit; display:inline; } .textbook-definition { display:none; } }
