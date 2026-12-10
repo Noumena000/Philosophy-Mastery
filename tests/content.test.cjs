@@ -123,7 +123,7 @@ test("editorial replacements retain immutable prior questions without counting t
     assert.ok(!legacyIds.has(retired.id));
     legacyIds.add(retired.id);
     assert.ok(!chapters.some(ch => ch.checks.some(q => q.id === retired.id)));
-    const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id].checks.find(q => q.id === retired.id);
+    const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id);
     assert.deepEqual(retired, old);
     const saved = { done: {}, answers: { [retired.id]: retired.answer },
       attempts: { [retired.id]: [{ at: 100, choice: retired.answer, correct: true, confidence: 3 }] },
@@ -143,8 +143,22 @@ test("editorial replacements retain immutable prior questions without counting t
 
 test("the editorial countervaluation really preserves both premises and falsifies the conclusion", () => {
   const c = chapters.find(c => c.id === "intro-04");
-  const item = c.checks.find(q => q.id === "intro-04-ed1-consequent");
+  const item = c.retiredChecks.find(q => q.id === "intro-04-ed1-consequent");
   const valuations = [[true, true], [true, false], [false, true], [false, false]];
   const countermodels = valuations.flatMap(([k, t], i) => ((!k || t) && t && !k) ? [i] : []);
   assert.deepEqual(countermodels, [item.answer]);
+});
+
+test("foundational argument lesson introduces examples before symbols and does not assess deferred metatheory", () => {
+  const c = chapters.find(c => c.id === "intro-04");
+  assert.ok(c.sections[0][1].join(" ").includes("premises"));
+  assert.ok(c.sections[2][1].join(" ").includes("sound argument"));
+  assert.ok(c.sections.slice(0,3).every(s => !/[→¬⊨⊢]/.test(s[1].join(" "))));
+  assert.ok(c.sections[3][1].join(" ").includes("modus ponens"));
+  assert.ok(c.sections[3][1].join(" ").includes("modus tollens"));
+  assert.ok(c.checks.some(q=>q.id==="intro-04-ed2-symbols"));
+  assert.ok(c.checks.some(q=>q.id==="intro-04-ed2-converse"));
+  assert.ok(!c.checks.some(q=>/soundness theorem|Bayesian|explosion|derivability/i.test(q.question)));
+  assert.equal(c.retiredChecks.find(q=>q.id==="intro-04-ed1-systems").answer,1);
+  assert.ok(c.sections.flat(2).every(t=>!/[⊨⊢Γ]/.test(t)));
 });

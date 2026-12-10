@@ -1,6 +1,6 @@
 # Instructional review register
 
-Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 453 active questions and 65 archived historical items after the foundational and Volume II content-only increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
+Updated for development edition 2026.12-editorial-1. See [scholarly editorial register](EDITORIAL_REVIEW.md) for the scope of actual full-text review; prior rewrite labels are not completion certifications. There are 457 active questions and 78 archived historical items after the foundational, Volume II, and Chapter 4 scaffolding increments; previously published PDF/EPUB editions remain unchanged. Counts are whitespace-delimited instructional prose only, excluding assessments and reading lists.
 
 This register covers the public curriculum in [curriculum.js](curriculum.js). Counts include instructional prose and keyed assessment items. The source column records the presence of a guided primary reading, and the figure column records chapter figures or the three integrated modeling experiments. Internal editorial review is distinct from independent review, which remains outstanding. See [completion inventory](COMPLETION.md) and [verification record](TEST_REPORT.md) for cross-course coverage and unresolved requirements.
 
@@ -8,14 +8,14 @@ This register covers the public curriculum in [curriculum.js](curriculum.js). Co
 
 ## Foundations of Philosophical Inquiry
 
-12 chapters · 196 active questions
+12 chapters · 200 active questions
 
 | Chapter | Prose words | Questions | Primary guide | Figure or lab | Editorial status | Next academic check |
 |---|---:|---:|---|---|---|---|
 | [intro-01](https://noumena000.github.io/Philosophy-Mastery/#intro-01) · What Is Philosophy? | 1610 | 15 | Yes | Pending | Editorial read-through; see register | Compare the concise historical survey against the later history chapters; diversify future passage comparisons. No declaration of philosophical completeness. |
 | [intro-02](https://noumena000.github.io/Philosophy-Mastery/#intro-02) · Philosophical Inquiry and the Examined Life | 1957 | 15 | Yes | Yes | Substantive editorial revision | Expand comparisons with other traditions of philosophical living in the relevant history chapters; independent interpretation review outstanding. |
 | [intro-03](https://noumena000.github.io/Philosophy-Mastery/#intro-03) · Philosophical Questions and Methods | 1908 | 15 | Yes | Yes | Substantive editorial revision | This is a foundational comparison, not a full treatment of each method; advanced chapters still need sustained primary-source work. |
-| [intro-04](https://noumena000.github.io/Philosophy-Mastery/#intro-04) · Arguments, Reasons and Justification | 1857 | 15 | Yes | Yes | Substantive editorial revision | Advanced proof systems and the epistemology of premise justification remain the responsibility of deeper chapters. |
+| [intro-04](https://noumena000.github.io/Philosophy-Mastery/#intro-04) · Arguments, Reasons and Justification | 1990 | 19 | Yes | Yes | Substantive revision and scaffolding pass | Browser/learner review; defer proof-system metatheory, nonclassical logic and quantitative confirmation to advanced chapters. |
 | [intro-05](https://noumena000.github.io/Philosophy-Mastery/#intro-05) · The Socratic Method | 2158 | 15 | Yes | Pending | Substantive editorial revision | Detailed original scholarship comparison; independent review and edition regeneration pending. |
 | [intro-06](https://noumena000.github.io/Philosophy-Mastery/#intro-06) · Philosophical Thought Experiments | 2380 | 15 | Yes | Pending | Substantive editorial revision | Detailed original methodology scholarship; independent review and edition regeneration pending. |
 | [intro-07](https://noumena000.github.io/Philosophy-Mastery/#intro-07) · Appearance and Reality | 2685 | 16 | Yes | Pending | Substantive editorial revision | Detailed contemporary primary-paper comparison; independent review and edition regeneration pending. |

@@ -54,14 +54,14 @@ The regression suite checks every chapter/section route and the existing learnin
 
 ### intro-04 · Arguments, Reasons and Justification
 
-- **Stage:** Substantive revision and internal academic review; remaining limits below.
-- **Current inventory:** 1857 prose words; 15 active questions; 4 archived items.
-- **Initial deficiencies:** A 448-word argument lesson organized around moving municipal records; no guided primary reading.
-- **Content reviewed / corrections:** Complete new exposition using knowledge/factivity, Aristotle and Hume; explains every symbolic step, countermodels, soundness, induction, abduction, undercutters and linked reasons.
-- **Primary-source verification:** Prior Analytics I.1, 24b18–20 (Jenkinson); Enquiry IV Part II (Hume Texts Online). Modern examples explicitly original.
-- **Assessment work:** Entire bank replaced under new identifiers; originals preserved.
-- **Remaining limitations:** Advanced proof systems and the epistemology of premise justification remain the responsibility of deeper chapters.
-- **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
+- **Stage:** Substantive second editorial pass focused on instructional sequencing and cognitive load; independent review pending.
+- **Current inventory:** 1990 prose words; 19 active questions; 17 archived items (four pre-editorial, thirteen from the first revision).
+- **Initial deficiencies:** The 1857-word first revision introduced semantic consequence, derivability, proof-system soundness, explosion, Bayesian confirmation and regress terminology prematurely, and included an assessment on soundness theorems.
+- **Content reviewed / corrections:** Reorganized into seven connected sections: arguments, unstated reasons, deduction, elementary conditional patterns, induction, abduction and evaluation. Begins with a simple philosophical argument about moral consideration. Distinguishes validity, soundness and truth before introducing notation. Introduces only → and ¬, using consistent examples for modus ponens, modus tollens and affirming the consequent; includes a comparison table with an accessible text alternative. Defers proof-system terminology, nonclassical logic and quantitative confirmation to the designated advanced chapters; includes links to these and to epistemology. The fuller prior lesson remains recoverable from the source history and pre-scaffolding snapshot; fuller treatment of deferred topics remains part of the advanced editorial roadmap.
+- **Primary-source verification:** Retained the previously verified Aristotle, Prior Analytics I.1, 24b18–20 and Hume, Enquiry IV Part II reading references; narrowed reading guidance to the contrast between necessary and fallible support. No new historical source claims requiring fresh verification.
+- **Assessment work:** 17 new single-answer questions, with individual distractor feedback and hints; two suitable previous items retained verbatim; thirteen previous items archived verbatim, including proof-system soundness. Active questions progress by section. Historical answers and bookmarks are preserved using a distinct pre-scaffolding snapshot and the existing archive.
+- **Remaining limitations:** Learner experience and usability need actual browser and reader testing; remaining foundational chapters require a separate sequencing review. Independent review and regeneration of downloadable editions remain outstanding.
+- **Technical verification:** All ten content tests passed using adapted V8 test, assertion, module-loading and HTTPS URL-validation adapters (not native Node). Checks include unchanged other chapter revision objects, all 78 immutable archived assessment objects, synthetic restoration and mastery exclusion, and new sequencing/assessment checks. Browser, native Node, exports and live deployment not verified in this increment.
 - **Independent scholarly review:** Not performed.
 
 ### intro-05 · The Socratic Method
