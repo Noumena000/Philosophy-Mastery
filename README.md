@@ -10,6 +10,10 @@
 - [Verification record](TEST_REPORT.md) documents tests and their scope.
 - [License](#license): textbook content under CC BY 4.0, code under MIT.
 
+## Noumena Open Education Initiative
+
+Knowledge should be freely accessible. Intellectual rigor should not be a luxury. Philosophy Mastery is being developed as an original open textbook series: connected philosophical prose, clearly introduced terminology, primary readings and substantive untimed practice. The current Chapter 1 benchmark adds selected interactive definitions, a chapter glossary, summary and optional philosopher/concept/debate notes. The searchable master glossary will grow during sequential chapter review; the full-library transformation is still in progress.
+
 ## Reading and practice
 
 The chapter, part, and volume views offer practice sets. Practice and review offers a short diagnostic, cross-disciplinary questions, difficulty filters, and queues for missed, bookmarked, and due questions. A correct answer after the scheduled interval counts as evidence of delayed recall. Marking a chapter read records exposure. Confidence is self-reported.
@@ -34,6 +38,7 @@ Append chapter or volume IDs to build a subset, for example `reasoning adv-logic
 python -m http.server 8000
 node --test tests/*.cjs
 python tests/browser.py
+python tests/textbook_browser.py
 ```
 
 ## License

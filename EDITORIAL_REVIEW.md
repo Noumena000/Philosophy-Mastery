@@ -1,5 +1,38 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
+## Current continuation · December 10, 2026 · textbook benchmark
+
+This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 2, then Chapters 3–12 in curriculum order, before advanced volumes.** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
+
+### Completed increment: intro-01 and shared textbook rendering
+
+- Read all eight current Chapter 1 sections, guided reading, bibliography, table and 18 active questions before editing. Retained the chapter's connected narrative and natural transition to Chapter 2. Revised the opening and branch explanations so that questions precede names; defined premises and conclusion; clarified that explanatory priority in the Euthyphro is not temporal priority. Narrative: 2,256 words, excluding supporting notes, summary and assessments. This count is inventory, not an acceptance criterion.
+- Replaced all 18 questions with new `intro-01-ed3-*` objects. All previous active items moved unchanged into `retiredChecks`; Chapter 1 now has 18 active and 33 archived questions. Distractors distinguish recognition from explanation, truth from consequence, contextual comparison from forced equivalence, and empirical evidence from identity claims. Every option has explanatory feedback. Six correct options are uniquely longest; the maximum ratio to the longest distractor is 1.102. These surface diagnostics do not certify philosophical or psychometric quality.
+- Added a concise two-paragraph summary and three optional supporting notes: Plato/Socrates profile, sign versus explanation, and an objection/reply about the limits of criticism. The main reading remains continuous. Notes expand fully in static HTML/PDF/EPUB, while the web reader uses native disclosures.
+- Moved the 46-entry glossary into shared `textbook.js`. All 22 Chapter 1 terms have explicitly selected defining phrases. Earlier incidental occurrences remain plain, including “philosophy” in the opening. Definitions use native keyboard buttons, `aria-expanded`, `aria-controls`, hidden text, and Escape without moving focus. The master glossary searches names and definitions and announces result counts/no results. Chapter glossaries are also available for existing entries in other chapters.
+- Unreviewed chapters no longer acquire automatic inline emphasis merely because a glossary string appears. Their glossary entries remain accessible; editor-selected introductions must be added during each complete chapter review. The master glossary is **not yet comprehensive** across 57 chapters. Do not report this infrastructure increment as a finished glossary or completed foundational volume.
+- Added the Noumena Open Education Initiative mission to the library view. All generated editions now include attribution, AI assistance/development disclosures, CC BY 4.0 content licensing, external-source terms and the MIT software distinction. Standalone HTML supports system dark mode. Existing licensing files and stable chapter IDs remain unchanged.
+
+### Scholarly checks and limits
+
+Internally compared the explanatory-direction account against Fowler's Euthyphro 10 and 11, and the definition request against 5 and 6, using the Tufts Perseus numbered text (1914 edition). Read the Aristotle Metaphysics I.2 wonder passage in Ross's translation and Russell's chapter XV in The Problems of Philosophy. Consulted Paul Woodruff's SEP “Plato's Shorter Ethical Works,” including its distinction between the Platonic and historical Socrates. References now identify translators, passage locations, primary/secondary status and older English. The old Perseus Hopper URL failed; the beta Perseus numbered page was successfully read instead. Jowett remains a linked alternative; no third-party excerpts were added to the distributed content.
+
+The global historical survey remains an orientation, not a verified comparative history. A detailed check of its attributions and additional primary/secondary support remains for later foundations work. Independent scholarly review, learner trials, manual screen-reader testing and physical-device/Apple Books testing have not occurred. Reflective exercises and other supporting features should be added selectively where they serve the argument, rather than mechanically inserted into every section.
+
+### Verification evidence
+
+- `node --test tests/*.cjs`: **38/38 pass**, covering storage restoration, immutable retired items, mastery exclusion, unique IDs, section targets, vocabulary anchors and assessment cues.
+- `tests/browser.py`: passes the existing whole-library route, interaction, archive, backup, phone, theme and offline regression.
+- `tests/textbook_browser.py`: passes at 390/1280 pixels in both themes; all 22 definitions work with Enter/Space/Escape, controls retain focus, notes open, glossary filters/no-results work, static exports have matching bold terms/glossary/notes/summary, and a replaced Chapter 1 question remains visible in the records archive.
+- Axe-core automated WCAG 2/2.1 A/AA checks: no violations in eight chapter/glossary × theme × viewport combinations, with definitions and notes expanded. This is not a manual accessibility certification. Desktop light and phone dark opening screenshots visually inspected.
+- All seven volume HTML/tagged PDF/EPUB sets plus individual Chapter 1 rebuilt and validated for EPUB packaging, spine and internal links, matching HTML/PDF, and PDF tagging. Fourteen volume downloads and SHA256SUMS updated. The service worker cache version includes the shared vocabulary asset.
+- Publication/deployment verification is recorded separately in DEPLOYMENT_VERIFICATION.json. Do not infer deployed success from local checks or a commit alone.
+
+### Next substantive work
+
+Read Chapter 2's complete final data, including its newer `ed3` assessment set. Audit its prose voice, terminology and source claims; add only genuinely useful introductions, glossary entries and supporting features. Continue in order through the twelve foundations chapters. Then address short, under-assessed advanced chapters. Keep every changed assessment's history intact and regenerate editions for each publication increment.
+
+
 ## Continuation · foundations 5–12 and Volume II
 
 The December 9 content-only increments below supersede the earlier intro-05 through intro-12 records and advance the Volume II review, beginning with adv-method-01. Other chapter records and shared technical evidence describe the preceding release. The reader content has advanced; PDF/EPUB editions have not been regenerated in this increment. No complete-volume release is claimed.

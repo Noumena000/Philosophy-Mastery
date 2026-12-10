@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const key = "philosophy-mastery:v1";
-  const release = "2026.12-editorial-1";
+  const release = "2026.12-textbook-1";
   const study = window.PHILOSOPHY_STUDY;
   const revisions = window.PHILOSOPHY_REVISIONS || {};
   const lessons = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
@@ -295,45 +295,61 @@
     return glossaryItems.filter(item => item[2] === chapter.id);
   }
 
-  function textbookParagraphs(content, parent, terms, seen, interactive = true) {
-    const candidates = terms.slice().sort((a,b) => b[0].length - a[0].length);
+  function textbookParagraphs(content, parent, chapter, seen, interactive = true) {
     for (const prose of Array.isArray(content) ? content : [content]) {
       const p = el("p", "", parent);
-      const doc = parent.ownerDocument;
-      const pattern = candidates.map(item => item[0]).join("|");
-      if (!pattern) { p.textContent = prose; continue; }
-      const regex = new RegExp("\\b(?:" + pattern + ")\\b", "gi");
       let offset = 0;
-      for (const match of prose.matchAll(regex)) {
-        const term = candidates.find(item => item[0].toLowerCase() === match[0].toLowerCase());
-        if (!term || seen.has(term[0])) continue;
-        p.append(doc.createTextNode(prose.slice(offset, match.index)));
-        const strong = el("strong", interactive ? "" : match[0], p);
+      for (const { index, text, term } of window.PHILOSOPHY_TEXTBOOK.introductions(chapter, prose, seen)) {
+        p.append(parent.ownerDocument.createTextNode(prose.slice(offset, index)));
+        const strong = el("strong", interactive ? "" : text, p);
         if (interactive) {
-          const trigger = el("button", "", strong);
+          const trigger = el("button", text, strong);
           trigger.type = "button";
           trigger.className = "textbook-term";
-          trigger.textContent = match[0];
           trigger.setAttribute("aria-expanded", "false");
+          const definition = el("span", " — " + term[1], p);
+          definition.id = chapter.id + "-definition-" + glossaryItems.indexOf(term);
+          definition.className = "textbook-definition";
+          definition.hidden = true;
+          trigger.setAttribute("aria-controls", definition.id);
+          const close = () => { definition.hidden = true; trigger.setAttribute("aria-expanded", "false"); };
           trigger.addEventListener("click", () => {
-            const open = trigger.getAttribute("aria-expanded") === "true";
-            if (open) { trigger.nextElementSibling.remove(); trigger.setAttribute("aria-expanded", "false"); }
-            else {
-              const definition = el("span", " — " + term[1], strong);
-              definition.className = "textbook-definition";
-              trigger.setAttribute("aria-expanded", "true");
-            }
+            definition.hidden = !definition.hidden;
+            trigger.setAttribute("aria-expanded", String(!definition.hidden));
+          });
+          trigger.addEventListener("keydown", event => {
+            if (event.key === "Escape") { close(); event.preventDefault(); }
           });
         }
-        seen.add(term[0]);
-        offset = match.index + match[0].length;
+        offset = index + text.length;
       }
-      p.append(doc.createTextNode(prose.slice(offset)));
+      p.append(parent.ownerDocument.createTextNode(prose.slice(offset)));
     }
   }
 
+  function textbookNotes(chapter, index, parent, level, interactive = true) {
+    for (const note of chapter.textbookNotes || []) {
+      if (note.section !== index) continue;
+      const box = el("aside", "", parent);
+      box.className = "textbook-note";
+      if (interactive) {
+        const disclosure = details(note.title, box);
+        paragraphs(note.prose, disclosure);
+      } else {
+        heading(note.title, box, level);
+        paragraphs(note.prose, box);
+      }
+    }
+  }
+
+  function chapterSummary(chapter, parent, level = "h2") {
+    if (!chapter.summary) return;
+    heading("Chapter summary", parent, level);
+    paragraphs(chapter.summary, parent);
+  }
+
   function chapterVocabulary(terms, seen, parent, level = "h2") {
-    const relevant = terms.filter(item => seen.has(item[0]));
+    const relevant = terms.slice();
     if (!relevant.length) return;
     heading("Key terms", parent, level);
     const list = el("dl", "", parent);
@@ -382,10 +398,12 @@
       const h = heading((i + 1) + ". " + title, section, "h2");
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
-      textbookParagraphs(prose, section, terms, seen);
+      textbookParagraphs(prose, section, chapter, seen);
+      textbookNotes(chapter, i, section, "h3");
       window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
       for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
     });
+    chapterSummary(chapter, main);
     chapterVocabulary(terms, seen, main);
     sources(chapter, main);
     const assessment = el("section", "", main);
@@ -465,7 +483,8 @@
 
   function library() {
     heading("Philosophy Mastery").className = "book-title";
-    el("p", "An advanced textbook library for independent philosophical study.", main).className = "book-subtitle";
+    el("p", "An open textbook library for independent philosophical study.", main).className = "book-subtitle";
+    el("p", "Part of the Noumena Open Education Initiative. Knowledge should be freely accessible. Intellectual rigor should not be a luxury.", main);
     const actions = el("div", "", main);
     actions.className = "book-actions";
     const last = byId.get(state.lastChapter);
@@ -728,13 +747,15 @@
     page.head.querySelector('[name="viewport"]').content = "width=device-width, initial-scale=1";
     page.documentElement.lang = "en";
     el("style", `body{margin:2rem auto;padding:0 1rem;max-width:48rem;font:18px/1.65 Georgia,serif}
-      h1,h2,h3{line-height:1.25} a{color:#245d60} table{border-collapse:collapse;width:100%}
+      aside{border-left:2px solid #888;padding-left:1rem} h1,h2,h3{line-height:1.25} a{color:#245d60} table{border-collapse:collapse;width:100%}
       th,td{border:1px solid gray;text-align:left;padding:.3rem .5rem;overflow-wrap:anywhere}
       caption,figcaption{padding:.4rem} figure{margin:1.5rem 0} @media print{
       body{font-size:11pt} article{break-before:page} h2,h3{break-after:avoid}
-      figure,li{break-inside:avoid}} `, page.head);
+      figure,li{break-inside:avoid}} @media screen and (prefers-color-scheme:dark){body{background:#171e22;color:#edf2f2}a{color:#9ad5cc}} `, page.head);
     heading(title, page.body);
     el("p", "Development edition " + release, page.body);
+    el("p", "Benjamin Moss · Noumena Open Education Initiative", page.body);
+    el("p", "Drafted and edited with AI assistance under the author’s direction; internally checked, with independent scholarly and learner review still pending.", page.body);
     const toc = el("nav", "", page.body);
     toc.setAttribute("aria-label", "Table of contents");
     heading("Contents", toc, "h2");
@@ -748,9 +769,11 @@
       chapter.sections.forEach(([name, prose], i) => {
         const h = heading((i + 1) + ". " + name, article, "h3");
         h.id = chapter.id + "-section-" + (i + 1);
-        textbookParagraphs(prose, article, terms, seen, false);
+        textbookParagraphs(prose, article, chapter, seen, false);
+        textbookNotes(chapter, i, article, "h4", false);
         for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, article);
       });
+      chapterSummary(chapter, article, "h3");
       chapterVocabulary(terms, seen, article, "h3");
       sources(chapter, article, "h3");
       heading("Practice questions", article, "h3");
@@ -773,6 +796,10 @@
         link("Review " + q.concept, "#" + chapter.id + "-section-" + (q.section + 1), page.body);
       }
     }
+    const colophon = el("footer", "", page.body);
+    el("p", "Textbook content © Benjamin Moss. Licensed under Creative Commons Attribution 4.0 International. Reader software is licensed under MIT. Linked external works retain their own terms.", colophon);
+    link("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/", colophon);
+    link("Source, attribution and revision history", "https://github.com/Noumena000/Philosophy-Mastery", colophon);
     const html = "<!doctype html>\n" + page.documentElement.outerHTML;
     if (emit) download(slug + ".html", html, "text/html;charset=utf-8");
     return html;
@@ -829,54 +856,7 @@
     }
   }
 
-  const glossaryItems = [
-    ["Philosophy","Reasoned inquiry into fundamental questions about reality, knowledge, reasoning and value.","intro-01"],
-    ["Metaphysics","The study of fundamental features of reality, including existence, identity and possibility.","intro-01"],
-    ["Epistemology","The study of knowledge, justified belief and their sources and limits.","intro-01"],
-    ["Logic","The study of inference and the standards by which reasoning is evaluated.","intro-01"],
-    ["Normative ethics","The study of standards of right action, goodness and moral obligation.","intro-01"],
-    ["Applied ethics","The philosophical investigation of particular moral questions and practices.","intro-01"],
-    ["Metaethics","The study of the nature, meaning and status of moral judgments and properties.","intro-01"],
-    ["Political philosophy","The philosophical study of political authority, legitimacy, justice and freedom.","intro-01"],
-    ["Aesthetics","The philosophical study of art and aesthetic experience and value.","intro-01"],
-    ["Philosophy of mind","The study of the nature of mental phenomena, including consciousness.","intro-01"],
-    ["Philosophy of language","The study of meaning, reference and linguistic communication.","intro-01"],
-    ["Piety","In the context of Plato's Euthyphro, religiously appropriate conduct or devotion; its nature is disputed in the dialogue.","intro-01"],
-    ["Descriptive questions","Questions about what is the case.","intro-01"],
-    ["Conceptual questions","Questions about the meaning, structure or application of concepts.","intro-01"],
-    ["Normative questions","Questions about what ought to be the case or what is justified or valuable.","intro-01"],
-    ["Conceptual analysis","Investigation of the meaning, structure or conditions of application of a concept.","intro-01"],
-    ["Counterexample","A case that falsifies a universal claim or exposes a problem in a proposed account.","intro-01"],
-    ["Thought experiment","An imagined scenario designed to investigate a philosophical question.","intro-01"],
-    ["Intellectual humility","Recognition of the limits of one's knowledge and openness to rational correction.","intro-01"],
-    ["Ethics","The philosophical study of morality, right action, value and the good life.","intro-01"],
-    ["Argument","A set of claims offered as reasons for a conclusion.","intro-01"],
-    ["Personal identity","The philosophical problem of what makes a person the same person over time.","intro-01"],
-    ["Abduction", "Reasoning that favors a hypothesis because of its comparative explanatory merits.", "intro-04"],
-    ["Accessibility relation", "A binary relation determining which points count as alternatives to a world in a Kripke model.", "adv-logic-04"],
-    ["Autonomous authorization", "Permission given through an appropriately informed and voluntary exercise of choice.", "adv-bioethics-01"],
-    ["Countermodel", "A model satisfying the premises and falsifying the conclusion under the specified semantics.", "adv-logic-01"],
-    ["Deductive validity", "The impossibility, relative to the intended interpretation, of all premises being true and the conclusion false.", "adv-logic-01"],
-    ["Discharge", "A proof operation that closes an assumption's scope while licensing a conclusion that accounts for its dependency.", "adv-logic-02"],
-    ["Empirical adequacy", "Correct representation of observable phenomena in the relevant sense of an account such as constructive empiricism.", "adv-science-01"],
-    ["Epistemic injustice", "A wrong affecting someone in their capacity as a knower. Testimonial and hermeneutical injustice are prominent examples.", "adv-socialep-01"],
-    ["Error theory", "In metaethics, a family of views holding that ordinary moral judgments aim to state truths yet systematically fail in the relevant respect.", "adv-metaethics-01"],
-    ["Explosion", "The property of a consequence relation in which a contradictory pair entails an arbitrary conclusion.", "adv-logic-05"],
-    ["Grounding", "A proposed relation of metaphysical dependence through which a fact obtains in virtue of others.", "adv-metaphysics-01"],
-    ["Immanent critique", "A criticism that locates pressure within the commitments and practices of the standpoint under investigation.", "adv-kant-02"],
-    ["Implicature", "Something communicated beyond what is said, often inferred from the speaker's choice among relevant utterances.", "adv-language-01"],
-    ["Internal point of view", "Hart's standpoint of those who use rules as standards for action and criticism.", "adv-law-01"],
-    ["Metatheoretical completeness", "The property that every consequence licensed by a specified semantics is derivable in the calculus.", "adv-logic-01"],
-    ["Metatheoretical soundness", "The property that every derivability claim in the calculus expresses a genuine entailment under the specified semantics.", "adv-logic-01"],
-    ["Pro tanto reason", "A genuine consideration in favor of something that may be outweighed by competing considerations.", "adv-method-01"],
-    ["Quantifier scope", "The syntactic region in which a quantifier binds occurrences of its variable.", "adv-logic-03"],
-    ["Reflective equilibrium", "Mutual adjustment of judgments, principles and, on wide accounts, background theories to achieve considered coherence.", "adv-method-03"],
-    ["Rule of recognition", "On Hart's theory, the fundamental social rule supplying the criteria for recognizing valid law in a system.", "adv-law-01"],
-    ["Safety", "An anti-luck condition under which the same way of forming a belief does not easily lead to false belief in nearby cases.", "adv-epistemology-01"],
-    ["Sound argument", "A deductively valid argument whose premises are actually true.", "intro-04"],
-    ["Supervenience", "A family of covariation theses under which differences of one kind require differences in a specified base.", "adv-metaphysics-01"],
-    ["Underdetermination", "The condition in which a given body or class of evidence is compatible with more than one theory.", "adv-science-01"]
-  ];
+  const glossaryItems = window.PHILOSOPHY_TEXTBOOK.terms;
 
   function glossary() {
     heading("Philosophical glossary");
@@ -884,14 +864,19 @@
     const filter = el("input", "", main);
     filter.type = "search"; filter.placeholder = "Search philosophical terms"; filter.setAttribute("aria-label", "Search philosophical terms");
     main.insertBefore(filter, list);
+    const status = el("p", "", main);
+    status.setAttribute("role", "status");
     function paint() {
     list.replaceChildren();
+    let count = 0;
     for (const [term, meaning, chapter] of glossaryItems.slice().sort((a,b) => a[0].localeCompare(b[0]))) {
       if (!(term + " " + meaning).toLowerCase().includes(filter.value.toLowerCase())) continue;
+      count++;
       el("dt", term, list);
       const item = el("dd", meaning + " ", list);
       link("Read " + byId.get(chapter).title, "#" + chapter, item);
     }
+    status.textContent = count ? count + " terms found" : "No matching terms. Try another word or part of a definition.";
     }
     filter.addEventListener("input", paint); paint();
     link("Open recall flashcards", "#flashcards", main);
