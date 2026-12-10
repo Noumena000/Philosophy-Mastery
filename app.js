@@ -300,7 +300,7 @@
     for (const prose of Array.isArray(content) ? content : [content]) {
       const p = el("p", "", parent);
       const doc = parent.ownerDocument;
-      const pattern = candidates.map(item => item[0].replace(/[.*+?^${}()|[\]\\]/g, "\\  function renderChapter(")).join("|");
+      const pattern = candidates.map(item => item[0]).join("|");
       if (!pattern) { p.textContent = prose; continue; }
       const regex = new RegExp("\\b(?:" + pattern + ")\\b", "gi");
       let offset = 0;
@@ -308,13 +308,12 @@
         const term = candidates.find(item => item[0].toLowerCase() === match[0].toLowerCase());
         if (!term || seen.has(term[0])) continue;
         p.append(doc.createTextNode(prose.slice(offset, match.index)));
-        const strong = el("strong", match[0], p);
+        const strong = el("strong", interactive ? "" : match[0], p);
         if (interactive) {
           const trigger = el("button", "", strong);
           trigger.type = "button";
           trigger.className = "textbook-term";
           trigger.textContent = match[0];
-          strong.firstChild.remove();
           trigger.setAttribute("aria-expanded", "false");
           trigger.addEventListener("click", () => {
             const open = trigger.getAttribute("aria-expanded") === "true";
