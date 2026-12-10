@@ -1,5 +1,12 @@
 # Editorial continuation record
 
+## December 9 · textbook-first opening chapter
+
+- Rewrote intro-01 as eight connected, substantive textbook sections (approximately 2,200 words), removing competency-style headings and adding a natural transition into Socrates' examined life. Existing section order and IDs remain stable.
+- Fresh isolated runtime evaluation of both editorial versions confirmed that only intro-01 changed and all 18 active questions, 15 archived question objects and existing visual remained byte-equivalent when serialized.
+- Reader layout now places all chapter questions in an optional collapsed assessment after the reading and references, retaining the dedicated practice route. JavaScript syntax checked; full browser regression, independent review, PDF/EPUB regeneration and live deployment verification remain pending.
+- Next: revise intro-02 in the same authorial voice, then proceed sequentially through the foundations rather than imposing identical chapter lengths.
+
 ## December 9 · content-only foundation increment
 
 - Replaced intro-05 with 2158 prose words and 15 explained assessments; retained all four previous question objects unchanged in the archive. Runtime evaluation confirmed all other revision objects unchanged and new keys valid.
