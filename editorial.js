@@ -4199,8 +4199,8 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "A proposed analysis requires truth, belief and justification. A critic describes a case containing all three but lacking knowledge. What is challenged?",
       "answer": 3,
       "options": [
-        "The necessity of belief.",
-        "Whether justified belief can sometimes be false.",
+        "The claim that belief is a necessary condition of knowledge.",
+        "Whether justified belief can sometimes turn out to be false.",
         "The possibility of knowledge through competent inference.",
         "The sufficiency of all three conditions together."
       ],
@@ -4268,9 +4268,9 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "Smith reasonably believes a false disjunct and deduces a disjunction that happens to be true because of its other disjunct. What is the central problem?",
       "answer": 2,
       "options": [
-        "The disjunction introduction is invalid.",
+        "The inference from one disjunct to a disjunction is invalid.",
         "The other disjunct must be known before any disjunction is believed.",
-        "The truth is accidental relative to Smith's evidential grounds.",
+        "The belief is true through luck rather than its grounds.",
         "Smith lacks justification because he has not checked both disjuncts."
       ],
       "feedback": [
@@ -4383,9 +4383,9 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "Under a sensitivity condition, what is the relevant question about a person's belief that a door is locked?",
       "answer": 3,
       "options": [
-        "Would she believe it if someone else knew it?",
+        "Would she hold the same belief if another person knew it?",
         "Could she demonstrate the claim from premises she regards as certain?",
-        "Would she form the belief using every available method?",
+        "Would she form the belief using every available method of inquiry?",
         "Would she still believe the door locked if it were unlocked?"
       ],
       "feedback": [
@@ -4407,7 +4407,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "answer": 0,
       "options": [
         "Safety of the belief in the deceptive environment.",
-        "Factivity of the actual identification.",
+        "Factivity of the actual identification of the sculpture.",
         "The person's possession of a belief about the sculpture.",
         "The validity of deductions made from a true identification."
       ],
@@ -4523,7 +4523,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "Someone checks a second thermometer after doubting the first. How does radical skepticism differ from this inquiry?",
       "answer": 0,
       "options": [
-        "It challenges the entitlement to rely on such methods generally.",
+        "It challenges the general entitlement to rely on observation to check beliefs.",
         "It asks which thermometer is more accurate.",
         "It treats the second reading as additional evidence about temperature.",
         "It investigates whether the initial reading was accurately recorded."
@@ -4595,7 +4595,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
         "To establish a permanent policy of suspending all ordinary judgments.",
         "To replace every apparent observation with the opposite proposition.",
         "To prove that the practical use of perception is irrational.",
-        "To discover beliefs capable of surviving his method of doubt."
+        "To find a belief that survives methodical doubt."
       ],
       "feedback": [
         "The investigation seeks an eventual basis for restored knowledge.",
@@ -4615,7 +4615,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "Even under a hypothesis of systematic deception, what does the occurrence of doubting support in Descartes' argument?",
       "answer": 0,
       "options": [
-        "The doubter exists at least while the doubting or thinking occurs.",
+        "The doubter exists at least for as long as that very act of thinking occurs.",
         "The doubter's perceptions represent external objects accurately.",
         "The doubter has established the existence of other conscious minds.",
         "The doubter's memory of past events is independently reliable."
@@ -4708,7 +4708,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "answer": 0,
       "options": [
         "Ordinary knowledge can rest on adequate but defeasible grounds.",
-        "Knowledge attributions express context-dependent standards.",
+        "Knowledge attributions express different standards depending on conversational context.",
         "Knowledge of ordinary facts does not always extend to skeptical denials.",
         "Perceptual evidence may depend on framework commitments that resist ordinary testing."
       ],
@@ -4753,9 +4753,9 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "A tracking theory allows ordinary perceptual knowledge but denies knowledge of a skeptical hypothesis's falsity. Which cost is most directly at issue?",
       "answer": 2,
       "options": [
-        "Rejecting factivity for perceptual knowledge.",
+        "Rejecting factivity for ordinary perceptual knowledge.",
         "Treating every knowledge attribution as conversationally context-dependent.",
-        "Rejecting closure for the relevant skeptical denials.",
+        "Rejecting closure for competently deduced denials of skeptical alternatives.",
         "Accepting that all ordinary perceptual judgments lack justification."
       ],
       "feedback": [
@@ -4799,7 +4799,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "A person's evidence supports p only on the assumption q; she then deduces q from p. What does a transmission critic question?",
       "answer": 0,
       "options": [
-        "Whether the inference supplies independent warrant for q.",
+        "Whether the inference warrants q independently of presupposing q.",
         "Whether p can be logically stronger than the proposition q.",
         "Whether q has the same truth value as every premise.",
         "Whether knowing p can ever coexist with knowing q."
@@ -4845,7 +4845,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "Two speakers assess the same subject's evidence in conversations with different standards. What does attributor contextualism allow?",
       "answer": 2,
       "options": [
-        "The subject's physical evidence changes.",
+        "The subject's physical evidence changes when the conversation changes.",
         "The subject's practical stakes determine the meaning of every attribution.",
         "Knowledge attributions can vary in their truth conditions.",
         "Both utterances express one invariant proposition about the same standards."
@@ -4939,7 +4939,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "options": [
         "Visual judgments cannot correct earlier errors.",
         "The procedure entails that the observer's actual visual beliefs are false.",
-        "The procedure may presuppose the very entitlement it seeks to establish.",
+        "The procedure may presuppose the general epistemic entitlement it seeks to establish.",
         "The argument's conclusion is invalid solely because it concerns a faculty."
       ],
       "feedback": [
@@ -4985,7 +4985,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "A theory accepts that organisms exist but asks whether they depend on more basic physical entities. What is its main question?",
       "answer": 0,
       "options": [
-        "Whether organisms have a fundamental or a derivative place in reality.",
+        "Whether organisms have a fundamental or derivative place in the structure of reality.",
         "Whether the term organism is meaningful.",
         "Whether observations of organisms can justify biological generalizations.",
         "Whether every biological term denotes a distinct kind of substance."
@@ -5008,7 +5008,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "Two philosophers ask whether disputes about numbers are substantive or reflect different linguistic frameworks. What are they investigating?",
       "answer": 1,
       "options": [
-        "The evidence for a numerical theorem.",
+        "The evidence that would justify belief in a particular numerical theorem.",
         "How existence questions should be interpreted and assessed.",
         "The causal processes through which children learn mathematical concepts.",
         "The number of mathematical objects posited by one particular theory."
@@ -5031,7 +5031,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "A description P applies to no object in a domain. What is required for the claim 'nothing satisfies P' to be true?",
       "answer": 2,
       "options": [
-        "A nonexistent object satisfies P.",
+        "A special nonexistent object must satisfy the description P.",
         "The description must be meaningless because it has no instances.",
         "The domain contains no object satisfying the description P.",
         "Every object in the domain must satisfy a different unique description."
@@ -5057,7 +5057,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
         "Refutation of nominalism.",
         "Commitment to any entity mentioned by a grammatical noun phrase.",
         "A demonstration that those properties are metaphysically fundamental.",
-        "Commitment to properties as values of the theory's variables."
+        "Commitment to properties as entities over which the theory's variables range."
       ],
       "feedback": [
         "The criterion identifies commitments rather than settling all rival theories.",
@@ -5078,7 +5078,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "answer": 0,
       "options": [
         "It sacrifices explanatory content instead of preserving it.",
-        "It replaces one kind of entity with another abstract kind.",
+        "It replaces one kind of entity with another kind of abstract entity.",
         "It fails because every grammatically singular expression must refer.",
         "It establishes that the original theory was deductively inconsistent."
       ],
@@ -5192,7 +5192,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "Suppose the statue cannot survive melting, but its bronze can. If these are genuine modal properties, what does Leibniz's Law support?",
       "answer": 1,
       "options": [
-        "They must occupy different regions before melting.",
+        "They must occupy different regions before melting begins.",
         "The statue and bronze differ in numerical identity.",
         "The statue is composed of a different material from the bronze.",
         "The statue and the bronze are identical because they share matter."
@@ -5285,7 +5285,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "answer": 1,
       "options": [
         "Moral properties are identical to natural properties.",
-        "A moral difference requires a difference in the complete natural base.",
+        "A difference in moral properties requires a difference somewhere in the stipulated complete natural base.",
         "Every natural-base difference produces a corresponding difference in moral properties.",
         "Natural properties ground moral properties in a specified explanatory direction."
       ],
@@ -5307,7 +5307,7 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
       "question": "A theory recognizes mental facts as distinct but dependent on physical facts. Which view does it most directly reject?",
       "answer": 2,
       "options": [
-        "A grounding account of derivative mental facts.",
+        "A grounding account on which distinct mental facts are derivative.",
         "The possibility that physical facts are more fundamental than mental facts.",
         "Eliminativism about the mental facts the account accepts.",
         "The existence of explanatory relations between mental and physical facts."
