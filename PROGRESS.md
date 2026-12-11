@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 11 · Interactive pedagogy framework
+
+Added reusable local components (interactives.js, interactives-data.js, INTERACTIVES.md) and 17 components across intro-01 to intro-12; library audit in TEXTBOOK_AUDIT.md (4 benchmark, 14 prose-complete, 39 stubs). Static equivalents in all editions. 62/62 Node tests, new and existing browser suites, seven editions rebuilt and validated. No independent review. Next: intro-05 apparatus (notes, summary, glossary, new questions), then the stub reconstructions.
+
 ## December 11 · Chapter 4 reconstructed
 
 intro-04 completed with a new question bank (see the register). Bolding now covers whole words. Next: intro-05.
