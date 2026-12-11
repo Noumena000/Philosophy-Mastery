@@ -295,32 +295,13 @@
     return glossaryItems.filter(item => item[2] === chapter.id);
   }
 
-  function textbookParagraphs(content, parent, chapter, seen, interactive = true) {
+  function textbookParagraphs(content, parent, chapter, seen) {
     for (const prose of Array.isArray(content) ? content : [content]) {
       const p = el("p", "", parent);
       let offset = 0;
       for (const { index, text, term } of window.PHILOSOPHY_TEXTBOOK.introductions(chapter, prose, seen)) {
         p.append(parent.ownerDocument.createTextNode(prose.slice(offset, index)));
-        const strong = el("strong", interactive ? "" : text, p);
-        if (interactive) {
-          const trigger = el("button", text, strong);
-          trigger.type = "button";
-          trigger.className = "textbook-term";
-          trigger.setAttribute("aria-expanded", "false");
-          const definition = el("span", " — " + term[1], p);
-          definition.id = chapter.id + "-definition-" + glossaryItems.indexOf(term);
-          definition.className = "textbook-definition";
-          definition.hidden = true;
-          trigger.setAttribute("aria-controls", definition.id);
-          const close = () => { definition.hidden = true; trigger.setAttribute("aria-expanded", "false"); };
-          trigger.addEventListener("click", () => {
-            definition.hidden = !definition.hidden;
-            trigger.setAttribute("aria-expanded", String(!definition.hidden));
-          });
-          trigger.addEventListener("keydown", event => {
-            if (event.key === "Escape") { close(); event.preventDefault(); }
-          });
-        }
+        el("strong", text, p);
         offset = index + text.length;
       }
       p.append(parent.ownerDocument.createTextNode(prose.slice(offset)));
@@ -362,7 +343,7 @@
   function chapterVocabulary(terms, seen, parent, level = "h2") {
     const relevant = terms.slice();
     if (!relevant.length) return;
-    heading("Key terms", parent, level);
+    heading("Chapter definitions", parent, level);
     const list = el("dl", "", parent);
     for (const [term, meaning] of relevant.sort((a,b) => a[0].localeCompare(b[0]))) {
       el("dt", term, list); el("dd", meaning, list);
@@ -414,9 +395,9 @@
       window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
       for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
     });
+    sources(chapter, main);
     chapterSummary(chapter, main);
     chapterVocabulary(terms, seen, main);
-    sources(chapter, main);
     const assessment = el("section", "", main);
     heading("Optional chapter assessment", assessment, "h2");
     el("p", "Continue reading whenever you like, or revisit the ideas in this chapter with untimed multiple-choice questions.", assessment);
@@ -780,13 +761,13 @@
       chapter.sections.forEach(([name, prose], i) => {
         const h = heading((i + 1) + ". " + name, article, "h3");
         h.id = chapter.id + "-section-" + (i + 1);
-        textbookParagraphs(prose, article, chapter, seen, false);
+        textbookParagraphs(prose, article, chapter, seen);
         textbookNotes(chapter, i, article, "h4", false);
         for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, article);
       });
+      sources(chapter, article, "h3");
       chapterSummary(chapter, article, "h3");
       chapterVocabulary(terms, seen, article, "h3");
-      sources(chapter, article, "h3");
       heading("Practice questions", article, "h3");
       for (const q of selected([chapter])) {
         el("p", q.question, article);
