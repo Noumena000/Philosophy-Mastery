@@ -2,6 +2,52 @@
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 
+### Completed increment · December 11 · intro-06 reconstructed; question bank replaced
+
+**intro-06 · Philosophical Thought Experiments — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered, including all 15 active questions, before editing. About 3,600 prose words.
+- **Prose.**
+  - Section 0 now opens with Galileo's tied stones (Two New Sciences, 1638) instead of re-telling Chapter 3's ring of Gyges, which is now referred to in one sentence. Idealization is defined.
+  - Section 1:
+    - names Kripke and Putnam on water;
+    - adds Descartes' Sixth Meditation argument and the philosophical zombie;
+    - defines physicalism;
+    - restates the conceivability objection fairly. The previous circularity framing was a strawman.
+  - Section 2:
+    - names the justified true belief analysis and Gettier cases;
+    - attributes the stopped clock to Russell (Human Knowledge, 1948);
+    - names Sosa and Pritchard on safety, and separates Williamson's non-analytic use of it.
+  - Section 3:
+    - credits Foot (1967) and Thomson, including who named the problem;
+    - makes the footbridge case concrete;
+    - adds the loop mechanism and Thomson's verdict;
+    - traces double effect to Aquinas (ST II-II q.64 a.7);
+    - glosses consequentialism.
+  - Section 4 describes the order-effect studies accurately (the same pairs of cases in opposite orders; Schwitzgebel and Cushman, 2012) and glosses rationalism.
+- **Vocabulary.** 13 anchored terms: idealization, the four kinds of possibility, philosophical zombie, justified true belief, disjunction, epistemic luck, Gettier case, trolley problem, doctrine of double effect, intuition. Thought experiment and safety are also listed in this chapter's definitions; Gettier case, epistemic luck and justified true belief are also listed in intro-09.
+- **Notes.** Three: conceivability and possibility (Chalmers, and Kripke's own anti-identity use), a profile of Gettier, and a debate on what trolley cases can teach.
+- **Summary** added, hedged to match the prose. Navigation now adds Chapter 9 and the Volume IV epistemology and mind chapters.
+- **Chapter 3 overlap resolved.** Chapter 3's debate note on how thought experiments teach (Norton and Brown) is withdrawn, because Section 4 here treats that debate in full. Chapter 3 keeps three notes.
+- **Questions.** All 15 previous items were archived unchanged: 11 keys were the longest option. 18 new -ed2- items, keyed 4/5/5/4 across positions. The correct option is the unique longest in 4 of 18.
+- **Cold review.** A separate reviewer context read prose, notes, glossary and every question. Fixed:
+  - Galileo item: wrong feedback.
+  - Order-effect studies were misdescribed.
+  - Stopped-clock item: key contestable; replaced with a safety item.
+  - Conceivability: strawman in the prose and its item.
+  - Williamson listed among the safety analysts.
+  - Unhedged summary.
+  - "Traditional" JTB.
+  - Defensible Gyges distractor.
+  - Absolute-worded distractors.
+  - Giveaway hints and stems.
+  - Loop mechanism missing.
+  - Undefined terms.
+  - Self-contradictory phrase in the conceivability note.
+  - Kripke nuance.
+  - Narrow "epistemic luck" and near-circular "metaphysical possibility" definitions.
+- **Not fixed, recorded.** The ring of Gyges item in Section 0 now tests material taught mainly in Chapter 3 (it works as review). The SEP section numbers §§4.2–4.3 for "Thought Experiments" were confirmed earlier this session by opening the page.
+- **Verified.** 60/60 Node tests; whole-library, benchmark and reconstruction browser suites (intro-02 to intro-06); seven volumes rebuilt and validated; cache edition-16.
+- **Next:** intro-07. It is dense for a foundations chapter. Plan: keep the core (appearance and reality, the wax, illusion and hallucination, sense-data, direct and indirect realism); move epistemological disjunctivism and the finer intentionalist distinctions into "Going further" notes; add Locke's primary and secondary qualities; replace the question bank (14 of 16 keys longest).
+
 ### Completed increment · December 11 · intro-05 brought to the benchmark; question bank replaced
 
 **intro-05 · The Socratic Method — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered, including all 17 active questions, before editing. About 2,900 prose words. The exposition of the Laches was sound, so the prose received targeted additions rather than a rewrite.
@@ -179,7 +225,7 @@
 
 The Chapter 1 reading now uses bold terms at first introduction and a dedicated **Chapter definitions** section after the reading and references. Clicking or keyboard activation is no longer needed. The master glossary remains searchable. Node tests pass; the browser regression was updated but could not be rerun in this environment because its temporary Chromium executable is unavailable. Edition regeneration is pending the next environment with Chromium; existing downloadable editions should not be described as regenerated for this follow-up.
 
-This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 6, then Chapters 7–12 in curriculum order, before advanced volumes (Chapters 2–5 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
+This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 7, then Chapters 8–12 in curriculum order, before advanced volumes (Chapters 2–6 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
 
 ### Completed increment: intro-01 and shared textbook rendering
 
@@ -309,6 +355,8 @@ The regression suite checks every chapter/section route and the existing learnin
 - **Remaining limitations:** Detailed reading of Norton and Brown's original works and further discussion of the conceivability–possibility dispute belong in the advanced methodology chapter; independent review remains outstanding.
 - **Technical verification:** Runtime data evaluated in JavaScript; every other overlay unchanged, new keys/section pointers checked, archived objects exactly matched. Browser/backup round-trip and binary edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
+
+- **December 11 reconstruction (supersedes the stage and inventory lines above):** Internally revised and technically verified; see the December 11 increment at the top of this register. About 3,600 prose words; 18 new active questions; 19 archived items; 13 glossary terms; three notes; summary. Independent scholarly review not performed.
 
 ### intro-07 · Appearance and Reality
 

@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 11 · Chapter 6 reconstructed
+
+intro-06 completed with a new question bank; Chapter 3 duplicate note withdrawn (see the register). Next: intro-07.
+
 ## December 11 · Chapter 5 brought to the benchmark
 
 intro-05 completed with a new question bank (see the register). Next: intro-06.
