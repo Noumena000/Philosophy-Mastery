@@ -3789,4 +3789,333 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     chapter.checks = fresh;
   }
   // END textbook reconstruction intro-06
+  // BEGIN textbook reconstruction intro-07 · December 11, 2026
+  // Chapter 7 brought to the textbook benchmark. The prose was already connected; this pass names the arguments and the
+  // people behind them: the argument from illusion is now set out in steps with its original defenders (Broad, Price,
+  // Ayer) and Austin's objections; intentionalism, naive realism, disjunctivism and the causal argument are attributed;
+  // indirect realism is defined where it first appears. Added: sixteen glossary terms, four notes, a summary,
+  // objectives, further navigation and a new question bank (all 20 active items replaced; the 16 previous active items
+  // move unchanged into retiredChecks). Prior state: PHILOSOPHY_PRE_RECONSTRUCTION["intro-07"].
+  {
+    const id = "intro-07";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_RECONSTRUCTION = window.PHILOSOPHY_PRE_RECONSTRUCTION || {};
+    window.PHILOSOPHY_PRE_RECONSTRUCTION[id] = JSON.parse(JSON.stringify(chapter));
+    const S = chapter.sections;
+    const swap = (s, p, from, to) => {
+      if (!S[s][1][p].includes(from)) throw new Error("intro-07 anchor missing: " + from);
+      S[s][1][p] = S[s][1][p].replace(from, to);
+    };
+    swap(1, 4, "Nor can our grasp of the wax's power to change be a limited set of mental images. We can see that it can change in more ways than we could ever picture one by one.",
+      "Nor can it be an image formed in the imagination. The wax can take on more shapes than imagination could ever run through one by one, yet we understand that it can.");
+    swap(1, 5, "we need the intellect.",
+      "we need the intellect. Descartes says the wax is perceived by the mind alone, and not by sight, touch or imagination (AT VII 31).");
+    swap(2, 4, "This argument motivates the sense-datum theory.",
+      "This argument motivates the sense-datum theory, a view associated in the early twentieth century with G. E. Moore, Bertrand Russell, C. D. Broad, H. H. Price and A. J. Ayer.");
+    swap(2, 6, "A defender of indirect realism might point to reliable causal connections.",
+      "A defender of indirect realism, the view that we perceive physical things by way of awareness of something else, might point to reliable causal connections.");
+    swap(2, 7, "Bertrand Russell's The Problems of Philosophy opens", "Bertrand Russell's The Problems of Philosophy (1912) opens");
+    swap(2, 7, "George Berkeley's Three Dialogues, written much earlier,", "George Berkeley's Three Dialogues (1713), written much earlier,");
+    swap(3, 1, "Intentionalist theories understand perception in terms of its representational content: the way it presents the world as being.",
+      "Intentionalist theories understand perception in terms of its representational content: the way it presents the world as being. Gilbert Harman, Fred Dretske and Michael Tye developed influential versions in the 1990s.");
+    swap(3, 4, "This suggests that experience points us outward, toward apparent features of the world.",
+      "This suggests that experience points us outward, toward apparent features of the world. Harman and Tye made the observation central to their views, and it is often traced back to G. E. Moore.");
+    swap(3, 5, "In the technical literature, this view is often called naive realism.",
+      "In the technical literature, this view is often called naive realism, and the word naive is not meant as criticism. M. G. F. Martin and John Campbell are among its prominent defenders.");
+    swap(4, 3, "Disjunctivism rejects the demand that a successful perception and an indistinguishable hallucination must share the same basic experiential nature.",
+      "Disjunctivism rejects what is often called the common kind assumption: the demand that a successful perception and an indistinguishable hallucination must share the same basic experiential nature. The position was first clearly stated by J. M. Hinton in work from the 1960s and 1970s, and was developed by Paul Snowdon, John McDowell and M. G. F. Martin.");
+    swap(4, 6, "A related challenge comes from scientific knowledge of perception.",
+      "A related challenge, often called the causal argument and associated with Howard Robinson, comes from scientific knowledge of perception.");
+    swap(5, 3, "Epistemological disjunctivism points to a further possibility.",
+      "Epistemological disjunctivism, of which John McDowell is the best-known defender, points to a further possibility.");
+    // New paragraphs (higher index first, so earlier indices stay valid).
+    S[2][1].splice(6, 0, "The most famous attack on this style of argument came from J. L. Austin. He gave lectures on perception at Oxford in 1947, and they were published after his death as Sense and Sensibilia (1962). Austin pointed out that cases like the coin that looks elliptical from an angle are not what ordinary speakers call illusions, so the argument's starting point is less innocent than it seems. He also challenged the continuity step: showing that a special kind of object is needed in one case does not show that it is present in every case that feels similar. And he thought that philosophers had built a theory on a handful of poorly examined words such as “see” and “look”. Whether Austin refuted the sense-datum theory or only forced its defenders to state it more carefully is still debated.");
+    S[2][1].splice(4, 0, "Philosophers call this line of thought the argument from illusion. Versions of it were developed by C. D. Broad, H. H. Price and A. J. Ayer between the 1920s and 1940, and it can be set out in three steps. First, in the yellow-wall case, what we are immediately aware of is not the wall, since the wall is not yellow. Second, there is no sharp line between illusory and ordinary experiences: a wall seen under a slightly warm lamp, then a warmer one, then an orange one, gives no point at which the kind of awareness could suddenly change. So whatever account suits the illusion must suit ordinary perception too. Third, we are never immediately aware of ordinary objects themselves, only of items that have the qualities those objects appear to have. Each step can be questioned, and the questions are where the philosophy lies.");
+    chapter.vocabularyIntroductions = {
+      "Veridical perception": "veridical perception, from illusion",
+      "Illusion": "illusion, an object is there",
+      "Hallucination": "hallucination, a person has an experience as of",
+      "Sense-datum": "sense-datum is something we are immediately aware of",
+      "Argument from illusion": "argument from illusion. Versions of it",
+      "Indirect realism": "indirect realism, the view that we perceive",
+      "Intentionality": "intentionality. In philosophy",
+      "Intentionalism": "Intentionalism is a family of positions",
+      "Phenomenal character": "phenomenal character of experience, meaning",
+      "Transparency of experience": "transparency of experience.",
+      "Naive realism": "naive realism, and the word naive",
+      "Argument from hallucination": "argument from hallucination adds an assumption",
+      "Disjunctivism": "Disjunctivism rejects what is often",
+      "Common kind assumption": "common kind assumption: the demand",
+      "Epistemological disjunctivism": "Epistemological disjunctivism, of which",
+      "Factive": "factive sense of seeing"
+    };
+    chapter.textbookNotes = [
+      { section: 1, title: "Going further · Imagination and intellect in the wax passage", prose: [
+        "Descartes distinguishes three things in the wax passage: sensing the wax, imagining it and understanding it. Imagination, for him, is a kind of picturing. The wax, he argues, can take on more shapes than imagination could ever run through, so our grasp of it as a changeable body cannot consist in any picture or series of pictures. He says it is perceived by the mind alone (Meditation II, AT VII 31). Nothing in this requires denying that sensory experience supplies the occasion for the judgment.",
+        "His larger aim is to show that the mind is better known to us than any body. If even our grasp of a piece of wax depends on the mind's own activity, he argues near the end of the passage (AT VII 33–34), then the nature of the mind is more evident than the nature of the wax. A reader can find the wax example convincing about the role of judgment without accepting that further conclusion."
+      ] },
+      { section: 2, title: "Philosopher profile · J. L. Austin (1911–1960)", prose: [
+        "John Langshaw Austin taught philosophy at Oxford and is associated with ordinary language philosophy, the practice of attending closely to how words such as “see”, “look” and “illusion” are used before building theories about what they mean. His lectures on perception, given in 1947, were published as Sense and Sensibilia in 1962, two years after his death, reconstructed from his notes.",
+        "The book's wit made it famous, and many readers took it to have ended the sense-datum theory. The historical picture is more mixed. The theory lost its dominant position in the 1950s and 1960s, and Austin was one cause among several. Wilfrid Sellars attacked the idea of a pure sensory “given” in 1956, and in 1957 Roderick Chisholm charged the theory with a fallacy: inferring, from the fact that something appears elliptical, that what we are aware of must be an elliptical item. Whether Austin's criticisms refute the sense-datum theory, or only show that its classic defenses were careless, is still discussed."
+      ] },
+      { section: 3, title: "Going further · Is transparency enough?", prose: [
+        "The transparency observation is an observation about introspection, and not everyone accepts what it is said to show. Even if attending to an experience reveals only the colors and shapes of the scene, it does not follow that everything about what the experience is like is fixed by what it represents. Ned Block and others have argued that two experiences could represent the same thing and differ in what they are like.",
+        "A second worry is that the representational content has to be specified. Intentionalists differ over whether it includes only simple features such as color and shape or also high-level features such as being a pine tree. Dretske held that only low-level properties are represented in experience, while Christopher Peacocke has defended richer contents. The disagreement matters because it affects what the theory can say about what a particular experience is like."
+      ] },
+      { section: 4, title: "Philosophical debate · Is the common kind assumption plausible?", prose: [
+        "Howard Robinson's causal argument is aimed at the disjunctivist. Suppose a hallucination is produced by exactly the brain processes that occur in a particular real perception. If the same immediate causes produce the same immediate effects, the effects should be experiences of the same kind. So successful perception and hallucination would share a basic nature after all.",
+        "Disjunctivists typically reply by rejecting the principle that the same proximate cause always yields the same immediate effect. A more careful version of the challenge, associated with Mark Johnston and M. G. F. Martin, presses them to accept that the two cases share some common mental element. Others, such as Susanna Siegel, have questioned Martin's own arguments for the view. Neither side has an agreed decisive argument, which is part of why the topic is still active."
+      ] }
+    ];
+    chapter.summary = [
+      "Perception can present how things appear without our making any mistake: a coin looks elliptical from an angle and we still see it as round. Philosophers separate three questions about this, one about what experience is like, one about what the perceptual event is, and one about what experience gives us reason to believe, and answering one does not settle the others. Descartes' wax shows that recognizing a body as one changing thing involves judgment beyond its present sensible qualities, though that does not show that we could do without the senses. Veridical perception, illusion and hallucination differ in the relation between an experience and its apparent object, not in whether the person's belief is true.",
+      "The argument from illusion, developed by Broad, Price and Ayer and criticized by Austin, concludes that we are never aware of ordinary objects themselves, but it depends on the assumption that appearing yellow requires something yellow. Intentionalists explain error as inaccurate representation, naive or relational realists hold that real objects help make up successful perception, and the argument from hallucination presses both. Disjunctivism rejects the assumption that a perception and an indistinguishable hallucination must share a basic nature, and epistemological disjunctivism adds that seeing that a tree is present is a factive reason a deceptive experience lacks. In everyday life we correct appearances with further evidence and inference to the best explanation, which improves our grounds without reaching Descartes' certainty."
+    ];
+    chapter.objectives = [
+      "Distinguish veridical perception, illusion and hallucination, and the three kinds of question a theory of perception must answer.",
+      "Reconstruct the argument from illusion and the argument from hallucination, and identify the assumption each depends on.",
+      "Compare sense-datum, intentionalist and relational accounts, and explain what perception does and does not give us reason to believe."
+    ];
+    chapter.references = [
+      ...chapter.references,
+      ["“Sense-Data” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/sense-data/"],
+      ["“The Contents of Perception” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/perception-contents/"]
+    ];
+    chapter.navigation = [
+      ["Next chapter: Plato’s Allegory of the Cave", "https://noumena000.github.io/Philosophy-Mastery/#intro-08"],
+      ["Further study: The Nature of Knowledge (Chapter 9)", "https://noumena000.github.io/Philosophy-Mastery/#intro-09"],
+      ["Further study: Skepticism and Certainty (Chapter 10)", "https://noumena000.github.io/Philosophy-Mastery/#intro-10"],
+      ["Optional deeper study: Husserl on intentionality (Volume IV)", "https://noumena000.github.io/Philosophy-Mastery/#adv-phenomenology-01"],
+      ["Optional deeper study: Physicalism and the knowledge argument (Volume IV)", "https://noumena000.github.io/Philosophy-Mastery/#adv-mind-01"]
+    ];
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed2-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const fresh = [
+      mk("kinds", 0, "foundational", "Three kinds of question",
+        "A philosopher asks whether seeing a tree is a direct relation to the tree or an inner state that represents it. In the chapter's terms, what kind of question is this?", 2,
+        ["A phenomenological question, about how things are experienced.",
+         "An epistemological question, about what experience gives us reason to believe.",
+         "A metaphysical question, about the nature of the perceptual event itself.",
+         "A psychological question, which only research on the brain can answer."],
+        ["That kind of question asks what it is like for a tree to look green.",
+         "That kind of question asks when seeing something justifies a belief about it.",
+         "Correct: it asks what the perceptual event is, a relation or a representing state.",
+         "The chapter treats this as a philosophical question that science informs but does not settle."],
+        "Ask whether the question is about experience, the event, or justification."),
+      mk("coin", 0, "foundational", "Appearance without error",
+        "A round coin seen from an angle looks elliptical, and the viewer still takes it to be round. What does the case show?", 0,
+        ["How something appears can differ from how it is without any mistake by the viewer.",
+         "The coin has changed shape temporarily and then returned to normal as the viewing angle shifted.",
+         "The viewer must be hallucinating the round coin from memory of coins.",
+         "Perception is unreliable whenever the viewing angle is not straight on."],
+        ["Correct: allowing for perspective, the viewer is not deceived about the coin.",
+         "The coin itself has not changed; only the angle of view has changed.",
+         "Seeing the coin as round while it looks elliptical is not hallucination.",
+         "Perspective effects do not make perception unreliable, since the viewer adjusts for them."],
+        "Does the viewer end up believing anything false?"),
+      mk("wax", 1, "foundational", "The piece of wax",
+        "As the wax melts, its scent, texture and shape change, yet we judge it to be the same wax. What does Descartes take this to show?", 3,
+        ["The wax is not a body at all but a bundle of ideas in the mind.",
+         "Recognizing the wax requires no sensory experience of any kind whatever.",
+         "A series of mental images could capture every change that the wax might possibly undergo.",
+         "Understanding the wax as one changing body involves judgment beyond its present qualities."],
+        ["Descartes treats the wax as an extended body; he does not reduce it to ideas.",
+         "The discussion starts from sensory experience of the wax; it does not deny the senses.",
+         "Descartes argues that the wax can change in more ways than images could capture.",
+         "Correct: the judgment of sameness reaches beyond the qualities given to the senses now."],
+        "What stays the same when every sensible quality has changed?"),
+      mk("waxnot", 1, "intermediate", "Limits of the wax argument",
+        "Which claim does the chapter say the wax argument does not by itself show?", 1,
+        ["That recognizing the wax involves more than its present sensible qualities.",
+         "That we could understand bodies without any sensory experience whatever.",
+         "That the wax can change in more ways than we could picture one by one.",
+         "That the judgment of sameness goes beyond the qualities the senses give now."],
+        ["The argument does support this claim, so it is not the one asked about.",
+         "Correct: an empiricist could hold that our concepts of body develop through experience.",
+         "This is part of what the argument says, so it is not the claim asked about.",
+         "This is the argument's main point, so it is not the claim asked about."],
+        "Look for what an empiricist could still say about the origin of concepts."),
+      mk("dream", 1, "intermediate", "The dream hypothesis",
+        "Why does the dream hypothesis widen Descartes' challenge beyond a bent straw or a distant object that looks wrong?", 1,
+        ["Dreams show that the senses mislead us only under unusual conditions.",
+         "A dream can seem entirely ordinary, so visible error is no guide to spotting it.",
+         "Dreams prove that no material objects exist outside the mind of the dreamer.",
+         "Dreams are always recognizably different from ordinary waking experience somehow."],
+        ["The hypothesis matters precisely because dreams need not look unusual at all.",
+         "Correct: a flawless-seeming dream moves doubt from odd cases to ordinary ones.",
+         "The dream hypothesis raises doubt; it does not prove that no objects exist.",
+         "Descartes' point is that a dream need not carry any obvious mark."],
+        "What if the dream contained nothing odd to notice?"),
+      mk("classify", 2, "foundational", "Illusion, hallucination and veridical perception",
+        "A visitor knows the lighting is unusual, so she does not believe the wall is yellow. It still looks yellow to her. How should the case be classified?", 3,
+        ["A hallucination, because her belief about the wall is not mistaken.",
+         "Veridical perception, because she judges the wall's color correctly.",
+         "Not a philosophical case at all, because she holds no false belief about the wall.",
+         "An illusion, because the wall is there but looks to have a property it lacks."],
+        ["A hallucination would involve no matching object, but the wall is really present.",
+         "The wall does not look white to her, so the perception is not accurate.",
+         "The classification concerns the experience, so a correct belief does not remove it.",
+         "Correct: illusion concerns how the experience relates to its object, not what she believes."],
+        "Is an object present, and does it appear as it is?"),
+      mk("illusionarg", 2, "intermediate", "The argument from illusion",
+        "In the argument from illusion, what work does the step denying any sharp line between illusory and ordinary experiences do?", 0,
+        ["It extends the conclusion about illusions to perception in general.",
+         "It shows that illusions never mislead anyone about anything at all.",
+         "It establishes that the white wall is really yellow after all.",
+         "It proves that physical objects exist independently of any mind."],
+        ["Correct: without it, the argument would apply only to unusual cases.",
+         "The step concerns the range of cases covered, not whether illusions mislead.",
+         "The wall is stipulated to be white, and the step does not change that.",
+         "The argument is directed against direct awareness of objects, not for their existence."],
+        "Ask how the argument gets from odd cases to every case."),
+      mk("sdassume", 2, "intermediate", "A hidden assumption",
+        "What substantial assumption does the move from a yellow-looking wall to a yellow sense-datum depend on?", 2,
+        ["That no ordinary object can ever really be yellow in any light.",
+         "That the white wall is itself slightly yellow in some small respect.",
+         "That experiencing something as yellow requires awareness of something yellow.",
+         "That every perceptual belief formed under strange or unusual light must be false."],
+        ["Ordinary objects can be yellow, and the argument does not deny it.",
+         "The wall is stipulated to be white, so this is not assumed.",
+         "Correct: this is the assumption that an intentionalist can reject.",
+         "The argument concerns what we are aware of, not whether beliefs are false."],
+        "What would have to be true for the yellow to be 'somewhere'?"),
+      mk("austin", 2, "advanced", "Austin's objections",
+        "Which of Austin's objections targets the step from one case to every phenomenally similar case?", 2,
+        ["That ordinary speakers never use the word see in everyday conversation about vision.",
+         "That the coin seen at an angle cannot look elliptical to anyone.",
+         "That needing a special object in one case does not show it is in all similar cases.",
+         "That sense-data are really identical with processes in the brain."],
+        ["Austin attended to how ordinary words are used; he did not deny that they are used.",
+         "He questioned whether such cases count as illusions, not whether the coin looks elliptical.",
+         "Correct: this is his challenge to the continuity step of the argument.",
+         "The chapter says sense-data are not just neural processes, and this is not Austin's objection."],
+        "Which step of the argument is about continuity?"),
+      mk("indirect", 2, "intermediate", "Indirect realism",
+        "Why does a sense-datum theory not have to lead to idealism?", 1,
+        ["Because sense-data are themselves ordinary physical objects in the world around us.",
+         "Because it can allow a mind-independent world that we meet only indirectly.",
+         "Because it denies that experience exists apart from physical objects.",
+         "Because idealism is simply another name for the sense-datum theory."],
+        ["Sense-data are items of awareness, not the ordinary objects experience is about.",
+         "Correct: indirect realism accepts independent objects, known through causal links or best explanation.",
+         "The theory takes experience seriously; it does not deny that experience exists.",
+         "Idealism denies mind-independent matter, while indirect realism accepts it."],
+        "Can we reach a real object by way of something else?"),
+      mk("intentional", 3, "foundational", "Intentionality",
+        "In this chapter, what does the word intentionality mean?", 0,
+        ["The directedness of a mental state toward an object, property or situation.",
+         "Choosing deliberately what one will look at or listen to in a given scene.",
+         "Forming a plan to act in a particular way at some later time.",
+         "The effort required to hold one's attention steadily on a single thing."],
+        ["Correct: an experience can be directed at a tree without anyone deciding that it should be.",
+         "This is the everyday sense of intention, which the chapter sets aside here.",
+         "Planning is a different matter from the directedness of a mental state.",
+         "Attention is not what the word names in this discussion."],
+        "The word is a technical one, not the everyday word."),
+      mk("analogy", 3, "intermediate", "Representation and error",
+        "How does the comparison with a sentence help the intentionalist explain illusion?", 3,
+        ["It shows that experiences are literally composed of words and the meanings of words.",
+         "It shows that misrepresentation never occurs in ordinary perception.",
+         "It shows that every experience must contain a private yellow object.",
+         "It shows that a state can misdescribe a wall as yellow without anything yellow in it."],
+        ["The chapter says the comparison is only an analogy, not a claim about words.",
+         "The point is the opposite: representations can be inaccurate.",
+         "The intentionalist uses the analogy to avoid such private objects.",
+         "Correct: a sentence calling a white wall yellow contains nothing yellow, yet it misdescribes the wall."],
+        "A false sentence can be about something it gets wrong."),
+      mk("transparency", 3, "intermediate", "Transparency of experience",
+        "According to the transparency observation, what do we seem to find when we attend to our visual experience?", 3,
+        ["A private inner screen with its own colors and shapes to be inspected.",
+         "A blank field with no features that we could describe.",
+         "Only sensations located in our own eyes and bodies.",
+         "The colors and shapes of things in the scene before us."],
+        ["The observation says we do not normally find such a private surface.",
+         "Experience is not found to be empty; it seems filled with features of the scene.",
+         "The attention seems directed outward, not at sensations in the body.",
+         "Correct: this is why experience seems to point us outward toward the world."],
+        "Where does attention seem to land?"),
+      mk("constitution", 3, "advanced", "Causation and constitution",
+        "Which claim belongs to the relational realist and is not simply shared with the intentionalist?", 0,
+        ["That a perceptual encounter with a tree is the event it is partly because the tree is present.",
+         "That light, objects and neural activity all play causal roles in bringing about every perception.",
+         "That we can be aware of ordinary objects without first inferring that they exist.",
+         "That the outward-looking character of perception is something a theory must explain."],
+        ["Correct: this is the claim that the object helps constitute the experience.",
+         "Everyone in the discussion accepts causal roles, so it is not distinctive.",
+         "A representationalist can accept this, as the chapter says.",
+         "Both views accept this demand, so it does not separate them."],
+        "Which claim is about what the event is made of, not what causes it?"),
+      mk("halluarg", 4, "intermediate", "The argument from hallucination",
+        "The argument from hallucination moves from 'the two experiences cannot be told apart' to 'they are the same basic kind of event.' What does the chapter say about this step?", 2,
+        ["It is a valid deduction, so it needs no further defense or explanation.",
+         "It merely restates the premise in slightly different words, adding nothing new.",
+         "It needs a defense, because indistinguishable events need not share a nature.",
+         "It is refuted by the mere fact that hallucinations occur."],
+        ["The chapter says the second claim is not just another way of saying the first.",
+         "The two claims are different, so the step is not a restatement.",
+         "Correct: events can be indistinguishable to us while differing in their underlying natures.",
+         "The occurrence of hallucinations is what the argument starts from."],
+        "Is 'cannot be told apart' the same claim as 'the same kind'?"),
+      mk("disj", 4, "intermediate", "Disjunctivism",
+        "Which statement fits disjunctivism as the chapter presents it?", 1,
+        ["A person can always tell which kind of experience they are having at the time.",
+         "A perception and an indistinguishable hallucination need not share a basic nature.",
+         "Hallucinations never occur at all, so the argument has no starting point.",
+         "Perception is always an inner picture of an outer object, never a direct relation."],
+        ["The theory does not require that a person can always tell the two apart.",
+         "Correct: it rejects the common kind assumption about the two experiences.",
+         "Disjunctivists accept that hallucinations occur; they dispute what follows.",
+         "That describes a different view of perception, which disjunctivism rejects."],
+        "Which assumption is the target?"),
+      mk("causal", 4, "advanced", "The causal argument",
+        "How can a relational theorist reply to the claim that matching brain processes must produce the same kind of experience?", 0,
+        ["By denying that internal causes alone fix the nature of an event partly made of a relation.",
+         "By denying that brain processes play any role whatever in perception or experience.",
+         "By accepting that hallucinations are really perceptions of ordinary objects after all.",
+         "By insisting that the two experiences can in fact be told apart by introspection."],
+        ["Correct: matching internal causes need not make two such relational events the same.",
+         "The reply accepts that internal processes are alike and play a role.",
+         "The relational theorist does not need to treat hallucinations as perceptions.",
+         "The case stipulates experiences that cannot be told apart by introspection."],
+        "What fixes the identity of an event partly made of a relation?"),
+      mk("factive", 5, "intermediate", "A factive ground",
+        "What makes seeing that a tree is present a factive ground, in the chapter's sense?", 2,
+        ["It can never be mistaken about the tree's color or about its size.",
+         "It is open only to people who already know they are not hallucinating.",
+         "Its obtaining entails that the tree is present, which merely seeming to see one does not.",
+         "It is simply a belief that is produced by a reliable psychological process."],
+        ["Factive does not mean infallible about every detail of the tree.",
+         "The chapter separates having such a reason from having independent proof of it.",
+         "Correct: a factive ground is one whose obtaining entails the truth of the proposition.",
+         "A belief produced reliably is a different kind of epistemic status from a factive ground."],
+        "Compare 'seeing that p' with 'seeming to see that p'."),
+      mk("straw", 5, "intermediate", "Correcting appearances",
+        "We take the bent-looking straw out of the water and measure it. What do such corrections show?", 3,
+        ["They remove every possibility of skeptical doubt about the world.",
+         "They show that appearances never count as any kind of evidence.",
+         "They are worthless, because they depend on further experience.",
+         "They improve our grounds without giving a standpoint outside all perception."],
+        ["The chapter says the corrections do not refute the global skeptic.",
+         "Appearances remain evidence; the corrections simply improve on a first appearance.",
+         "The chapter says that dependence on further experience does not make them worthless.",
+         "Correct: better grounds are available even without a standpoint outside all perception."],
+        "Improvement does not require a perfect standpoint."),
+      mk("abduction", 5, "advanced", "Choosing between explanations",
+        "Preferring the hypothesis that better explains a wider range of observations is an example of which kind of reasoning from Chapter 4, and what does it deliver?", 1,
+        ["Modus ponens, which guarantees the truth of its conclusion.",
+         "Abduction, which supports a preference without deductive certainty.",
+         "Affirming the consequent, which the chapter treats as a valid pattern.",
+         "A countermodel, which shows that an argument form is invalid."],
+        ["Modus ponens is a deductive pattern and does not describe this comparison.",
+         "Correct: inference to the best explanation gives grounds for preferring one explanation.",
+         "Affirming the consequent is an invalid pattern, as Chapter 4 explains.",
+         "A countermodel is a tool for showing invalidity, not for choosing explanations."],
+        "Recall the term for inference to the best explanation.", true)
+    ];
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...chapter.checks];
+    chapter.checks = fresh;
+  }
+  // END textbook reconstruction intro-07
 })();

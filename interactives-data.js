@@ -292,6 +292,25 @@ window.PHILOSOPHY_INTERACTIVES = {
             relational: { verdict: "Not the same basic kind (disjunctivism)", tone: "mixed", why: "With no object to help make it up, the episode need not be basically the same as a real perception, though you cannot tell the difference. Critics ask why the two seem alike, and replies say that demanding one common explanation assumes the theory in dispute." }
           } }
       ]
+    },
+    {
+      id: "intro-07-argument-from-illusion", type: "argument", section: 2,
+      title: "The argument from illusion, step by step",
+      lead: "The section sets out the argument in three steps. Select any step, including the unstated assumption, to see where a reader could resist and which replies press there.",
+      premises: [
+        { id: "P1", text: "In the yellow-wall case, what we are immediately aware of is not the wall, since the wall is not yellow.",
+          challenge: "This step depends on the unstated assumption below. Without it, the wall can simply look other than it is, and nothing needs to be yellow." },
+        { id: "P2", text: "There is no sharp line between illusory and ordinary experiences, so whatever account suits the illusion must suit ordinary perception too.",
+          challenge: "This is the continuity step. Austin pressed here: showing that a special kind of object is needed in one case does not show that it is present in every case that feels similar. He also pointed out that cases like the coin that looks elliptical are not what ordinary speakers call illusions." },
+        { id: "P3", text: "Whenever something appears to have a quality, we are immediately aware of something that really has that quality.", implicit: true,
+          challenge: "The section flags this as a substantial assumption. Misleading experiences do not prove it: perhaps experience can present an ordinary object inaccurately without adding a second, private object." }
+      ],
+      conclusion: { text: "We are never immediately aware of ordinary objects themselves, only of items that have the qualities those objects appear to have." },
+      replies: [
+        { name: "Austin’s objection to continuity", target: "P2", text: "Even if a special object is needed in a clear case of illusion, it does not follow that one is present whenever an experience seems similar. Whether this refutes the argument or forces a more careful statement of it is debated." },
+        { name: "Intentionalism", target: "P3", text: "An experience can misrepresent the wall as yellow in the way a sentence can misdescribe it, with no yellow object involved. Error is inaccurate representation." },
+        { name: "Naive or relational realism", target: "P1", text: "In an illusion the wall is still what we see; it looks other than it is. Defenders of this view must then say what the looking consists in, and that is where the view is pressed." }
+      ]
     }
   ],
 
