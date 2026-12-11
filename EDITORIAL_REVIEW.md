@@ -10,12 +10,101 @@
 - **Components (17).** intro-01: Euthyphro argument map; descriptive/conceptual/normative sorting. intro-02: Socrates timeline with profiles; Crito argument map. intro-03: necessary/sufficient sorting. intro-04: unstated-premise argument; modus tollens and affirming-the-consequent truth tables. intro-05: Laches dialectic map. intro-06: three-stage trolley sequence. intro-07: sense-datum / intentionalism / relational realism matrix. intro-08: Divided Line. intro-09: four analyses of knowledge across four cases. intro-10: closure argument with six replies. intro-11: necessity and apriority sorting. intro-12: Quine layers; universals matrix.
 - **No chapter prose, question or glossary entry was changed.** All question IDs, choice indices and storage keys are untouched; components sit after the prose of their section. The release label was left at 2026.12-textbook-1, as in earlier increments.
 - **Static equivalents.** Every component renders a text version in the reader (opened for printing) and as the only form in HTML, PDF and EPUB. Found by reading the PDF text: the first static sorting grid was a table that wrapped one word per line in print; it now prints as labelled lists. Remaining gap: the lead sentence of some components ("Choose a case...") still addresses an interactive reader in the printed edition.
-- **Verification that was run.** `node --test tests/*.cjs`: 62/62 (52 baseline plus 10 new in tests/interactives.test.cjs: every specification validates against its real chapter; IDs unique; each truth table's declared validity and classes match the computed table; every reply targets a real premise; every grid placement is in range; matrices complete; timelines in order). New tests/interactives_browser.py: all 17 components in 12 chapters operated through their controls at 1280 and 390 px in light and dark, no page overflow, no console or page errors, keyboard focus enters each component, export contains static text and no live controls. The existing tests/browser.py, tests/textbook_browser.py and tests/reconstruction_browser.py pass unchanged. All seven volume editions were rebuilt and validated with tests/editions.py in a scratch directory; the installed `downloads/` files are byte-identical to that validated build; `SHA256SUMS` regenerated and checked. Component titles confirmed present in the PDF and EPUB text.
+- **Verification that was run.** `node --test tests/*.cjs`: 70/70 after merging main (the 10 tests in tests/interactives.test.cjs are new in this increment; 62/62 before the merge: every specification validates against its real chapter; IDs unique; each truth table's declared validity and classes match the computed table; every reply targets a real premise; every grid placement is in range; matrices complete; timelines in order). New tests/interactives_browser.py: all 17 components in 12 chapters operated through their controls at 1280 and 390 px in light and dark, no page overflow, no console or page errors, keyboard focus enters each component, export contains static text and no live controls. The existing tests/browser.py, tests/textbook_browser.py and tests/reconstruction_browser.py pass unchanged. All seven volume editions were rebuilt and validated with tests/editions.py in a scratch directory; the installed `downloads/` files are byte-identical to that validated build; `SHA256SUMS` regenerated and checked. Component titles confirmed present in the PDF and EPUB text.
 - **Defects found and fixed by those checks.** Two class-name collisions (`ix-levels`, `ix-timeline` were also the figure's type classes) that forced the Divided Line figure to a fixed height so its last segment could not be clicked, and applied list and button rules to the whole timeline figure; the unreadable static grid above; a truth-table status label.
 - **Sources.** Only one claim outside the chapters was checked against external sources this session: Robert Adams's modified divine command theory (Finite and Infinite Goods), where search results confirm the attribution and that whether it escapes the dilemma is disputed (the component says so). All other attributions in the components (Hume on tacit consent, Dretske, Nozick, DeRose, Cohen, Lewis on closure and contextualism, Kripke on the necessary a posteriori and the contingent a priori, Quine's criterion, the Laches line references) come from the chapters or standard literature and were not re-opened against primary sources. They need scholarly review before the components are treated as settled.
 - **Not checked.** Axe-core or any automated accessibility audit; screen-reader behaviour; physical devices; the deployed site and its checksums; learner comprehension. Whether the matrix verdicts (for example the no-false-lemmas and sensitivity entries for the barn case) would satisfy an epistemologist is exactly what independent review should settle.
-- **Library audit.** TEXTBOOK_AUDIT.md classifies all 57 chapters: 4 at the benchmark, 14 with complete prose but no notes, summary or glossary, 39 at encyclopedia length (under 1,000 words). My earlier working estimate of about 33 stubs was low. The stubs need full reconstruction, not components; that work is not done.
-- **Next.** intro-05 to intro-12: notes, summary, glossary, replacement question banks (the repo audit finds the correct option the unique longest in 59.7% of all active questions). Then the stubs in the order suggested in TEXTBOOK_AUDIT.md.
+- **Library audit.** TEXTBOOK_AUDIT.md classifies all 57 chapters: 6 at the benchmark (intro-05 and intro-06 were reconstructed on main in parallel and merged before this increment), 12 with complete prose but no notes, summary or glossary, 39 at encyclopedia length (under 1,000 words). My earlier working estimate of about 33 stubs was low. The stubs need full reconstruction, not components; that work is not done.
+- **Merge note.** Main gained the rewritten intro-05 and intro-06 while this work was in review. The Laches map and the trolley sequence were re-read against the new prose (line references, move order and the loop-case judgment agree) and the full test suite was rerun after merging. The editions were rebuilt after the merge.
+- **Next.** intro-07 to intro-12: notes, summary, glossary, replacement question banks (the repo audit finds the correct option the unique longest in 55.8% of all active questions after the merge). Then the stubs in the order suggested in TEXTBOOK_AUDIT.md.
+
+### Completed increment · December 11 · intro-06 reconstructed; question bank replaced
+
+**intro-06 · Philosophical Thought Experiments — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered, including all 15 active questions, before editing. About 3,600 prose words.
+- **Prose.**
+  - Section 0 now opens with Galileo's tied stones (Two New Sciences, 1638) instead of re-telling Chapter 3's ring of Gyges, which is now referred to in one sentence. Idealization is defined.
+  - Section 1:
+    - names Kripke and Putnam on water;
+    - adds Descartes' Sixth Meditation argument and the philosophical zombie;
+    - defines physicalism;
+    - restates the conceivability objection fairly. The previous circularity framing was a strawman.
+  - Section 2:
+    - names the justified true belief analysis and Gettier cases;
+    - attributes the stopped clock to Russell (Human Knowledge, 1948);
+    - names Sosa and Pritchard on safety, and separates Williamson's non-analytic use of it.
+  - Section 3:
+    - credits Foot (1967) and Thomson, including who named the problem;
+    - makes the footbridge case concrete;
+    - adds the loop mechanism and Thomson's verdict;
+    - traces double effect to Aquinas (ST II-II q.64 a.7);
+    - glosses consequentialism.
+  - Section 4 describes the order-effect studies accurately (the same pairs of cases in opposite orders; Schwitzgebel and Cushman, 2012) and glosses rationalism.
+- **Vocabulary.** 13 anchored terms: idealization, the four kinds of possibility, philosophical zombie, justified true belief, disjunction, epistemic luck, Gettier case, trolley problem, doctrine of double effect, intuition. Thought experiment and safety are also listed in this chapter's definitions; Gettier case, epistemic luck and justified true belief are also listed in intro-09.
+- **Notes.** Three: conceivability and possibility (Chalmers, and Kripke's own anti-identity use), a profile of Gettier, and a debate on what trolley cases can teach.
+- **Summary** added, hedged to match the prose. Navigation now adds Chapter 9 and the Volume IV epistemology and mind chapters.
+- **Chapter 3 overlap resolved.** Chapter 3's debate note on how thought experiments teach (Norton and Brown) is withdrawn, because Section 4 here treats that debate in full. Chapter 3 keeps three notes.
+- **Questions.** All 15 previous items were archived unchanged: 11 keys were the longest option. 18 new -ed2- items, keyed 4/5/5/4 across positions. The correct option is the unique longest in 4 of 18.
+- **Cold review.** A separate reviewer context read prose, notes, glossary and every question. Fixed:
+  - Galileo item: wrong feedback.
+  - Order-effect studies were misdescribed.
+  - Stopped-clock item: key contestable; replaced with a safety item.
+  - Conceivability: strawman in the prose and its item.
+  - Williamson listed among the safety analysts.
+  - Unhedged summary.
+  - "Traditional" JTB.
+  - Defensible Gyges distractor.
+  - Absolute-worded distractors.
+  - Giveaway hints and stems.
+  - Loop mechanism missing.
+  - Undefined terms.
+  - Self-contradictory phrase in the conceivability note.
+  - Kripke nuance.
+  - Narrow "epistemic luck" and near-circular "metaphysical possibility" definitions.
+- **Not fixed, recorded.** The ring of Gyges item in Section 0 now tests material taught mainly in Chapter 3 (it works as review). The SEP section numbers §§4.2–4.3 for "Thought Experiments" were confirmed earlier this session by opening the page.
+- **Verified.** 60/60 Node tests; whole-library, benchmark and reconstruction browser suites (intro-02 to intro-06); seven volumes rebuilt and validated; cache edition-16.
+- **Next:** intro-07. It is dense for a foundations chapter. Plan: keep the core (appearance and reality, the wax, illusion and hallucination, sense-data, direct and indirect realism); move epistemological disjunctivism and the finer intentionalist distinctions into "Going further" notes; add Locke's primary and secondary qualities; replace the question bank (14 of 16 keys longest).
+
+### Completed increment · December 11 · intro-05 brought to the benchmark; question bank replaced
+
+**intro-05 · The Socratic Method — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered, including all 17 active questions, before editing. About 2,900 prose words. The exposition of the Laches was sound, so the prose received targeted additions rather than a rewrite.
+- **Prose additions:**
+  - *virtue* (aretē) is defined before it is used;
+  - hoplite warfare is explained;
+  - Plato's own examples are given with locations: Socrates' service with Laches (181b), knowledge versus a show of hands (184d–e), the Scythians and Plataea (191a–c), and the calculating soldier and the well-divers (192e–193c), including whom each case is compared with;
+  - the physician objection is attributed to Laches and Nicias' reply located (195b–d);
+  - the unity of the virtues is named, with Protagoras 329c–334c and 349a–360e;
+  - *elenchus* and *aporia* are glossed;
+  - the claim about the method's purpose is softened ("as the method is presented here").
+- **Vocabulary:** 6 anchored terms (virtue, Socratic method, elenchus, equivocation, unity of the virtues, aporia).
+- **Notes:** three notes:
+  - Laches and Nicias as historical generals: Mantinea; Nicias' opposition to the Sicilian expedition, his co-command and the eclipse; the irony of 198e–199a.
+  - Vlastos's problem of the elenchus, with the Gorgias passages he relied on and the critics' doubts.
+  - Aristotle on courage as a mean, including the unnamed excess and his remark that Socrates thought courage was knowledge (1116b4–5).
+- **Summary** added; it labels the paralysis case as a modern example.
+- **References:** the Lamb translation on Perseus (opened this session, numbered) replaces an unverified alternate. The Modern Translation Project copy of the same translation is retained (its US public-domain status was checked on the page).
+- **Questions:**
+  - All 17 previous items were archived unchanged: the correct answer was the unique longest in 13 and much of the feedback restated the key.
+  - There are 18 new -ed3- items. tests/content.test.cjs now pins intro-05-ed3-diagnosis and checks that its ed2 predecessor is archived.
+  - The correct option is the unique longest in 3 of 18. Answer positions are 4/4/5/5.
+- **Cold review:** a separate reviewer context checked prose, notes, glossary and all 18 items. Fixed:
+  - the well-diver key and prose (what troubles the account is that Laches calls the less wise man more courageous, 193b–d);
+  - absolute-worded distractors set against hedged keys;
+  - hints and stems that gave answers away (the necessity, Nicias, unity and transfer items);
+  - a transfer key that assumed the notion being defined;
+  - the order-dependent stem in the conflict item;
+  - overstatements in the Vlastos and Aristotle notes;
+  - the historical irony;
+  - the self-contradictory virtue gloss (piety added);
+  - the glossary entries for elenchus and aporia;
+  - "contradictions" in the objectives.
+- **Test adjustment:** the glossary-search check in tests/textbook_browser.py now searches "Euthyphro" (unique to the Piety entry), because "piety" also matches the new Virtue definition. Search of definitions is intended behavior.
+- **Verified:**
+  - 56/56 Node tests;
+  - whole-library, benchmark and reconstruction browser suites (intro-02 to intro-05);
+  - seven volumes rebuilt and validated;
+  - offline cache edition-15.
+- **Overlap recorded for Phase IV:** the debate note on thought experiments added to Chapter 3 (Norton and Brown) duplicates Section 4 of Chapter 6. Resolve this when Chapter 6 is reconstructed.
+- **Next:** intro-06. Section 0 repeats Glaucon's ring from Chapter 3 and should open with a different classic case (Galileo's falling bodies). Name Kripke, Putnam, Russell's stopped clock, the safety theorists, Foot's and Thomson's cases, and the order-effect studies. The question bank needs rewriting (11 of 15 keys longest).
 
 ### Completed increment · December 11 · intro-04 reconstructed; question bank replaced
 
@@ -152,7 +241,7 @@
 
 The Chapter 1 reading now uses bold terms at first introduction and a dedicated **Chapter definitions** section after the reading and references. Clicking or keyboard activation is no longer needed. The master glossary remains searchable. Node tests pass; the browser regression was updated but could not be rerun in this environment because its temporary Chromium executable is unavailable. Edition regeneration is pending the next environment with Chromium; existing downloadable editions should not be described as regenerated for this follow-up.
 
-This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 5, then Chapters 6–12 in curriculum order, before advanced volumes (Chapters 2–4 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
+This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 7, then Chapters 8–12 in curriculum order, before advanced volumes (Chapters 2–6 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
 
 ### Completed increment: intro-01 and shared textbook rendering
 
@@ -269,6 +358,8 @@ The regression suite checks every chapter/section route and the existing learnin
 - **Technical verification:** All thirteen synchronous content tests passed in adapted V8 evaluation. New test checks guided refutation, its limits, section order and preservation. All other chapter revision objects unchanged; all 121 historical objects passed exact comparison and synthetic restoration/mastery-exclusion checks. Native Node, browser, deployment and exports not verified.
 - **Independent scholarly review:** Not performed.
 
+- **December 11 reconstruction (supersedes the stage and inventory lines above):** Internally revised and technically verified; see the December 11 increment at the top of this register. About 2,900 prose words; 18 new active questions; 30 archived items; 6 glossary terms; three notes; summary. Independent scholarly review not performed.
+
 ### intro-06 · Philosophical Thought Experiments
 
 - **Stage:** Substantive foundational rewrite; internal editorial check, not independent review.
@@ -280,6 +371,8 @@ The regression suite checks every chapter/section route and the existing learnin
 - **Remaining limitations:** Detailed reading of Norton and Brown's original works and further discussion of the conceivability–possibility dispute belong in the advanced methodology chapter; independent review remains outstanding.
 - **Technical verification:** Runtime data evaluated in JavaScript; every other overlay unchanged, new keys/section pointers checked, archived objects exactly matched. Browser/backup round-trip and binary edition regeneration not performed.
 - **Independent scholarly review:** Not performed.
+
+- **December 11 reconstruction (supersedes the stage and inventory lines above):** Internally revised and technically verified; see the December 11 increment at the top of this register. About 3,600 prose words; 18 new active questions; 19 archived items; 13 glossary terms; three notes; summary. Independent scholarly review not performed.
 
 ### intro-07 · Appearance and Reality
 

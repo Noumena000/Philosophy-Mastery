@@ -6,7 +6,7 @@ const { load } = require('../scripts/audit_assessments.cjs');
 const chapters = load();
 require('../textbook.js');
 const { terms, introductions } = window.PHILOSOPHY_TEXTBOOK;
-const RECONSTRUCTED = ['intro-02', 'intro-03', 'intro-04'];
+const RECONSTRUCTED = ['intro-02', 'intro-03', 'intro-04', 'intro-05', 'intro-06'];
 const ids = new Set(chapters.map(c => c.id));
 
 test('glossary entries are unique and point at real chapters', () => {

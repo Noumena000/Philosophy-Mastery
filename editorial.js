@@ -2950,10 +2950,8 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
         "Suppose someone claims that being a mammal is necessary and sufficient for living on land. A whale is a mammal that does not live on land, so being a mammal is not sufficient. A lizard lives on land without being a mammal, so being a mammal is not necessary either. Each counterexample targets one half of the claim, and neither tells us what does explain where animals live.",
         "Philosophical definitions are often offered as sets of conditions that are jointly necessary and sufficient. That ambition has critics. Ludwig Wittgenstein, discussing the concept of a game (Philosophical Investigations §§66–67), suggested that some concepts apply because of overlapping “family resemblances” rather than a single shared feature. Even so, asking what is necessary and what is sufficient is still a precise way to say what a proposed definition claims and where a case tells against it."
       ] },
-      { section: 2, title: "Philosophical debate · How can imagined cases teach us anything?", prose: [
-        "A thought experiment produces no new observations, yet it can change what we believe. How? One answer, defended by John Norton, holds that a thought experiment is an argument in disguise: its vivid details can be replaced by premises, and whatever it teaches comes from those premises together with ordinary inference. Another, defended by James Robert Brown for a few celebrated cases in physics, holds that some thought experiments give a kind of direct, a priori insight that cannot be reduced to an argument.",
-        "Philosophers who work with moral cases face a related question. If our response to an imagined case is a judgment about what would be right, what makes that judgment reliable? The case can be badly described, it can trigger irrelevant associations, and readers sometimes disagree. None of this shows that imagined cases are worthless, and many philosophers think them indispensable, though some, including many experimental philosophers, question how much weight our reactions to them can bear. At the least, a reaction to a case should be weighed, not accepted as a verdict without question. Chapter 6 returns to these issues."
-      ] },
+      // The debate note on how thought experiments teach (Norton and Brown) was withdrawn on December 11: Chapter 6,
+      // Section 4, treats the same debate fully.
       { section: 3, title: "Key concept · Ross on prima facie duties", prose: [
         "In The Right and the Good (1930), W. D. Ross set out a position between two influential alternatives. Against utilitarianism, he held that we have several distinct duties that cannot all be reduced to producing the best outcome: the duty to keep a promise, for example, is grounded in the promise itself, not in its results. Against Kant-style views on which some duties admit no exceptions, he held that every such duty can be outweighed. Some are generally weightier than others (not harming, for instance, usually weighs more than helping), but no rule settles every conflict in advance. We must judge the particular case.",
         "Ross admitted that prima facie was an unfortunate phrase, for two reasons. A prima facie duty is not strictly a duty at all, but a feature of an act that tends to make it right; and the phrase suggests something that only appears to bind and might vanish on inspection, whereas he meant a real moral consideration that continues to count when outweighed. That is why many philosophers now prefer the language of pro tanto reasons. Ross's view leaves a hard question open: if no rule settles conflicts, what makes one weighing of duties correct rather than another?"
@@ -3290,4 +3288,505 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     chapter.checks = fresh;
   }
   // END textbook reconstruction intro-04
+  // BEGIN textbook reconstruction intro-05 · December 11, 2026
+  // Chapter 5 brought to the textbook benchmark. The exposition of the Laches is kept; targeted additions define
+  // virtue (aretē), explain hoplite warfare, give Plato's own examples (Plataea, the well-divers) with locations,
+  // name the unity of the virtues and gloss aporia. The question bank is replaced: the correct answer was the unique
+  // longest option in 13 of 17 items and much feedback restated the key. All 17 active items move unchanged into
+  // retiredChecks; the 18 replacements carry "-ed3-" IDs. Prior state: PHILOSOPHY_PRE_RECONSTRUCTION["intro-05"].
+  {
+    const id = "intro-05";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_RECONSTRUCTION = window.PHILOSOPHY_PRE_RECONSTRUCTION || {};
+    window.PHILOSOPHY_PRE_RECONSTRUCTION[id] = JSON.parse(JSON.stringify(chapter));
+    const S = chapter.sections;
+    const swap = (s, p, from, to) => {
+      if (!S[s][1][p].includes(from)) throw new Error("intro-05 anchor missing: " + from);
+      S[s][1][p] = S[s][1][p].replace(from, to);
+    };
+    swap(0, 0, "By the end, the participants find themselves facing a problem about the nature of virtue itself.",
+      "By the end, the participants find themselves facing a problem about the nature of virtue itself. Virtue here translates the Greek aretē, which means excellence: whatever makes a thing good at what it does. A Greek could speak of the aretē of a knife or a horse. In a person, the virtues are qualities such as courage, justice, moderation, piety and wisdom, which make someone good at living well. The word therefore carries less of the moralizing tone that “virtue” can have in English.");
+    swap(0, 1, "Socrates steers the conversation in a different direction.",
+      "Socrates, who has served in battle alongside Laches (181b), steers the conversation in a different direction. He insists that such a question should be decided by knowledge, not by a show of hands (184d–e).");
+    swap(1, 0, "especially in hoplite warfare.",
+      "especially in hoplite warfare, in which heavily armed citizen infantry fought in a close formation that collapsed if men broke ranks.");
+    swap(1, 1, "Soldiers can show courage by retreating strategically.",
+      "Soldiers can show courage by retreating strategically; Socrates mentions the Scythian horsemen, who fight while withdrawing, and the Spartans at Plataea, who fell back and then turned to win the battle (191a–c).");
+    swap(2, 5, "Socrates considers cases where knowledge or skill makes a task less dangerous than it would be for someone without that knowledge.",
+      "Socrates considers cases where knowledge or skill makes a task less dangerous than it would be for someone without that knowledge. A soldier who holds his position because he has calculated that reinforcements are coming and the enemy is weaker, or a trained diver going down into a well, endures with wisdom; a man who dives in without any skill seems more daring, yet his endurance is less wise (192e–193c).");
+    swap(2, 5, "A soldier who holds his position because he has calculated that reinforcements are coming and the enemy is weaker,", "A soldier who holds his position because he has calculated that reinforcements are coming and the enemy is weaker, compared with a man in the opposite camp who holds out without those advantages,");
+    swap(2, 5, "Laches is inclined to count some of the latter cases as more courageous.", "Laches is inclined to count the less skilled man as the more courageous (193b–d).");
+    swap(0, 4, "Its purpose is not to lead", "As the method is presented here, its purpose is not to lead");
+    swap(4, 2, "A physician, for example,", "Laches objects with the example of a physician, and Nicias replies (195b–d): a physician");
+    chapter.objectives = chapter.objectives.map(o => o.replace("contradictions", "inconsistencies"));
+    swap(3, 0, "is often called the Socratic elenchus. Its distinctive feature is",
+      "is often called the Socratic elenchus, from a Greek word for testing or cross-examination. The distinctive feature of the elenchus is");
+    swap(4, 5, "Perhaps the virtues are much more closely connected than our ordinary classifications suggest.",
+      "Perhaps the virtues are much more closely connected than our ordinary classifications suggest. That possibility is known as the unity of the virtues: the view that the virtues cannot be possessed separately, or even that they are at bottom a single kind of knowledge. Plato's Protagoras (329c–334c, 349a–360e) explores it at length.");
+    swap(5, 0, "Philosophers often call this kind of unresolved puzzlement aporia.",
+      "Philosophers often call this kind of unresolved puzzlement aporia, from the Greek for having no way through.");
+    chapter.vocabularyIntroductions = {
+      "Virtue": "Virtue here translates",
+      "Socratic method": "Socratic method is a form",
+      "Elenchus": "elenchus, from a Greek word",
+      "Equivocation": "equivocation: using",
+      "Unity of the virtues": "unity of the virtues: the view",
+      "Aporia": "aporia, from the Greek"
+    };
+    chapter.textbookNotes = [
+      { section: 0, title: "Historical context · Laches and Nicias", prose: [
+        "Both of Socrates' conversation partners were real Athenian generals of the Peloponnesian War. Laches was killed at the battle of Mantinea in 418 BCE. Nicias, a cautious and pious commander, led the Athenian expedition to Sicily, whose failure in 413 BCE ended in his surrender and execution; the historian he had argued against the expedition before being made one of its three commanders (Thucydides VI.8–24), and Thucydides records that he delayed the army's retreat on the advice of seers after an eclipse of the moon (VII.50).",
+        "Plato wrote the dialogue years after these events, and his first readers knew how both men's lives ended. Some passages would have read with sharp irony. In the dialogue, Nicias agrees that a general should command the seer rather than be commanded by him (198e–199a), and he defines courage as a kind of knowledge."
+      ] },
+      { section: 3, title: "Philosophical debate · Can the elenchus show that a view is false?", prose: [
+        "An elenchus shows that a respondent's beliefs are inconsistent. Yet Socrates often speaks as if he has shown that a particular proposal is false. How can inconsistency within one person's beliefs establish falsehood? Gregory Vlastos called this the problem of the elenchus, in “The Socratic Elenchus” (Oxford Studies in Ancient Philosophy 1, 1983).",
+        "Vlastos proposed that Socrates assumes something substantial: that anyone who holds a false moral belief also holds true beliefs that entail its denial, so that examination will always expose the false one. Vlastos found support for this in the Gorgias (474b, 479e–480b). Critics doubt that the texts commit Socrates to so strong an assumption, and some argue that he claimed less than Vlastos supposed: only that a proposal cannot be maintained together with other things the respondent accepts. On that reading the elenchus tests people's beliefs rather than proving theses, which fits the chapter's emphasis on what refutation does and does not establish."
+      ] },
+      { section: 4, title: "Key concept · Aristotle on courage", prose: [
+        "Aristotle treats each virtue as a mean: a middle state between a vice of excess and a vice of deficiency. Courage is the mean concerned with fear and confidence. The courageous person fears the right things, for the right reason, in the right way and at the right time, and faces danger for the sake of what is noble (Nicomachean Ethics III.7). On one side lies cowardice; on the other, rashness, and an excess of fearlessness for which Aristotle says there is no name.",
+        "He also lists states that resemble courage without being it (III.8). Among them is the confidence of professional soldiers, who seem brave because experience shows them that many dangers are empty, and who may flee when the danger turns out to be real. In the same passage he remarks that Socrates thought courage was knowledge (1116b4–5). His own view is that knowledge of this kind can make a person bold without making them courageous, which bears directly on the puzzle of the diver in the Laches."
+      ] }
+    ];
+    chapter.summary = [
+      "Plato's Laches begins with a practical question about educating young men and turns, through Socrates' questioning, into an inquiry into courage. Laches first identifies courage with standing firm in battle; examples of courageous retreat show that standing firm is not necessary for courage, and a modern example, a soldier held in place by paralysis, suggests that it is not sufficient. His second proposal, endurance of the soul, runs into foolish endurance, and the qualification “wise endurance” runs into cases where the less skilled seem more daring.",
+      "The elenchus works by drawing out conflicts among a respondent's own commitments. It can show that a set of beliefs cannot all be true without showing which belief to give up, and it depends on sincere assent and stable meanings. Nicias' account, courage as knowledge of what is to be feared, threatens to turn courage into knowledge of good and evil in general, raising the question of the unity of the virtues. The dialogue ends in aporia, but with a clearer sense of what an adequate account must explain."
+    ];
+    chapter.primaryReading = {
+      citation: "Plato, Laches 190d–193d (W. R. M. Lamb translation, 1924; numbered text); optional extension 194d–199e.",
+      url: "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg019.perseus-eng2:192/"
+    };
+    chapter.references = [
+      ["Plato, Laches 178a–201c, especially 190d–193d and 194d–199e (primary; W. R. M. Lamb, 1924; numbered text)", chapter.primaryReading.url],
+      ["Plato, Laches (primary; the same Lamb translation on the Modern Translation Project, with Stephanus numbers)", "https://moderntranslationproject.com/plato/laches/lamb/text/"],
+      ["Aristotle, Nicomachean Ethics III.6–9 (primary; W. D. Ross translation)", "https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html"],
+      ["Paul Woodruff, “Plato's Shorter Ethical Works” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/plato-ethics-shorter/"]
+    ];
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed3-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const fresh = [
+      mk("end", 0, "foundational", "Means and ends",
+        "The fathers ask whether training in fighting in armor will benefit their sons. Why does Socrates turn the conversation toward courage?", 0,
+        ["Because judging a training requires knowing what it is meant to produce.", "Because the generals had shown they knew nothing about military training.", "Because the fathers had asked him directly for a definition of courage.", "Because the question of training could be settled by taking a vote."],
+        ["Whether a means serves its end can only be judged once the end is understood, and courage is the part of virtue the training is meant to produce (190d).",
+         "The generals are experienced; the dialogue questions whether experience settles what courage is.",
+         "The fathers asked a practical question about training; Socrates is the one who changes the subject.",
+         "Socrates insists that such a question be settled by knowledge rather than by a majority (184d–e)."],
+        "Ask what you would need to know to judge whether a training does any good."),
+      mk("virtue", 0, "foundational", "Virtue",
+        "What Greek word does “virtue” translate in this chapter, and what does it mean?", 1,
+        ["Aretē: a settled habit of obeying the city's laws.", "Aretē: excellence, the qualities that make one good at living well.", "Eudaimonia: a lasting feeling of contentment with all of one's achievements.", "Aretē: the courage and skill that make a good soldier."],
+        ["Lawfulness may be part of one virtue, but aretē means excellence in general, not obedience.",
+         "Aretē covers courage, justice, moderation and wisdom, the excellences of a good human life.",
+         "Eudaimonia means flourishing (Chapter 2), and it is not a feeling; virtue translates a different word.",
+         "Courage is one virtue among several; a person's aretē also includes justice, moderation and wisdom."],
+        "Recall the word the chapter glosses as excellence."),
+      mk("method", 0, "foundational", "The Socratic method",
+        "Which aim best describes the Socratic method as the chapter presents it?", 2,
+        ["Leading a partner, step by step, to a conclusion chosen in advance.", "Collecting expert opinions and adopting the most widely shared one.", "Finding what a claim means, what supports it and whether it fits other beliefs.", "Showing that every proposed definition can eventually be refuted by a counterexample."],
+        ["The chapter contrasts the method with steering someone toward a predetermined conclusion.",
+         "Expert opinion is examined in the Laches, not simply adopted.",
+         "Clarifying a claim, its reasons and its fit with other commitments is what the questioning aims at.",
+         "Refutation is a frequent result, not the aim; the method seeks understanding."],
+        "Separate what often happens in a Socratic conversation from what it is for."),
+      mk("necessity", 1, "foundational", "Necessary conditions",
+        "Laches accepts that a soldier can show courage in a well-judged retreat. Which claim does this case defeat?", 3,
+        ["Standing firm is sometimes courageous.", "Standing firm can be evidence of courage.", "Some courageous acts, at least, involve standing firm.", "Every courageous act involves standing firm."],
+        ["A courageous retreat is compatible with other cases in which standing firm is courageous.",
+         "Something can be evidence of courage without being required for it.",
+         "The retreat leaves other courageous acts of standing firm untouched.",
+         "The retreat is courage without standing firm, so standing firm is not necessary for courage."],
+        "Which claim would a single case of this kind refute?"),
+      mk("sufficiency", 1, "foundational", "Sufficient conditions",
+        "Which case would show that standing firm is not sufficient for courage?", 1,
+        ["A soldier retreats in good order so as to protect his wounded comrades.", "A soldier stays at his post only because paralysis stops him moving.", "A soldier stands firm for a worthy cause despite great fear.", "A coward runs away at the first sight of the enemy."],
+        ["That would test necessity: it is a case of courage without standing firm.",
+         "Standing firm is present while courage is absent, so standing firm is not enough for courage.",
+         "Here standing firm and courage both seem present, so nothing is defeated.",
+         "Neither standing firm nor courage is present, so the case tests neither direction."],
+        "Look for the proposed condition without the quality it is meant to guarantee."),
+      mk("behavior", 1, "intermediate", "Behavior and virtue",
+        "Why does the chapter say that outward behavior cannot by itself settle whether an act was courageous?", 1,
+        ["Because courage is a feeling, and feelings are hidden from every outside observer.", "Because the same action can come from different motives and understanding.", "Because the agent's own report is the best evidence of bravery.", "Because courage depends on the outcome rather than the action."],
+        ["Courage involves more than a feeling and often shows in action; the point is that one action can have different sources.",
+         "Someone calm through ignorance of danger differs from someone who understands it and still responds well.",
+         "Reports can mislead; the chapter claims only that behavior alone does not settle the question.",
+         "The chapter locates the difference in motive and understanding, not in how things turn out."],
+        "Compare two people who act alike for different reasons."),
+      mk("chain", 2, "foundational", "Following the reasoning",
+        "Suppose all endurance is courageous and all courage is admirable. What follows from these two claims?", 1,
+        ["All admirable acts are acts of endurance.", "All endurance is admirable.", "Some courage is not a form of endurance.", "Nothing follows until we know more about courage."],
+        ["This reverses the direction; the claims say nothing about every admirable act.",
+         "Chaining the two universal claims carries endurance through courage to admirability.",
+         "Nothing in the claims implies this; they are compatible with all courage being endurance.",
+         "The two claims together already guarantee a conclusion about endurance."],
+        "Trace endurance through the first claim and then the second."),
+      mk("conflict", 2, "foundational", "Identifying the conflict",
+        "Laches holds that all endurance is courageous and all courage admirable. He also accepts that foolish endurance is not admirable. What follows?", 1,
+        ["It shows that courage is not admirable after all.", "It makes the set of commitments inconsistent.", "It proves that endurance has nothing to do with courage.", "It is irrelevant, since it concerns harm rather than courage."],
+        ["That is one possible response, but the conflict alone does not single it out.",
+         "If all endurance is admirable but some is not, the commitments cannot all be true together.",
+         "The conflict shows that the unrestricted claim fails, not that endurance is irrelevant to courage.",
+         "It concerns admirability, which links it directly to the claim that courage is admirable."],
+        "Can all three commitments be true at once?"),
+      mk("diagnosis", 2, "foundational", "What inconsistency shows",
+        "Three commitments turn out to be inconsistent. What does the inconsistency alone establish?", 2,
+        ["That the most recently adopted commitment is false.", "That the most doubtful commitment is the false one.", "That at least one of them is false, but not which.", "That the questioner's own view must be correct."],
+        ["The order in which beliefs were adopted does not show which one is false.",
+         "Logic alone does not say which is false; judging which is most doubtful needs further reasons.",
+         "Logic shows that the set cannot all be true; further reasons are needed to decide what to revise.",
+         "Exposing a conflict in someone's beliefs does not establish any rival view."],
+        "Separate what logic shows from what judgment must decide."),
+      mk("wells", 2, "intermediate", "Wise endurance under pressure",
+        "Socrates compares a trained diver with a man who dives into a well without skill (192e–193c). Which point troubles the account of courage as wise endurance?", 0,
+        ["Laches counts the unskilled diver more courageous, though less wise.", "Diving into wells is too unusual to tell us much about courage.", "The skilled diver faces no real danger, so shows no endurance.", "Wisdom seems to make endurance unnecessary in skilled tasks."],
+        ["If the less wise endurance is the more courageous, courage cannot simply be wise endurance.",
+         "Socrates chooses ordinary dangerous tasks precisely because they seem to call for daring.",
+         "The skilled diver still endures danger; the issue is which endurance Laches counts as more courageous.",
+         "The skilled diver still endures; the trouble is that Laches ranks the less wise endurance higher."],
+        "Ask which diver Laches calls more courageous, and why that matters."),
+      mk("elenchus", 3, "intermediate", "The elenchus",
+        "What does a Socratic elenchus typically show?", 0,
+        ["That a respondent's claim conflicts with other things the respondent accepts.", "That the respondent's view conflicts with what the questioner himself believes about it.", "That a respondent's claim is false, together with the true alternative.", "That the respondent has no real beliefs about the subject at all."],
+        ["The method tests a position against commitments the respondent already holds.",
+         "A clash with the questioner's beliefs only restates a disagreement; the elenchus works from the respondent's own commitments.",
+         "An elenchus can expose inconsistency without supplying a true replacement.",
+         "The method depends on the respondent's beliefs; it examines them rather than denying that they exist."],
+        "Whose commitments does the questioning draw on?"),
+      mk("assent", 3, "intermediate", "Fair examination",
+        "A respondent agrees to a premise only to end an embarrassing exchange. Why does the chapter think this weakens the examination?", 0,
+        ["Pressured agreement may not reflect what the respondent believes.", "Premises must be proved before anyone may agree to them.", "Embarrassment shows that the premise must be false.", "A respondent's agreement matters less than the questioner's logic."],
+        ["The elenchus tests a person's considered beliefs, so agreement given under pressure gives a false picture.",
+         "Socratic examination begins from what participants accept, not from proven premises.",
+         "Embarrassment says nothing about a premise's truth; the problem is what the agreement reveals.",
+         "The elenchus works from the respondent's own commitments, so sincere agreement matters a great deal."],
+        "What is the examination supposed to be testing?"),
+      mk("equivocation", 3, "intermediate", "Equivocation",
+        "In one premise “wise” means technically effective; in the next it means morally justified. What is the problem?", 0,
+        ["Equivocation: the inference looks valid only because a word shifts meaning.", "Circularity: the argument assumes its own conclusion as a premise.", "Affirming the consequent: the argument reverses a conditional.", "None, since technical skill and moral judgment usually go together."],
+        ["If the two senses differ, the premises no longer connect and the inference fails.",
+         "Nothing here assumes the conclusion; the problem is a shift in a term's meaning.",
+         "No conditional is reversed; the trouble lies in what “wise” means in each premise.",
+         "Even if they often coincide, the premises use the word differently, and the inference depends on one sense."],
+        "Does “wise” mean the same thing in both premises?"),
+      mk("nicias", 4, "intermediate", "Nicias' account",
+        "Nicias defines courage as knowledge of what is to be feared and what is not. Why is this an advance on defining it as endurance?", 0,
+        ["It explains why ignorant boldness need not be courage.", "It identifies courage with a visible pattern of behavior.", "It shows that experts in any skill are the most courageous.", "It settles the question that the earlier accounts left open."],
+        ["Tying courage to understanding separates appropriate confidence from boldness that comes from not seeing the danger, such as the fearlessness of children or animals (196e–197c).",
+         "It does the opposite, locating courage in judgment rather than in observable conduct.",
+         "The physician example shows that knowing outcomes in a skill is not knowledge of good and evil.",
+         "The dialogue goes on to find a serious difficulty with this account too."],
+        "Ask what a definition in terms of knowledge can exclude that endurance cannot."),
+      mk("physician", 4, "intermediate", "Knowledge of value",
+        "A physician knows how an illness will progress. Why is that not yet the knowledge Nicias' account requires?", 1,
+        ["Because physicians are rarely in any physical danger.", "Because knowing what will happen is not knowing whether it is good or bad.", "Because medical knowledge is less certain than military knowledge.", "Because courage depends more on feeling than on any kind of knowledge."],
+        ["The point concerns the kind of knowledge involved, not the physician's own risk.",
+         "Courage on Nicias' account needs knowledge of value, which goes beyond predicting outcomes.",
+         "The chapter compares kinds of knowledge, not degrees of certainty.",
+         "Nicias' account makes knowledge central; the question is which knowledge it must be."],
+        "Separate predicting an outcome from judging whether it is to be feared."),
+      mk("unity", 4, "intermediate", "Courage and virtue as a whole",
+        "Socrates argues that knowledge of what is to be feared would have to be knowledge of all goods and evils (198a–199e). Why is that a problem for Nicias?", 1,
+        ["Because such knowledge could be gained only through long military experience.", "Because courage would then be the whole of virtue, not one part.", "Because fear concerns the past rather than the future.", "Because Nicias had earlier defined courage as endurance."],
+        ["The difficulty concerns what the knowledge would cover, not how it is acquired.",
+         "The participants treated courage as one part of virtue, and the account erases that distinction.",
+         "Fear concerns expected evils; the problem is that the relevant knowledge cannot be confined to them.",
+         "Endurance was Laches' proposal; Nicias defined courage as a kind of knowledge."],
+        "Ask what else knowledge of all goods and evils would include."),
+      mk("aporia", 5, "intermediate", "Aporia",
+        "The Laches ends in aporia. What have the participants nevertheless gained?", 2,
+        ["An agreed definition of courage that they decide to keep.", "Proof that courage cannot be defined by anyone.", "Specific demands that any better account of courage must meet.", "Little, since an inquiry that reaches no conclusion has achieved little."],
+        ["Aporia means they lack an agreed account; no definition is accepted at the end.",
+         "Failing to find a definition in one conversation does not show that none exists.",
+         "Each failed proposal names a demand that a better account of courage will have to meet.",
+         "The chapter argues that identifying specific failures is a real achievement, because it constrains and guides future accounts."],
+        "What does each failed proposal teach?"),
+      mk("transfer", 5, "intermediate", "Applying the method",
+        "Someone defines a just decision as any decision a majority approves. Which question begins a Socratic examination most effectively?", 0,
+        ["Would a vote to seize a minority's homes for no reason be just?", "Isn't majority rule the fairest system of decision anyone has ever devised?", "Why should anyone care what a majority happens to think?", "Will you admit that your definition is simply wrong?"],
+        ["A case the speaker would likely accept as unjust tests the definition against their own commitments.",
+         "This invites agreement with a related view instead of testing the definition against a case.",
+         "This dismisses the view instead of drawing out its consequences.",
+         "Socratic questioning examines a view's consequences; it does not demand a concession."],
+        "Which question tests the definition against something the speaker already believes?", true)
+    ];
+    const place = { behavior: 3, chain: 3, physician: 2, wells: 2, elenchus: 3, transfer: 3 };
+    for (const q of fresh) {
+      const to = place[q.id.slice((id + "-ed3-").length)];
+      if (to === undefined) continue;
+      const [opt] = q.options.splice(q.answer, 1); q.options.splice(to, 0, opt);
+      const [fb] = q.feedback.splice(q.answer, 1); q.feedback.splice(to, 0, fb);
+      q.answer = to;
+    }
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...chapter.checks];
+    chapter.checks = fresh;
+  }
+  // END textbook reconstruction intro-05
+  // BEGIN textbook reconstruction intro-06 · December 11, 2026
+  // Chapter 6 reconstructed. Section 0 now opens with Galileo's falling-bodies argument instead of repeating the ring of
+  // Gyges from Chapter 3; named sources replace anonymous attributions (Kripke and Putnam, Descartes, Russell's stopped
+  // clock, the safety theorists, Foot and Thomson, Aquinas, Schwitzgebel and Cushman). Chapter 3's debate note on
+  // thought experiments is withdrawn there, since Section 4 of this chapter treats the same debate fully. The question
+  // bank is replaced (11 of 15 keys were the longest option); all 15 active items move unchanged into retiredChecks.
+  // Prior state: PHILOSOPHY_PRE_RECONSTRUCTION["intro-06"].
+  {
+    const id = "intro-06";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_RECONSTRUCTION = window.PHILOSOPHY_PRE_RECONSTRUCTION || {};
+    window.PHILOSOPHY_PRE_RECONSTRUCTION[id] = JSON.parse(JSON.stringify(chapter));
+    const S = chapter.sections;
+    const swap = (s, p, from, to) => {
+      if (!S[s][1][p].includes(from)) throw new Error("intro-06 anchor missing: " + from);
+      S[s][1][p] = S[s][1][p].replace(from, to);
+    };
+    S[0][1][1] = "One of the most celebrated examples comes from the history of science. In his Dialogues Concerning Two New Sciences (1638), Galileo considers the Aristotelian view that heavier bodies fall faster than lighter ones. Imagine, his spokesman suggests, a heavy stone tied to a light one. On that view the light stone, falling more slowly, should hold the heavy one back, so the pair should fall more slowly than the heavy stone alone. But the pair is heavier than the heavy stone, so by the same view it should fall faster. The theory yields two incompatible predictions about a single case.";
+    S[0][1][2] = "Galileo performs no experiment here. He takes the theory's own principle, applies it to an imagined arrangement and shows that the principle contradicts itself. The natural conclusion is that weight does not determine the speed of fall in the simple way the theory claimed. The example shows how much careful imagining can accomplish. It also shows why care is needed, because the argument rests on assumptions, such as treating the tied stones as a single body, that a defender of the old view might question.";
+    swap(0, 4, "Such an idealization lets one relationship stand out more clearly.",
+      "An idealization is a deliberate simplification that sets aside factors known to be present, so that one relationship stands out more clearly.");
+    swap(1, 2, "Possibility under the actual laws of nature is called nomological possibility.",
+      "Possibility under the actual laws of nature is called nomological possibility, from the Greek nomos, law.");
+    swap(1, 4, "An influential account holds that water's being H₂O is metaphysically necessary.",
+      "An influential account, developed in the 1970s by Saul Kripke and Hilary Putnam, holds that water's being H₂O is metaphysically necessary, even though it was discovered by investigation rather than by reflection.");
+    swap(2, 1, "On a familiar account, knowledge is believing a proposition that is true while being justified in believing it.",
+      "On a familiar account, knowledge is believing a proposition that is true while being justified in believing it. This is often called the justified true belief analysis of knowledge.");
+    swap(2, 7, "So they are not jointly sufficient.",
+      "So they are not jointly sufficient. Cases with this structure, in which justification, belief and truth are all present without knowledge, are now called Gettier cases.");
+    swap(2, 8, "But consider another familiar kind of example.",
+      "But consider an example Bertrand Russell gave in Human Knowledge (1948), years before Gettier wrote.");
+    swap(2, 9, "One family of responses stresses safety.",
+      "One family of responses, developed in different forms by Ernest Sosa and Duncan Pritchard, stresses safety. (Timothy Williamson uses a related condition without offering it as part of an analysis of knowledge.)");
+    S[3][1][0] = "A different kind of thought experiment appears when philosophers examine how moral principles relate to particular judgments. The best-known family of cases began with Philippa Foot's 1967 paper “The Problem of Abortion and the Doctrine of the Double Effect.” Judith Jarvis Thomson developed the cases in a series of papers, gave the puzzle its name, and in “The Trolley Problem” (1985) asked why apparently similar rescue situations seem to call for different moral responses. The trolley problem, in her sense, is the problem of explaining that difference.";
+    swap(3, 1, "In another imagined rescue, five people can be saved by using a person as the instrument of their rescue.",
+      "In another, Thomson's footbridge case, a bystander can stop the trolley only by pushing a large man off a bridge into its path; he will die, and the five will be saved.");
+    swap(3, 4, "The doctrine of double effect is sometimes invoked to explain contrasts like this.",
+      "The doctrine of double effect is sometimes invoked to explain contrasts like this. It is usually traced to Thomas Aquinas's discussion of killing in self-defense (Summa Theologiae II-II, q. 64, a. 7).");
+    swap(4, 5, "The order of presentation may have influenced their responses, even though it seems irrelevant to the underlying moral question.",
+      "The order of presentation may have influenced their responses, even though it seems irrelevant to the underlying moral question. Studies have found exactly this: the same pairs of cases, presented in opposite orders, draw different verdicts. Eric Schwitzgebel and Fiery Cushman found such order effects even among professional philosophers (Mind & Language, 2012).");
+    S[0][1][5] = "Moral philosophy uses imagined cases in the same way, as Glaucon's ring of Gyges showed in Chapter 3.";
+    S[1][1][5] = "These distinctions matter more when we turn to consciousness. In the Sixth Meditation, Descartes argued that because he could clearly and distinctly conceive of his mind existing without his body, the two must be distinct. Contemporary versions imagine a philosophical zombie: a being physically identical to one of us but without any conscious experience. Physicalism, the view that everything about the mind is ultimately physical, implies that such zombies are impossible. A physicalist can grant that we seem able to conceive of zombies and still deny that conceiving shows possibility. The dispute can't be settled just by insisting that one can imagine the scenario. We need some reason to think that what we conceive represents a genuine metaphysical possibility, and a careful argument must avoid building the disputed possibility into its description of the case.";
+    swap(1, 3, "You can grasp these distinctions without studying modal logic.", "You can grasp these distinctions without studying modal logic, the formal logic of possibility and necessity.");
+    swap(4, 5, "Suppose different groups meet logically equivalent cases in different orders and reach different moral conclusions.", "Suppose different groups meet the same pair of cases in opposite orders and reach different moral conclusions.");
+    swap(2, 1, "We have already seen why a true belief need not be knowledge.", "We saw in Chapter 3 why a true belief need not be knowledge.");
+    swap(3, 3, "One possible explanation concerns the difference between harm as a means and harm as a side effect.", "One possible explanation concerns the difference between harm as a means and harm as a side effect. In the footbridge case, the large man's body is what stops the trolley; in the switch case, the one person's death is not what saves the five.");
+    swap(3, 5, "A consequentialist may argue", "A consequentialist, who holds that the rightness of an act depends only on its consequences, may argue");
+    swap(3, 6, "In the variant, the person on the diverted track has a different causal role in the rescue.", "In the variant, the side track loops back to the main line, so the trolley would return and kill the five unless the one person's body stops it. That person now has a causal role in the rescue much like the man on the footbridge. Thomson herself judged that diverting the trolley remains permissible.");
+    swap(4, 3, "has defended a rationalist reading of certain scientific thought experiments, on which the insight can't be fully captured by an ordinary empiricist reconstruction.", "has defended a rationalist reading of certain scientific thought experiments, on which reason grasps something directly, so that the insight can't be fully captured by reconstructing it as an argument from experience. (Chapter 11 introduces rationalism and empiricism.)");
+    chapter.vocabularyIntroductions = {
+      "Idealization": "idealization is a deliberate",
+      "Logical possibility": "Logical possibility is about",
+      "Metaphysical possibility": "Metaphysical possibility is about",
+      "Nomological possibility": "nomological possibility, from the Greek",
+      "Epistemic possibility": "Epistemic possibility is about",
+      "Philosophical zombie": "philosophical zombie: a being",
+      "Justified true belief": "justified true belief analysis",
+      "Disjunction": "disjunction. In the ordinary",
+      "Epistemic luck": "epistemic luck.",
+      "Gettier case": "Gettier cases.",
+      "Trolley problem": "trolley problem, in her sense",
+      "Doctrine of double effect": "doctrine of double effect is sometimes",
+      "Intuition": "intuition is often used"
+    };
+    chapter.textbookNotes = [
+      { section: 1, title: "Going further · From conceivability to possibility", prose: [
+        "Arguments like Descartes' move from what can be conceived to what is possible. Kripke and Putnam's work on water made that move look risky: someone could seem to conceive of water that is not H₂O, yet on their view no such thing is possible. Defenders of conceivability arguments reply that we must be careful about what exactly is conceived. What someone ignorant of chemistry imagines may be a watery liquid that is not H₂O, and that is perfectly possible.",
+        "David Chalmers has developed a sophisticated version of this reply and uses it to defend an argument from the conceivability of zombies against physicalism (The Conscious Mind, 1996). Kripke himself, it should be added, used a conceivability argument against identifying the mind with the brain. Critics hold that conceivability is at best evidence of possibility that can be outweighed, especially in areas, like consciousness, where our concepts may mislead us. Volume IV returns to the debate."
+      ] },
+      { section: 2, title: "Philosopher profile · Edmund Gettier (1927–2021)", prose: [
+        "Gettier was a young philosopher at Wayne State University when he published “Is Justified True Belief Knowledge?” in Analysis in 1963. The paper is about three pages long. He reportedly wrote it in part to satisfy expectations that he publish, and he published almost nothing else in his career.",
+        "Few papers have had a larger effect. For decades epistemologists proposed additions to the justified true belief analysis, and for nearly every addition someone constructed a new Gettier case. Some philosophers concluded that knowledge cannot be analyzed into simpler conditions at all, a view Timothy Williamson has defended. Whether that conclusion is warranted is still debated."
+      ] },
+      { section: 3, title: "Philosophical debate · What can trolley cases teach?", prose: [
+        "Critics object that trolley cases are too artificial to teach much: they stipulate certainty about outcomes, remove every alternative, and ask about strangers on railway tracks. Real decisions, the objection runs, involve uncertainty, relationships and institutions, and judgments formed about cartoonish cases may not carry over.",
+        "Defenders reply that the artificiality is the point. Like a controlled experiment, a trolley case isolates one feature, such as whether harm is a means or a side effect, so that its moral relevance can be tested. Questions with this structure arise in medical triage, in public-health policy and in debates about how automated systems should be designed. The disagreement is partly about method: how far a principle supported by stylized cases should guide judgment in messy ones."
+      ] }
+    ];
+    chapter.summary = [
+      "A thought experiment is an imagined case used to investigate a question. Galileo's tied stones purport to show that a theory can be refuted by its own principles without any new observation, and idealizations such as frictionless motion isolate a relationship by setting other factors aside. But not everything describable is possible. Logical, metaphysical, nomological and epistemic possibility come apart, and an argument from what can be conceived to what is possible must not assume the possibility it hopes to prove.",
+      "If their verdicts are right, Gettier cases show that justified true belief is not sufficient for knowledge, without showing what knowledge is; responses such as safety must face new cases in turn. Trolley cases test whether the number of lives saved alone settles what one ought to do, and whether the difference between harm as a means and harm as a side effect explains our judgments. Since judgments about cases can be swayed by irrelevant features of presentation, they are evidence to be weighed. A case can be challenged for its coherence, its verdict or the explanation of its verdict."
+    ];
+    chapter.objectives = [
+      "Identify the role an imagined case plays in an argument, and distinguish kinds of possibility.",
+      "Explain what Gettier cases and trolley cases do and do not establish.",
+      "Control for competing explanations of a verdict, and judge how far intuitions can be trusted."
+    ];
+    chapter.readingAnalysis = chapter.readingAnalysis.replace("In Republic II 359c–360d, Glaucon's ring presents a challenge to Socrates concerning justice and motivation.",
+      "Galileo's argument about falling bodies appears in the First Day of his Dialogues Concerning Two New Sciences (1638); Glaucon's ring, discussed in Chapter 3, is at Republic II 359c–360d.");
+    chapter.references = [
+      ["Judith Jarvis Thomson, “The Trolley Problem,” Yale Law Journal 94 (1985), 1395–1415 (primary)", "https://doi.org/10.2307/796133"],
+      ["Edmund Gettier, “Is Justified True Belief Knowledge?” Analysis 23 (1963), 121–123 (primary)", "https://doi.org/10.1093/analys/23.6.121"],
+      ["Plato, Republic II, 359c–360d (primary; Paul Shorey translation; numbered text)", "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:2.359/"],
+      ["“Thought Experiments,” especially §§4.2–4.3 on Brown and Norton (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/thought-experiment/"],
+      ["“Doctrine of Double Effect” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/double-effect/"],
+      ["“The Analysis of Knowledge” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/knowledge-analysis/"],
+      ["“Reflective Equilibrium” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/reflective-equilibrium/"]
+    ];
+    chapter.navigation = [
+      ["Next chapter: Appearance and Reality", "https://noumena000.github.io/Philosophy-Mastery/#intro-07"],
+      ["Further study: The Nature of Knowledge (Chapter 9)", "https://noumena000.github.io/Philosophy-Mastery/#intro-09"],
+      ["Optional deeper study: Knowledge, epistemic luck and safety (Volume IV)", "https://noumena000.github.io/Philosophy-Mastery/#adv-epistemology-01"],
+      ["Optional deeper study: Physicalism and the knowledge argument (Volume IV)", "https://noumena000.github.io/Philosophy-Mastery/#adv-mind-01"]
+    ];
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed2-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const fresh = [
+      mk("galileo", 0, "foundational", "A thought experiment in science",
+        "In Galileo's thought experiment, a heavy stone is tied to a light one. What does the case show about the view that heavier bodies fall faster?", 0,
+        ["The view yields two incompatible predictions about one case.", "Heavy and light bodies have been observed to fall at the same rate.", "Tying two objects together changes the way that they fall.", "The view holds for stones but not for other kinds of bodies."],
+        ["Applying the view's own principle, the pair should fall both slower and faster than the heavy stone alone.",
+         "Galileo's argument here imagines a case; it reports no observation.",
+         "The argument does assume the tied stones affect each other, but its conclusion is the contradiction, not a claim about tying.",
+         "The contradiction arises for any heavy and light bodies, so it does not rescue the view for stones."],
+        "Apply the theory to the pair in two different ways."),
+      mk("idealization", 0, "foundational", "Idealization",
+        "Physicists sometimes reason about motion without friction. What is such an idealization for?", 1,
+        ["To describe how objects actually move in ordinary conditions.", "To let one relationship stand out by setting a known factor aside.", "To show that friction does not really exist in nature.", "To replace experiments, which are unnecessary once a case is imagined."],
+        ["Ordinary motion involves friction; the idealization deliberately leaves it out.",
+         "Setting friction aside makes the relationship under study easier to see.",
+         "Leaving a factor out of a model does not deny that it exists.",
+         "The chapter stresses that imagining a result is not the same as observing it."],
+        "Ask what is gained by leaving something out."),
+      mk("gyges", 0, "foundational", "What a story can establish",
+        "Glaucon's ring of Gyges removes the risk of being caught. What does the story not establish by itself?", 0,
+        ["How people would actually behave if they could not be caught.", "That the question of justice's value can be sharpened by a case.", "That reputation and justice can be separated in imagination.", "That a question can be posed without settling its answer."],
+        ["An imagined story is not an observation of behavior, and even such facts would not settle what is worth valuing.",
+         "Sharpening the question is exactly what the story does.",
+         "The story does separate them; that is how it isolates its question.",
+         "Posing a question without answering it is just what the story does."],
+        "Separate what a story can show from what only observation could show."),
+      mk("modal", 1, "foundational", "Kinds of possibility",
+        "A scenario breaks the actual laws of nature but involves no contradiction. What can we say from this information alone?", 0,
+        ["It is logically possible but not nomologically possible.", "It is metaphysically impossible, since it breaks natural law.", "It is nomologically possible, since it contains no contradiction.", "It is impossible in every sense, since it breaks a natural law."],
+        ["Consistency gives logical possibility; conflict with the actual laws rules out nomological possibility.",
+         "Whether it is metaphysically possible needs further argument; breaking actual laws does not settle it.",
+         "Nomological possibility requires consistency with the actual laws, which this scenario breaks.",
+         "It involves no contradiction, so it is logically possible; breaking a law rules out only some kinds of possibility."],
+        "Which kind of possibility depends on the laws of nature, and which only on consistency?"),
+      mk("necessity", 1, "foundational", "Counterexamples to necessity",
+        "A theory says that feeling fear is necessary for courage. Which possible case would refute it?", 1,
+        ["A fearful person who acts with courage.", "A courageous act performed without fear.", "A fearful person who runs from danger.", "A fearless person who does nothing brave."],
+        ["This case has both features, so it is consistent with the claim.",
+         "Courage present with the proposed requirement absent refutes a claim of necessity.",
+         "Fear without courage would bear on sufficiency, not on necessity.",
+         "Without courage present, the case cannot show that courage is possible without fear."],
+        "For a necessity claim, look for the thing without the requirement."),
+      mk("conceive", 1, "intermediate", "Conceivability and possibility",
+        "A philosopher argues: “I can conceive of my mind existing without anything physical, so a nonphysical mind is possible.” What does a physicalist most directly challenge?", 0,
+        ["The step from what is conceivable to what is possible.", "Whether the philosopher is really conscious at all.", "Whether imagined cases have any place in philosophy.", "Whether the scenario is logically consistent as described."],
+        ["Conceiving a scenario may not show that it is genuinely possible, especially where our concepts may mislead us.",
+         "The physicalist accepts that the philosopher is conscious; the dispute is about what consciousness is.",
+         "Physicalists use thought experiments too; the challenge concerns this particular inference.",
+         "A physicalist may grant logical consistency and still deny metaphysical possibility."],
+        "Which step takes us from what we can think to how things could be?"),
+      mk("leila", 2, "intermediate", "Epistemic luck",
+        "In the lecturer case, what makes Leila's true belief fall short of knowledge?", 0,
+        ["It is true only by a coincidence unrelated to her evidence.", "Her evidence was poor, so she was never justified.", "Her conclusion is false, since the lecturer is not in the library.", "Disjunctions cannot be known, however good the evidence."],
+        ["She reached the truth through a mistaken belief and a lucky coincidence: epistemic luck.",
+         "The case stipulates excellent evidence; the trouble lies elsewhere.",
+         "The disjunction is true, because the lecturer is at the station.",
+         "Many disjunctions are known; the problem is how this one came to be true."],
+        "Ask what connects her evidence to the fact that makes her belief true."),
+      mk("jtb", 2, "intermediate", "What a Gettier case shows",
+        "If a Gettier case succeeds, what does it show about justified true belief?", 2,
+        ["That truth is not required for knowledge.", "That knowledge cannot be analyzed into any set of conditions.", "That justification, truth and belief are not jointly sufficient.", "That justification plays no real role in what makes belief knowledge."],
+        ["Gettier cases involve true beliefs; they say nothing against truth being required.",
+         "Refuting one analysis leaves others open, and many have been proposed.",
+         "All three conditions are present without knowledge, so together they do not guarantee it.",
+         "The case shows that justification is not enough with truth and belief, not that it is irrelevant."],
+        "What is present in the case, and what is still lacking?"),
+      mk("clock", 2, "intermediate", "Safety",
+        "Why is Russell's stopped clock a natural case for a safety account of knowledge?", 0,
+        ["Reading it a few minutes earlier or later would have yielded a false belief.", "The clock-reader's belief turns out on inspection to be false after all.", "Stopped clocks give the reader no justification of any kind.", "The reader reasons explicitly from a false premise about the clock."],
+        ["The belief is true, but the same way of forming it would easily have produced error in nearby circumstances.",
+         "The clock happens to show the right time, so the belief is true; safety concerns nearby cases.",
+         "Glancing at an apparently working clock ordinarily gives justification.",
+         "Whether a false premise is involved is disputed; safety explains the case without settling that."],
+        "Ask what would have happened had the clock been read at another moment."),
+      mk("disjunction", 2, "foundational", "Disjunction",
+        "Leila infers “the lecturer is in the library or at the station” from “the lecturer is in the library.” Why is this inference valid?", 1,
+        ["Because she has excellent evidence for the premise.", "Because a disjunction is true if either alternative is true.", "Because the conclusion turns out to be true.", "Because the library and the station are both places she could check."],
+        ["Evidence bears on whether the premise is justified, not on whether the conclusion follows.",
+         "If the premise is true, one alternative is true, so the disjunction must be true.",
+         "A true conclusion does not make an inference valid, as Chapter 4 showed.",
+         "Validity depends on the form of the inference, not on what its alternatives describe."],
+        "Recall when a statement with “or” is true."),
+      mk("outcome", 3, "intermediate", "What the trolley cases pressure",
+        "Two rescue cases each save five at the cost of one, yet many people judge them differently. Which principle comes under direct pressure?", 0,
+        ["That the immediate number of lives alone settles what to do.", "That consequentialism in general has been refuted.", "That saving lives is morally important.", "That moral judgments about imagined cases are generally unreliable."],
+        ["If the numbers are the same and the judgments differ, the numbers alone cannot be decisive, if the judgments are justified.",
+         "A consequentialist can count further consequences, so the cases do not refute every version.",
+         "Both cases involve saving lives; the judgments do not deny its importance.",
+         "The cases are used as evidence; nothing in them alone shows such judgments to be worthless."],
+        "What do the two cases share, and what do they not share?"),
+      mk("means", 3, "intermediate", "Means and side effects",
+        "In the footbridge case the man's body stops the trolley; in the switch case the one person's death saves no one. What does this difference show by itself?", 1,
+        ["That the first plan is forbidden and the second permitted.", "That the harm plays a different causal role in the two plans.", "That the agent in the second plan does not foresee the harm.", "That consequences do not matter to the morality of rescue."],
+        ["The difference may matter to some theories, but it does not by itself settle permissibility.",
+         "In one plan the harm produces the rescue; in the other it merely accompanies it.",
+         "The harm is foreseen in both plans; the difference concerns its role.",
+         "The plans have the same consequences; the difference concerns how they come about."],
+        "Separate describing a difference from judging what it implies."),
+      mk("loop", 3, "intermediate", "The looping track",
+        "Why does Thomson's looping-track variant matter to the debate?", 2,
+        ["It shows that trolley cases are too artificial to matter.", "It increases the number of people who can be saved.", "It tests whether means versus side effect explains the verdicts.", "It shows that diverting the trolley is wrong after all."],
+        ["That is a separate criticism of trolley cases; the variant is used to test one proposed explanation.",
+         "The numbers are unchanged; what changes is the causal role of the one person.",
+         "In the loop the one person's body stops the trolley; if diverting still seems permissible, the distinction may not explain the verdicts.",
+         "Thomson herself judged diversion still permissible in the loop; the variant tests an explanation."],
+        "What changes about the one person's role when the track loops?"),
+      mk("dde", 3, "intermediate", "The doctrine of double effect",
+        "Which statement fits the doctrine of double effect as the chapter describes it?", 2,
+        ["Any harm that is foreseen is thereby intended.", "A harmful side effect is permissible whatever its size.", "Intended harm and merely foreseen harm can differ morally.", "An act is permissible whenever the agent means well."],
+        ["The doctrine depends on distinguishing harm that is foreseen from harm that is intended.",
+         "Familiar versions require proportionality, so a side effect can still be impermissible.",
+         "The doctrine distinguishes the two, subject to further conditions such as proportionality.",
+         "Good intentions are not enough; the means used and proportionality also matter."],
+        "What distinction does the doctrine rely on, and what conditions does it add?"),
+      mk("norton", 4, "intermediate", "Thought experiments as arguments",
+        "On John Norton's view, what do scientific thought experiments contribute?", 2,
+        ["A direct insight into laws of nature that no argument captures.", "Little, since knowledge of nature comes from real experiments.", "What argument from prior knowledge yields, made vivid.", "New observations made inside the imagination."],
+        ["That is closer to James Robert Brown's view, which Norton rejects.",
+         "Norton thinks thought experiments can give knowledge, through the arguments they contain.",
+         "On Norton's account the imagined story dramatizes premises and inferences based on what we already know.",
+         "Imagined cases yield no observations; on Norton's view their force is that of argument."],
+        "Where, for Norton, does the knowledge come from?"),
+      mk("order", 4, "intermediate", "Order effects",
+        "The same pair of cases, presented in opposite orders, draws different verdicts. What is the best immediate response?", 1,
+        ["Conclude that moral intuitions are useless as evidence.", "Ask whether irrelevant presentation is shaping the judgments.", "Adopt whichever verdict the larger group reached.", "Ignore the result, since trained philosophers would not be affected."],
+        ["Order effects call for scrutiny of particular judgments, not wholesale rejection.",
+         "If the order is irrelevant to the moral question, a difference it causes is a reason for caution.",
+         "A majority verdict may reflect the same distortion; agreement is not proof.",
+         "Schwitzgebel and Cushman found order effects among professional philosophers too."],
+        "Should the order of presentation matter to the right answer?"),
+      mk("objection", 5, "intermediate", "Kinds of objection to a case",
+        "A critic accepts that a case is possible and agrees with its verdict, but explains the verdict by consent rather than intention. What kind of objection is this?", 2,
+        ["A coherence objection.", "A verdict objection.", "An explanatory objection.", "An objection from equivocation."],
+        ["That would dispute whether the case is possible, which this critic accepts.",
+         "That would reject the judgment about the case, which this critic shares.",
+         "Accepting the case and its verdict while disputing why the verdict holds is an explanatory objection.",
+         "Nothing here turns on a word shifting meaning; the dispute concerns what explains the verdict."],
+        "Which of the three things does the critic dispute?"),
+      mk("transfer", 5, "intermediate", "Cumulative application",
+        "A well-supported principle conflicts with an attractive judgment about an imagined case. Which response fits reflective equilibrium?", 2,
+        ["Keep the principle, since it is better supported than one case.", "Keep the case judgment, since principles must fit the cases.", "Examine the grounds of each and revise whichever is weaker.", "Keep whichever of the two one happened to hold first."],
+        ["Being well supported does not make a principle immune to revision.",
+         "Principles can also correct judgments about cases; neither has automatic priority.",
+         "Judgments and principles are adjusted in the light of each other, according to their grounds.",
+         "Which belief came first gives it no better claim; what matters is the grounds for each."],
+        "Does either side have automatic priority?", true)
+    ];
+    const place = { gyges: 3, conceive: 3, clock: 3, outcome: 3, norton: 0 };
+    for (const q of fresh) {
+      const to = place[q.id.slice((id + "-ed2-").length)];
+      if (to === undefined) continue;
+      const [opt] = q.options.splice(q.answer, 1); q.options.splice(to, 0, opt);
+      const [fb] = q.feedback.splice(q.answer, 1); q.feedback.splice(to, 0, fb);
+      q.answer = to;
+    }
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...chapter.checks];
+    chapter.checks = fresh;
+  }
+  // END textbook reconstruction intro-06
 })();

@@ -2,7 +2,15 @@
 
 ## December 11 · Interactive pedagogy framework
 
-Added reusable local components (interactives.js, interactives-data.js, INTERACTIVES.md) and 17 components across intro-01 to intro-12; library audit in TEXTBOOK_AUDIT.md (4 benchmark, 14 prose-complete, 39 stubs). Static equivalents in all editions. 62/62 Node tests, new and existing browser suites, seven editions rebuilt and validated. No independent review. Next: intro-05 apparatus (notes, summary, glossary, new questions), then the stub reconstructions.
+Added reusable local components (interactives.js, interactives-data.js, INTERACTIVES.md) and 17 components across intro-01 to intro-12; library audit in TEXTBOOK_AUDIT.md (6 benchmark, 12 prose-complete, 39 stubs). Static equivalents in all editions. 70/70 Node tests, new and existing browser suites, seven editions rebuilt and validated. No independent review. Next: intro-07 apparatus (notes, summary, glossary, new questions), then the stub reconstructions.
+
+## December 11 · Chapter 6 reconstructed
+
+intro-06 completed with a new question bank; Chapter 3 duplicate note withdrawn (see the register). Next: intro-07.
+
+## December 11 · Chapter 5 brought to the benchmark
+
+intro-05 completed with a new question bank (see the register). Next: intro-06.
 
 ## December 11 · Chapter 4 reconstructed
 

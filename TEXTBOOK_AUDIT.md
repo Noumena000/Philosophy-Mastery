@@ -2,19 +2,19 @@
 
 Status: internal editorial audit, generated from the repository data by a script (not by reading every chapter in full). Not an independent review.
 
-The directive is that Philosophy Mastery must read as a progressive textbook, not as condensed reference articles. This audit classifies all 57 chapters (89,388 prose words) by what a reader actually receives.
+The directive is that Philosophy Mastery must read as a progressive textbook, not as condensed reference articles. This audit classifies all 57 chapters (90,023 prose words) by what a reader actually receives.
 
 | Class | Chapters | Meaning |
 |---|---|---|
-| benchmark | 4 | Connected narrative prose, notes, summary, glossary, replaced question banks. |
-| prose complete; apparatus missing | 14 | 2,000+ words of connected prose, but no notes, summary or glossary, and question banks not yet rewritten. |
+| benchmark | 6 | Connected narrative prose, notes, summary, glossary, replaced question banks. |
+| prose complete; apparatus missing | 12 | 2,000+ words of connected prose, but no notes, summary or glossary, and question banks not yet rewritten. |
 | encyclopedia-length stub | 39 | Under 1,000 words, about 4 sections. These are the chapters closest to condensed reference articles. |
 
 ## What this means
 
 - Components cannot repair a stub. A 500-word chapter with a diagram is still a short reference entry. The stubs need full reconstruction (narrative, worked examples, verified sources, new questions), and components should be designed with that rewrite and not bolted on first.
-- The 12 foundations chapters (intro-01 to intro-12) are the priority sequence. intro-01 to intro-04 meet the benchmark; intro-05 to intro-12 have prose but still need notes, summary, glossary and new question banks. Seventeen components were added across intro-01 to intro-12 in this increment (see INTERACTIVES.md).
-- The question banks are length-biased. By node scripts/audit_assessments.cjs (run this round), the correct option is the unique longest in 295 of 494 active questions (59.7%); about 23% would be expected by chance. In the foundations, the worst banks are intro-05, 06, 07, 09, 10 and 12 (11 to 16 of 15 to 20 questions each). intro-01 to 04, intro-08 and intro-11 are lower, at 5 to 7 of 18 to 22, still above chance. Replace each bank when its chapter is reconstructed.
+- The 12 foundations chapters (intro-01 to intro-12) are the priority sequence. At the time of this audit intro-01 to intro-06 meet the benchmark (intro-05 and intro-06 were reconstructed in parallel work and merged before this increment); intro-07 to intro-12 have prose but still need notes, summary, glossary and new question banks. Seventeen components were added across intro-01 to intro-12 in this increment (see INTERACTIVES.md).
+- The question banks are length-biased. By node scripts/audit_assessments.cjs (run this round), the correct option is the unique longest in 278 of 498 active questions (55.8%); about 23% would be expected by chance. In the foundations, the worst banks are now intro-07, 09, 10 and 12 (14 to 16 of 16 to 20 questions each); intro-01 to 06, 08 and 11 are at 3 to 7 of 18 to 22. Replace each bank when its chapter is reconstructed.
 - Curriculum gaps noted while reading: no chapter treats prima facie duties in depth, the necessary a posteriori, or the contingent a priori (intro-11 now touches the last two in a component).
 
 ## Per-chapter table
@@ -23,12 +23,12 @@ The directive is that Philosophy Mastery must read as a progressive textbook, no
 
 | Chapter | Title | Words | Notes | Summary | Glossary | Questions | Components | Class | Next |
 |---|---|---:|---:|---|---:|---:|---:|---|---|
-| intro-01 | What Is Philosophy? | 2,256 | 3 | yes | 22 | 18 | 2 | benchmark | Done: Euthyphro argument map; descriptive/conceptual/normative sorting. |
-| intro-02 | Philosophical Inquiry and the Examined Life | 3,722 | 4 | yes | 10 | 20 | 2 | benchmark | Components attached. |
-| intro-03 | Philosophical Questions and Methods | 3,275 | 4 | yes | 11 | 22 | 1 | benchmark | Components attached. |
-| intro-04 | Arguments, Reasons and Justification | 3,071 | 4 | yes | 16 | 20 | 3 | benchmark | Components attached. |
-| intro-05 | The Socratic Method | 2,610 | 0 | no | 0 | 17 | 1 | prose complete; apparatus missing | Add notes, summary, glossary, new questions. Components done. |
-| intro-06 | Philosophical Thought Experiments | 3,268 | 0 | no | 0 | 15 | 1 | prose complete; apparatus missing | Add notes, summary, glossary, new questions. Components done. |
+| intro-01 | What Is Philosophy? | 2,256 | 3 | yes | 22 | 18 | 2 | benchmark | Benchmark; components attached. |
+| intro-02 | Philosophical Inquiry and the Examined Life | 3,722 | 4 | yes | 10 | 20 | 2 | benchmark | Benchmark; components attached. |
+| intro-03 | Philosophical Questions and Methods | 3,275 | 3 | yes | 11 | 22 | 1 | benchmark | Benchmark; components attached. |
+| intro-04 | Arguments, Reasons and Justification | 3,071 | 4 | yes | 16 | 20 | 3 | benchmark | Benchmark; components attached. |
+| intro-05 | The Socratic Method | 2,884 | 3 | yes | 6 | 18 | 1 | benchmark | Benchmark; components attached. |
+| intro-06 | Philosophical Thought Experiments | 3,629 | 3 | yes | 13 | 18 | 1 | benchmark | Benchmark; components attached. |
 | intro-07 | Appearance and Reality | 3,343 | 0 | no | 0 | 16 | 1 | prose complete; apparatus missing | Add notes, summary, glossary, new questions. Components done. |
 | intro-08 | Plato's Allegory of the Cave | 3,718 | 0 | no | 0 | 19 | 1 | prose complete; apparatus missing | Add notes, summary, glossary, new questions. Components done. |
 | intro-09 | The Nature of Knowledge | 4,089 | 0 | no | 0 | 17 | 1 | prose complete; apparatus missing | Add notes, summary, glossary, new questions. Components done. |
@@ -83,7 +83,7 @@ The directive is that Philosophy Mastery must read as a progressive textbook, no
 
 ## Suggested order
 
-1. intro-05 to intro-12: add the missing apparatus and replace the length-biased question banks (components already attached).
+1. intro-07 to intro-12: add the missing apparatus and replace the length-biased question banks (components already attached).
 2. adv-method-01 to 03, adv-logic-01 and 02, adv-metaethics-01: add apparatus and components.
 3. Stubs, in curriculum order, each as a full reconstruction. Start where the existing foundations chapters feed forward: adv-epistemology-01, adv-logic-03 to 05, adv-mind-01, adv-normative-01 and 02.
 4. Engine extensions required first: first-order models and modal frames (adv-logic-03, 04), proof and tableau steppers (adv-logic-02, 07).
