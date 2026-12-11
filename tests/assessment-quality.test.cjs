@@ -3,7 +3,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const { load, analyse } = require("../scripts/audit_assessments.cjs");
-const REVISED = ["intro-01", "intro-02", "intro-03", "intro-04", "intro-05", "intro-08", "intro-11", "adv-logic-01"];
+const REVISED = ["intro-01", "intro-02", "intro-03", "intro-04", "intro-05", "intro-06", "intro-08", "intro-11", "adv-logic-01"];
 const chapters = load();
 
 for (const id of REVISED) {

@@ -1,5 +1,9 @@
 # Verification record · 2026.12-editorial-1
 
+## December 11 · Chapter 6 reconstruction
+
+60/60 Node tests; whole-library, benchmark and reconstruction browser suites passed; seven volume editions rebuilt and validated. Axe-core and devices not checked.
+
 ## December 11 · Chapter 5 reconstruction
 
 56/56 Node tests; whole-library, benchmark and reconstruction browser suites passed; seven volume editions rebuilt and validated. Axe-core and devices not checked.
