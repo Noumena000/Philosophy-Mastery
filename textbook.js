@@ -45,11 +45,25 @@
     ["Historical interpretation","Investigation of what a text claims in its textual and intellectual context, including the problems and assumptions of its author and audience.","intro-03"],
     ["Argument reconstruction","Restating an author's reasons and conclusion explicitly, sometimes supplying unstated premises, while marking what the text does not itself support.","intro-03",["adv-method-01"]],
     ["Interpretive charity","Seeking the strongest reading of a position that the text and its context make plausible, without thereby agreeing with it.","intro-03",["adv-method-01"]],
-    ["Abduction", "Reasoning that favors a hypothesis because of its comparative explanatory merits.", "intro-04"],
+    ["Premise","A claim offered as a reason in support of a conclusion.","intro-04"],
+    ["Conclusion","The claim that an argument's premises are offered to support.","intro-04"],
+    ["Enthymeme","An argument with an unstated premise. Aristotle used the word for a rhetorical deduction, which often omits premises the audience supplies.","intro-04"],
+    ["Deductive validity","The property of an argument whose premises cannot all be true while its conclusion is false.","intro-04",["adv-logic-01"]],
+    ["Sound argument","A deductively valid argument whose premises are all true; its conclusion must therefore be true.","intro-04"],
+    ["Conditional","A claim of the form \u201cif P, then Q,\u201d stating that Q holds provided that P holds, without asserting either.","intro-04"],
+    ["Antecedent","The \u201cif\u201d part of a conditional: P in \u201cif P, then Q.\u201d","intro-04"],
+    ["Consequent","The \u201cthen\u201d part of a conditional: Q in \u201cif P, then Q.\u201d","intro-04"],
+    ["Modus ponens","The valid pattern: if P then Q; P; therefore Q.","intro-04"],
+    ["Modus tollens","The valid pattern: if P then Q; not Q; therefore not P.","intro-04"],
+    ["Affirming the consequent","The invalid pattern: if P then Q; Q; therefore P. A true consequent does not guarantee a true antecedent.","intro-04"],
+    ["Induction","In the sense used here, reasoning from observed cases to unobserved ones, which can give strong support without guaranteeing its conclusion.","intro-04"],
+    ["Problem of induction","The question, from Hume, of how reasoning from observed to unobserved cases can be justified without relying on such reasoning itself. Hume spoke of reasoning from experience rather than of induction.","intro-04"],
+    ["Abduction","Reasoning that proposes or favors a hypothesis because it would best explain the evidence; often called inference to the best explanation.","intro-04"],
+    ["Rebutting defeater","In John Pollock's terms, a reason to think that a conclusion is false.","intro-04"],
+    ["Undercutting defeater","In John Pollock's terms, a reason to doubt that some evidence supports a conclusion, without being a reason to think the conclusion false.","intro-04"],
     ["Accessibility relation", "A binary relation determining which points count as alternatives to a world in a Kripke model.", "adv-logic-04"],
     ["Autonomous authorization", "Permission given through an appropriately informed and voluntary exercise of choice.", "adv-bioethics-01"],
-    ["Countermodel", "A model satisfying the premises and falsifying the conclusion under the specified semantics.", "adv-logic-01"],
-    ["Deductive validity", "The impossibility, relative to the intended interpretation, of all premises being true and the conclusion false.", "adv-logic-01"],
+    ["Countermodel", "Informally, a possible situation in which an argument's premises are true and its conclusion false; formally, a model satisfying the premises and falsifying the conclusion under the specified semantics.", "adv-logic-01", ["intro-04"]],
     ["Discharge", "A proof operation that closes an assumption's scope while licensing a conclusion that accounts for its dependency.", "adv-logic-02"],
     ["Empirical adequacy", "Correct representation of observable phenomena in the relevant sense of an account such as constructive empiricism.", "adv-science-01"],
     ["Epistemic injustice", "A wrong affecting someone in their capacity as a knower. Testimonial and hermeneutical injustice are prominent examples.", "adv-socialep-01"],
@@ -64,7 +78,6 @@
         ["Quantifier scope", "The syntactic region in which a quantifier binds occurrences of its variable.", "adv-logic-03"],
         ["Rule of recognition", "On Hart's theory, the fundamental social rule supplying the criteria for recognizing valid law in a system.", "adv-law-01"],
     ["Safety", "An anti-luck condition under which the same way of forming a belief does not easily lead to false belief in nearby cases.", "adv-epistemology-01"],
-    ["Sound argument", "A deductively valid argument whose premises are actually true.", "intro-04"],
     ["Supervenience", "A family of covariation theses under which differences of one kind require differences in a specified base.", "adv-metaphysics-01"],
     ["Underdetermination", "The condition in which a given body or class of evidence is compatible with more than one theory.", "adv-science-01"]
   ];
@@ -77,7 +90,10 @@
       const anchor = anchors[term[0]];
       const index = prose.toLowerCase().indexOf(anchor.toLowerCase());
       if (index < 0) continue;
-      hits.push({ index, text: prose.slice(index, index + term[0].length), term });
+      // Extend to the end of the word so that a plural or inflected form is bolded whole ("premises", not "premise" + "s").
+      let end = index + term[0].length;
+      while (end < prose.length && /[A-Za-z]/.test(prose[end])) end++;
+      hits.push({ index, text: prose.slice(index, end), term });
     }
     hits.sort((a,b) => a.index - b.index || b.text.length - a.text.length);
     let end = -1;

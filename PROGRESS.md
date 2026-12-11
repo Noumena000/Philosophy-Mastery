@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 11 · Chapter 4 reconstructed
+
+intro-04 completed with a new question bank (see the register). Bolding now covers whole words. Next: intro-05.
+
 ## December 11 · Chapter 3 brought to the benchmark
 
 intro-03 completed: see the register. Glossary terms can now be listed in more than one chapter. Next: intro-04 (prose benchmark plus a full question-bank rewrite).
