@@ -2696,4 +2696,207 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     chapter.checks = fresh;
   }
   // END textbook benchmark intro-01
+  // BEGIN textbook reconstruction intro-02 · December 11, 2026
+  // Chapter 2 rebuilt to the Chapter 1 benchmark under the reconstruction directive. Main prose rewritten; Stephanus
+  // locations checked against the Fowler (1914) numbered text. The section 4 example changes from courage to Cephalus
+  // (Republic I 331c–d) so that Chapter 5 keeps the Laches; the two questions tied to the old example are retired
+  // unchanged and replaced under new "-ed4-" IDs. All other "-ed3-" questions are kept with their IDs and answer keys.
+  // The rendered chapter before this block is kept in PHILOSOPHY_PRE_RECONSTRUCTION["intro-02"].
+  {
+    const id = "intro-02";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_RECONSTRUCTION = window.PHILOSOPHY_PRE_RECONSTRUCTION || {};
+    window.PHILOSOPHY_PRE_RECONSTRUCTION[id] = JSON.parse(JSON.stringify(chapter));
+    chapter.sections = [
+      ["What is worth wanting?", [
+        "The previous chapter closed with a distinction that brings philosophy close to ordinary life. Knowing how to achieve a goal is one thing; knowing whether the goal is worth achieving is another. A person can spend years becoming very good at getting what they want without once asking whether it deserves to be wanted. Skill can even hide the question. The better we become at pursuing something, the more natural it feels simply to go on pursuing it.",
+        "Philosophers call the goal for the sake of which something is done an end, and the actions and resources that help us reach it means to that end. Someone who wants to be wealthy can ask which career pays best, which investment is safest and how much to save each month. These are sensible questions, but they are all questions about means. Whether wealth deserves so large a place in a human life is a question about the end itself. However skilled we become at answering the first kind of question, that skill does not answer the second.",
+        "Ancient Greek ethics was organized around this second kind of question. Its central notion was eudaimonia, a word usually translated as “happiness” but closer in meaning to living well or flourishing: a life that goes well as a whole, rather than a passing feeling of contentment. Most ancient thinkers agreed that eudaimonia is what we ultimately want. They disagreed about what it consists in. Is it pleasure, honor, wealth, the exercise of virtue, wisdom, or some combination? A person who satisfies a harmful desire may well feel pleased. It is far less obvious that the satisfaction makes their life go better.",
+        "This chapter follows the most famous ancient response to that question. It belongs to Socrates, and it is less a theory of the good life than a demand: that we examine what we take to be valuable rather than simply inheriting it. In this book, an examined life is one in which a person's important beliefs, values and choices remain open to reasoned evaluation. That does not mean living in perpetual doubt, or postponing every decision until philosophy has delivered a verdict. It means being willing to ask what our commitments rest on, and letting the answer make a difference to how we live."
+      ]],
+      ["Socrates before the Athenian jury", [
+        "Socrates was born in Athens around 469 BCE and died there in 399 BCE. He is an unusual figure to find at the head of a philosophical tradition, because he wrote nothing. Everything we know about him comes from others: from Plato and Xenophon, who knew him and wrote dialogues and memoirs in which he appears; from the comic playwright Aristophanes, whose Clouds (423 BCE) mocked him as a teacher of verbal trickery; and from later remarks by Aristotle. These portraits do not always agree. The task of working out which views belonged to the historical man, and which to the character in other people's writings, is known as the Socratic problem. It has no agreed solution. This chapter speaks of “Socrates” as Plato presents him, while remembering that the presentation is Plato's.",
+        "In 399 BCE three citizens, Meletus, Anytus and Lycon, brought Socrates to trial. The charges were impiety, understood as failing to recognize the gods the city recognized and introducing new divine beings, and corrupting the young (Apology 24b–c). References of this form are Stephanus numbers: the page and section divisions of a 1578 edition of Plato, reproduced in every scholarly edition and translation, so that a passage can be found in any version. A jury of several hundred citizens heard the case, voted him guilty and condemned him to death.",
+        "The political background matters, though it should not be made to explain too much. Athens had lost its long war with Sparta in 404 BCE. A violent oligarchy, known as the Thirty, then ruled the city for about a year before democracy was restored. Some of the Thirty, including Critias, had been associates of Socrates, and an amnesty of 403 BCE barred prosecutions for political acts committed in those years. Political grievances therefore could not themselves be the formal charges, which is one reason some historians suspect that they lay behind them. The question is still debated. What the trial makes vivid is that philosophical questioning happens among people with fears, loyalties and memories. A persistent critic can look like a public benefactor to some citizens and a public danger to others.",
+        "Plato's Apology presents Socrates' speech in his own defense. The title misleads modern readers: the Greek apologia means a defense speech, not an expression of regret, and Socrates apologizes for nothing. Nor is the work a transcript. Plato was present at the trial, as the Apology itself mentions (34a, 38b), but he wrote a literary work shaped by his own purposes. Even so, few texts have done more to define philosophy as a way of life rather than a body of doctrine. The puzzle that runs through the speech is simple to state. Why would anyone treat questioning his neighbors as so important that he would rather die than give it up?"
+      ]],
+      ["The wisdom of recognizing ignorance", [
+        "Socrates explains his way of life through a story. His friend Chaerephon once went to the oracle of Apollo at Delphi and asked whether anyone was wiser than Socrates. The priestess answered that no one was (Apology 21a). Socrates says the answer baffled him. He was aware of no wisdom in himself, great or small, yet he assumed that the god could not be lying. So he set out to test the oracle by finding someone wiser than himself.",
+        "He went first to a politician with a reputation for wisdom, and found that the man seemed wise to many people, and most of all to himself, but was not. Next he went to the poets. They produced fine and moving work, yet when he asked them what their poems meant, almost anyone standing by could explain the poems better than their authors. Their work came, he concluded, from a kind of inspiration rather than understanding. Last he went to the craftsmen, and here he did find real knowledge: they knew many fine things that he did not. But each of them, because he was skilled at his craft, also thought himself wisest about other matters of the greatest importance, and this mistake overshadowed the wisdom he had (21b–22e).",
+        "The fairness of that last point is easy to miss. Socrates does not say that expertise is fraudulent. The craftsmen really do know things, and he says so. His charge is that they let a confidence properly earned in one domain spill over into domains where it was not earned. The pattern is familiar. A distinguished surgeon may know a great deal about the human body and nothing special about justice; an accomplished novelist may understand character without understanding economics. Knowledge can be real and still be local. The error lies in forgetting where its boundaries are.",
+        "From these encounters Socrates draws his interpretation of the oracle. He is wiser than the others in one small respect: they think they know what they do not know, whereas he does not think he knows what he does not know (21d). This is what is usually called Socratic wisdom: the recognition of the limits of one's own knowledge, especially about the most important matters. By the end of the story Socrates suggests that the god used him as an example, as if to say that human wisdom is worth little or nothing (23a–b).",
+        "The later slogan that Socrates “knew only that he knew nothing” simplifies this, and misleads. Socrates does claim to know some things in the Apology; at 29b, for example, he says that he knows it is bad and shameful to do wrong and to disobey one's better, whether god or human. The contrast he draws is not between complete knowledge and complete ignorance. It is between two people who both lack an answer, only one of whom realizes it. The second person is better placed, because only someone who notices a gap in their understanding has a reason to start filling it. Socratic wisdom is therefore close kin to the intellectual humility met in Chapter 1. It concerns fitting confidence to its grounds, not giving up confidence altogether. Humility in this sense does not mean deferring to everyone who disagrees, or treating every view as equally well grounded."
+      ]],
+      ["The care of the soul", [
+        "The oracle story explains why Socrates questions people. His speech then explains what he hopes the questioning will achieve, and here the argument becomes openly ethical. At 29d–30b he imagines speaking to any Athenian he happens to meet. In effect he asks: are you not ashamed to care so much about making as much money as possible, and about reputation and honor, while giving no thought to wisdom and truth, or to making your soul as good as it can be?",
+        "Talk of the soul (psychē) can sound remote to a modern reader. We need not decide here whether the soul is an immaterial thing that survives death; Socrates himself, near the end of the Apology, leaves the question of what death brings open (40c–41c). In the ethical setting of his defense, care of the soul means attention to the kind of person one is becoming: the quality of one's judgments, desires, beliefs and character. Someone who neglects their soul in this sense is not someone who skips religious observances. It is someone who works hard on everything except the capacities that decide how everything else will be used.",
+        "Why should this concern come first? The Apology states the priority more than it argues for it, but Plato gives Socrates an argument elsewhere, in the Euthydemus (278e–281e), that turns on the difference between having something and using it well. External goods are advantages that lie outside a person's character, such as wealth, reputation, political power and influential friends. (Aristotle later classified health and strength separately, as goods of the body, but the same question arises for them.) Each can be used well or badly. Two equally wealthy people may use their fortunes in opposite ways, one relieving suffering, the other exploiting the vulnerable. The money is the same; what differs is the judgment and character of the person spending it. If the benefit we gain from external goods depends on how we use them, then the capacity to use them well looks more fundamental than the goods themselves.",
+        "This line of thought is persuasive, but it is worth noticing exactly how much it shows. It shows that character matters to how external goods contribute to a life. It does not show that those goods contribute nothing. Someone in grinding poverty, constant pain or enforced isolation may be prevented from doing the very things that a good character would choose to do. Aristotle pressed this point in the Nicomachean Ethics. A good life, he argued, needs a certain supply of external resources, because it is impossible, or at least not easy, to act finely without them (I.8, 1099a31–b8; numbers of this form, from Immanuel Bekker's 1831 edition, do for Aristotle what Stephanus numbers do for Plato). Whether Socrates held the opposite view, that virtue by itself is sufficient for happiness, is one of the disputed questions of Socratic interpretation, taken up in the note below.",
+        "We need not settle that dispute to feel the force of Socrates' challenge. It turns our attention from what we possess to the judgment with which we pursue and use it. A life can be rich in achievements and poor in any understanding of what those achievements are for. That was the condition Socrates diagnosed in his fellow citizens, and his remedy was not a lecture. It was a practice of questioning."
+      ]],
+      ["The conversation with oneself", [
+        "What does that questioning look like in practice? Plato's dialogues often open with someone confidently stating what seems obvious, and then follow that confidence as it unravels. Chapter 1 showed this happening to Euthyphro's account of piety. A short and memorable example opens Plato's Republic, the long dialogue on justice whose central images are the subject of Chapter 8.",
+        "Socrates is visiting the house of Cephalus, a wealthy old man, who remarks that one comfort of wealth is that it helps a person avoid cheating anyone or dying in debt. Socrates draws a general proposal out of the remark: perhaps justice is simply telling the truth and giving back whatever one has received. Then he offers a case. Suppose a friend lent you weapons while of sound mind, and later went mad and demanded them back. Should you return them, or tell him the whole truth about his condition? Surely one should do neither, and Cephalus agrees (Republic I, 331c–d).",
+        "Look closely at what has happened. Cephalus has not been overruled by Socrates' authority, or given new information about weapons. He has been shown that two things he accepts cannot both be true as stated: a general claim drawn from his own remark (justice is giving back what one has received) and a judgment about a particular case (it would not be just to give the weapons back to a man who has lost his mind). Because his judgment about the case is the more secure of the two, the general claim must give way, at least in its unrestricted form. The table in this section sets out the steps.",
+        "The refutation teaches more than it first appears to. Cephalus' confidence about the case shows that he already distinguishes just returning from unjust returning, even though he cannot yet say what the difference is. Perhaps justice requires attention to what our actions will do to others, or giving people what is good for them rather than merely what is theirs. Each repair raises new questions; in the Republic, Cephalus' son Polemarchus immediately takes over the argument and proposes one. Chapter 5 studies this pattern of proposal, counterexample and revision in detail through Plato's Laches, where the subject is courage.",
+        "None of this requires another person. Socratic questioning can be turned inward. We may notice that a principle we hold firmly conflicts with a judgment about a case that we have equally good reason to trust. Reflection makes the conflict visible, but it does not tell us automatically which side to give up. Sometimes the principle should be revised. Sometimes the judgment about the case turns out to have been a prejudice. And sometimes a distinction we had overlooked removes the conflict altogether.",
+        "This is why philosophical criticism need not be hostile. When a conversation aims at understanding rather than victory, discovering a weakness in one's own view is not a defeat. It is the beginning of a better-grounded view, and occasionally it reveals that the original view had stronger support than one realized."
+      ]],
+      ["When a principle becomes a way of life", [
+        "The question of what it means to live by one's convictions is tested most severely in Plato's Crito. Socrates has been condemned to death. While he waits in prison for the sentence to be carried out, his old friend Crito arrives before dawn with a plan of escape. The money has been found and the arrangements made. Crito worries about losing an irreplaceable friend, about what people will say of friends who let him die, and about Socrates' duty to his young sons (Crito 44b–46a).",
+        "Socrates takes these concerns seriously, but he insists that the question to settle is not whether escape would save his life, or what most people would think of it. What matters, he says, is not living but living well, and so the question is whether escaping would be just (48b–d). He reminds Crito of a principle they have long accepted together: one must never act unjustly, not even in return for injustice, and must not harm anyone, whatever one has suffered at their hands (49a–e).",
+        "The principle alone does not settle the matter. To conclude that he must stay, Socrates also needs to show that escaping would be unjust. For this he imagines the Laws of Athens appearing and speaking to him. The Laws argue that the city gave him birth, upbringing and education, so that he stands to them almost as a child to a parent (50d–51c); that a citizen who thinks a law or verdict wrong may try to persuade the city, but must obey if he fails (51b–c); and that by remaining in Athens for seventy years, when he was free to leave with his property, Socrates agreed to abide by its laws and its verdicts (51d–53a).",
+        "The last argument appeals to what philosophers now call tacit consent: agreement expressed in conduct, such as choosing to remain, rather than in words. It belongs to a larger question that the Crito was an early and influential text to pose, the question of political obligation: whether, and why, citizens have a moral duty to obey the laws of their state simply because they are its laws. That question returns in Volume V. Here it is enough to see that the Laws' reasoning has several parts, each of which can be challenged separately. The note below considers the best-known challenge to the argument from consent.",
+        "A reader can accept Socrates' principle and still reject his conclusion. Perhaps someone condemned by an unjust verdict commits no injustice by refusing to cooperate with it. Such a reader does not dispute that one must never return injustice for injustice. They dispute whether escaping would be an injustice in the first place. Separating a principle from its application is one of the most useful habits of philosophical reading, because it locates exactly where two people part company.",
+        "There is also a puzzle about Socrates' consistency. In the Apology he tells the jury that if they acquitted him on condition that he stop philosophizing, he would obey the god rather than them (29c–d). He also recalls that when the Thirty ordered him and four others to arrest Leon of Salamis for execution, he simply went home, at the risk of his life (32c–d). Here is a man ready to refuse commands, yet in the Crito he refuses to flee a sentence he believes unjust. One proposed reconciliation points to the Laws' own offer of “persuade or obey”: Socrates' open refusal and his attempt to convince the jury could count as persuasion carried out within the city's procedures, whereas secret flight would simply evade them. Another observes that the Thirty were not a lawful government at all. Whether such readings remove the tension, or whether the Laws of the Crito ask more than the Socrates of the Apology would grant, remains a matter of interpretation.",
+        "Neither dialogue suggests that an examined life answers practical questions in advance. Principles need judgment to apply, and circumstances rarely wait for leisurely reflection. What the Crito displays is a way of acting under pressure: refusing to let fear or public opinion settle a question that ought to be settled by reasons, while acting on the best reasons one has and remaining open to their correction."
+      ]],
+      ["Is the examined life always the better life?", [
+        "After the jury convicted him, Socrates had to propose an alternative penalty. Someone might ask, he says, whether he could not simply go into exile and live there quietly. This is the hardest point of all on which to persuade them. To keep quiet would be to disobey the god; and the greatest good for a human being is to discuss virtue every day and to examine oneself and others, because the unexamined life is not worth living for a human being (37e–38a). Few sentences in philosophy are quoted more often, and familiarity can hide how demanding it is.",
+        "Read in its strongest sense, the claim makes philosophical examination a necessary condition of a worthwhile life: something that must be present for a life to be worth living at all, a notion Chapter 3 makes precise. Now picture someone who devotes their life to caring for others, judges wisely in practical matters and lives generously, but never takes part in anything resembling philosophical dialogue. It seems wrong to say that such a life is not worth living merely because its goodness has never been put into the language of argument.",
+        "A defender of Socrates can reply that practical reflection of this kind already counts as examination. Someone who weighs others' needs, notices conflicting responsibilities and corrects their own mistaken judgments is not living unreflectively, whether or not they have ever read a page of philosophy. The reply makes the ideal more inclusive. It also raises a new question: how much reflection, and of what kind, is enough? The more modest the requirement becomes, the less distinctive the Socratic claim.",
+        "The context suggests a further possibility. Socrates is not lecturing in the abstract; he is explaining to a jury why he cannot accept a quiet exile. On a narrower reading, he is stating what makes life worth living for him, a man who believes he has been given a mission to question his fellow citizens. On a broader reading, he is stating a truth about every human life. The Greek supports the broader reading at least to this extent: the life is said to be unlivable “for a human being” (anthrōpōi), not merely for Socrates. Even so, the sentence can be read as expressing an ideal of human excellence rather than a test that every worthwhile life must pass.",
+        "There is also a moral distinction to keep in view, between the value of an activity and the worth of the people who do or do not pursue it. Opportunities for sustained reflection are unequally distributed. Poverty, illness, long working hours and the care of others can leave little time for study. Valuing philosophy highly does not require ranking people by how much of it their circumstances allow.",
+        "What remains compelling in the Socratic ideal is the thought that inherited ambitions and convictions need not be accepted as final. We can examine our reasons, recognize the limits of what we understand and discover possibilities that habit had hidden. If philosophy begins in wonder, as Chapter 1 suggested, the examined life is one way of letting that wonder change how we understand ourselves.",
+        "Socratic questioning is only one way of pursuing such understanding. Philosophers also analyze concepts, construct arguments from first principles, test theories against cases and imagine situations designed to isolate a single question. The next chapter asks what kinds of philosophical question there are, and which methods suit each."
+      ]]
+    ];
+    chapter.objectives = [
+      "Distinguish questions about ends from questions about means, and explain what the examined life asks of us.",
+      "Explain Socratic wisdom and the care of the soul, and what each does and does not claim.",
+      "Separate a principle from its application and identify where an objection to an argument applies."
+    ];
+    chapter.vocabularyIntroductions = {
+      "End": "end, and the actions",
+      "Means": "means to that end",
+      "Eudaimonia": "eudaimonia, a word usually",
+      "Examined life": "examined life is one in which",
+      "Socratic problem": "Socratic problem. It has",
+      "Socratic wisdom": "Socratic wisdom: the recognition",
+      "Care of the soul": "care of the soul means",
+      "External goods": "External goods are advantages",
+      "Tacit consent": "tacit consent: agreement",
+      "Political obligation": "political obligation: whether"
+    };
+    chapter.visuals = [{
+      section: 4,
+      caption: "How the weapons case tests a general claim (Republic I, 331c–d)",
+      columns: ["Step", "In the Republic"],
+      rows: [
+        ["State the general claim", "Justice is telling the truth and giving back what one has received."],
+        ["Introduce a case", "A friend who lent weapons has gone mad and asks for them back."],
+        ["Locate the conflict", "Cephalus judges that returning them would not be just, so the claim and the judgment cannot both stand."],
+        ["Revise and retest", "Ask what separates just from unjust returning; Polemarchus offers a new proposal, which is tested in turn."]
+      ],
+      alternative: "A general claim about justice is tested against a case. The case is one that Cephalus himself judges an exception, so the claim must be restricted or revised. The counterexample shows that the claim fails as stated; it does not by itself supply the correct account."
+    }];
+    chapter.textbookNotes = [
+      { section: 1, title: "Philosopher profile · Socrates (c. 469–399 BCE)", prose: [
+        "Socrates spent nearly his whole life in Athens, rarely leaving it except on military service; in the Apology he recalls fighting at Potidaea, Amphipolis and Delium (28e), and in the Crito the Laws remind him how seldom he left the city (52b). He was poor by the standards of the men he talked with, and in Plato's presentation he took no fees for his conversations, which set him apart from the paid teachers of rhetoric and argument known as sophists (Apology 19d–20c, 31b–c).",
+        "Plato's earlier dialogues show him asking “What is it?” questions about courage, piety, justice and other virtues, and examining the answers he receives. Xenophon's Socrates is more conventional and more given to practical advice. When reading Plato, it helps to treat Socrates as a philosophical character whose arguments can be assessed on their merits, while marking any claim about the historical man as a historical claim that needs evidence of its own."
+      ] },
+      { section: 2, title: "Key distinction · Socratic wisdom is not skepticism", prose: [
+        "Philosophical skepticism, studied in Chapter 10, questions whether knowledge of some broad kind is possible at all, or recommends suspending judgment. Socratic wisdom is something narrower. It is a person's recognition that they lack knowledge they might have thought they had, especially about how to live. It is compatible with knowing many other things, and the Apology gives Socrates several firm convictions.",
+        "The two ideas are historically connected. Later members of Plato's Academy, beginning with Arcesilaus in the third century BCE, appealed to Socrates as a model for their own skeptical practice. Whether that appeal captures Socrates or transforms him is part of the Socratic problem."
+      ] },
+      { section: 3, title: "Philosophical debate · Is virtue enough for a good life?", prose: [
+        "One position, often attributed to Socrates and later defended by the Stoics, holds that virtue is sufficient for happiness: a virtuous person is happy whatever befalls them. Its strongest support in the Apology is Socrates' claim that a worse man cannot harm a better (30c–d) and his closing assurance that no evil can come to a good person in life or in death (41c–d). The sentence near 30b is less decisive. Read in the conventional way, it says that wealth and other goods come from virtue. Read differently, it says that virtue makes wealth and everything else good for people, which would fit the view that other goods have value only in the hands of the virtuous. Translators divide between these readings.",
+        "The opposing position, developed by Aristotle, holds that virtue is the most important element of a good life but not the whole of it. He agrees that a virtuous person will never become wretched, but denies that someone who meets misfortunes like those of Priam, the king of Troy who lost his sons and his city, can still be called blessed (Nicomachean Ethics I.9–10, 1100a5–9 and 1101a6–13). Each side has a serious consideration. The first explains why character, rather than luck, seems to deserve the credit for a good life. The second explains why we pity good people who suffer terrible losses. How to weigh those considerations remains a live question in ethics."
+      ] },
+      { section: 5, title: "Objection and reply · Does staying amount to consent?", prose: [
+        "An objection, made famous by David Hume in his essay “Of the Original Contract”: remaining in a country shows agreement only if leaving was a real option. A poor peasant or craftsman who knows no foreign language, and lives from day to day on small wages, can hardly be said to choose freely to stay. If remaining is not a free choice, it cannot express consent.",
+        "A reply on behalf of the Laws: Socrates' situation was unusually favorable to the argument. The Laws stress that he was explicitly free to emigrate with his property, that he rarely left the city even when he could, and that he could have proposed exile as his penalty at the trial (51d–52c). That reply may show that Socrates' own obligation was stronger than an ordinary citizen's. It does not rescue tacit consent as a general basis for political obligation, which is the use later theories wanted to make of it."
+      ] }
+    ];
+    chapter.summary = [
+      "The examined life begins with a distinction between means and ends: getting better at pursuing something does not show that it is worth pursuing. Plato's Apology presents Socrates' response to that problem as a way of life. His wisdom consisted in recognizing the limits of his own knowledge, not in claiming to know nothing, and his central ethical demand was that people care for the condition of their souls before their wealth and reputation. An argument Plato develops elsewhere suggests that character governs how external goods are used. Whether that also shows that those goods add nothing to a good life is disputed.",
+      "Socratic questioning works by bringing a general claim into conflict with a judgment about a case, as when Cephalus' account of justice meets the weapons case. Such a conflict shows that something must be revised without showing which revision is correct. The Crito turns the method on Socrates' own life: a principle against returning injustice must be combined with further arguments, including an argument from tacit consent, before it settles what he should do. Finally, the claim that the unexamined life is not worth living can be read strongly, inclusively or as Socrates' account of his own vocation, and each reading carries different costs."
+    ];
+    chapter.primaryReading = {
+      citation: "Plato, Apology 20e–23b (the oracle), 28e–30c (the care of the soul), 37e–38a (the unexamined life); then Crito 46b–49e and 50a–54d. H. N. Fowler translation (1914), numbered text.",
+      url: "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg002.perseus-eng2:21/"
+    };
+    chapter.readingAnalysis = "In the oracle story (20e–23b), note the three groups Socrates examines and what each lacks: the politicians lack the wisdom they seem to have, the poets cannot explain their own work, and the craftsmen extend real knowledge beyond its domain. At 29d–30b, ask whether Socrates rejects external goods or only reorders them; compare the disputed sentence near 30b. At 37e–38a, notice that the famous claim answers the suggestion of a quiet exile. In the Crito, separate the shared principle (49a–e) from the Laws' arguments for applying it (50a–54d), and ask which premise you would challenge. The Fowler translation dates from 1914; a modern scholarly translation will read more naturally but uses the same Stephanus numbers.";
+    chapter.references = [
+      ["Plato, Apology 17a–42a, especially 20e–23b, 28e–30c, 32c–d and 37e–38a (primary; H. N. Fowler, 1914; numbered text)", chapter.primaryReading.url],
+      ["Plato, Crito 43a–54e, especially 46b–49e and 50a–54d (primary; H. N. Fowler, 1914; numbered text)", "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg003.perseus-eng2:49/"],
+      ["Plato, Republic I, 331b–d, the conversation with Cephalus (primary; Paul Shorey translation; numbered text)", "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:1.331/"],
+      ["Plato, Apology (primary; Benjamin Jowett; older English, without standard passage numbers)", "https://www.gutenberg.org/ebooks/1656"],
+      ["Xenophon, Memorabilia (primary; H. G. Dakyns translation; a second contemporary portrait of Socrates)", "https://www.gutenberg.org/ebooks/1177"],
+      ["Aristotle, Nicomachean Ethics I.8, 1099a31–b8 (primary; W. D. Ross translation; online text uses Part 8)", "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"],
+      ["“Socrates,” especially §2, “The Socratic problem” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/socrates/"],
+      ["“Political Obligation,” §1.1 on the Crito and §1.3 on tacit consent and Hume (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/political-obligation/"]
+    ];
+    chapter.navigation = [
+      ["Next chapter: Philosophical Questions and Methods", "https://noumena000.github.io/Philosophy-Mastery/#intro-03"],
+      ["Further study: The Socratic Method (Chapter 5)", "https://noumena000.github.io/Philosophy-Mastery/#intro-05"],
+      ["Further study: Plato's Allegory of the Cave (Chapter 8)", "https://noumena000.github.io/Philosophy-Mastery/#intro-08"],
+      ["Optional deeper study: Argument reconstruction and interpretive charity (Volume II)", "https://noumena000.github.io/Philosophy-Mastery/#adv-method-01"],
+      ["Optional deeper study: Legal validity, obligation and interpretation (Volume V)", "https://noumena000.github.io/Philosophy-Mastery/#adv-law-01"],
+      ["Optional deeper study: Social epistemology (Volume IV)", "https://noumena000.github.io/Philosophy-Mastery/#adv-socialep-01"]
+    ];
+    chapter.reflection = "Choose a principle you hold about how to live. Find a case that seems to conflict with it, decide whether the principle or your judgment about the case should give way, and say what the revised view would need to explain.";
+    chapter.model = "Suppose someone holds that one should always tell the truth. A case in which the truth would help a person harm someone seems to conflict with it. If the judgment about the case is the more secure, the principle might be restricted, but the revision must then explain what distinguishes the cases in which truthfulness gives way.";
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed4-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const added = {
+      "intro-02-ed3-courage": mk("weapons", 4, "intermediate", "Testing a general claim",
+        "Cephalus agrees that returning weapons to a friend who has gone mad would not be just. What follows for the proposal that justice is giving back what one has received?", 1,
+        ["That returning what one has received has nothing to do with justice.",
+         "That the proposal cannot stand in its unrestricted form.",
+         "That justice consists in giving people what is good for them.",
+         "That Cephalus' judgment about the weapons must be mistaken."],
+        ["One case limits an unrestricted claim; it does not show that repaying debts is irrelevant to justice.",
+         "The case is a return that is not just, so the general claim conflicts with a judgment Cephalus accepts.",
+         "That is one possible repair, but the counterexample alone does not establish it.",
+         "Either commitment could in principle be revised; Cephalus keeps the judgment because it is the more secure."],
+        "Compare the general claim with the case Cephalus accepts as an exception."),
+      "intro-02-ed3-repair": mk("revise", 4, "intermediate", "Learning from an objection",
+        "After the weapons case, which next step does the chapter present as most productive?", 2,
+        ["Adopt the first revised definition that avoids the weapons case.",
+         "Abandon the inquiry, since justice evidently resists definition.",
+         "Ask what separates just from unjust returning, then test the answer.",
+         "Keep the original proposal, since Cephalus has long lived by it."],
+        ["Avoiding one counterexample is not enough; a revision needs to be tested on new cases of its own.",
+         "One failed proposal does not show that none can succeed; Polemarchus at once offers another.",
+         "The secure judgment about the case points to a distinction that a better account must capture and then survive testing.",
+         "Long acceptance does not protect a general claim from a case its holder accepts as a counterexample."],
+        "Ask what the objection reveals that Cephalus already believes.")
+    };
+    const consent = mk("consent", 5, "intermediate", "Tacit consent",
+      "The Laws argue that by remaining in Athens for seventy years Socrates agreed to obey its laws. Which objection questions whether remaining can count as agreement at all?", 1,
+      ["Socrates never swore any formal oath of loyalty to the city of Athens.",
+       "Remaining shows agreement only if leaving was a real option.",
+       "The principle against returning injustice binds only private persons.",
+       "The city wronged Socrates when it convicted him."],
+      ["Tacit consent is meant to be agreement without words, so the absence of an oath does not answer the argument.",
+       "Conduct can express consent only when there is a genuine alternative; this is the point of Hume's objection.",
+       "That would challenge a different part of the Crito, not the argument from remaining in the city.",
+       "Socrates himself raises this at Crito 50c, but it disputes whether the city kept its side, not whether staying was agreement."],
+      "Ask what makes staying count as agreeing.");
+    const leon = mk("leon", 5, "intermediate", "Apology and Crito",
+      "Socrates refused the Thirty's order to arrest Leon of Salamis. What does this episode add to the puzzle about his refusal to escape?", 0,
+      ["He did not hold that every command from those in power must be obeyed.",
+       "He thought obedience mattered only when his own life was not at risk.",
+       "He came to regret his earlier defiance once he himself faced death.",
+       "He treated the Thirty's order and the court's verdict as equally lawful."],
+      ["The episode shows a readiness to refuse orders, so his refusal to escape needs a narrower explanation.",
+       "He refused the Thirty at the risk of his life, so personal safety was not what made obedience binding.",
+       "Nothing in the Crito expresses regret for refusing the Thirty, and the chapter describes no such change.",
+       "One proposed reconciliation depends precisely on the Thirty not being a lawful government at all."],
+      "Compare an order he refused with a sentence he accepted.");
+    const retired = [];
+    const fresh = [];
+    for (const q of chapter.checks) {
+      if (added[q.id]) { retired.push(q); fresh.push(added[q.id]); }
+      else fresh.push(q);
+      if (q.id === "intro-02-ed3-critoscope") fresh.push(consent);
+      if (q.id === "intro-02-ed3-tension") fresh.push(leon);
+    }
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...retired];
+    chapter.checks = fresh;
+  }
+  // END textbook reconstruction intro-02
 })();

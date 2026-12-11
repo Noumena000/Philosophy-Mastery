@@ -124,7 +124,8 @@ test("editorial replacements retain immutable prior questions without counting t
     legacyIds.add(retired.id);
     assert.ok(!chapters.some(ch => ch.checks.some(q => q.id === retired.id)));
     const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id)
-      || window.PHILOSOPHY_PRE_TEXTBOOK?.[c.id]?.checks?.find(q => q.id === retired.id);
+      || window.PHILOSOPHY_PRE_TEXTBOOK?.[c.id]?.checks?.find(q => q.id === retired.id)
+      || window.PHILOSOPHY_PRE_RECONSTRUCTION?.[c.id]?.checks?.find(q => q.id === retired.id);
     assert.deepEqual(retired, old);
     const saved = { done: {}, answers: { [retired.id]: retired.answer },
       attempts: { [retired.id]: [{ at: 100, choice: retired.answer, correct: true, confidence: 3 }] },

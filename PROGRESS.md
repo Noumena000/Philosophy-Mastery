@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 11 · Chapter 2 reconstructed; register repaired
+
+The register (EDITORIAL_REVIEW.md) had been corrupted on main by commit 997b529 and has been restored. Chapter 2 was rebuilt to the Chapter 1 benchmark under the reconstruction directive: rewritten prose, 10 glossary terms, four notes, summary, verified references, two replaced and two new questions, and a cold review whose findings were fixed or recorded. All tests passed and all seven volume editions were rebuilt. Next: Chapter 3 (intro-03), then the remaining foundations in order; then adv-method-01 as the advanced benchmark. Details and remaining gaps are in the top entry of EDITORIAL_REVIEW.md.
+
 ## December 10 · current textbook continuation
 
 Chapter 1 is the first benchmark increment under the comprehensive textbook directive. See the current entry at the top of EDITORIAL_REVIEW.md for scope, verified checks and remaining gaps. Next: Chapter 2, then the remainder of the foundations before advanced volumes. This supersedes the older continuation priorities below. Shared glossary data, explicit definition anchors, optional notes and summary now render across web and static editions. All 18 replaced Chapter 1 questions remain in the historical archive. A verified follow-up fixes native printing of closed supporting notes and restores their collapsed state after printing.
