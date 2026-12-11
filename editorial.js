@@ -4118,4 +4118,1290 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     chapter.checks = fresh;
   }
   // END textbook reconstruction intro-07
+
+  // BEGIN Foundations assessment integrity candidate · December 11, 2026
+  {
+    const banks = {
+  "intro-09": [
+    {
+      "id": "intro-09-integrity1-factivity",
+      "section": 0,
+      "concept": "Factivity",
+      "question": "A researcher says she knew a sample was contaminated, but later discovers it was not. What follows on the standard factive account?",
+      "answer": 0,
+      "options": [
+        "Her earlier belief was not knowledge.",
+        "Her earlier evidence could not have been reasonable.",
+        "Her method could never yield knowledge on another occasion.",
+        "Her earlier confidence established knowledge until the discovery."
+      ],
+      "feedback": [
+        "Knowledge that a proposition obtains requires its truth.",
+        "False beliefs can be well supported by misleading evidence.",
+        "A method may yield knowledge without being infallible.",
+        "Discovery changes our assessment, not whether the proposition was true."
+      ],
+      "hint": "Separate the truth requirement from the quality of evidence.",
+      "difficulty": "foundational",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-skill",
+      "section": 0,
+      "concept": "Kinds of knowledge",
+      "question": "A pianist plays a difficult passage competently but cannot describe the fingering rules. Which distinction best illuminates the example?",
+      "answer": 1,
+      "options": [
+        "Perceptual knowledge versus knowledge acquired through testimony.",
+        "Knowledge-how versus propositional knowledge.",
+        "Knowledge by acquaintance versus justified true belief.",
+        "A priori justification versus justification through experience."
+      ],
+      "feedback": [
+        "The contrast does not concern the source of testimony.",
+        "Competent performance can be distinguished from stating relevant propositions.",
+        "Acquaintance is not the central contrast in this example.",
+        "The issue is competence, not independence from experiential evidence."
+      ],
+      "hint": "Ask which achievement the pianist demonstrates.",
+      "difficulty": "foundational",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-meno",
+      "section": 1,
+      "concept": "True opinion",
+      "question": "In the Meno, a traveler receives accurate directions from someone with true opinion. What question does the example raise?",
+      "answer": 2,
+      "options": [
+        "Whether practical success establishes that a route is uniquely correct.",
+        "Whether testimony can transmit knowledge without firsthand acquaintance.",
+        "What makes knowledge more valuable than true opinion?",
+        "What makes familiarity with a road necessary for following directions?"
+      ],
+      "feedback": [
+        "The passage contrasts epistemic states rather than the uniqueness of routes.",
+        "Testimony is relevant but not the dialogue's immediate contrast.",
+        "True opinion and knowledge can guide action equally successfully.",
+        "The example allows successful guidance without firsthand familiarity."
+      ],
+      "hint": "Compare the two guides' success with their epistemic standing.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-conditions",
+      "section": 1,
+      "concept": "Necessity and sufficiency",
+      "question": "A proposed analysis requires truth, belief and justification. A critic describes a case containing all three but lacking knowledge. What is challenged?",
+      "answer": 3,
+      "options": [
+        "The claim that belief is individually necessary for knowledge.",
+        "The claim that justified belief can sometimes be false.",
+        "The possibility of acquiring knowledge through competent inference.",
+        "The joint sufficiency of the three conditions."
+      ],
+      "feedback": [
+        "The case includes belief rather than knowledge without belief.",
+        "The example involves a true belief, not necessarily false ones.",
+        "No claim about the impossibility of competent inference follows.",
+        "The conditions are present without the achievement they allegedly guarantee."
+      ],
+      "hint": "Compare the direction from the conditions to knowledge.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-basis",
+      "section": 1,
+      "concept": "Doxastic justification",
+      "question": "A historian possesses reliable documents supporting a claim but believes it solely because a rumor appealed to her. What is missing?",
+      "answer": 0,
+      "options": [
+        "Appropriate grounding of the belief in her reasons.",
+        "A proposition that is capable of being true or false.",
+        "Evidence available to her that would support the claim.",
+        "A distinction between reliable documents and unreliable oral testimony."
+      ],
+      "feedback": [
+        "Doxastic justification concerns the actual basis of a belief.",
+        "The claim is already treated as a truth-evaluable proposition.",
+        "The documents provide evidence even if she disregards them.",
+        "The key issue is how she formed this belief."
+      ],
+      "hint": "Distinguish having evidence from basing belief on it.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-defeater",
+      "section": 1,
+      "concept": "Undercutting defeat",
+      "question": "A laboratory discovers that a sensor was miscalibrated. No independent measurement of the actual value is yet available. What kind of defeater is this?",
+      "answer": 1,
+      "options": [
+        "A rebutting defeater directly supporting the opposite measured value.",
+        "An undercutting defeater targeting the measurement's evidential force.",
+        "A new observation confirming the truth of the original report.",
+        "A counterexample showing that the reported quantity cannot exist."
+      ],
+      "feedback": [
+        "The discovery supplies no independent evidence of the opposite value.",
+        "The discovery weakens the link between reading and reality.",
+        "A faulty calibration does not establish that the reading is true.",
+        "The quantity could exist even if the measurement is inaccurate."
+      ],
+      "hint": "Does the information target the conclusion or its support?",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-gettier",
+      "section": 2,
+      "concept": "Gettier's challenge",
+      "question": "Smith reasonably believes a false disjunct and deduces a disjunction that happens to be true because of its other disjunct. What is the central problem?",
+      "answer": 2,
+      "options": [
+        "The inference from one disjunct to a disjunction is invalid.",
+        "The other disjunct must be known before any disjunction is believed.",
+        "The truth is accidental relative to Smith's grounds.",
+        "Smith lacks justification simply because he has not checked both disjuncts."
+      ],
+      "feedback": [
+        "Disjunction introduction preserves truth whenever the starting premise is true.",
+        "One may reasonably infer a disjunction from a single disjunct.",
+        "Smith's evidence misses the fact that makes the disjunction true.",
+        "Gettier's stipulated justification depends on evidence and competent deduction."
+      ],
+      "hint": "Identify what actually makes the conclusion true.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-luck",
+      "section": 2,
+      "concept": "Epistemic luck",
+      "question": "Which case most directly illustrates the kind of luck Gettier's examples expose?",
+      "answer": 3,
+      "options": [
+        "A student happens to meet a reliable expert while traveling.",
+        "A scientist wins funding to purchase a properly calibrated instrument.",
+        "A reader discovers an accurate historical source by chance.",
+        "A stopped clock displays the correct time by coincidence."
+      ],
+      "feedback": [
+        "Fortunate access can enable knowledge through reliable testimony.",
+        "Funding gives an opportunity for reliable inquiry rather than accidental truth.",
+        "Finding a reliable source by chance need not undermine knowledge.",
+        "The belief is true despite a defective truth-connection."
+      ],
+      "hint": "Distinguish luck in access from luck in being right.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-validity",
+      "section": 2,
+      "concept": "Validity and truth",
+      "question": "In the Ford-or-Barcelona case, Smith's premise is false but the conclusion is true. Which assessment of the inference is correct?",
+      "answer": 0,
+      "options": [
+        "It is valid but unsound.",
+        "It is sound because the disjunction is actually true.",
+        "It is invalid because the evidence misidentifies the truth-maker.",
+        "It is inductively strong because the other disjunct happened to obtain."
+      ],
+      "feedback": [
+        "Validity allows false premises; soundness additionally requires true premises.",
+        "The truth of the conclusion does not repair the false premise.",
+        "Validity concerns possible truth assignments, not the actual evidence.",
+        "The inference has deductive form rather than an inductive prediction."
+      ],
+      "hint": "Recall the distinction between validity and soundness.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-lemmas",
+      "section": 3,
+      "concept": "No-false-lemmas response",
+      "question": "A subject has an unrelated false belief while acquiring well-grounded knowledge about a bird. Why is that false belief not automatically disqualifying?",
+      "answer": 1,
+      "options": [
+        "The condition excludes false beliefs only when they are consciously stated.",
+        "The condition targets false premises essential to the belief.",
+        "The condition applies to testimony rather than to perceptual knowledge.",
+        "The condition makes the truth of the conclusion irrelevant."
+      ],
+      "feedback": [
+        "Implicit but essential premises could still be relevant to the proposal.",
+        "An unrelated error need not enter the route to this knowledge.",
+        "The proposal concerns epistemic dependence, not only testimony.",
+        "Truth remains a condition on the account being amended."
+      ],
+      "hint": "Ask whether the false belief supports this conclusion.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-barn",
+      "section": 3,
+      "concept": "Deceptive environments",
+      "question": "A traveler sees the only real barn in a district full of indistinguishable façades. Why is this a challenge for a no-false-lemmas account?",
+      "answer": 2,
+      "options": [
+        "The actual building is a façade despite the traveler's impression.",
+        "The traveler infers the prevalence of barns from a representative sample.",
+        "No false inferential premise need be involved.",
+        "The traveler must already know that the other buildings are fake."
+      ],
+      "feedback": [
+        "The example stipulates that the observed barn is real.",
+        "The traveler makes a particular identification rather than a statistical inference.",
+        "The environment makes error easy even without an explicit inference.",
+        "Ignorance of the deceptive surroundings is central to the case."
+      ],
+      "hint": "Locate the source of vulnerability in the example.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-sensitivity",
+      "section": 4,
+      "concept": "Sensitivity",
+      "question": "Under a sensitivity condition, what is the relevant question about a person's belief that a door is locked?",
+      "answer": 3,
+      "options": [
+        "Would she believe the same proposition if someone else knew it?",
+        "Could she demonstrate the claim from premises she regards as certain?",
+        "Would she form the belief using every available method?",
+        "Would she still believe it if it were unlocked?"
+      ],
+      "feedback": [
+        "Another person's knowledge is not the relevant counterfactual change.",
+        "A proof is not required by the sensitivity condition itself.",
+        "The test concerns a relevant method, not all available methods.",
+        "Sensitivity examines belief in relevant alternatives where the proposition is false."
+      ],
+      "hint": "Start by imagining the proposition false.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-safety",
+      "section": 4,
+      "concept": "Safety",
+      "question": "A person identifies a real sculpture in a room full of convincing replicas. In nearby alternatives, the same method leads to false identifications. Which condition is directly threatened?",
+      "answer": 0,
+      "options": [
+        "Safety of the particular belief.",
+        "Factivity of the actual identification.",
+        "The person's possession of a belief about the sculpture.",
+        "The validity of deductions made from a true identification."
+      ],
+      "feedback": [
+        "Safety excludes nearby false beliefs formed in the relevant way.",
+        "The actual identification is stipulated to be true.",
+        "The person has formed the belief in question.",
+        "The case does not specify a deductive argument."
+      ],
+      "hint": "Focus on nearby alternatives involving the same method.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-modal",
+      "section": 4,
+      "concept": "Counterfactual comparison",
+      "question": "Why is ordinary material contraposition insufficient to show that safety and sensitivity are equivalent?",
+      "answer": 1,
+      "options": [
+        "They apply to propositions whose truth values cannot be specified.",
+        "They use counterfactual tests over potentially different alternatives.",
+        "They require conflicting truth values for the same actual belief.",
+        "They replace the concept of truth with the subject's confidence."
+      ],
+      "feedback": [
+        "The propositions are truth-evaluable in actual and alternative circumstances.",
+        "The two tests select alternative circumstances in different ways.",
+        "Neither condition requires the actual belief to be false.",
+        "Both conditions concern relations between belief and truth."
+      ],
+      "hint": "Compare which alternative circumstances each condition considers.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-process",
+      "section": 5,
+      "concept": "Reliabilism",
+      "question": "A visual judgment counts both as daylight perception and as perception through a distorted lens. Why does this matter to a process reliabilist?",
+      "answer": 2,
+      "options": [
+        "A perceptual judgment cannot belong to several types simultaneously.",
+        "Reliability is determined by the subject's confidence in the judgment.",
+        "The relevant process type affects the reliability assessment.",
+        "A reliable process must produce a true belief on every occasion."
+      ],
+      "feedback": [
+        "The generality problem arises precisely because classifications can overlap.",
+        "Process reliability concerns truth-conduciveness rather than felt assurance.",
+        "Different process descriptions can have different success rates.",
+        "Fallible processes can still be sufficiently reliable for knowledge."
+      ],
+      "hint": "Consider which classification supplies the reliability rate.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-09-integrity1-apt",
+      "section": 5,
+      "concept": "Virtue epistemology",
+      "question": "An archer shoots skillfully but misses the intended trajectory; a gust redirects the arrow into the target. What does an aptness account ask?",
+      "answer": 3,
+      "options": [
+        "Did the archer possess the skill before beginning the attempt?",
+        "Was the archer aware of the precise trajectory after shooting?",
+        "Was the eventual result the one that the archer intended?",
+        "Did the success occur because of the archer's competence?"
+      ],
+      "feedback": [
+        "Possessing skill does not show that it explains this success.",
+        "Awareness of the trajectory does not establish competence-based success.",
+        "Intending the result is compatible with achieving it accidentally.",
+        "Aptness concerns success attributable to the relevant exercised ability."
+      ],
+      "hint": "Distinguish skill and success from success because of skill.",
+      "difficulty": "advanced",
+      "cumulative": true,
+      "cross": true
+    },
+    {
+      "id": "intro-09-integrity1-comparison",
+      "section": 6,
+      "concept": "Evaluating an analysis",
+      "question": "A theory excludes Gettier cases but also excludes many well-grounded everyday beliefs. What should its defender establish next?",
+      "answer": 0,
+      "options": [
+        "Why those ordinary exclusions are justified or avoidable.",
+        "Whether the theory can be expressed in a more compact notation.",
+        "Whether Gettier's cases were the earliest objections to the analysis.",
+        "Whether the theory's definition uses the same vocabulary as its rivals."
+      ],
+      "feedback": [
+        "A successful analysis must address apparent counterexamples on both sides.",
+        "Compact formulation does not justify the exclusion of ordinary cases.",
+        "Historical priority does not resolve the theory's explanatory adequacy.",
+        "Shared terminology need not settle the substantive classification dispute."
+      ],
+      "hint": "Test the theory for cases it wrongly excludes as well as includes.",
+      "difficulty": "advanced",
+      "cumulative": true,
+      "cross": true
+    }
+  ],
+  "intro-10": [
+    {
+      "id": "intro-10-integrity1-scope",
+      "section": 0,
+      "concept": "Local and radical doubt",
+      "question": "Someone checks a second thermometer after doubting the first. How does radical skepticism differ from this inquiry?",
+      "answer": 0,
+      "options": [
+        "It challenges the entitlement to rely on such methods generally.",
+        "It asks which particular thermometer has the smaller measurement error.",
+        "It treats the second reading as additional evidence about temperature.",
+        "It investigates whether the initial reading was accurately recorded."
+      ],
+      "feedback": [
+        "Radical doubt targets grounds that local corrections ordinarily presuppose.",
+        "That remains a localized empirical question about particular instruments.",
+        "This describes the ordinary checking procedure rather than radical doubt.",
+        "A recording error can be investigated within the accepted framework."
+      ],
+      "hint": "Ask what ordinary checking takes for granted.",
+      "difficulty": "foundational",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-certainty",
+      "section": 0,
+      "concept": "Factivity and infallibility",
+      "question": "A fallibilist accepts that a scientist knows a true result using a method that sometimes errs. Which distinction supports this position?",
+      "answer": 1,
+      "options": [
+        "Knowledge requires confidence independent of the actual result.",
+        "Knowledge requires truth, not a universally infallible method.",
+        "Knowledge is equivalent to a method's average success rate.",
+        "Knowledge requires proof that future observations will confirm the result."
+      ],
+      "feedback": [
+        "Confidence does not replace the requirement that the proposition be true.",
+        "Factivity concerns the truth of what is known on this occasion.",
+        "A reliability rate is not identical to an individual knowledge attribution.",
+        "Fallibilism denies that such a guarantee is necessary for knowledge."
+      ],
+      "hint": "Distinguish the actual proposition from every possible error.",
+      "difficulty": "foundational",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-dream",
+      "section": 1,
+      "concept": "Descartes' dream argument",
+      "question": "Why does Descartes consider dreaming after noting ordinary sensory mistakes?",
+      "answer": 2,
+      "options": [
+        "Dreaming shows that every individual sensation lacks an external cause.",
+        "Dreaming supplies a reliable procedure for distinguishing waking appearances.",
+        "Dreaming calls an entire present sensory situation into question.",
+        "Dreaming establishes that mathematical reasoning is false whenever we sleep."
+      ],
+      "feedback": [
+        "The argument does not prove that every sensation is deceptive.",
+        "The possibility of indistinguishable dreams challenges such a procedure.",
+        "A coherent experiential episode can occur without the apparent surroundings.",
+        "The doubt about mathematics is escalated through a further hypothesis."
+      ],
+      "hint": "Compare a misleading detail with a misleading whole experience.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-method",
+      "section": 1,
+      "concept": "Methodological doubt",
+      "question": "In the Meditations, Descartes temporarily withholds assent from beliefs vulnerable to doubt. What is his aim?",
+      "answer": 3,
+      "options": [
+        "To establish a permanent policy of suspending all ordinary judgments.",
+        "To replace every apparent observation with the opposite proposition.",
+        "To prove that the practical use of perception is irrational.",
+        "To discover beliefs capable of surviving his method of doubt."
+      ],
+      "feedback": [
+        "The investigation seeks an eventual basis for restored knowledge.",
+        "Suspending assent does not amount to asserting the contrary proposition.",
+        "The philosophical exercise is not a blanket practical prohibition.",
+        "Doubt is a method for seeking a secure epistemic foundation."
+      ],
+      "hint": "Distinguish a method of inquiry from its possible conclusion.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-cogito",
+      "section": 1,
+      "concept": "The cogito",
+      "question": "Even under a hypothesis of systematic deception, what does the occurrence of doubting support in Descartes' argument?",
+      "answer": 0,
+      "options": [
+        "The doubter exists while engaged in thought.",
+        "The doubter's perceptions accurately represent the surrounding physical world.",
+        "The doubter has established the existence of other conscious minds.",
+        "The doubter's memory of past events is independently reliable."
+      ],
+      "feedback": [
+        "The act of thinking supplies the immediate basis of the cogito.",
+        "The cogito does not yet vindicate perception of external objects.",
+        "Other minds are not established by this particular act of thinking.",
+        "The argument concerns current thought rather than reliability of memory."
+      ],
+      "hint": "Ask what must be the case during the act itself.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-closure",
+      "section": 2,
+      "concept": "Deductive closure",
+      "question": "A person knows that a genuine tree stands outside and competently deduces that the no-tree deception hypothesis is false. What would the relevant closure principle allow?",
+      "answer": 1,
+      "options": [
+        "Knowledge of every proposition consistent with the tree's existence.",
+        "Knowledge of the deduced denial of the hypothesis.",
+        "Knowledge of any premise from which the tree claim might follow.",
+        "Knowledge of the reliability of every method used in perception."
+      ],
+      "feedback": [
+        "Consistency alone does not establish entailment or knowledge of a claim.",
+        "The principle concerns appropriately deduced known consequences of known premises.",
+        "Closure concerns consequences, not arbitrary premises supporting known propositions.",
+        "A particular entailment does not establish unrestricted reliability claims."
+      ],
+      "hint": "Follow the direction of entailment from the known proposition.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-skeptical",
+      "section": 2,
+      "concept": "Skeptical inference",
+      "question": "Suppose knowing an ordinary proposition requires knowing that a specified incompatible skeptical hypothesis is false. The skeptic denies the latter knowledge. Which pattern yields the skeptical conclusion?",
+      "answer": 2,
+      "options": [
+        "Affirming the consequent using the skeptical hypothesis as evidence.",
+        "Modus ponens applied to the ordinary proposition as a known fact.",
+        "Modus tollens.",
+        "A disjunctive syllogism eliminating one of two empirical explanations."
+      ],
+      "feedback": [
+        "That pattern would infer an antecedent from an affirmed consequent.",
+        "The skeptic does not grant knowledge of the ordinary proposition.",
+        "The denial of the consequent supports denial of the antecedent.",
+        "The stated reasoning uses a conditional and a denied consequent."
+      ],
+      "hint": "Identify what is denied in the conditional argument.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-validity",
+      "section": 2,
+      "concept": "Validity versus premises",
+      "question": "A Moorean and a skeptic share a closure conditional but start from opposed epistemic premises. Both arguments are valid. What must settle the disagreement?",
+      "answer": 3,
+      "options": [
+        "A comparison of how many logical symbols appear in each argument.",
+        "A proof that every valid argument has an equally plausible conclusion.",
+        "A rule selecting modus ponens over modus tollens whenever they conflict.",
+        "The comparative grounds for their conflicting starting premises."
+      ],
+      "feedback": [
+        "Symbol counts do not measure epistemic entitlement or argument soundness.",
+        "Validity alone does not confer plausibility on the conclusion.",
+        "Both forms are valid; neither has automatic priority over the other.",
+        "Validity leaves the truth and warrant of the premises unresolved."
+      ],
+      "hint": "Separate formal consequence from justification of premises.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-fallibilism",
+      "section": 3,
+      "concept": "Fallibilism",
+      "question": "Which response most directly contests the demand that knowledge exclude every logically possible error?",
+      "answer": 0,
+      "options": [
+        "Ordinary knowledge can rest on adequate but defeasible grounds.",
+        "Knowledge attributions express different standards in different conversational contexts.",
+        "Knowledge of ordinary facts does not always extend to skeptical denials.",
+        "Perceptual evidence may depend on framework commitments that resist ordinary testing."
+      ],
+      "feedback": [
+        "Fallibilism rejects the requirement of absolute protection against error.",
+        "This identifies a semantic strategy rather than the direct fallibilist claim.",
+        "This is a closure-rejecting strategy, distinct from fallibilism itself.",
+        "Hinge approaches address framework commitments rather than directly defining fallibility."
+      ],
+      "hint": "Identify the response concerning the required strength of grounds.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-alternatives",
+      "section": 3,
+      "concept": "Relevant alternatives",
+      "question": "A birder can distinguish a crow from nearby similar species but cannot exclude an elaborate laboratory simulation. How might a relevant-alternatives theorist defend knowledge?",
+      "answer": 1,
+      "options": [
+        "The observer must know the falsity of every remote possibility.",
+        "The simulation need not be a relevant alternative here.",
+        "The observer's confidence makes the simulation hypothesis logically impossible.",
+        "A visually indistinguishable possibility is irrelevant in every possible setting."
+      ],
+      "feedback": [
+        "This imposes the stronger standard the theory is designed to resist.",
+        "The account restricts which alternatives must be excluded for knowledge.",
+        "Confidence cannot alter the logical possibility of a hypothesis.",
+        "A deceptive setting may make an otherwise remote alternative relevant."
+      ],
+      "hint": "Ask whether all possible alternatives carry equal epistemic weight.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-tracking",
+      "section": 3,
+      "concept": "Tracking and closure",
+      "question": "A tracking theory allows ordinary perceptual knowledge but denies knowledge of a skeptical hypothesis's falsity. Which cost is most directly at issue?",
+      "answer": 2,
+      "options": [
+        "Rejecting truth as a necessary condition on perceptual knowledge.",
+        "Treating every knowledge attribution as conversationally context-dependent.",
+        "Rejecting the relevant deductive closure principle.",
+        "Accepting that all ordinary perceptual judgments lack justification."
+      ],
+      "feedback": [
+        "Tracking accounts aim to preserve truth-connected knowledge rather than reject factivity.",
+        "A tracking account need not adopt a semantic contextualism.",
+        "The theory permits failure to know a competently deduced consequence.",
+        "The described strategy explicitly allows some ordinary perceptual knowledge."
+      ],
+      "hint": "Consider what happens to knowledge of the entailed denial.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-moore",
+      "section": 4,
+      "concept": "Moorean reversal",
+      "question": "Moore argues from knowing that he has hands to the existence of external things. What does a skeptic primarily dispute?",
+      "answer": 3,
+      "options": [
+        "Whether the conclusion follows from genuine hands being external things.",
+        "Whether the premise and conclusion contain the same number of entities.",
+        "Whether a demonstration can concern objects present to the speaker.",
+        "Whether Moore knows the ordinary premise."
+      ],
+      "feedback": [
+        "Given the stated classification of hands, the inference is valid.",
+        "Existential generalization does not require matching the number of entities.",
+        "The presence of the objects is not the point of dispute.",
+        "The skeptic challenges the premise's epistemic standing, not its grammar."
+      ],
+      "hint": "Locate the contested starting point of the proof.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-transmission",
+      "section": 4,
+      "concept": "Transmission of warrant",
+      "question": "A person's evidence supports p only on the assumption q; she then deduces q from p. What does a transmission critic question?",
+      "answer": 0,
+      "options": [
+        "Whether the inference supplies independent warrant for q.",
+        "Whether p can be logically stronger than the proposition q.",
+        "Whether q has the same truth value as every premise.",
+        "Whether knowing p can ever coexist with knowing q."
+      ],
+      "feedback": [
+        "The evidential support may already presuppose the proposed conclusion.",
+        "Logical strength alone does not settle the direction of warrant.",
+        "The issue concerns justificatory dependence rather than matching truth values.",
+        "Transmission failure can coexist with knowledge of both propositions."
+      ],
+      "hint": "Compare what the evidence presupposes with what the inference purports to support.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-pryor",
+      "section": 4,
+      "concept": "Perceptual justification",
+      "question": "Which position would most directly resist the claim that perceptual warrant for 'here is a hand' requires prior warrant for an external world?",
+      "answer": 1,
+      "options": [
+        "Deductive closure must fail whenever a skeptical possibility is considered.",
+        "Experience can provide immediate, defeasible justification for the hand belief.",
+        "Ordinary knowledge attributions express standards supplied by the conversational context.",
+        "The hand belief is justified only after a proof of global perceptual reliability."
+      ],
+      "feedback": [
+        "Rejecting closure is a different response to the skeptical argument.",
+        "This is the kind of perceptual dogmatism associated with Pryor.",
+        "Contextualism concerns the standards expressed by attributions of knowledge.",
+        "This repeats the dependence claim that the response is challenging."
+      ],
+      "hint": "Ask whether perceptual warrant requires prior anti-skeptical warrant.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-context",
+      "section": 5,
+      "concept": "Attributor contextualism",
+      "question": "Two speakers assess the same subject's evidence in conversations with different standards. What does attributor contextualism allow?",
+      "answer": 2,
+      "options": [
+        "The subject's physical evidence changes when a speaker changes topics.",
+        "The subject's practical stakes determine the meaning of every attribution.",
+        "Their knowledge attributions can have different truth conditions.",
+        "Both utterances express one invariant proposition about the same standards."
+      ],
+      "feedback": [
+        "A semantic account need not imply a change in the subject's evidence.",
+        "This confuses the subject's circumstances with the attributor's conversational standards.",
+        "The conversational context can affect what the knowledge attribution expresses.",
+        "The contextualist proposal allows variation in the content or truth conditions."
+      ],
+      "hint": "Identify where the relevant standards come from.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-stakes",
+      "section": 5,
+      "concept": "Subject-sensitive invariantism",
+      "question": "Which change most directly illustrates the distinctive concern of subject-sensitive invariantism?",
+      "answer": 3,
+      "options": [
+        "An attributor raises skeptical possibilities in a different conversation.",
+        "A witness supplies new evidence that settles a disputed proposition.",
+        "A formerly false proposition becomes true under changed physical conditions.",
+        "The subject faces higher stakes with the same evidence."
+      ],
+      "feedback": [
+        "That change directly illustrates the contextualist focus on the attributor.",
+        "An evidential change can matter without any subject-sensitive thesis.",
+        "A change in truth matters because knowledge is factive.",
+        "Practical circumstances of the subject can affect the knowledge status."
+      ],
+      "hint": "Hold the evidence fixed while varying the subject's circumstances.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-hinge",
+      "section": 6,
+      "concept": "Hinge commitments",
+      "question": "Why does a hinge approach resist demanding evidence for every commitment at once?",
+      "answer": 0,
+      "options": [
+        "Testing itself depends on some standing commitments.",
+        "A community's inherited commitments are guaranteed true by agreement.",
+        "A belief becomes a hinge whenever an individual feels certain.",
+        "A framework can be validated by treating every assumption as a disputed hypothesis."
+      ],
+      "feedback": [
+        "Doubt and evidence operate within practices with presupposed standards.",
+        "Shared acceptance does not guarantee the truth of inherited propositions.",
+        "A feeling of certainty does not establish the role of a hinge.",
+        "Simultaneous suspension of the whole framework threatens the testing practice."
+      ],
+      "hint": "Ask what makes the activity of checking intelligible.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-regress",
+      "section": 6,
+      "concept": "Regress and reasons",
+      "question": "A critic asks for a reason for each reason offered, then for a further reason for that reason. What problem is being raised?",
+      "answer": 1,
+      "options": [
+        "The logical inconsistency of holding two beliefs at once.",
+        "The regress of epistemic justification.",
+        "The impossibility of acquiring beliefs through another person's testimony.",
+        "The difficulty of measuring a method's long-run frequency of error."
+      ],
+      "feedback": [
+        "A demand for further reasons need not reveal contradictory beliefs.",
+        "The challenge concerns how a chain of justification is structured.",
+        "Testimony can supply reasons without settling the regress problem.",
+        "Reliability measurement is distinct from the structure of supporting reasons."
+      ],
+      "hint": "Track the repeated demand rather than the content of any belief.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-10-integrity1-circle",
+      "section": 6,
+      "concept": "Epistemic circularity",
+      "question": "A person uses further visual judgments to justify the general reliability of vision. What is the skeptic's most precise objection?",
+      "answer": 2,
+      "options": [
+        "The visual judgments cannot correct any particular earlier perceptual mistake.",
+        "The procedure entails that the observer's actual visual beliefs are false.",
+        "The procedure may presuppose the entitlement it seeks to establish.",
+        "The argument's conclusion is invalid solely because it concerns a faculty."
+      ],
+      "feedback": [
+        "Local cross-checking can be valuable even if global vindication is contested.",
+        "The dependence objection does not entail the falsity of the observations.",
+        "Independent warrant is questionable when the same faculty supplies the evidence.",
+        "The issue is epistemic dependence rather than a particular deductive form."
+      ],
+      "hint": "Separate a local correction from a global vindication.",
+      "difficulty": "advanced",
+      "cumulative": true,
+      "cross": true
+    },
+    {
+      "id": "intro-10-integrity1-compare",
+      "section": 7,
+      "concept": "Comparing skeptical replies",
+      "question": "A theory accepts ordinary knowledge, retains closure and rejects the skeptic's denial of knowledge of the anti-skeptical conclusion. Which strategy is closest?",
+      "answer": 3,
+      "options": [
+        "Tracking theory that rejects the relevant instance of closure.",
+        "A strict requirement that knowledge exclude every possible error.",
+        "A regress argument demanding a further reason for each premise.",
+        "Moorean reversal."
+      ],
+      "feedback": [
+        "The proposed response explicitly retains the closure principle.",
+        "A strict infallibility demand is not the stated route to knowledge.",
+        "The response concerns the premises of a particular skeptical argument.",
+        "Moore begins with ordinary knowledge and uses the shared conditional."
+      ],
+      "hint": "Identify the premise the defender rejects.",
+      "difficulty": "advanced",
+      "cumulative": true,
+      "cross": true
+    }
+  ],
+  "intro-12": [
+    {
+      "id": "intro-12-integrity1-scope",
+      "section": 0,
+      "concept": "Ontology and metaphysics",
+      "question": "A theory accepts that organisms exist but asks whether they depend on more basic physical entities. What is its main question?",
+      "answer": 0,
+      "options": [
+        "Whether organisms are fundamental or derivative.",
+        "Whether the word organism expresses a meaningful linguistic convention.",
+        "Whether observations of organisms can justify biological generalizations.",
+        "Whether every biological term denotes a distinct kind of substance."
+      ],
+      "feedback": [
+        "The existence of organisms is granted; their metaphysical status is questioned.",
+        "The question concerns dependence rather than the meaning of the word.",
+        "An epistemological question about evidence differs from a dependence claim.",
+        "The theory need not settle the reference of every biological term."
+      ],
+      "hint": "Distinguish existence from being basic.",
+      "difficulty": "foundational",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-meta",
+      "section": 0,
+      "concept": "Metaontology",
+      "question": "Two philosophers ask whether disputes about numbers are substantive or reflect different linguistic frameworks. What are they investigating?",
+      "answer": 1,
+      "options": [
+        "The most reliable evidence for a particular numerical theorem.",
+        "The nature and significance of ontological questions.",
+        "The causal processes through which children learn mathematical concepts.",
+        "The number of mathematical objects posited by one particular theory."
+      ],
+      "feedback": [
+        "The philosophers are examining the status of existence disputes themselves.",
+        "Metaontology asks how ontological disputes should be understood.",
+        "The acquisition of concepts is a different explanatory investigation.",
+        "Counting commitments within a theory does not settle their significance."
+      ],
+      "hint": "Ask whether the debate is about what exists or about the status of the question.",
+      "difficulty": "foundational",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-pegasus",
+      "section": 1,
+      "concept": "Negative existentials",
+      "question": "A description P applies to no object in a domain. What is required for the claim 'nothing satisfies P' to be true?",
+      "answer": 2,
+      "options": [
+        "A special nonexistent object must possess the properties expressed by P.",
+        "The description must be meaningless because it has no instances.",
+        "No object in the domain satisfies the description.",
+        "Every object in the domain must satisfy a different unique description."
+      ],
+      "feedback": [
+        "A separate nonexistent entity is not required by this analysis.",
+        "A predicate can be meaningful even if its extension is empty.",
+        "A negative existential can be true in an interpretation without a P-instance.",
+        "The denial of P-instances does not impose unique descriptions on objects."
+      ],
+      "hint": "Consider the conditions for the negative existential to hold.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-quine",
+      "section": 1,
+      "concept": "Ontological commitment",
+      "question": "A regimented theory must quantify over properties themselves to be true. What would Quine's criterion identify?",
+      "answer": 3,
+      "options": [
+        "A proof that every competing nominalist theory must be false.",
+        "Commitment to any entity mentioned by a grammatical noun phrase.",
+        "A demonstration that those properties are metaphysically fundamental.",
+        "Commitment to properties in that theory."
+      ],
+      "feedback": [
+        "The criterion identifies commitments rather than settling all rival theories.",
+        "Surface grammar is not sufficient to determine the theory's ontology.",
+        "Existence commitment does not by itself establish fundamentality.",
+        "The entities required as variable values constitute the theory's commitments."
+      ],
+      "hint": "Distinguish identifying a commitment from vindicating it.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-paraphrase",
+      "section": 1,
+      "concept": "Nominalist paraphrase",
+      "question": "A philosopher eliminates property variables by deleting all explanations of shared features. Why is this an inadequate nominalist paraphrase?",
+      "answer": 0,
+      "options": [
+        "It sacrifices explanatory content instead of preserving it.",
+        "It replaces one kind of entity with another abstract kind.",
+        "It fails because every grammatically singular expression must refer.",
+        "It establishes that the original theory was deductively inconsistent."
+      ],
+      "feedback": [
+        "A defensible regimentation must retain the relevant inferential and explanatory work.",
+        "The case describes deletion, not substitution of abstract entities.",
+        "The grammatical form does not settle what the theory quantifies over.",
+        "Loss of explanatory content does not show logical inconsistency."
+      ],
+      "hint": "Ask what the original theory was meant to explain.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-universals",
+      "section": 2,
+      "concept": "Realism and tropes",
+      "question": "Two apples are red. What distinguishes a trope theorist's explanation from a universal realist's?",
+      "answer": 1,
+      "options": [
+        "The apples instantiate one repeatable entity that constitutes their shared color.",
+        "The apples possess numerically distinct particularized color properties.",
+        "The apples resemble one another but have no particular color features.",
+        "The apples are numerically identical in virtue of their qualitative similarity."
+      ],
+      "feedback": [
+        "A shared repeatable entity is the universal realist's account.",
+        "Trope theory treats the two rednesses as distinct particular properties.",
+        "Trope theorists recognize particularized properties rather than denying color features.",
+        "Resemblance between distinct objects does not establish numerical identity."
+      ],
+      "hint": "Ask whether the redness is one shared entity or two particulars.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-regress",
+      "section": 2,
+      "concept": "Instantiation regress",
+      "question": "A critic argues that instantiation must itself be related to its relata by further instantiation relations. What should a realist examine first?",
+      "answer": 2,
+      "options": [
+        "Whether particular objects are ever genuinely similar in some respect.",
+        "Whether rejecting the regress commits one to denying all universals.",
+        "Whether the regress-generating premise about relations is required.",
+        "Whether a repeatable universal must be located in only one instance."
+      ],
+      "feedback": [
+        "Similarity motivates the theory but does not settle the regress premise.",
+        "A realist might reject that premise or treat instantiation as primitive.",
+        "The regress depends on a substantive claim about explanatory relations.",
+        "The regress is about relating the universal and particular, not spatial location."
+      ],
+      "hint": "Identify the assumption that generates each further relation.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-resemblance",
+      "section": 2,
+      "concept": "Nominalist explanation",
+      "question": "Apple A resembles B in color and C in shape. What challenge does this pose for a resemblance nominalist?",
+      "answer": 3,
+      "options": [
+        "Showing that color resemblance implies exact agreement in shape.",
+        "Identifying the numerically identical universal shared by all three apples.",
+        "Proving that resemblance between particulars is impossible without identity.",
+        "Explaining how resemblance is differentiated into respects."
+      ],
+      "feedback": [
+        "Different respects of similarity need not coincide across the same objects.",
+        "This invokes the universal the nominalist is attempting to avoid.",
+        "The theory seeks to explain genuine resemblance among distinct particulars.",
+        "A nominalist must account for different similarities without positing universals."
+      ],
+      "hint": "Focus on color and shape as different respects of resemblance.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-identity",
+      "section": 3,
+      "concept": "Numerical and qualitative identity",
+      "question": "Two coins match in color, shape and mass but occupy distinct locations at the same time. What follows?",
+      "answer": 0,
+      "options": [
+        "Similarity in measured respects is compatible with distinctness.",
+        "The coins refute the indiscernibility of identicals because they are similar.",
+        "The coins instantiate the same universal and therefore are one entity.",
+        "The matching properties establish that all their properties are identical."
+      ],
+      "feedback": [
+        "Qualitative resemblance does not establish that objects are numerically one.",
+        "Distinct similar objects do not violate a principle about identical objects.",
+        "Shared features do not imply that their bearers are identical.",
+        "Their distinct locations already differentiate a property not included in the measurements."
+      ],
+      "hint": "Compare the identity of objects with the properties they share.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-statue",
+      "section": 3,
+      "concept": "Constitution and persistence",
+      "question": "Suppose the statue cannot survive melting, but its bronze can. If these are genuine modal properties, what does Leibniz's Law support?",
+      "answer": 1,
+      "options": [
+        "The statue and the bronze must occupy different regions before melting.",
+        "The statue and the bronze are numerically distinct.",
+        "The statue is composed of a different material from the bronze.",
+        "The statue and the bronze are identical because they share matter."
+      ],
+      "feedback": [
+        "The argument is compatible with spatial coincidence at the relevant time.",
+        "Identical things cannot differ in their genuine properties, including the stipulated modal properties.",
+        "The premise concerns survival conditions, not different material composition.",
+        "Sharing matter does not resolve the stipulated difference in modal properties."
+      ],
+      "hint": "Use the stipulated difference in persistence conditions.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-ship",
+      "section": 3,
+      "concept": "Transitivity",
+      "question": "A repaired ship and a reassembled ship are distinct from each other. Why cannot both be identical to the original?",
+      "answer": 2,
+      "options": [
+        "Both later ships must have retained exactly the same material.",
+        "The identity of a ship requires the persistence of its original planks.",
+        "Transitivity and symmetry would identify the later ships.",
+        "An artifact cannot survive even a single change in its components."
+      ],
+      "feedback": [
+        "No such material condition is stipulated in the logical argument.",
+        "That is a competing persistence criterion, not the logical reason.",
+        "If both equal the original, identity implies they equal each other.",
+        "Numerical persistence through change is precisely what remains contested."
+      ],
+      "hint": "Apply identity's logical properties without selecting a persistence theory.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-essence",
+      "section": 3,
+      "concept": "Essence and modality",
+      "question": "A tree can lose a branch while remaining that very tree. On the common modal characterization, what does this suggest?",
+      "answer": 3,
+      "options": [
+        "Being a tree is necessarily accidental to that particular object.",
+        "The original tree and the later tree cannot be identical.",
+        "The loss establishes that no properties are essential to organisms.",
+        "Having that branch is accidental to the tree."
+      ],
+      "feedback": [
+        "The case does not establish whether species membership is essential.",
+        "The example stipulates persistence through the loss of a property.",
+        "One accidental property does not rule out essential properties.",
+        "The property can be lost while the individual continues to exist."
+      ],
+      "hint": "Ask whether the object could exist without this particular feature.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-ground",
+      "section": 4,
+      "concept": "Grounding and causation",
+      "question": "A theorist explains the truth of a conjunction in virtue of the truth of its conjuncts. What type of explanation is proposed?",
+      "answer": 0,
+      "options": [
+        "Metaphysical grounding.",
+        "A causal mechanism connecting earlier events with later ones.",
+        "An epistemic account of how someone learns both component propositions.",
+        "A statistical explanation of the correlation between the conjuncts."
+      ],
+      "feedback": [
+        "The explanation concerns what the conjunctive fact obtains in virtue of.",
+        "The facts need not occur at different times or cause one another.",
+        "The proposal explains the fact rather than how it becomes known.",
+        "The conjunction is not being explained by an observed statistical pattern."
+      ],
+      "hint": "Distinguish the basis of a fact from a causal history.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-supervenience",
+      "section": 4,
+      "concept": "Supervenience",
+      "question": "A theory claims that moral properties supervene on a specified complete natural base. What follows from supervenience alone?",
+      "answer": 1,
+      "options": [
+        "Moral properties are identical to the relevant natural properties.",
+        "No moral difference occurs without a natural-base difference.",
+        "Every natural-base difference produces a corresponding difference in moral properties.",
+        "Natural properties ground moral properties in a specified explanatory direction."
+      ],
+      "feedback": [
+        "Identity is a further thesis not secured by the modal constraint.",
+        "Supervenience imposes a constraint on differences across possible cases.",
+        "The direction of the constraint does not require the converse relation.",
+        "Grounding requires an additional explanatory account beyond covariation."
+      ],
+      "hint": "Identify the direction of the stated constraint.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-eliminate",
+      "section": 4,
+      "concept": "Reduction and elimination",
+      "question": "A theory recognizes mental facts as distinct but dependent on physical facts. Which view does it most directly reject?",
+      "answer": 2,
+      "options": [
+        "A grounding account on which mental facts are derivative.",
+        "The possibility that physical facts are more fundamental than mental facts.",
+        "Eliminativism about those mental facts.",
+        "The existence of explanatory relations between mental and physical facts."
+      ],
+      "feedback": [
+        "Distinct derivative facts are compatible with a grounding account.",
+        "Dependence is compatible with the physical facts being more basic.",
+        "The theory accepts the facts that eliminativism would deny.",
+        "The proposed dependence is a candidate for such an explanatory relation."
+      ],
+      "hint": "Do not confuse a derivative fact with a nonexistent fact.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-parsimony",
+      "section": 5,
+      "concept": "Two kinds of parsimony",
+      "question": "One theory posits 100 objects of one kind; another posits 10 objects of three kinds. Which comparison is correct?",
+      "answer": 3,
+      "options": [
+        "The first is more economical under both kinds of parsimony.",
+        "The second is more economical under both kinds of parsimony.",
+        "The first is quantitatively, the second qualitatively more economical.",
+        "The first is qualitatively, the second quantitatively more economical."
+      ],
+      "feedback": [
+        "The first has fewer kinds but a greater number of individuals.",
+        "The second has fewer individuals but a greater number of kinds.",
+        "This reverses which measure favors which of the theories.",
+        "Qualitative economy counts kinds, while quantitative economy counts individual entities."
+      ],
+      "hint": "Count kinds and individuals independently.",
+      "difficulty": "intermediate",
+      "cumulative": false,
+      "cross": false
+    },
+    {
+      "id": "intro-12-integrity1-economy",
+      "section": 5,
+      "concept": "Theory comparison",
+      "question": "A nominalist posits fewer entity types but needs a complex set of primitive resemblance relations. Why does this matter when comparing realism and nominalism?",
+      "answer": 0,
+      "options": [
+        "Economy must be weighed against explanatory structure.",
+        "Fewer entity types establish the truth of a theory independently of explanations.",
+        "A theory with more entities is automatically more explanatory than its rivals.",
+        "Complex explanatory principles show that the theory posits hidden universals."
+      ],
+      "feedback": [
+        "Theories should be compared as explanatory systems rather than by counts alone.",
+        "Parsimony is a consideration, not an automatic decision procedure.",
+        "Additional entities can be explanatorily useful or gratuitous, depending on their role.",
+        "Complexity does not by itself establish an ontological commitment to universals."
+      ],
+      "hint": "Compare the entire explanation, not only the inventory.",
+      "difficulty": "advanced",
+      "cumulative": true,
+      "cross": true
+    },
+    {
+      "id": "intro-12-integrity1-equivalence",
+      "section": 5,
+      "concept": "Substantive disagreement",
+      "question": "Two ontologies predict the same observations. What would support the claim that their disagreement is merely verbal?",
+      "answer": 1,
+      "options": [
+        "A count showing that both theories use roughly the same number of words.",
+        "An account showing equivalence of their substantive commitments.",
+        "The fact that each theory can reproduce the observations already available.",
+        "A demonstration that the theories have different terms for particular entities."
+      ],
+      "feedback": [
+        "The size of the vocabulary does not establish equivalent commitments.",
+        "Equivalence requires showing how the competing formulations represent the same claims.",
+        "Empirical equivalence can coexist with competing metaphysical explanations.",
+        "Different terminology alone does not establish a merely verbal dispute."
+      ],
+      "hint": "Distinguish sharing predictions from representing the same underlying claims.",
+      "difficulty": "advanced",
+      "cumulative": true,
+      "cross": true
+    }
+  ]
+};
+    window.PHILOSOPHY_PRE_ASSESSMENT = window.PHILOSOPHY_PRE_ASSESSMENT || {};
+    for (const [id, fresh] of Object.entries(banks)) {
+      const chapter = revisions[id];
+      if (!chapter || chapter.checks.length !== fresh.length || fresh.some(q => q.section >= chapter.sections.length)) throw new Error("Assessment integrity overlay does not match chapter " + id);
+      window.PHILOSOPHY_PRE_ASSESSMENT[id] = JSON.parse(JSON.stringify(chapter));
+      chapter.retiredChecks = [...(chapter.retiredChecks || []), ...chapter.checks];
+      chapter.checks = fresh;
+    }
+  }
+  // END Foundations assessment integrity candidate
 })();

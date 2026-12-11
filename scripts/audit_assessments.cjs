@@ -55,13 +55,15 @@ function analyse(q) {
   const others = lens.filter((_, i) => i !== q.answer);
   const maxOther = Math.max(...others);
   const longestUnique = correct > maxOther;
+  const maxLength = Math.max(...lens);
+  const hasUniqueLongest = lens.filter(n => n === maxLength).length === 1;
   const ratio = correct / maxOther;
   const distractorAbsolutes = q.options.filter((o, i) => i !== q.answer && ABSOLUTE.test(o)).length;
   const correctAbsolute = ABSOLUTE.test(q.options[q.answer]);
   const correctHedged = HEDGE.test(q.options[q.answer]);
   const absoluteCue = !correctAbsolute && distractorAbsolutes >= others.length - 1 && others.length >= 3;
   const shortFeedback = q.feedback.filter(f => f.split(/\s+/).length < 7).length;
-  return { id: q.id, answer: q.answer, n: q.options.length, longestUnique, ratio, absoluteCue,
+  return { id: q.id, answer: q.answer, n: q.options.length, hasUniqueLongest, longestUnique, ratio, absoluteCue,
     correctHedged, shortFeedback };
 }
 
@@ -82,8 +84,8 @@ function main() {
     const F = qs.reduce((s, x) => s + x.n, 0);
     qs.forEach(x => pos[x.answer]++);
     total += qs.length; longest += L; big += B; abs += A; shortFb += S; fbTotal += F;
-    // Expected rate of "correct is unique longest" if lengths were unrelated to correctness ≈ 1/n.
-    const expected = qs.reduce((s, x) => s + 1 / x.n, 0);
+    // Chance of a uniquely longest key under uniform random placement: 1/n only if a unique longest option exists.
+    const expected = qs.reduce((s, x) => s + (x.hasUniqueLongest ? 1 / x.n : 0), 0);
     rows.push({ id: c.id, title: c.title, questions: qs.length, longestUnique: L, expected: +expected.toFixed(1),
       ratio125: B, absoluteCue: A, shortFeedback: S, feedbackTotal: F,
       flagged: qs.filter(x => x.longestUnique && x.ratio >= 1.25).map(x => x.id) });
@@ -98,7 +100,7 @@ function main() {
     `Generated ${summary.generated} by \`node scripts/audit_assessments.cjs\` from the assembled reader data (all overlays applied). These are surface-cue flags for human review, not judgments of question quality.`, "",
     "## Whole bank", "",
     `- Active questions: ${total} in ${rows.length} chapters.`,
-    `- Correct option is the unique longest: ${longest} (${(100 * longest / total).toFixed(1)}%). If length were unrelated to correctness, roughly ${rows.reduce((s, r) => s + r.expected, 0).toFixed(0)} (about 23%) would be expected.`,
+    `- Correct option is the unique longest: ${longest} (${(100 * longest / total).toFixed(1)}%). If the key were uniformly random among options, roughly ${rows.reduce((s, r) => s + r.expected, 0).toFixed(0)} would be expected, allowing for ties in longest choice.`,
     `- Correct option at least 25% longer than every distractor: ${big} (${(100 * big / total).toFixed(1)}%).`,
     `- Absolute-language cue (correct option unqualified by absolutes while the distractors use them): ${abs}.`,
     `- Feedback lines under seven words (likely restating rather than explaining): ${shortFb} of ${fbTotal}.`,

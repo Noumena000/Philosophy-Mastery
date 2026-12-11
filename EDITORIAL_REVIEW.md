@@ -1,5 +1,13 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
+### Candidate increment · December 11 · Foundations assessment integrity
+
+- intro-09: 17 replacements; 2/17 uniquely longest correct by character count; zero ≥1.25 ratio; zero feedback under seven words.
+- intro-10: 20 replacements; 0/20 uniquely longest correct by character count; zero ≥1.25 ratio; zero feedback under seven words.
+- intro-12: 18 replacements; 0/18 uniquely longest correct by character count; zero ≥1.25 ratio; zero feedback under seven words.
+
+Assessment-only replacement pass; earlier prose and chapter apparatus unchanged. New IDs, immutable archive, and test extensions are included. No independent or full rendered review claimed. Full regression, browser and edition validation pending. See [evidence and remaining work](docs-foundations-assessment-integrity.md).
+
 ## Current continuation · December 10, 2026 · textbook benchmark
 
 ### Completed increment · December 11 · intro-07 reconstructed; question bank replaced

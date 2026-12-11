@@ -123,7 +123,7 @@ test("editorial replacements retain immutable prior questions without counting t
     assert.ok(!legacyIds.has(retired.id));
     legacyIds.add(retired.id);
     assert.ok(!chapters.some(ch => ch.checks.some(q => q.id === retired.id)));
-    const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id)
+    const old = window.PHILOSOPHY_PRE_ASSESSMENT?.[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id)
       || window.PHILOSOPHY_PRE_TEXTBOOK?.[c.id]?.checks?.find(q => q.id === retired.id)
       || window.PHILOSOPHY_PRE_RECONSTRUCTION?.[c.id]?.checks?.find(q => q.id === retired.id);
     assert.deepEqual(retired, old);
@@ -211,14 +211,16 @@ test("Socratic method chapter builds a guided refutation and distinguishes its l
   for(const old of [...prior.checks,...prior.retiredChecks]) assert.deepEqual([...c.checks,...c.retiredChecks].find(q=>q.id===old.id),old);
 });
 
-test("skepticism chapter keeps its questions, section map and history through the textbook-first rewrite", () => {
+test("skepticism chapter preserves its section map and historical questions through the assessment revision", () => {
   const c = chapters.find(c => c.id === "intro-10");
   const before = window.PHILOSOPHY_PRE_TEXTBOOK["intro-10"];
   assert.equal(c.sections.length, 8);
   assert.equal(before.length, c.sections.length);
   assert.notDeepEqual(before, c.sections);
   assert.equal(c.checks.length, 20);
-  assert.deepEqual(c.retiredChecks.map(q => q.id), ["intro-10-a", "intro-10-b", "intro-10-closure", "intro-10-context"]);
+  const prior = window.PHILOSOPHY_PRE_ASSESSMENT["intro-10"];
+  assert.deepEqual(c.retiredChecks, [...prior.retiredChecks, ...prior.checks]);
+  assert.ok(c.checks.every(q => q.id.startsWith("intro-10-integrity1-")));
   assert.ok(c.checks.every(q => q.section >= 0 && q.section < c.sections.length));
   assert.ok(c.checks.every((q, i) => i === 0 || c.checks[i - 1].section <= q.section));
   const text = c.sections.flatMap(s => s[1]).join(" ");
@@ -245,3 +247,17 @@ test("links to other chapters are navigation, never bibliography", () => {
   }
 });
 
+
+
+test("Foundations assessment replacements preserve every prior item and use fresh identifiers", () => {
+  for (const id of ["intro-09", "intro-10", "intro-12"]) {
+    const c = chapters.find(ch => ch.id === id);
+    const prior = window.PHILOSOPHY_PRE_ASSESSMENT[id];
+    assert.deepEqual(c.sections, prior.sections);
+    assert.deepEqual(c.retiredChecks, [...(prior.retiredChecks || []), ...prior.checks]);
+    assert.equal(c.checks.length, prior.checks.length);
+    assert.ok(c.checks.every(q => q.id.startsWith(id + "-integrity1-")));
+    assert.ok(c.checks.every((q,i) => i===0 || c.checks[i-1].section<=q.section));
+    assert.equal(new Set([...c.checks,...c.retiredChecks].map(q => q.id)).size,c.checks.length+c.retiredChecks.length);
+  }
+});
