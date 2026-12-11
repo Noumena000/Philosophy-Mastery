@@ -34,6 +34,17 @@
     ["External goods","Goods that lie outside a person's character, such as wealth, honor, political power and friends. Whether they add to happiness independently of virtue is disputed.","intro-02"],
     ["Tacit consent","Agreement expressed through conduct, such as choosing to remain in a state, rather than through an explicit statement.","intro-02"],
     ["Political obligation","A moral duty, if there is one, to obey the laws of one's state because they are its laws.","intro-02"],
+    ["Philosophical method","A way of investigating a philosophical question and evaluating the answers proposed to it, such as conceptual analysis, thought experiments or reflective equilibrium.","intro-03"],
+    ["Necessary condition","A condition that must be met for something to hold: if it is absent, the thing is absent. Shown not to be necessary by a case of the thing without it.","intro-03"],
+    ["Sufficient condition","A condition whose presence guarantees that something holds. Shown not to be sufficient by a case of the condition without the thing.","intro-03"],
+    ["Pro tanto reason","A genuine consideration in favor of an action that may be outweighed by competing considerations without ceasing to count.","intro-03",["adv-method-01"]],
+    ["Prima facie duty","In W. D. Ross's ethics, a feature of an act, such as keeping a promise, that makes it right unless a weightier consideration outweighs it; it continues to count when outweighed. Ross thought the name misleading.","intro-03"],
+    ["Reflective equilibrium","A method of adjusting judgments about particular cases and general principles in the light of each other into a defensible fit; on wide accounts, also in the light of rival theories and background beliefs.","intro-03",["adv-method-03"]],
+    ["Considered judgment","In Rawls's account, a judgment held with confidence and made with adequate information, when one is not upset or frightened and has nothing to gain either way.","intro-03",["adv-method-03"]],
+    ["Wide reflective equilibrium","Reflective equilibrium that also tests judgments and principles against rival moral theories and relevant background beliefs, not only against each other.","intro-03",["adv-method-03"]],
+    ["Historical interpretation","Investigation of what a text claims in its textual and intellectual context, including the problems and assumptions of its author and audience.","intro-03"],
+    ["Argument reconstruction","Restating an author's reasons and conclusion explicitly, sometimes supplying unstated premises, while marking what the text does not itself support.","intro-03",["adv-method-01"]],
+    ["Interpretive charity","Seeking the strongest reading of a position that the text and its context make plausible, without thereby agreeing with it.","intro-03",["adv-method-01"]],
     ["Abduction", "Reasoning that favors a hypothesis because of its comparative explanatory merits.", "intro-04"],
     ["Accessibility relation", "A binary relation determining which points count as alternatives to a world in a Kripke model.", "adv-logic-04"],
     ["Autonomous authorization", "Permission given through an appropriately informed and voluntary exercise of choice.", "adv-bioethics-01"],
@@ -50,10 +61,8 @@
     ["Internal point of view", "Hart's standpoint of those who use rules as standards for action and criticism.", "adv-law-01"],
     ["Metatheoretical completeness", "The property that every consequence licensed by a specified semantics is derivable in the calculus.", "adv-logic-01"],
     ["Metatheoretical soundness", "The property that every derivability claim in the calculus expresses a genuine entailment under the specified semantics.", "adv-logic-01"],
-    ["Pro tanto reason", "A genuine consideration in favor of something that may be outweighed by competing considerations.", "adv-method-01"],
-    ["Quantifier scope", "The syntactic region in which a quantifier binds occurrences of its variable.", "adv-logic-03"],
-    ["Reflective equilibrium", "Mutual adjustment of judgments, principles and, on wide accounts, background theories to achieve considered coherence.", "adv-method-03"],
-    ["Rule of recognition", "On Hart's theory, the fundamental social rule supplying the criteria for recognizing valid law in a system.", "adv-law-01"],
+        ["Quantifier scope", "The syntactic region in which a quantifier binds occurrences of its variable.", "adv-logic-03"],
+        ["Rule of recognition", "On Hart's theory, the fundamental social rule supplying the criteria for recognizing valid law in a system.", "adv-law-01"],
     ["Safety", "An anti-luck condition under which the same way of forming a belief does not easily lead to false belief in nearby cases.", "adv-epistemology-01"],
     ["Sound argument", "A deductively valid argument whose premises are actually true.", "intro-04"],
     ["Supervenience", "A family of covariation theses under which differences of one kind require differences in a specified base.", "adv-metaphysics-01"],
@@ -62,7 +71,7 @@
   function introductions(chapter, prose, seen) {
     const anchors = chapter.vocabularyIntroductions || {};
     const hits = [];
-    for (const term of terms.filter(t => t[2] === chapter.id)) {
+    for (const term of terms.filter(t => t[2] === chapter.id)) { // only the owning chapter bolds; t[3] lists other chapters that list it
       if (seen.has(term[0]) || !anchors[term[0]]) continue;
       // An editor selects the defining phrase, not the first incidental mention.
       const anchor = anchors[term[0]];

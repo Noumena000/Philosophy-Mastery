@@ -15,7 +15,7 @@ test("superseded questions are archived unchanged and new IDs are unique", () =>
     assert.ok(!c.checks.some(q => q.id === old.id), old.id);
   }
   assert.equal(new Set(all.map(q => q.id)).size, all.length);
-  assert.ok(c.checks.filter(q => q.id !== "intro-03-ed2-sufficient").every(q => q.id.startsWith("intro-03-ed3-")));
+  assert.ok(c.checks.filter(q => q.id !== "intro-03-ed2-sufficient").every(q => /^intro-03-ed[34]-/.test(q.id)));
 });
 
 test("the retained question keeps its key and choices", () => {

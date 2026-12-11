@@ -2,6 +2,49 @@
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 
+### Completed increment · December 11 · intro-03 brought to the textbook benchmark
+
+**intro-03 · Philosophical Questions and Methods — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered (all sections, reading guide, table, references, all 20 active questions) before editing. The December 10 revision's argument, examples and question bank were sound, so this is a targeted reconstruction rather than a full rewrite (about 3,300 prose words).
+- **Prose.**
+  - Opening rewritten.
+  - New paragraph giving a practical test that separates necessity from sufficiency.
+  - "All things considered" is now explained.
+  - Ross has his own paragraph, defined as Ross intended: a feature of an act that makes it right unless outweighed.
+  - Considered judgments are defined in Rawls's terms.
+  - Rawls's §9 distinction between kinds of equilibrium is stated accurately; "narrow" and "wide" are named in the 1974 paper.
+  - The Gyges paragraph is shortened to avoid repeating the guided reading, and notes that Plato's text speaks of an ancestor of Gyges.
+  - The two passages that repeated Chapter 2 (the readings of Apology 38a and the Crito's consent argument) now refer back to it.
+  - Interpretive charity is phrased consistently in the prose, the note and the glossary.
+  - The reading guide now says that Socrates places justice among goods valued both for themselves and for their consequences (358a).
+- **Vocabulary.** 11 anchored terms: philosophical method, necessary and sufficient condition, pro tanto reason, prima facie duty, reflective equilibrium, considered judgment, wide reflective equilibrium, historical interpretation, argument reconstruction, interpretive charity.
+- **Glossary infrastructure.** An optional fourth element lists other chapters that also show a term in their Chapter definitions; only the owning chapter bolds it. Pro tanto reason and reflective equilibrium now belong to the chapter that first teaches them, and remain listed in adv-method-01 and adv-method-03.
+- **Notes.** Four:
+  - testing necessity and sufficiency, including Wittgenstein's family resemblance;
+  - a debate on how thought experiments teach (Norton and Brown), with the experimental-philosophy caveat;
+  - Ross between utilitarianism and Kant-style exceptionless duties;
+  - whether charity distorts history.
+- **Summary** added.
+- **References.** Numbered texts on Perseus for Republic II, the Euthyphro and the Crito, plus the SEP entries "William David Ross" and "Thought Experiments" (§§4.2–4.3). The SEP Ross, Thought Experiments and Republic II pages were opened this session.
+- **Questions.** 22 active. All 20 previous items are unchanged. Two new items: intro-03-ed4-ross (on how conflicts are settled, keyed at the least-used answer position) and intro-03-ed4-anachronism. The correct option is the unique longest in 6 of 22.
+- **Cold review.** A separate reviewer context read the chapter, notes, glossary and all 22 questions. Fixed:
+  - the Ross definition and the account of his opponents;
+  - the cue in the Ross item and the weak distractors in the charity item;
+  - unhedged claims in the summary and notes;
+  - the Gyges ancestor;
+  - the 358a classification;
+  - the Rawls chronology;
+  - repetition between Section 2 and the reading guide;
+  - the overloaded 3.3 paragraph;
+  - the unattributed family-resemblance allusion;
+  - the "until they cohere" definition;
+  - an uncertain SEP author line, now removed rather than guessed.
+- **Not fixed, recorded.** intro-03-ed3-limits: its stem and hint point to the key, and its feedback says support "lapses" where "gives no support as described" is more exact. Changing it requires a new ID and archiving; schedule this with the next Chapter 3 pass. The verified test also caught a rendering defect before release: an anchor that would have bolded "Prima facie duti". Anchors must now begin with the exact term in tests/reconstruction.test.cjs.
+- **Verified.**
+  - node --test tests/*.cjs: 48/48, including the new tests/reconstruction.test.cjs (invariants for every reconstructed chapter).
+  - tests/browser.py, tests/textbook_browser.py and the new tests/reconstruction_browser.py (which replaces tests/intro02_browser.py and covers intro-02, intro-03, and a shared term listed in adv-method-03).
+  - Seven volumes rebuilt and validated; downloads and SHA256SUMS replaced. Cache edition-13.
+- **Next:** intro-04. Its question bank needs a full rewrite: 33 of 76 feedback lines are under seven words, and several distractors are implausible.
+
 ### Completed increment · December 11 · intro-02 reconstructed to the textbook benchmark
 
 **Register repair.** Commit 997b529 stored this file as unreadable binary data (a bit-shifted copy with a garbage prefix). It was restored from d8fdfc3 plus that commit's new "end-of-chapter definitions" paragraph. Every part of the damaged copy that could still be decoded (about 45,000 bytes) matched the restoration exactly. If the corruption recurs, check the tool that wrote the commit before editing this file again.
@@ -60,7 +103,7 @@
 
 The Chapter 1 reading now uses bold terms at first introduction and a dedicated **Chapter definitions** section after the reading and references. Clicking or keyboard activation is no longer needed. The master glossary remains searchable. Node tests pass; the browser regression was updated but could not be rerun in this environment because its temporary Chromium executable is unavailable. Edition regeneration is pending the next environment with Chromium; existing downloadable editions should not be described as regenerated for this follow-up.
 
-This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 3, then Chapters 4–12 in curriculum order, before advanced volumes (Chapter 2 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
+This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 4, then Chapters 5–12 in curriculum order, before advanced volumes (Chapters 2–3 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
 
 ### Completed increment: intro-01 and shared textbook rendering
 
@@ -148,6 +191,8 @@ The regression suite checks every chapter/section route and the existing learnin
 - **Curriculum gap found:** No chapter in the library discusses W. D. Ross or prima facie duties, although the initiative lists Rossian pluralism. Chapter 3 now mentions Ross without a forward reference.
 - **Remaining work:** Independent scholarly review; learner testing; confirm the 1974 Rawls citation (Proceedings and Addresses of the APA) against a source; Stephanus locations against a numbered edition; whether the 2,950-word length suits the plain-register foundations volume. Other chapters still render navigation links inside References (10 chapters); the new navigation field should be adopted library-wide.
 - **Independent scholarly review:** Not performed.
+
+- **December 11 reconstruction (supersedes the stage and inventory lines above):** Internally revised and technically verified; see the December 11 increment at the top of this register. About 3,300 prose words; 22 active questions; 29 archived items; 11 glossary terms; four notes; summary. Independent scholarly review not performed.
 
 ### intro-04 · Arguments, Reasons and Justification
 

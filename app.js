@@ -292,7 +292,7 @@
 
   // Vocabulary belongs to the reading, not to an additional lesson. Highlight only the first occurrence.
   function textbookTerms(chapter) {
-    return glossaryItems.filter(item => item[2] === chapter.id);
+    return glossaryItems.filter(item => item[2] === chapter.id || (item[3] || []).includes(chapter.id));
   }
 
   function textbookParagraphs(content, parent, chapter, seen) {

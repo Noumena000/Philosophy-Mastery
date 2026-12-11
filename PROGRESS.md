@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 11 · Chapter 3 brought to the benchmark
+
+intro-03 completed: see the register. Glossary terms can now be listed in more than one chapter. Next: intro-04 (prose benchmark plus a full question-bank rewrite).
+
 ## December 11 · Chapter 2 reconstructed; register repaired
 
 The register (EDITORIAL_REVIEW.md) had been corrupted on main by commit 997b529 and has been restored. Chapter 2 was rebuilt to the Chapter 1 benchmark under the reconstruction directive: rewritten prose, 10 glossary terms, four notes, summary, verified references, two replaced and two new questions, and a cold review whose findings were fixed or recorded. All tests passed and all seven volume editions were rebuilt. Next: Chapter 3 (intro-03), then the remaining foundations in order; then adv-method-01 as the advanced benchmark. Details and remaining gaps are in the top entry of EDITORIAL_REVIEW.md.
