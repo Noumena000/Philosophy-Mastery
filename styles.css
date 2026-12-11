@@ -83,3 +83,59 @@ main strong { font-weight:700; }
 .textbook-note details { border:0; padding:0; }
 .textbook-note summary { color:var(--muted); }
 @media print { .textbook-note details > * { display:block; } }
+
+/* Interactive teaching components (interactives.js). Local-only; every one has a text version that prints and exports. */
+.ix{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:1rem 1.1rem;margin:1.8rem 0;background:var(--bg);font-size:.92em;line-height:1.6;font-family:system-ui,sans-serif}
+.ix .ix-title{font:700 1.08em/1.3 system-ui,sans-serif;margin:0 0 .35rem}
+.ix p{margin:.5em 0}
+.ix .ix-lead{color:var(--muted)}
+.ix .ix-label{font-weight:700;margin:.9em 0 .2em}
+.ix .ix-hint,.ix .ix-status{color:var(--muted);font-size:.93em}
+.ix .ix-kind,.ix .ix-when,.ix .ix-tag{display:inline-block;font-size:.8em;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.ix .ix-tag{font-weight:700;color:var(--accent);margin-right:.25rem}
+.ix button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;padding:.45rem .7rem;min-height:44px;text-align:left;cursor:pointer}
+.ix button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);font-weight:600}
+.ix button:focus-visible,.ix input:focus-visible,.ix select:focus-visible,.ix summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ix fieldset{margin:.6rem 0;padding:.6rem .8rem}
+.ix label{display:block;margin:.35rem 0}
+.ix-choices,.ix-stack{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
+.ix-detail,.ix-panel{margin:.7rem 0;padding:.2rem .9rem;border-left:3px solid var(--line)}
+.ix-detail:empty{display:none}
+.ix-premises,.ix-track,.ix-steps{list-style:none;padding:0;margin:.6rem 0}
+.ix-premises li,.ix-track li{margin:.4rem 0}
+.ix-premises button,.ix-track button{width:100%}
+.ix-premises li.is-implicit button{border-style:dashed}
+.ix-conclusion{margin:.5rem 0;padding:.55rem .8rem;border:2px solid var(--accent);border-radius:6px;font-weight:600}
+.ix-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.6rem;margin:.6rem 0}
+.ix-card{border:1px solid var(--line);border-radius:6px;padding:.6rem .75rem;background:var(--paper);border-top:4px solid var(--line)}
+.ix-card.tone-yes{border-top-color:var(--accent)}
+.ix-card.tone-no{border-top-style:dashed;border-top-color:var(--muted)}
+.ix-card .ix-theory{display:block;font-weight:700}
+.ix-card .ix-verdict{display:inline-block;margin:.15rem 0;padding:.05rem .45rem;border:1px solid var(--accent);border-radius:999px;font-size:.85em}
+.ix-card p{margin:.3em 0 0;font-size:.95em}
+.ix-table{border-collapse:collapse;width:100%;font-size:.9em;margin:.7rem 0}
+.ix-table th,.ix-table td{border:1px solid var(--line);padding:.35rem .5rem;vertical-align:top;text-align:left}
+.ix-table caption{text-align:left;padding:.3rem 0;color:var(--muted)}
+.ix-table tr.is-premises td{background:var(--paper)}
+.ix-table tr.is-counter td{border-top:2px solid var(--accent);border-bottom:2px solid var(--accent);font-weight:700}
+.ix-board{display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));gap:.6rem;margin:.7rem 0}
+.ix-cell{border:1px solid var(--line);border-radius:6px;padding:.5rem .7rem;background:var(--paper)}
+.ix-cell .ix-label{margin:.1em 0 .3em}
+.ix-cell button{width:100%}
+.ix-plain{list-style:none;padding-left:0}
+.ix-plain li{margin:.25rem 0}
+.ix-stack{flex-direction:column;flex-wrap:nowrap;height:26rem}
+.ix-level{flex:1 1 0;display:flex;flex-direction:column;justify-content:center;min-height:2.9rem;width:100%}
+.ix-level .ix-theory{font-weight:700}
+.ix-steps li{border:1px solid var(--line);border-radius:6px;padding:.5rem .8rem;margin:.5rem 0;background:var(--paper)}
+.ix-steps li.kind-objection,.ix-steps li.kind-aporia{border-left:4px dashed var(--muted)}
+.ix-steps li.kind-proposal,.ix-steps li.kind-revision{border-left:4px solid var(--accent)}
+.ix-steps .ix-note{color:var(--muted);font-size:.93em}
+.ix-question{font-weight:600}
+.ix-text{margin-top:.8rem;font-size:.95em}
+.ix-text summary{color:var(--muted)}
+.ix-verdict-line{font-weight:700}
+@media (max-width:600px){.ix-board{grid-template-columns:1fr}}
+@media (max-width:480px){.ix{padding:.8rem;margin:1.4rem 0}.ix-table th,.ix-table td{padding:.3rem}.ix-stack{height:22rem}}
+@media print{.ix{break-inside:avoid;background:none}.ix-live{display:none!important}.ix-text > *{display:block}.ix-text > summary{display:none}}
+.ix-caption{font-weight:600;margin:.6rem 0 .2rem}

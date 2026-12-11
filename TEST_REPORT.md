@@ -1,5 +1,9 @@
 # Verification record · 2026.12-editorial-1
 
+## December 11 · Interactive components
+
+70/70 Node tests (10 new in this increment; 62/62 before merging main). New tests/interactives_browser.py: 17 components in 12 chapters operated in Chromium at 1280 and 390 px, light and dark, without overflow or console errors; static text present in exports. tests/browser.py, tests/textbook_browser.py and tests/reconstruction_browser.py passed. Seven editions rebuilt, validated in a scratch directory and installed byte-identical; checksums regenerated. Axe-core, screen readers, devices and deployed checksums not checked.
+
 ## December 11 · Chapter 6 reconstruction
 
 60/60 Node tests; whole-library, benchmark and reconstruction browser suites passed; seven volume editions rebuilt and validated. Axe-core and devices not checked.

@@ -308,6 +308,20 @@
     }
   }
 
+  // Teaching components (interactives.js) attached to a section by interactives-data.js. A specification that
+  // fails validation is skipped and reported rather than half-rendered.
+  const componentData = window.PHILOSOPHY_INTERACTIVES || {};
+  function components(chapter, index, parent, mode) {
+    const ix = window.PHILOSOPHY_IX;
+    if (!ix) return;
+    for (const spec of componentData[chapter.id] || []) {
+      if (spec.section !== index) continue;
+      const errors = ix.validate(spec, chapter.sections.length);
+      if (errors.length) { console.error("Interactive skipped:", errors.join("; ")); continue; }
+      ix.render(spec, parent, mode);
+    }
+  }
+
   function textbookNotes(chapter, index, parent, level, interactive = true) {
     for (const note of chapter.textbookNotes || []) {
       if (note.section !== index) continue;
@@ -326,7 +340,7 @@
   let printNotes = [];
   window.addEventListener("beforeprint", () => {
     if (printNotes.length) return;
-    printNotes = [...document.querySelectorAll(".textbook-note details:not([open])")];
+    printNotes = [...document.querySelectorAll(".textbook-note details:not([open]), .ix-text:not([open])")];
     printNotes.forEach(note => { note.open = true; });
   });
   window.addEventListener("afterprint", () => {
@@ -391,6 +405,7 @@
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
       textbookParagraphs(prose, section, chapter, seen);
+      components(chapter, i, section, "live");
       textbookNotes(chapter, i, section, "h3");
       window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
       for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
@@ -762,6 +777,7 @@
         const h = heading((i + 1) + ". " + name, article, "h3");
         h.id = chapter.id + "-section-" + (i + 1);
         textbookParagraphs(prose, article, chapter, seen);
+        components(chapter, i, article, "static");
         textbookNotes(chapter, i, article, "h4", false);
         for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, article);
       });
@@ -816,7 +832,8 @@
       results.replaceChildren();
       const term = input.value.trim().toLocaleLowerCase();
       if (!term) { status.textContent = ""; return; }
-      const matches = lessons.filter(c => [c.title, ...c.sections.flat(2), c.readingAnalysis, c.primaryReading?.citation]
+      const matches = lessons.filter(c => [c.title, ...c.sections.flat(2), c.readingAnalysis, c.primaryReading?.citation,
+        ...(componentData[c.id] || []).map(window.PHILOSOPHY_IX.searchText)]
         .join(" ").toLocaleLowerCase().includes(term));
       status.textContent = matches.length + " matching chapters";
       for (const c of matches) {

@@ -20,6 +20,10 @@ The chapter, part, and volume views offer practice sets. Practice and review off
 
 Progress, preferences, assessment attempts, bookmarks, and prior notes are stored in the browser. The practice page separates first attempts, retries and delayed recall by concept. The backup page lets you hide numerical scores. Use **Progress and backups** to export or restore them. A restore merges attempts and uses imported values for overlapping note and preference records. Earlier notes and maps can be read from that page. Replaced questions retain their saved answers and bookmarks in an earlier-assessment archive; they no longer count toward current mastery. Offline reading becomes available after the browser installs the service worker online.
 
+## Teaching components
+
+Chapters include small interactive components (argument maps, sorting tasks, theory comparisons, timelines, thought-experiment sequences, truth tables). They run in the browser, need no service, save nothing and are not part of assessment; every one has a text version that appears in printed and downloadable editions. See INTERACTIVES.md, and TEXTBOOK_AUDIT.md for the state of the whole library.
+
 ## Editions
 
 The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for all seven volumes. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
