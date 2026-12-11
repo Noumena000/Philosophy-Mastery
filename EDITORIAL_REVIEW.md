@@ -1,5 +1,14 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
+## December 11 · Scholarly readability pass (targeted; not a full reconstruction)
+
+**Status: internally revised on a dedicated branch; data-layer invariants checked; browser and edition verification pending.** Intended audience: returning readers with philosophy training who want to recover familiar concepts and learn unfamiliar topics. This pass improves explanations rather than lowering the academic level.
+
+- Revised 22 paragraphs in intro-06, intro-07, intro-09, intro-10, intro-11 and intro-12. Examples and argumentative signposting clarify kinds of possibility, the argument from illusion, intentionalism and disjunctivism, epistemic luck and modal accounts, internalism/externalism, the skeptical closure argument, the regress of reasons, rationalism/empiricism, Kant, Quine's quantificational criterion, grounding and supervenience.
+- Preserved chapter and section order, paragraph counts, existing vocabulary anchors, all question objects and IDs (active and archived), references, notes and other chapter metadata. No changes to the other volumes or UI.
+- Validation: executed the data scripts through editorial.js and the proposed readability block; compared all chapter metadata other than sections against the baseline, checked section headings and paragraph counts, and verified that existing vocabulary anchors still occur. These are targeted data-layer checks, not a run of the repository's Node or browser suites.
+- Outstanding: independently review prose and assessment alignment, run full tests, rebuild and validate all affected downloadable editions, verify cache version and deployed site. The current edit is not release-ready. Chapter 8 and the sequential whole-volume coherence review remain outstanding.
+
 ## Current continuation · December 10, 2026 · textbook benchmark
 
 ### Completed increment · December 11 · intro-07 reconstructed; question bank replaced
