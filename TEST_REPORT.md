@@ -1,5 +1,9 @@
 # Verification record · 2026.12-editorial-1
 
+## December 11 · Chapter 2 reconstruction
+
+41/41 Node tests; tests/browser.py, tests/textbook_browser.py and the new tests/intro02_browser.py passed in Chromium (desktop and 390 px, light and dark). All seven volume editions rebuilt and validated with tests/editions.py; downloads are byte-identical to the validated build. Axe-core, physical devices and deployed checksums not checked in this round.
+
 ## December 10 · 2026.12-textbook-1
 
 Current increment: 38/38 Node tests; whole-library browser regression; benchmark keyboard, theme, viewport, glossary, export and visible-archive checks; eight axe-core WCAG A/AA combinations without violations; visually inspected desktop light and phone dark screenshots. All seven volume editions and individual Chapter 1 rebuilt and validated with tests/editions.py. Exact scope and independent-review gaps are in the leading entry of EDITORIAL_REVIEW.md. Earlier test evidence below is historical and does not describe new work.
