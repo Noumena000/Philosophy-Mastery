@@ -3290,4 +3290,239 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     chapter.checks = fresh;
   }
   // END textbook reconstruction intro-04
+  // BEGIN textbook reconstruction intro-05 · December 11, 2026
+  // Chapter 5 brought to the textbook benchmark. The exposition of the Laches is kept; targeted additions define
+  // virtue (aretē), explain hoplite warfare, give Plato's own examples (Plataea, the well-divers) with locations,
+  // name the unity of the virtues and gloss aporia. The question bank is replaced: the correct answer was the unique
+  // longest option in 13 of 17 items and much feedback restated the key. All 17 active items move unchanged into
+  // retiredChecks; the 18 replacements carry "-ed3-" IDs. Prior state: PHILOSOPHY_PRE_RECONSTRUCTION["intro-05"].
+  {
+    const id = "intro-05";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_RECONSTRUCTION = window.PHILOSOPHY_PRE_RECONSTRUCTION || {};
+    window.PHILOSOPHY_PRE_RECONSTRUCTION[id] = JSON.parse(JSON.stringify(chapter));
+    const S = chapter.sections;
+    const swap = (s, p, from, to) => {
+      if (!S[s][1][p].includes(from)) throw new Error("intro-05 anchor missing: " + from);
+      S[s][1][p] = S[s][1][p].replace(from, to);
+    };
+    swap(0, 0, "By the end, the participants find themselves facing a problem about the nature of virtue itself.",
+      "By the end, the participants find themselves facing a problem about the nature of virtue itself. Virtue here translates the Greek aretē, which means excellence: whatever makes a thing good at what it does. A Greek could speak of the aretē of a knife or a horse. In a person, the virtues are qualities such as courage, justice, moderation, piety and wisdom, which make someone good at living well. The word therefore carries less of the moralizing tone that “virtue” can have in English.");
+    swap(0, 1, "Socrates steers the conversation in a different direction.",
+      "Socrates, who has served in battle alongside Laches (181b), steers the conversation in a different direction. He insists that such a question should be decided by knowledge, not by a show of hands (184d–e).");
+    swap(1, 0, "especially in hoplite warfare.",
+      "especially in hoplite warfare, in which heavily armed citizen infantry fought in a close formation that collapsed if men broke ranks.");
+    swap(1, 1, "Soldiers can show courage by retreating strategically.",
+      "Soldiers can show courage by retreating strategically; Socrates mentions the Scythian horsemen, who fight while withdrawing, and the Spartans at Plataea, who fell back and then turned to win the battle (191a–c).");
+    swap(2, 5, "Socrates considers cases where knowledge or skill makes a task less dangerous than it would be for someone without that knowledge.",
+      "Socrates considers cases where knowledge or skill makes a task less dangerous than it would be for someone without that knowledge. A soldier who holds his position because he has calculated that reinforcements are coming and the enemy is weaker, or a trained diver going down into a well, endures with wisdom; a man who dives in without any skill seems more daring, yet his endurance is less wise (192e–193c).");
+    swap(2, 5, "A soldier who holds his position because he has calculated that reinforcements are coming and the enemy is weaker,", "A soldier who holds his position because he has calculated that reinforcements are coming and the enemy is weaker, compared with a man in the opposite camp who holds out without those advantages,");
+    swap(2, 5, "Laches is inclined to count some of the latter cases as more courageous.", "Laches is inclined to count the less skilled man as the more courageous (193b–d).");
+    swap(0, 4, "Its purpose is not to lead", "As the method is presented here, its purpose is not to lead");
+    swap(4, 2, "A physician, for example,", "Laches objects with the example of a physician, and Nicias replies (195b–d): a physician");
+    chapter.objectives = chapter.objectives.map(o => o.replace("contradictions", "inconsistencies"));
+    swap(3, 0, "is often called the Socratic elenchus. Its distinctive feature is",
+      "is often called the Socratic elenchus, from a Greek word for testing or cross-examination. The distinctive feature of the elenchus is");
+    swap(4, 5, "Perhaps the virtues are much more closely connected than our ordinary classifications suggest.",
+      "Perhaps the virtues are much more closely connected than our ordinary classifications suggest. That possibility is known as the unity of the virtues: the view that the virtues cannot be possessed separately, or even that they are at bottom a single kind of knowledge. Plato's Protagoras (329c–334c, 349a–360e) explores it at length.");
+    swap(5, 0, "Philosophers often call this kind of unresolved puzzlement aporia.",
+      "Philosophers often call this kind of unresolved puzzlement aporia, from the Greek for having no way through.");
+    chapter.vocabularyIntroductions = {
+      "Virtue": "Virtue here translates",
+      "Socratic method": "Socratic method is a form",
+      "Elenchus": "elenchus, from a Greek word",
+      "Equivocation": "equivocation: using",
+      "Unity of the virtues": "unity of the virtues: the view",
+      "Aporia": "aporia, from the Greek"
+    };
+    chapter.textbookNotes = [
+      { section: 0, title: "Historical context · Laches and Nicias", prose: [
+        "Both of Socrates' conversation partners were real Athenian generals of the Peloponnesian War. Laches was killed at the battle of Mantinea in 418 BCE. Nicias, a cautious and pious commander, led the Athenian expedition to Sicily, whose failure in 413 BCE ended in his surrender and execution; the historian he had argued against the expedition before being made one of its three commanders (Thucydides VI.8–24), and Thucydides records that he delayed the army's retreat on the advice of seers after an eclipse of the moon (VII.50).",
+        "Plato wrote the dialogue years after these events, and his first readers knew how both men's lives ended. Some passages would have read with sharp irony. In the dialogue, Nicias agrees that a general should command the seer rather than be commanded by him (198e–199a), and he defines courage as a kind of knowledge."
+      ] },
+      { section: 3, title: "Philosophical debate · Can the elenchus show that a view is false?", prose: [
+        "An elenchus shows that a respondent's beliefs are inconsistent. Yet Socrates often speaks as if he has shown that a particular proposal is false. How can inconsistency within one person's beliefs establish falsehood? Gregory Vlastos called this the problem of the elenchus, in “The Socratic Elenchus” (Oxford Studies in Ancient Philosophy 1, 1983).",
+        "Vlastos proposed that Socrates assumes something substantial: that anyone who holds a false moral belief also holds true beliefs that entail its denial, so that examination will always expose the false one. Vlastos found support for this in the Gorgias (474b, 479e–480b). Critics doubt that the texts commit Socrates to so strong an assumption, and some argue that he claimed less than Vlastos supposed: only that a proposal cannot be maintained together with other things the respondent accepts. On that reading the elenchus tests people's beliefs rather than proving theses, which fits the chapter's emphasis on what refutation does and does not establish."
+      ] },
+      { section: 4, title: "Key concept · Aristotle on courage", prose: [
+        "Aristotle treats each virtue as a mean: a middle state between a vice of excess and a vice of deficiency. Courage is the mean concerned with fear and confidence. The courageous person fears the right things, for the right reason, in the right way and at the right time, and faces danger for the sake of what is noble (Nicomachean Ethics III.7). On one side lies cowardice; on the other, rashness, and an excess of fearlessness for which Aristotle says there is no name.",
+        "He also lists states that resemble courage without being it (III.8). Among them is the confidence of professional soldiers, who seem brave because experience shows them that many dangers are empty, and who may flee when the danger turns out to be real. In the same passage he remarks that Socrates thought courage was knowledge (1116b4–5). His own view is that knowledge of this kind can make a person bold without making them courageous, which bears directly on the puzzle of the diver in the Laches."
+      ] }
+    ];
+    chapter.summary = [
+      "Plato's Laches begins with a practical question about educating young men and turns, through Socrates' questioning, into an inquiry into courage. Laches first identifies courage with standing firm in battle; examples of courageous retreat show that standing firm is not necessary for courage, and a modern example, a soldier held in place by paralysis, suggests that it is not sufficient. His second proposal, endurance of the soul, runs into foolish endurance, and the qualification “wise endurance” runs into cases where the less skilled seem more daring.",
+      "The elenchus works by drawing out conflicts among a respondent's own commitments. It can show that a set of beliefs cannot all be true without showing which belief to give up, and it depends on sincere assent and stable meanings. Nicias' account, courage as knowledge of what is to be feared, threatens to turn courage into knowledge of good and evil in general, raising the question of the unity of the virtues. The dialogue ends in aporia, but with a clearer sense of what an adequate account must explain."
+    ];
+    chapter.primaryReading = {
+      citation: "Plato, Laches 190d–193d (W. R. M. Lamb translation, 1924; numbered text); optional extension 194d–199e.",
+      url: "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg019.perseus-eng2:192/"
+    };
+    chapter.references = [
+      ["Plato, Laches 178a–201c, especially 190d–193d and 194d–199e (primary; W. R. M. Lamb, 1924; numbered text)", chapter.primaryReading.url],
+      ["Plato, Laches (primary; the same Lamb translation on the Modern Translation Project, with Stephanus numbers)", "https://moderntranslationproject.com/plato/laches/lamb/text/"],
+      ["Aristotle, Nicomachean Ethics III.6–9 (primary; W. D. Ross translation)", "https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html"],
+      ["Paul Woodruff, “Plato's Shorter Ethical Works” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/plato-ethics-shorter/"]
+    ];
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed3-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const fresh = [
+      mk("end", 0, "foundational", "Means and ends",
+        "The fathers ask whether training in fighting in armor will benefit their sons. Why does Socrates turn the conversation toward courage?", 0,
+        ["Because judging a training requires knowing what it is meant to produce.", "Because the generals had shown they knew nothing about military training.", "Because the fathers had asked him directly for a definition of courage.", "Because the question of training could be settled by taking a vote."],
+        ["Whether a means serves its end can only be judged once the end is understood, and courage is the part of virtue the training is meant to produce (190d).",
+         "The generals are experienced; the dialogue questions whether experience settles what courage is.",
+         "The fathers asked a practical question about training; Socrates is the one who changes the subject.",
+         "Socrates insists that such a question be settled by knowledge rather than by a majority (184d–e)."],
+        "Ask what you would need to know to judge whether a training does any good."),
+      mk("virtue", 0, "foundational", "Virtue",
+        "What Greek word does “virtue” translate in this chapter, and what does it mean?", 1,
+        ["Aretē: a settled habit of obeying the city's laws.", "Aretē: excellence, the qualities that make one good at living well.", "Eudaimonia: a lasting feeling of contentment with all of one's achievements.", "Aretē: the courage and skill that make a good soldier."],
+        ["Lawfulness may be part of one virtue, but aretē means excellence in general, not obedience.",
+         "Aretē covers courage, justice, moderation and wisdom, the excellences of a good human life.",
+         "Eudaimonia means flourishing (Chapter 2), and it is not a feeling; virtue translates a different word.",
+         "Courage is one virtue among several; a person's aretē also includes justice, moderation and wisdom."],
+        "Recall the word the chapter glosses as excellence."),
+      mk("method", 0, "foundational", "The Socratic method",
+        "Which aim best describes the Socratic method as the chapter presents it?", 2,
+        ["Leading a partner, step by step, to a conclusion chosen in advance.", "Collecting expert opinions and adopting the most widely shared one.", "Finding what a claim means, what supports it and whether it fits other beliefs.", "Showing that every proposed definition can eventually be refuted by a counterexample."],
+        ["The chapter contrasts the method with steering someone toward a predetermined conclusion.",
+         "Expert opinion is examined in the Laches, not simply adopted.",
+         "Clarifying a claim, its reasons and its fit with other commitments is what the questioning aims at.",
+         "Refutation is a frequent result, not the aim; the method seeks understanding."],
+        "Separate what often happens in a Socratic conversation from what it is for."),
+      mk("necessity", 1, "foundational", "Necessary conditions",
+        "Laches accepts that a soldier can show courage in a well-judged retreat. Which claim does this case defeat?", 3,
+        ["Standing firm is sometimes courageous.", "Standing firm can be evidence of courage.", "Some courageous acts, at least, involve standing firm.", "Every courageous act involves standing firm."],
+        ["A courageous retreat is compatible with other cases in which standing firm is courageous.",
+         "Something can be evidence of courage without being required for it.",
+         "The retreat leaves other courageous acts of standing firm untouched.",
+         "The retreat is courage without standing firm, so standing firm is not necessary for courage."],
+        "Which claim would a single case of this kind refute?"),
+      mk("sufficiency", 1, "foundational", "Sufficient conditions",
+        "Which case would show that standing firm is not sufficient for courage?", 1,
+        ["A soldier retreats in good order so as to protect his wounded comrades.", "A soldier stays at his post only because paralysis stops him moving.", "A soldier stands firm for a worthy cause despite great fear.", "A coward runs away at the first sight of the enemy."],
+        ["That would test necessity: it is a case of courage without standing firm.",
+         "Standing firm is present while courage is absent, so standing firm is not enough for courage.",
+         "Here standing firm and courage both seem present, so nothing is defeated.",
+         "Neither standing firm nor courage is present, so the case tests neither direction."],
+        "Look for the proposed condition without the quality it is meant to guarantee."),
+      mk("behavior", 1, "intermediate", "Behavior and virtue",
+        "Why does the chapter say that outward behavior cannot by itself settle whether an act was courageous?", 1,
+        ["Because courage is a feeling, and feelings are hidden from every outside observer.", "Because the same action can come from different motives and understanding.", "Because the agent's own report is the best evidence of bravery.", "Because courage depends on the outcome rather than the action."],
+        ["Courage involves more than a feeling and often shows in action; the point is that one action can have different sources.",
+         "Someone calm through ignorance of danger differs from someone who understands it and still responds well.",
+         "Reports can mislead; the chapter claims only that behavior alone does not settle the question.",
+         "The chapter locates the difference in motive and understanding, not in how things turn out."],
+        "Compare two people who act alike for different reasons."),
+      mk("chain", 2, "foundational", "Following the reasoning",
+        "Suppose all endurance is courageous and all courage is admirable. What follows from these two claims?", 1,
+        ["All admirable acts are acts of endurance.", "All endurance is admirable.", "Some courage is not a form of endurance.", "Nothing follows until we know more about courage."],
+        ["This reverses the direction; the claims say nothing about every admirable act.",
+         "Chaining the two universal claims carries endurance through courage to admirability.",
+         "Nothing in the claims implies this; they are compatible with all courage being endurance.",
+         "The two claims together already guarantee a conclusion about endurance."],
+        "Trace endurance through the first claim and then the second."),
+      mk("conflict", 2, "foundational", "Identifying the conflict",
+        "Laches holds that all endurance is courageous and all courage admirable. He also accepts that foolish endurance is not admirable. What follows?", 1,
+        ["It shows that courage is not admirable after all.", "It makes the set of commitments inconsistent.", "It proves that endurance has nothing to do with courage.", "It is irrelevant, since it concerns harm rather than courage."],
+        ["That is one possible response, but the conflict alone does not single it out.",
+         "If all endurance is admirable but some is not, the commitments cannot all be true together.",
+         "The conflict shows that the unrestricted claim fails, not that endurance is irrelevant to courage.",
+         "It concerns admirability, which links it directly to the claim that courage is admirable."],
+        "Can all three commitments be true at once?"),
+      mk("diagnosis", 2, "foundational", "What inconsistency shows",
+        "Three commitments turn out to be inconsistent. What does the inconsistency alone establish?", 2,
+        ["That the most recently adopted commitment is false.", "That the most doubtful commitment is the false one.", "That at least one of them is false, but not which.", "That the questioner's own view must be correct."],
+        ["The order in which beliefs were adopted does not show which one is false.",
+         "Logic alone does not say which is false; judging which is most doubtful needs further reasons.",
+         "Logic shows that the set cannot all be true; further reasons are needed to decide what to revise.",
+         "Exposing a conflict in someone's beliefs does not establish any rival view."],
+        "Separate what logic shows from what judgment must decide."),
+      mk("wells", 2, "intermediate", "Wise endurance under pressure",
+        "Socrates compares a trained diver with a man who dives into a well without skill (192e–193c). Which point troubles the account of courage as wise endurance?", 0,
+        ["Laches counts the unskilled diver more courageous, though less wise.", "Diving into wells is too unusual to tell us much about courage.", "The skilled diver faces no real danger, so shows no endurance.", "Wisdom seems to make endurance unnecessary in skilled tasks."],
+        ["If the less wise endurance is the more courageous, courage cannot simply be wise endurance.",
+         "Socrates chooses ordinary dangerous tasks precisely because they seem to call for daring.",
+         "The skilled diver still endures danger; the issue is which endurance Laches counts as more courageous.",
+         "The skilled diver still endures; the trouble is that Laches ranks the less wise endurance higher."],
+        "Ask which diver Laches calls more courageous, and why that matters."),
+      mk("elenchus", 3, "intermediate", "The elenchus",
+        "What does a Socratic elenchus typically show?", 0,
+        ["That a respondent's claim conflicts with other things the respondent accepts.", "That the respondent's view conflicts with what the questioner himself believes about it.", "That a respondent's claim is false, together with the true alternative.", "That the respondent has no real beliefs about the subject at all."],
+        ["The method tests a position against commitments the respondent already holds.",
+         "A clash with the questioner's beliefs only restates a disagreement; the elenchus works from the respondent's own commitments.",
+         "An elenchus can expose inconsistency without supplying a true replacement.",
+         "The method depends on the respondent's beliefs; it examines them rather than denying that they exist."],
+        "Whose commitments does the questioning draw on?"),
+      mk("assent", 3, "intermediate", "Fair examination",
+        "A respondent agrees to a premise only to end an embarrassing exchange. Why does the chapter think this weakens the examination?", 0,
+        ["Pressured agreement may not reflect what the respondent believes.", "Premises must be proved before anyone may agree to them.", "Embarrassment shows that the premise must be false.", "A respondent's agreement matters less than the questioner's logic."],
+        ["The elenchus tests a person's considered beliefs, so agreement given under pressure gives a false picture.",
+         "Socratic examination begins from what participants accept, not from proven premises.",
+         "Embarrassment says nothing about a premise's truth; the problem is what the agreement reveals.",
+         "The elenchus works from the respondent's own commitments, so sincere agreement matters a great deal."],
+        "What is the examination supposed to be testing?"),
+      mk("equivocation", 3, "intermediate", "Equivocation",
+        "In one premise “wise” means technically effective; in the next it means morally justified. What is the problem?", 0,
+        ["Equivocation: the inference looks valid only because a word shifts meaning.", "Circularity: the argument assumes its own conclusion as a premise.", "Affirming the consequent: the argument reverses a conditional.", "None, since technical skill and moral judgment usually go together."],
+        ["If the two senses differ, the premises no longer connect and the inference fails.",
+         "Nothing here assumes the conclusion; the problem is a shift in a term's meaning.",
+         "No conditional is reversed; the trouble lies in what “wise” means in each premise.",
+         "Even if they often coincide, the premises use the word differently, and the inference depends on one sense."],
+        "Does “wise” mean the same thing in both premises?"),
+      mk("nicias", 4, "intermediate", "Nicias' account",
+        "Nicias defines courage as knowledge of what is to be feared and what is not. Why is this an advance on defining it as endurance?", 0,
+        ["It explains why ignorant boldness need not be courage.", "It identifies courage with a visible pattern of behavior.", "It shows that experts in any skill are the most courageous.", "It settles the question that the earlier accounts left open."],
+        ["Tying courage to understanding separates appropriate confidence from boldness that comes from not seeing the danger, such as the fearlessness of children or animals (196e–197c).",
+         "It does the opposite, locating courage in judgment rather than in observable conduct.",
+         "The physician example shows that knowing outcomes in a skill is not knowledge of good and evil.",
+         "The dialogue goes on to find a serious difficulty with this account too."],
+        "Ask what a definition in terms of knowledge can exclude that endurance cannot."),
+      mk("physician", 4, "intermediate", "Knowledge of value",
+        "A physician knows how an illness will progress. Why is that not yet the knowledge Nicias' account requires?", 1,
+        ["Because physicians are rarely in any physical danger.", "Because knowing what will happen is not knowing whether it is good or bad.", "Because medical knowledge is less certain than military knowledge.", "Because courage depends more on feeling than on any kind of knowledge."],
+        ["The point concerns the kind of knowledge involved, not the physician's own risk.",
+         "Courage on Nicias' account needs knowledge of value, which goes beyond predicting outcomes.",
+         "The chapter compares kinds of knowledge, not degrees of certainty.",
+         "Nicias' account makes knowledge central; the question is which knowledge it must be."],
+        "Separate predicting an outcome from judging whether it is to be feared."),
+      mk("unity", 4, "intermediate", "Courage and virtue as a whole",
+        "Socrates argues that knowledge of what is to be feared would have to be knowledge of all goods and evils (198a–199e). Why is that a problem for Nicias?", 1,
+        ["Because such knowledge could be gained only through long military experience.", "Because courage would then be the whole of virtue, not one part.", "Because fear concerns the past rather than the future.", "Because Nicias had earlier defined courage as endurance."],
+        ["The difficulty concerns what the knowledge would cover, not how it is acquired.",
+         "The participants treated courage as one part of virtue, and the account erases that distinction.",
+         "Fear concerns expected evils; the problem is that the relevant knowledge cannot be confined to them.",
+         "Endurance was Laches' proposal; Nicias defined courage as a kind of knowledge."],
+        "Ask what else knowledge of all goods and evils would include."),
+      mk("aporia", 5, "intermediate", "Aporia",
+        "The Laches ends in aporia. What have the participants nevertheless gained?", 2,
+        ["An agreed definition of courage that they decide to keep.", "Proof that courage cannot be defined by anyone.", "Specific demands that any better account of courage must meet.", "Little, since an inquiry that reaches no conclusion has achieved little."],
+        ["Aporia means they lack an agreed account; no definition is accepted at the end.",
+         "Failing to find a definition in one conversation does not show that none exists.",
+         "Each failed proposal names a demand that a better account of courage will have to meet.",
+         "The chapter argues that identifying specific failures is a real achievement, because it constrains and guides future accounts."],
+        "What does each failed proposal teach?"),
+      mk("transfer", 5, "intermediate", "Applying the method",
+        "Someone defines a just decision as any decision a majority approves. Which question begins a Socratic examination most effectively?", 0,
+        ["Would a vote to seize a minority's homes for no reason be just?", "Isn't majority rule the fairest system of decision anyone has ever devised?", "Why should anyone care what a majority happens to think?", "Will you admit that your definition is simply wrong?"],
+        ["A case the speaker would likely accept as unjust tests the definition against their own commitments.",
+         "This invites agreement with a related view instead of testing the definition against a case.",
+         "This dismisses the view instead of drawing out its consequences.",
+         "Socratic questioning examines a view's consequences; it does not demand a concession."],
+        "Which question tests the definition against something the speaker already believes?", true)
+    ];
+    const place = { behavior: 3, chain: 3, physician: 2, wells: 2, elenchus: 3, transfer: 3 };
+    for (const q of fresh) {
+      const to = place[q.id.slice((id + "-ed3-").length)];
+      if (to === undefined) continue;
+      const [opt] = q.options.splice(q.answer, 1); q.options.splice(to, 0, opt);
+      const [fb] = q.feedback.splice(q.answer, 1); q.feedback.splice(to, 0, fb);
+      q.answer = to;
+    }
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...chapter.checks];
+    chapter.checks = fresh;
+  }
+  // END textbook reconstruction intro-05
 })();
