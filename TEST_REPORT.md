@@ -1,5 +1,9 @@
 # Verification record · 2026.12-editorial-1
 
+## December 11 · Chapter 4 reconstruction
+
+52/52 Node tests; whole-library, benchmark and reconstruction browser suites passed; seven volume editions rebuilt and validated; notation checked in PDF and EPUB text. Axe-core and devices not checked.
+
 ## December 11 · Chapter 3 reconstruction
 
 48/48 Node tests; whole-library, benchmark and reconstruction browser suites passed; seven volume editions rebuilt and validated. Axe-core and devices not checked.

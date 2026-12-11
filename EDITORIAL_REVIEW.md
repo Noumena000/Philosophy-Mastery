@@ -2,6 +2,40 @@
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 
+### Completed increment · December 11 · intro-04 reconstructed; question bank replaced
+
+**intro-04 · Arguments, Reasons and Justification — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered, including all 19 active questions, before editing. About 3,100 prose words.
+- **Prose.**
+  - Section 3 is rebuilt around an everyday conditional (rain and a wet street) before the patterns are applied to soundness. Antecedent and consequent are now defined before use, and the opaque sentence about what a condition guarantees is replaced.
+  - Soundness is now defined explicitly. Induction and the problem of induction are named.
+  - Peirce's use of "abduction" is distinguished from Harman's "inference to the best explanation" (1965).
+  - Pollock's rebutting and undercutting defeaters are added to Section 6.
+  - The lucky-guess example becomes a lucky true belief (the stopped clock), with its missing premise made explicit.
+  - The countermodel remark is corrected: a single case shows that this argument is invalid; a countermodel shows that a form is.
+  - The opening now describes Cephalus correctly: he accepted the counterexample and Polemarchus took over.
+  - The model answer now does what the reflection asks.
+- **Vocabulary.** 16 anchored terms: premise, conclusion, enthymeme, deductive validity, sound argument, conditional, antecedent, consequent, modus ponens, modus tollens, affirming the consequent, induction, problem of induction, abduction, rebutting defeater, undercutting defeater. Deductive validity now belongs to this chapter and is also listed in adv-logic-01; countermodel stays with adv-logic-01 and is also listed here.
+- **Rendering fix (all chapters).** Bolding now extends to the end of the word, so plural or inflected anchors ("premises", "considered judgments", "pro tanto reasons") are bolded whole. Chapter 3 had shipped with "pro tanto reason" plus an unbolded "s"; this corrects it.
+- **Notes.** Four: Aristotle's own sense of the enthymeme (Rhetoric I.2); a profile of Aristotle; responses to Hume (his skeptical solution, Popper, Strawson, reliabilist replies); and van Fraassen's "best of a bad lot" with a reply. **Summary** added.
+- **References.** Rhetoric I.2 (Roberts), Hume's Enquiry V, and the SEP entries on the problem of induction (Henderson) and abduction (Douven) were added and opened this session. The Enquiry IV range is corrected to E 4.14–4.23.
+- **Questions.** All 19 previous items were archived unchanged: most feedback simply restated the answer in a few words, and several distractors were implausible. There are 20 new -ed3- items; correct answers in source order fall 6/5/4/5 across positions A–D. tests/content.test.cjs now pins intro-04-ed3-symbols and intro-04-ed3-converse and checks that their ed2 predecessors are archived. The correct option is the unique longest in 7 of 20 (the limit is 7).
+- **Cold review.** A separate reviewer context checked prose, notes, glossary and all 20 questions. Fixed:
+  - the Cephalus error;
+  - the empty defeater claim and the circular defeater definition;
+  - the overlap between the enthymeme section and the lucky-guess objection;
+  - the conditional exposition;
+  - the rival-theories item, which ignored predictions held with different confidence;
+  - the misdirected feedback on the Hume item;
+  - stems and hints that gave answers away, and a premise item answerable without reading;
+  - key-position imbalance;
+  - the model answer;
+  - the countermodel wording;
+  - the glossary definitions of countermodel and conditional, and the attribution of the problem of induction;
+  - the Lyceum chronology, the Frege claim, the title of Hume's Section V, and an overconfident claim about where the modern sense of "enthymeme" comes from.
+- **Not fixed, recorded.** Some keys remain mildly more hedged than their distractors (for example, "may be false" in the qualify item).
+- **Verified.** 52/52 Node tests; whole-library, benchmark and reconstruction browser suites (intro-02 to intro-04, desktop and phone, light and dark); seven volumes rebuilt and validated; logical notation checked in the foundations PDF and EPUB text. Cache edition-14.
+- **Next:** intro-05. Its prose is sound but needs terms (Socratic method, elenchus, aporia, equivocation, virtue, unity of the virtues), notes and references (the numbered Perseus Laches has been located). Its bank also needs rewriting: the correct answer is the unique longest option in 13 of 17.
+
 ### Completed increment · December 11 · intro-03 brought to the textbook benchmark
 
 **intro-03 · Philosophical Questions and Methods — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered (all sections, reading guide, table, references, all 20 active questions) before editing. The December 10 revision's argument, examples and question bank were sound, so this is a targeted reconstruction rather than a full rewrite (about 3,300 prose words).
@@ -103,7 +137,7 @@
 
 The Chapter 1 reading now uses bold terms at first introduction and a dedicated **Chapter definitions** section after the reading and references. Clicking or keyboard activation is no longer needed. The master glossary remains searchable. Node tests pass; the browser regression was updated but could not be rerun in this environment because its temporary Chromium executable is unavailable. Edition regeneration is pending the next environment with Chromium; existing downloadable editions should not be described as regenerated for this follow-up.
 
-This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 4, then Chapters 5–12 in curriculum order, before advanced volumes (Chapters 2–3 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
+This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 5, then Chapters 6–12 in curriculum order, before advanced volumes (Chapters 2–4 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
 
 ### Completed increment: intro-01 and shared textbook rendering
 
@@ -205,6 +239,8 @@ The regression suite checks every chapter/section route and the existing learnin
 - **Remaining limitations:** Learner experience and usability need actual browser and reader testing; remaining foundational chapters require a separate sequencing review. Independent review and regeneration of downloadable editions remain outstanding.
 - **Technical verification:** All ten content tests passed using adapted V8 test, assertion, module-loading and HTTPS URL-validation adapters (not native Node). Checks include unchanged other chapter revision objects, all 78 immutable archived assessment objects, synthetic restoration and mastery exclusion, and new sequencing/assessment checks. Browser, native Node, exports and live deployment not verified in this increment.
 - **Independent scholarly review:** Not performed.
+
+- **December 11 reconstruction (supersedes the stage and inventory lines above):** Internally revised and technically verified; see the December 11 increment at the top of this register. About 3,100 prose words; 20 new active questions; 36 archived items; 16 glossary terms; four notes; summary. Independent scholarly review not performed.
 
 ### intro-05 · The Socratic Method
 

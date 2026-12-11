@@ -158,8 +158,9 @@ test("foundational argument lesson introduces examples before symbols and does n
   assert.ok(c.sections.slice(0,3).every(s => !/[→¬⊨⊢]/.test(s[1].join(" "))));
   assert.ok(c.sections[3][1].join(" ").includes("modus ponens"));
   assert.ok(c.sections[3][1].join(" ").includes("modus tollens"));
-  assert.ok(c.checks.some(q=>q.id==="intro-04-ed2-symbols"));
-  assert.ok(c.checks.some(q=>q.id==="intro-04-ed2-converse"));
+  assert.ok(c.checks.some(q=>q.id==="intro-04-ed3-symbols"));
+  assert.ok(c.checks.some(q=>q.id==="intro-04-ed3-converse"));
+  assert.ok(c.retiredChecks.some(q=>q.id==="intro-04-ed2-symbols") && c.retiredChecks.some(q=>q.id==="intro-04-ed2-converse"));
   assert.ok(!c.checks.some(q=>/soundness theorem|Bayesian|explosion|derivability/i.test(q.question)));
   assert.equal(c.retiredChecks.find(q=>q.id==="intro-04-ed1-systems").answer,1);
   assert.ok(c.sections.flat(2).every(t=>!/[⊨⊢Γ]/.test(t)));

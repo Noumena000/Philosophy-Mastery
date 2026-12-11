@@ -3022,4 +3022,272 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     chapter.checks = fresh;
   }
   // END textbook reconstruction intro-03
+  // BEGIN textbook reconstruction intro-04 · December 11, 2026
+  // Chapter 4 brought to the textbook benchmark. The exposition (premises, deduction, conditionals, induction,
+  // abduction, objections) is kept in sequence with targeted rewrites: an explicit definition of soundness, the problem
+  // of induction named, Peirce and Harman distinguished, and rebutting and undercutting defeaters added to Section 6.
+  // The question bank is replaced: most feedback restated the answer in a few words and several distractors were not
+  // plausible. All 19 active items move unchanged into retiredChecks; the 20 replacements carry "-ed3-" IDs.
+  // The rendered chapter before this block is kept in PHILOSOPHY_PRE_RECONSTRUCTION["intro-04"].
+  {
+    const id = "intro-04";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_RECONSTRUCTION = window.PHILOSOPHY_PRE_RECONSTRUCTION || {};
+    window.PHILOSOPHY_PRE_RECONSTRUCTION[id] = JSON.parse(JSON.stringify(chapter));
+    const S = chapter.sections;
+    const swap = (s, p, from, to) => {
+      if (!S[s][1][p].includes(from)) throw new Error("intro-04 anchor missing: " + from);
+      S[s][1][p] = S[s][1][p].replace(from, to);
+    };
+    swap(0, 0, "In the earlier chapters, we met philosophers whose views are worth considering even when we disagree with them.",
+      "Socrates questioned his fellow citizens; Cephalus' account of justice met a counterexample he accepted, and his son Polemarchus tried to repair it; Glaucon challenged Socrates to show that justice is worth having for its own sake. Each of them was doing something more than stating an opinion.");
+    swap(0, 0, "Their questions are compelling not just because of who raises them.", "What made these exchanges worth following was not who took part in them.");
+    swap(2, 6, "A deductive argument is sound when it is valid and all its premises are true.",
+      "A sound argument is a deductive argument that is valid and has only true premises.");
+    S[3][1].splice(0, 6,
+      "Philosophers often explore the implications of a position without first deciding whether it is true. The basic tool is the conditional: a claim that one thing holds provided another does. “If it rained last night, the street is wet” is a conditional. It does not say that it rained, or that the street is wet; it says how the two are connected.",
+      "A conditional has two parts. The antecedent is the part introduced by “if”: here, that it rained. The consequent is the part that follows from it: that the street is wet. Suppose we accept the conditional and then learn that it did rain. We can conclude that the street is wet. This pattern, affirming the antecedent and inferring the consequent, is traditionally called modus ponens. Its name matters less than the relationship it describes.",
+      "A second valid pattern runs the other way. Suppose we accept the same conditional but find the street dry. Then it cannot have rained, since rain would have made the street wet. Denying the consequent and inferring the denial of the antecedent is called modus tollens. It is valid because accepting the antecedent would force us to accept a consequent we have already rejected.",
+      "A little notation lets us write these patterns compactly. Let P stand for the antecedent and Q for the consequent. The arrow → means “if ... then,” and ¬ means “not.” Modus ponens has the form P → Q; P; therefore Q. Modus tollens has the form P → Q; ¬Q; therefore ¬P. The patterns hold whatever P and Q are about. Take a conditional from the previous section: if an argument is sound, its conclusion is true. Told that an argument is sound, we may infer by modus ponens that its conclusion is true. Told that its conclusion is false, we may infer by modus tollens that it is not sound. The symbols let us see the shared structure without being distracted by the subject matter; they don't introduce a new kind of reasoning.",
+      "There is a tempting inference that resembles modus ponens but is quite different. If it rained, the street is wet. The street is wet. Therefore it rained. But a burst water main or a street-cleaning truck could have wet the street. The same mistake can be made about arguments: if an argument is sound, its conclusion is true; its conclusion is true; therefore it is sound. The unsound argument about birds in the previous section has a true conclusion, so a true conclusion cannot show that an argument is sound.",
+      "This mistake is called affirming the consequent. In notation it has the form P → Q; Q; therefore P. A true consequent can have sources other than the antecedent. This also recalls Chapter 3: the antecedent is sufficient for the consequent, but the consequent is not sufficient for the antecedent. Being sound is enough to guarantee a true conclusion; a true conclusion is not enough to guarantee soundness.");
+    swap(4, 1, "Reasoning from observed cases to unobserved ones is a familiar kind of induction.",
+      "Reasoning from observed cases to unobserved ones is called induction, in one familiar sense of that word.");
+    swap(4, 4, "Hume's difficulty isn't resolved just by collecting more examples of successful prediction.",
+      "Hume's difficulty isn't resolved just by collecting more examples of successful prediction. This is the problem of induction: the difficulty of showing how reasoning from observed to unobserved cases can be justified without assuming the very kind of reasoning that is in question.");
+    swap(4, 5, "his account of custom or habit explains why we naturally form expectations from repeated experience.",
+      "his account of custom or habit explains why we naturally form expectations from repeated experience (E 5.5–5.6).");
+    S[5][1][2] = "This is often called abduction, or inference to the best explanation. Charles Sanders Peirce used the word abduction for the kind of reasoning by which explanatory hypotheses are first proposed. The phrase “inference to the best explanation” became current after Gilbert Harman's 1965 paper of that title, and it usually stresses something slightly different: the grounds for preferring one hypothesis to its competitors once they are on the table.";
+    S[6][1].splice(4, 0, "The philosopher John Pollock gave names to this difference. A defeater is a consideration that weakens or cancels the support a reason gives for a conclusion. A rebutting defeater is a reason to think the conclusion false. An undercutting defeater is a reason to doubt that the evidence supports the conclusion, without being any reason to think the conclusion false. The absent eyewitness is an undercutting defeater: it removes the support the report gave, but it is not by itself a reason to think the event did not happen.");
+    S[2][1][9] = "Here both premises are true, but the conclusion is false. Belonging to the same broad class doesn't make one class part of the other. A situation in which an argument's premises are true and its conclusion false shows that the argument is not valid, and so that no argument of the same form is guaranteed to be valid. In formal logic, a structure that represents such a situation for an argument form is called a countermodel; Volume II develops the idea.";
+    S[6][1][2] = "By contrast, someone might argue that a belief is true and therefore counts as knowledge. A critic can answer with a lucky true belief: someone glances at a stopped clock that happens, by coincidence, to show the right time. The objection doesn't deny that the belief is true. It denies that truth alone gives adequate grounds for the conclusion. If we supply the argument's missing premise, that every true belief is knowledge, the objection becomes a counterexample to that premise.";
+    chapter.model = "Premises: the park is reachable by bus; there is a reason to maintain public amenities that people can reach. Conclusion: the city should fund the park's maintenance. The argument is not deductive: it offers a pro tanto reason rather than a guarantee. An objection might grant both premises and challenge the link, since other urgent needs could outweigh the reason. That objection targets the support, not the truth of the premises.";
+    chapter.primaryReading = { citation: "Aristotle, Prior Analytics I.1, 24b18–20 (A. J. Jenkinson translation); David Hume, Enquiry concerning Human Understanding IV, especially Part II, E 4.14–4.23.", url: chapter.primaryReading.url };
+    chapter.vocabularyIntroductions = {
+      "Conclusion": "conclusion. The claims offered",
+      "Premise": "premises. An argument doesn",
+      "Enthymeme": "enthymeme. Supplying",
+      "Deductive validity": "deductive validity.",
+      "Sound argument": "sound argument is a deductive",
+      "Conditional": "conditional: a claim that one thing",
+      "Modus ponens": "modus ponens. Its name",
+      "Modus tollens": "modus tollens. It is valid",
+      "Affirming the consequent": "affirming the consequent. In notation",
+      "Antecedent": "antecedent is the part introduced",
+      "Consequent": "consequent is the part that follows",
+      "Induction": "induction, in one familiar",
+      "Problem of induction": "problem of induction: the difficulty",
+      "Abduction": "abduction, or inference",
+      "Rebutting defeater": "rebutting defeater is a reason",
+      "Undercutting defeater": "undercutting defeater is a reason"
+    };
+    chapter.textbookNotes = [
+      { section: 1, title: "Going further · What Aristotle meant by an enthymeme", prose: [
+        "Today an enthymeme usually means an argument with an unstated premise. Aristotle's own use was different. In the Rhetoric he calls the enthymeme a rhetorical syllogism: the kind of deduction a speaker uses before a public audience, often drawing on what is usually or probably true rather than on what must be true (I.2, 1356b4–5, 1357a30–33). He adds that such arguments often have fewer premises than a full syllogism, because when a premise is familiar the hearers supply it themselves (1357a16–19). The modern sense draws on that remark, although scholars dispute how closely it matches Aristotle's idea."
+      ] },
+      { section: 2, title: "Philosopher profile · Aristotle (384–322 BCE)", prose: [
+        "Aristotle studied in Plato's Academy for about twenty years and, after a long period away from Athens, founded his own school there, the Lyceum. His writings on reasoning, later gathered under the title Organon (“instrument”), include the Prior Analytics, the first systematic theory of valid inference. Its subject is the syllogism: an argument with two premises and a conclusion, each saying that all, some or none of one kind of thing belongs, or does not belong, to another, like the arguments about dogs and mammals in this section.",
+        "For more than two thousand years Aristotle's syllogistic was the core of logic as it was taught. Modern logic, transformed by Gottlob Frege's Begriffsschrift (1879), can represent relations and patterns of generality that the syllogism cannot express. It keeps Aristotle's central idea: whether an argument is valid depends on its form, not on its subject matter."
+      ] },
+      { section: 4, title: "Philosophical debate · Answering Hume", prose: [
+        "Philosophers have answered the problem of induction in several ways, and none is universally accepted. Hume's own answer is given in Section V of the Enquiry, titled “Sceptical Solution of these Doubts.” He explains our inductive expectations by custom or habit, which he calls the great guide of human life, without claiming to have justified them by reasoning (E 5.5–5.6).",
+        "Karl Popper argued that science can do without induction: theories are never confirmed by their successes, only tested by serious attempts to refute them. Critics reply that we still rely on well-tested theories when we predict and act, which seems to bring inductive trust back in. P. F. Strawson argued that asking whether induction is reasonable is confused, because being reasonable about unobserved cases simply means proportioning belief to inductive evidence. Others grant that induction can only be supported inductively, but argue that a method which is in fact reliable can give knowledge without a non-circular justification. Each answer has to explain why good evidence is good, and the debate continues."
+      ] },
+      { section: 5, title: "Objection and reply · The best of a bad lot", prose: [
+        "An objection, pressed by Bas van Fraassen in Laws and Symmetry (1989): inference to the best explanation can at most select the best of the hypotheses someone has thought of. If the true explanation is not among them, the best of a bad lot is still a bad hypothesis. Why think the true explanation is usually among those we consider?",
+        "A reply: in practice we rarely reason from a fixed list. The gardener checks for disease and root damage, looks for signs of possibilities not yet considered, and holds the best explanation with the confidence that the comparison warrants. The objection shows that explanatory support is comparative and fallible. Whether it shows more, for instance that we should not believe even our best scientific theories, is a further question, taken up in Volume VI."
+      ] }
+    ];
+    chapter.summary = [
+      "An argument offers premises as reasons for a conclusion. What decides a claim's role is its relation to other claims, not its position in a sentence, and arguments differ from explanations, which account for something already accepted. Many arguments leave premises unstated. Supplying them clarifies the reasoning and often exposes the assumption that most needs defense, but a supplied premise should not be attributed to an author without evidence. A deductive argument is valid when its premises cannot all be true while its conclusion is false, and sound when it is also free of false premises. Truth, validity and soundness are three different questions.",
+      "Conditional reasoning has valid patterns, modus ponens and modus tollens, and a tempting invalid one, affirming the consequent. Not all good reasoning is deductive. Induction extends observed patterns to new cases, and Hume asked what could justify it without circularity. Abduction favors the hypothesis that best explains the evidence, comparatively and fallibly. Finally, objections differ in what they establish: some challenge a premise, some the link between premises and conclusion, and some undercut the evidence without showing that the conclusion is false."
+    ];
+    chapter.references = [
+      ["Aristotle, Prior Analytics I.1, 24b18–20 (primary; A. J. Jenkinson translation)", "https://classics.mit.edu/Aristotle/prior.1.i.html"],
+      ["Aristotle, Rhetoric I.2, 1356b–1357a, on the enthymeme (primary; W. Rhys Roberts translation; online text uses Part 2)", "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"],
+      ["David Hume, An Enquiry concerning Human Understanding IV, especially Part II, E 4.14–4.23 (primary; numbered text)", "https://davidhume.org/texts/e/4"],
+      ["David Hume, An Enquiry concerning Human Understanding V, E 5.5–5.6, on custom (primary; numbered text)", "https://davidhume.org/texts/e/5"],
+      ["Leah Henderson, “The Problem of Induction,” especially §§4.1 and 5.2 (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/induction-problem/"],
+      ["Igor Douven, “Abduction,” especially §2 on the argument of the bad lot (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/abduction/"]
+    ];
+    chapter.reflection = "Reconstruct an argument you have recently heard for a practical conclusion. State its premises, supply any unstated premise it needs, and say whether the argument is meant to be deductive, inductive or explanatory. Then identify the strongest objection and say what kind of objection it is.";
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed3-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const fresh = [
+      mk("premise", 0, "foundational", "Premise and conclusion",
+        "“Children deserve moral consideration, for they are human beings, and every human being deserves moral consideration.” Which claim is the conclusion?", 2,
+        ["Every human being deserves moral consideration.", "Children are human beings.", "Children deserve moral consideration.", "Only human beings deserve moral consideration."],
+        ["This general principle is offered as a reason, so it is a premise.",
+         "This links children to the principle; it is the second premise.",
+         "This is the claim that the other two statements are offered to support.",
+         "The argument never says this; it would add an exclusivity claim the passage does not make."],
+        "Ask what the speaker is trying to show, and what is offered as the reason."),
+      mk("roles", 0, "foundational", "The role of a claim",
+        "A claim defended in one chapter of a treatise is relied on in a later chapter when the author argues for something else. What is its role in the later argument?", 0,
+        ["A premise, since there it supports another claim.", "A conclusion, since it was once argued for.", "Neither, since a claim cannot change its role.", "An explanation, since it is already accepted."],
+        ["A claim's role depends on its place in a particular argument, and in the later one it gives support.",
+         "Having been defended earlier does not fix its role in every later argument.",
+         "The same claim can be a conclusion in one argument and a premise in another.",
+         "Accepted claims can serve as premises; being accepted does not make a claim an explanation."],
+        "Ask what the claim is doing in the argument where it now appears."),
+      mk("explain", 0, "foundational", "Argument and explanation",
+        "An inquiry report, written after a bridge fell into a river, states: “The bridge collapsed because corrosion had weakened its supports.” What is the sentence mainly doing?", 1,
+        ["Arguing that the bridge collapsed, using corrosion as evidence.", "Explaining what caused a collapse the report treats as known.", "Arguing that corrosion is the only possible cause of collapse.", "Defining what the collapse of a bridge consists in."],
+        ["The collapse is not in doubt, so the sentence is not trying to establish it.",
+         "When a fact is accepted and the question is why, “because” introduces an explanation.",
+         "The sentence names one cause; it makes no claim that no other cause is possible.",
+         "The sentence gives a cause of an event, not an account of what such an event is."],
+        "Ask what is already accepted and what is being supplied."),
+      mk("implicit", 1, "foundational", "Unstated premises",
+        "“The action breaks a promise, so it is morally wrong.” Which added premise would make the argument deductively valid?", 2,
+        ["Some actions that break promises are morally wrong.", "Most people believe that breaking promises is wrong.", "Every action that breaks a promise is morally wrong.", "Breaking a promise gives a reason against an action."],
+        ["“Some” does not guarantee that this particular action is among the wrong ones.",
+         "A claim about what people believe does not connect this action to its being wrong.",
+         "With this premise the conclusion must follow; whether the premise is true is a separate question.",
+         "A reason against an action may be outweighed, so this supports the conclusion without guaranteeing it."],
+        "Ask what would have to be true for the conclusion to follow with no exceptions."),
+      mk("qualify", 1, "intermediate", "Validity and a doubtful premise",
+        "Chapter 3 suggested that a promise may justifiably be broken to perform an urgent rescue. What does that suggest about the premise that makes the promise argument valid?", 1,
+        ["That the premise is true, since it makes the argument valid.", "That it may be false, so the argument may be valid but unsound.", "That the argument was never really about promises at all.", "That the conclusion is false whenever a promise is broken."],
+        ["Validity concerns the link between premises and conclusion, not whether any premise is true.",
+         "If some promise-breaking is permissible, the universal premise is false, and the valid argument is unsound.",
+         "The argument is plainly about promises; the issue is whether its linking premise is true.",
+         "A doubtful premise leaves the conclusion unsupported, not false; the action may be wrong for other reasons."],
+        "Separate whether the premise links to the conclusion from whether the premise is true."),
+      mk("charity", 1, "intermediate", "Supplying premises fairly",
+        "An interpreter supplies a premise that would make an ancient argument valid, but nothing in the text suggests the author accepted it. How should the premise be presented?", 2,
+        ["As the author's view, since charity favors the strongest version.", "As an error, since unstated premises should never be supplied.", "As a proposed reconstruction, kept apart from the text itself.", "As proof that the original argument was simply invalid."],
+        ["Charity is answerable to the text, and attributing an unsupported premise goes beyond the evidence.",
+         "Supplying premises is often needed to understand an argument; the issue is how to label them.",
+         "The repair may be valuable, but its status as the interpreter's proposal rather than the author's claim should be clear.",
+         "An argument stated without a premise may still rely on an assumption the author took for granted; the question is attribution."],
+        "Separate the merit of a premise from the evidence that the author held it."),
+      mk("valid", 2, "foundational", "Deductive validity",
+        "Which question tests whether an argument is deductively valid?", 0,
+        ["Could the premises all be true while the conclusion is false?", "Are the premises all true in the actual world?", "Is the conclusion something most people would accept?", "Would the conclusion be true even without the premises?"],
+        ["Validity means that this combination is impossible, so this is exactly the question to ask.",
+         "That bears on soundness; a valid argument can have false premises.",
+         "How widely a conclusion is accepted says nothing about whether it follows from the premises.",
+         "A conclusion can be true on independent grounds without following from these premises."],
+        "Think about the link between premises and conclusion, not about whether either is true."),
+      mk("unsound", 2, "foundational", "Validity and soundness",
+        "All birds are mammals; all mammals are animals; therefore all birds are animals. How should this argument be classified?", 1,
+        ["Sound, because its conclusion is true.", "Valid but unsound, because a premise is false.", "Invalid, because one of its premises is false.", "Invalid, because its conclusion does not follow."],
+        ["Soundness requires true premises as well as validity, and the first premise is false.",
+         "The conclusion follows from the premises, but “all birds are mammals” is false.",
+         "A false premise does not break the link between premises and conclusion; the form is valid.",
+         "If both premises were true, the conclusion would have to be true, so it does follow."],
+        "Check the form first, then check the premises."),
+      mk("cats", 2, "foundational", "Showing invalidity",
+        "All birds are animals; all cats are animals; therefore all cats are birds. What best shows that this argument is invalid?", 2,
+        ["One of its premises is false.", "It draws a conclusion about cats from claims about animals.", "Its premises are true and its conclusion is false.", "Its conclusion is false, whatever the premises say."],
+        ["Both premises are true, so the trouble is not a false premise.",
+         "Valid arguments often reach conclusions about one group from claims about others.",
+         "A case with true premises and a false conclusion shows that the premises do not guarantee the conclusion.",
+         "A false conclusion alone does not show invalidity, since a valid argument with a false premise can have one."],
+        "Are the premises true? Is the conclusion?"),
+      mk("truth", 2, "foundational", "Truth and validity",
+        "Someone reaches a true conclusion by an invalid argument. What follows?", 2,
+        ["The argument is valid after all, since its conclusion is true.", "The conclusion must be false, since the reasoning was invalid.", "The conclusion is true, but this argument does not establish it.", "The argument is sound, since soundness needs a true conclusion."],
+        ["Validity concerns whether the premises guarantee the conclusion, which a true conclusion cannot show.",
+         "Invalid reasoning fails to establish a conclusion, but it does not make the conclusion false.",
+         "The truth of a conclusion and the quality of the support for it are separate questions.",
+         "Soundness requires validity and true premises; a true conclusion is not enough."],
+        "Judge the conclusion and the reasoning separately."),
+      mk("symbols", 3, "foundational", "Reading notation",
+        "Let P be “the argument is sound” and Q be “its conclusion is true.” What does P → Q say?", 1,
+        ["The argument is sound, and its conclusion is true.", "If the argument is sound, its conclusion is true.", "If its conclusion is true, the argument is sound.", "The argument is sound only because its conclusion is true."],
+        ["That would assert both claims; the arrow asserts only a conditional link between them.",
+         "The arrow is read “if ... then,” with P as the antecedent and Q as the consequent.",
+         "This reverses the arrow; it is the converse, and it does not follow from P → Q.",
+         "The arrow states a conditional, not that one claim explains or causes the other."],
+        "Read the arrow as “if ... then,” keeping the order of P and Q."),
+      mk("ponens", 3, "foundational", "Modus ponens",
+        "If an argument is sound, its conclusion is true. This argument is sound. What follows, and by which pattern?", 0,
+        ["Its conclusion is true, by modus ponens.", "Its conclusion is true, by modus tollens.", "Nothing follows until the conclusion is checked separately.", "Its conclusion is true, by affirming the consequent."],
+        ["Affirming the antecedent of a conditional licenses its consequent; that is modus ponens.",
+         "Modus tollens starts by denying the consequent, but here the antecedent is affirmed.",
+         "The conditional and its antecedent together guarantee the consequent; no separate check is needed.",
+         "Affirming the consequent would start from Q, but here the second premise affirms P."],
+        "Ask which part of the conditional the second premise asserts."),
+      mk("tollens", 3, "foundational", "Modus tollens",
+        "Given P → Q and ¬Q, what follows?", 3,
+        ["P", "Q", "Nothing follows about P.", "¬P"],
+        ["If P were true, Q would have to be true, which contradicts ¬Q.",
+         "The second premise denies Q, so asserting Q would contradict it.",
+         "Supposing P leads to Q, which contradicts ¬Q, so something does follow: ¬P.",
+         "Denying the consequent of a conditional licenses denying its antecedent: this is modus tollens."],
+        "Suppose P were true. Would that fit with ¬Q?"),
+      mk("converse", 3, "foundational", "Affirming the consequent",
+        "If an argument is sound, its conclusion is true. This argument's conclusion is true. So the argument is sound. What is wrong with this reasoning?", 2,
+        ["The first premise is false, since sound arguments can have false conclusions.", "It denies the antecedent of the conditional.", "Unsound arguments can also have true conclusions.", "Nothing, since it has the form of modus ponens."],
+        ["The first premise is true: valid form and true premises guarantee a true conclusion.",
+         "It denies nothing; it affirms the consequent and then infers the antecedent.",
+         "Being sound is enough for a true conclusion but not required for one, so this is affirming the consequent.",
+         "Modus ponens affirms the antecedent; this argument affirms the consequent instead."],
+        "Ask whether anything other than soundness could make a conclusion true."),
+      mk("induction", 4, "intermediate", "Inductive reasoning",
+        "Every carefully tested sample of a metal has expanded when heated under the same conditions. What best describes the prediction that the next sample will expand?", 1,
+        ["A deduction: the earlier samples guarantee the result.", "An induction: well supported but not guaranteed.", "An abduction: it explains why the samples expanded.", "Unsupported, since induction cannot be justified."],
+        ["Past samples do not logically entail how the next will behave; there is no contradiction in its differing.",
+         "Reasoning from observed to unobserved cases can give strong grounds without certainty.",
+         "The prediction concerns a further case; it does not propose an explanation of what was observed.",
+         "Hume questions how induction is justified; the chapter does not conclude that inductive evidence gives no support."],
+        "Ask whether the evidence could be exactly as described and the prediction still fail."),
+      mk("hume", 4, "intermediate", "The problem of induction",
+        "Someone defends induction by pointing out that it has worked well in the past. Why does Hume think this reply fails?", 2,
+        ["Because induction has in fact often failed in the past.", "Because past success is irrelevant to what we should expect.", "Because it uses induction to justify induction.", "Because only deduction can ever give reasons for belief."],
+        ["Hume's point does not depend on a poor record; a perfect record would face the same problem.",
+         "Hume does not simply assert irrelevance; he argues that the reply cannot show relevance without circularity.",
+         "Inferring future success from past success is itself an inductive step, so the reply assumes what is in question.",
+         "Hume shows that deduction cannot connect past and future here, not that it is the only source of reasons."],
+        "Ask what kind of inference the reply itself relies on."),
+      mk("abduction", 5, "intermediate", "Inference to the best explanation",
+        "A plant wilts in dry soil. The gardener checks for disease and root damage, finds no sign of either, and concludes that lack of water is the likeliest cause. What kind of reasoning is this?", 1,
+        ["Deduction, since the evidence rules out every alternative.", "Abduction, favoring the explanation that best fits the evidence.", "Induction, generalizing from many observed wilting plants.", "Affirming the consequent, which makes the inference worthless."],
+        ["The gardener has checked some alternatives, not all, so the conclusion is favored rather than guaranteed.",
+         "Comparing rival explanations and favoring the best one is inference to the best explanation.",
+         "The reasoning concerns the cause in this plant, not a generalization from a sample of plants.",
+         "As a deduction it would be fallacious, but as an explanatory inference it can give real support."],
+        "Ask what the gardener is comparing."),
+      mk("rivals", 5, "intermediate", "Comparing explanations",
+        "Two rival theories both predict an observation equally well, and it then occurs. What does the observation show about the rivals?", 2,
+        ["That the theory proposed first gains the most support.", "That both theories are proved true by deduction.", "Nothing about which is better, since both expected it equally.", "That both are now confirmed enough to accept together."],
+        ["When a theory was proposed is irrelevant; an observation both predict equally well favors neither.",
+         "Inferring a theory from its successful prediction would be affirming the consequent.",
+         "An observation that both theories make equally expected cannot favor either; evidence they predict differently is needed.",
+         "Conflicting rivals cannot both be accepted, and this observation gives no reason to prefer one of them."],
+        "Ask what you would expect to see if one theory were right and the other wrong."),
+      mk("witness", 6, "intermediate", "Rebutting and undercutting",
+        "A report was offered as eyewitness testimony, but the witness turns out not to have been present. What kind of objection is this?", 0,
+        ["Undercutting: it removes the report's support, not the event.", "Rebutting: it gives evidence that the event did not occur.", "A counterexample: it shows that the reported claim is false.", "No real objection, since the event might have happened anyway."],
+        ["It attacks the link between the report and the event, leaving the event itself unrefuted.",
+         "A rebutting defeater would be evidence against the event; this concerns only the report's basis.",
+         "Nothing here is a case in which the reported claim fails; the objection concerns the evidence.",
+         "The event may have occurred, but this testimony no longer supports believing that it did."],
+        "Separate the claim from the reason given for believing it."),
+      mk("transfer", 6, "intermediate", "Cumulative evaluation",
+        "A philosopher offers two independent arguments for a claim, and a critic shows that one of them has a false premise. What is the right response?", 1,
+        ["Conclude that the claim is false, since its support has failed.", "Grant that one argument fails and assess the other on its merits.", "Infer that the second argument probably shares the same flaw.", "Set the criticism aside, since a second argument exists anyway."],
+        ["Losing one argument does not show the claim false, and another argument remains.",
+         "Independent arguments stand or fall separately, so the second must be evaluated in its own right.",
+         "Independence means that a flaw in one gives no reason, by itself, to doubt the other.",
+         "The failed argument should still be acknowledged; a second argument does not rescue the first."],
+        "Ask whether the criticism hits the claim itself or only one argument for it.", true)
+    ];
+    // Spread correct answers across positions (source order; the reader also shuffles display order per ID).
+    const place = { implicit: 3, qualify: 3, unsound: 3, rivals: 3, truth: 0, charity: 0 };
+    for (const q of fresh) {
+      const to = place[q.id.slice((id + "-ed3-").length)];
+      if (to === undefined) continue;
+      const [opt] = q.options.splice(q.answer, 1); q.options.splice(to, 0, opt);
+      const [fb] = q.feedback.splice(q.answer, 1); q.feedback.splice(to, 0, fb);
+      q.answer = to;
+    }
+    chapter.retiredChecks = [...(chapter.retiredChecks || []), ...chapter.checks];
+    chapter.checks = fresh;
+  }
+  // END textbook reconstruction intro-04
 })();

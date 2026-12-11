@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright, expect
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from build_editions import browser_executable, server
 
-CHAPTERS = ['intro-02', 'intro-03']
+CHAPTERS = ['intro-02', 'intro-03', 'intro-04']
 
 with server() as base, sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=browser_executable())
