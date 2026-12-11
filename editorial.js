@@ -2899,4 +2899,127 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     chapter.checks = fresh;
   }
   // END textbook reconstruction intro-02
+  // BEGIN textbook reconstruction intro-03 · December 11, 2026
+  // Chapter 3 brought to the textbook benchmark. The December 10 revision's argument and examples are kept; targeted
+  // passages are rewritten for clarity and to stop repeating material that Chapter 2 now treats in full (the readings of
+  // Apology 38a and the Laws' consent argument). Adds vocabulary anchors, considered judgments and Ross's prima facie
+  // duties to the main text, three supporting notes, a summary and numbered primary texts. All 20 questions are kept
+  // unchanged; two are added. The rendered chapter before this block is in PHILOSOPHY_PRE_RECONSTRUCTION["intro-03"].
+  {
+    const id = "intro-03";
+    const chapter = revisions[id];
+    window.PHILOSOPHY_PRE_RECONSTRUCTION = window.PHILOSOPHY_PRE_RECONSTRUCTION || {};
+    window.PHILOSOPHY_PRE_RECONSTRUCTION[id] = JSON.parse(JSON.stringify(chapter));
+    const S = chapter.sections;
+    const swap = (s, p, from, to) => {
+      if (!S[s][1][p].includes(from)) throw new Error("intro-03 anchor missing: " + from);
+      S[s][1][p] = S[s][1][p].replace(from, to);
+    };
+    S[0][1][0] = "The last chapter followed Socrates' conviction that a good life requires examining what we believe and value. But wanting to examine a belief does not tell us how to do it. There are many ways of discovering that we have misunderstood something, and which one fits depends on what we are trying to understand. A historian, a mathematician and a judge all examine claims, yet they examine them in very different ways, and for good reason.";
+    S[0][1][3] = "A philosophical method is a way of investigating a philosophical question and evaluating the answers proposed to it. Socrates' conversations are one example, and the history of philosophy contains many more. Some philosophers study concepts. Some ask what would follow if things were otherwise than they are. Others try to understand how our judgments about particular cases relate to more general principles, or try to recover what a difficult text from another age is actually claiming. What makes these methods interesting is not only that there are many of them, but that each yields a different kind of understanding, and each has limits that are worth knowing in advance.";
+    swap(1, 3, "Two distinctions help us say exactly what the counterexample shows, and they will return throughout this book.",
+      "Two distinctions help us say exactly what the counterexample shows. They are among the most useful tools in philosophy, and they will return throughout this book.");
+    S[1][1].splice(4, 0, "A simple test keeps them apart. To show that something is not necessary for X, find a case of X without it. To show that something is not sufficient for X, find a case of it without X. The first kind of case is an X that lacks the feature; the second is the feature without the X. Mixing the two up is one of the commonest mistakes in assessing a counterexample.");
+    S[3][1][3] = "The third response keeps an important part of the original conviction. The promise still gives a reason to keep the appointment; the rescue gives a stronger one. Both are what philosophers call pro tanto reasons, from the Latin for “to that extent”: each genuinely counts in favor of an action without necessarily settling what one ought to do all things considered, that is, once every relevant reason has been weighed. A pro tanto reason that has been outweighed has not vanished. That is one way to explain why the person who misses the appointment to perform a rescue may still owe the friend an explanation or an apology. Being justified in breaking the promise does not make it as though the promise had never been made.";
+    S[3][1].splice(4, 0, "A closely related idea is due to the Oxford philosopher W. D. Ross. A prima facie duty, in Ross's terminology, is a feature of an act, such as its being the keeping of a promise, that makes the act right unless a weightier consideration in the same situation outweighs it. Fidelity to promises, making up for wrongs we have done, gratitude and not harming others are among his examples (The Right and the Good, 1930, ch. II). The note at the end of this section says more about his view.");
+    S[2][1][1] = "Plato's Republic contains one of the most famous. In Book II, Glaucon tells the story of a shepherd (in Plato's text, an ancestor of Gyges the Lydian, though the tale is usually known as the ring of Gyges) who finds a ring that makes its wearer invisible and uses it to seize power (Republic 359c–360d). Glaucon is not reporting his own considered view. He is restating, as forcefully as he can, the popular opinion that people act justly only because they fear being caught, and he asks Socrates to answer it. The ring removes the risk of being caught while leaving the wearer's ordinary desires untouched, and so isolates a single question: is justice worth having for its own sake, or only for the reputation and safety it brings? The story does not settle that question. It sharpens it, and much of the rest of the Republic is Socrates' attempt to reply. The guided reading at the end of the chapter looks at the passage in detail.";
+    S[3][1][7] = S[3][1][7].replace("Rawls anticipates the idea in A Theory of Justice and draws the contrast between narrow and wide equilibrium explicitly in a later paper", "Rawls already distinguishes two kinds of equilibrium in A Theory of Justice (§9) and names them narrow and wide in a later paper");
+    if (!S[3][1][7].includes("already distinguishes two kinds")) throw new Error("intro-03 Rawls sentence not found");
+    S[4][1][4] = S[4][1][4].replace("the strongest plausible reading of a position while staying answerable to the evidence", "the strongest reading of a position that the text and its context make plausible");
+    if (!S[4][1][4].includes("text and its context make plausible")) throw new Error("intro-03 charity sentence not found");
+
+    swap(3, 5, "We bring our considered judgments about particular cases and our more general principles into a defensible relationship by revising each in the light of the other.",
+      "We bring our judgments about particular cases and our more general principles into a defensible relationship by revising each in the light of the other. The judgments that enter this process are not just any reactions. Considered judgments, as Rawls calls them, are those we hold with confidence and make with adequate information, when we are not upset or frightened and have nothing to gain either way.");
+    S[4][1][1] = "Chapter 2 distinguished several readings of Socrates' claim that the unexamined life is not worth living. On a strong reading, explicit philosophical examination is essential to every worthwhile human life. On a narrower reading, which gives more weight to the setting of the Apology, Socrates is explaining to a jury why he cannot give up his own vocation. Choosing between such readings is an interpretive task, and it has its own standards of evidence. That one reading seems easier to defend today does not show that it is the better reading of Plato's text.";
+    S[5][1][4] = "We can now return to the promise we started with. The distinction between a prediction and an undertaking concerns the nature of promising. The comparison between an ordinary appointment and an urgent rescue concerns the strength of the reasons a promise creates. Chapter 2 raised a third question through Plato's Crito, where the personified Laws of Athens argue that by living in the city for seventy years, when he was free to leave, Socrates in effect agreed to abide by its judgments (Crito 50a–53a). He made no explicit promise. So before we can evaluate the argument we must interpret it: what kind of agreement do the Laws claim, how does conduct come to constitute it, and how does it fit the principle that one must never do injustice (49a–e)? Readers still disagree about the answers. Interpreting and evaluating are distinct tasks, but here, as often, the first must come before the second.";
+    chapter.vocabularyIntroductions = {
+      "Philosophical method": "philosophical method is a way",
+      "Necessary condition": "necessary condition is something that must",
+      "Sufficient condition": "sufficient condition is something whose",
+      "Pro tanto reason": "pro tanto reasons, from the Latin",
+      "Prima facie duty": "prima facie duty, in Ross",
+      "Reflective equilibrium": "reflective equilibrium. We bring",
+      "Considered judgment": "Considered judgments, as Rawls",
+      "Wide reflective equilibrium": "Wide reflective equilibrium therefore",
+      "Historical interpretation": "Historical interpretation investigates",
+      "Argument reconstruction": "Argument reconstruction is a related",
+      "Interpretive charity": "Interpretive charity means"
+    };
+    chapter.textbookNotes = [
+      { section: 1, title: "Key distinction · Testing necessity and sufficiency", prose: [
+        "Suppose someone claims that being a mammal is necessary and sufficient for living on land. A whale is a mammal that does not live on land, so being a mammal is not sufficient. A lizard lives on land without being a mammal, so being a mammal is not necessary either. Each counterexample targets one half of the claim, and neither tells us what does explain where animals live.",
+        "Philosophical definitions are often offered as sets of conditions that are jointly necessary and sufficient. That ambition has critics. Ludwig Wittgenstein, discussing the concept of a game (Philosophical Investigations §§66–67), suggested that some concepts apply because of overlapping “family resemblances” rather than a single shared feature. Even so, asking what is necessary and what is sufficient is still a precise way to say what a proposed definition claims and where a case tells against it."
+      ] },
+      { section: 2, title: "Philosophical debate · How can imagined cases teach us anything?", prose: [
+        "A thought experiment produces no new observations, yet it can change what we believe. How? One answer, defended by John Norton, holds that a thought experiment is an argument in disguise: its vivid details can be replaced by premises, and whatever it teaches comes from those premises together with ordinary inference. Another, defended by James Robert Brown for a few celebrated cases in physics, holds that some thought experiments give a kind of direct, a priori insight that cannot be reduced to an argument.",
+        "Philosophers who work with moral cases face a related question. If our response to an imagined case is a judgment about what would be right, what makes that judgment reliable? The case can be badly described, it can trigger irrelevant associations, and readers sometimes disagree. None of this shows that imagined cases are worthless, and many philosophers think them indispensable, though some, including many experimental philosophers, question how much weight our reactions to them can bear. At the least, a reaction to a case should be weighed, not accepted as a verdict without question. Chapter 6 returns to these issues."
+      ] },
+      { section: 3, title: "Key concept · Ross on prima facie duties", prose: [
+        "In The Right and the Good (1930), W. D. Ross set out a position between two influential alternatives. Against utilitarianism, he held that we have several distinct duties that cannot all be reduced to producing the best outcome: the duty to keep a promise, for example, is grounded in the promise itself, not in its results. Against Kant-style views on which some duties admit no exceptions, he held that every such duty can be outweighed. Some are generally weightier than others (not harming, for instance, usually weighs more than helping), but no rule settles every conflict in advance. We must judge the particular case.",
+        "Ross admitted that prima facie was an unfortunate phrase, for two reasons. A prima facie duty is not strictly a duty at all, but a feature of an act that tends to make it right; and the phrase suggests something that only appears to bind and might vanish on inspection, whereas he meant a real moral consideration that continues to count when outweighed. That is why many philosophers now prefer the language of pro tanto reasons. Ross's view leaves a hard question open: if no rule settles conflicts, what makes one weighing of duties correct rather than another?"
+      ] },
+      { section: 4, title: "Objection and reply · Does charity distort the history of philosophy?", prose: [
+        "An objection: reading every author in the strongest light risks turning past philosophers into versions of ourselves. If we always supply the premise that makes an argument best by our standards, we may attribute views that no ancient or medieval writer could have held, and lose sight of what was genuinely different about their thought.",
+        "A reply: charity, properly understood, is constrained by evidence and by context. It asks for the strongest reading that the evidence makes plausible, given what the author believed, the questions the author faced and the language the author used, not the reading that makes the author agree with us. Where improving an argument requires a premise the author did not hold, the improvement should be labeled a reconstruction, as recommended above. The objection is a useful warning, but it is a warning against careless charity, not against charity itself."
+      ] }
+    ];
+    chapter.summary = [
+      "Philosophical questions come in different kinds, and a method suited to one may be useless for another. Descriptive questions ask what is the case, conceptual questions what something is, and normative questions what ought to be. Conceptual analysis tests proposed definitions against cases; the distinction between necessary and sufficient conditions says exactly what a counterexample shows and what it leaves open. Some thought experiments vary one factor while holding others fixed; others sharpen a question without answering it.",
+      "When principles and particular judgments conflict, reflective equilibrium revises each in the light of the other, starting from considered judgments and, in its wide form, exposing the results to rival theories and background knowledge. Outweighed reasons, like Ross's prima facie duties, continue to count, and may leave a residue such as an apology owed. Reading philosophers requires interpretation before evaluation: reconstruction and charity are valuable but must stay answerable to the text. Each method has its own achievement and its own limits."
+    ];
+    chapter.primaryReading = {
+      citation: "Plato, Republic II, 357a–360d, focusing on the ring of Gyges at 359c–360d (Paul Shorey translation; numbered text).",
+      url: "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:2.359/"
+    };
+    chapter.readingAnalysis = chapter.readingAnalysis.replace(
+      "The Jowett translation is a historical public-domain English edition; any numbered translation will let you find the Stephanus references.",
+      "The linked Shorey translation gives the Stephanus numbers in the text; Jowett's older translation, listed in the references, does not.")
+      .replace("Socrates places it in the highest class.", "Socrates places it among goods valued both for themselves and for their consequences, the class he calls the finest (358a).");
+    if (!chapter.readingAnalysis.includes("the class he calls the finest")) throw new Error("intro-03 reading analysis anchor missing");
+    chapter.references = [
+      ["Plato, Republic II, 357a–360d (primary; Paul Shorey translation; numbered text)", chapter.primaryReading.url],
+      ["Plato, Euthyphro 5d–6e (primary; H. N. Fowler, 1914; numbered text)", "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg001.perseus-eng2:5/"],
+      ["Plato, Crito 49a–53a (primary; H. N. Fowler, 1914; numbered text)", "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg003.perseus-eng2:49/"],
+      ["Plato, Republic (primary; Benjamin Jowett; older English, without standard passage numbers)", "https://www.gutenberg.org/ebooks/1497"],
+      ["W. D. Ross, The Right and the Good (1930), ch. II, discussed in Anthony Skelton, “William David Ross” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/william-david-ross/"],
+      ["John Rawls, A Theory of Justice (1971; revised edition 1999), §§4 and 9 (primary; publisher's page)", "https://www.hup.harvard.edu/books/9780674000780"],
+      ["Norman Daniels, Justice and Justification: Reflective Equilibrium in Theory and Practice (1996) (secondary)", "https://doi.org/10.1017/CBO9780511624988"],
+      ["“Reflective Equilibrium” (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/reflective-equilibrium/"],
+      ["“Thought Experiments,” §§4.2–4.3 on Brown and Norton (secondary; Stanford Encyclopedia of Philosophy)", "https://plato.stanford.edu/entries/thought-experiment/"]
+    ];
+    const mk = (slug, section, difficulty, concept, question, answer, options, feedback, hint, cumulative = false) => ({
+      id: id + "-ed4-" + slug, section, concept, question, answer, options, feedback, hint,
+      difficulty, cumulative, cross: cumulative
+    });
+    const ross = mk("ross", 3, "intermediate", "Prima facie duties",
+      "On Ross's view, how is a conflict between keeping a promise and preventing harm to be settled?", 3,
+      ["By calculating which action will produce the best overall outcome.",
+       "By a fixed ranking that places one kind of duty above the other.",
+       "By keeping the promise, since a duty of fidelity admits no exceptions.",
+       "By judgment about the particular case, since no rule settles every conflict."],
+      ["Ross rejected the view that rightness is simply a matter of producing the best outcome; a promise binds because it was made.",
+       "Ross thought some duties generally weigh more than others, but he denied that any ranking settles every conflict in advance.",
+       "Ross held that every prima facie duty, fidelity included, can be outweighed by a weightier consideration.",
+       "Ross leaves the weighing of conflicting duties to judgment about the case, which his critics see as a gap in the view."],
+      "Ask what, for Ross, is left once rules run out.");
+    const history = mk("anachronism", 4, "intermediate", "Charity and history",
+      "A critic says that interpretive charity turns past philosophers into modern ones. Which reply best fits the account of charity in this chapter?", 1,
+      ["Anachronism is acceptable whenever it yields a stronger argument.",
+       "Charity seeks the strongest reading that the author's context makes plausible.",
+       "Charity should give way to reading every text as literally as possible.",
+       "Charity matters only for authors whose conclusions are still accepted."],
+      ["A stronger argument that the author could not have held should be labeled a reconstruction, not attributed to the author.",
+       "Constraining charity by the author's beliefs, questions and language is what guards it against anachronism.",
+       "Literalism ignores context and unstated assumptions; the objection warns against careless charity, not charity itself.",
+       "Fair interpretation is owed to every author, including those whose conclusions we reject."],
+      "Ask what charity is constrained by.");
+    const fresh = [];
+    for (const q of chapter.checks) {
+      fresh.push(q);
+      if (q.id === "intro-03-ed3-protanto") fresh.push(ross);
+      if (q.id === "intro-03-ed3-reconstruct") fresh.push(history);
+    }
+    chapter.checks = fresh;
+  }
+  // END textbook reconstruction intro-03
 })();
