@@ -203,7 +203,8 @@ test("Socratic method chapter builds a guided refutation and distinguishes its l
   assert.ok(c.sections[5][1].join(" ").includes("aporia"));
   assert.ok(c.sections.flat(2).every(t=>!/[→¬∧∨⊨⊢∀∃]/.test(t)));
   assert.ok(c.checks.every((q,i)=>i===0||c.checks[i-1].section<=q.section));
-  assert.ok(c.checks.some(q=>q.id==="intro-05-ed2-diagnosis"&&q.answer===2));
+  assert.ok(c.checks.some(q=>q.id==="intro-05-ed3-diagnosis"&&q.answer===2));
+  assert.ok(c.retiredChecks.some(q=>q.id==="intro-05-ed2-diagnosis"&&q.answer===2));
   assert.ok(c.checks.some(q=>q.cross&&q.cumulative));
   assert.ok(c.navigation.some(r=>/^Next (step|chapter): Philosophical Thought/.test(r[0])));
   const prior=window.PHILOSOPHY_PRE_SCAFFOLDING[c.id];

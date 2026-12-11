@@ -2,6 +2,48 @@
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 
+### Completed increment · December 11 · intro-05 brought to the benchmark; question bank replaced
+
+**intro-05 · The Socratic Method — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered, including all 17 active questions, before editing. About 2,900 prose words. The exposition of the Laches was sound, so the prose received targeted additions rather than a rewrite.
+- **Prose additions:**
+  - *virtue* (aretē) is defined before it is used;
+  - hoplite warfare is explained;
+  - Plato's own examples are given with locations: Socrates' service with Laches (181b), knowledge versus a show of hands (184d–e), the Scythians and Plataea (191a–c), and the calculating soldier and the well-divers (192e–193c), including whom each case is compared with;
+  - the physician objection is attributed to Laches and Nicias' reply located (195b–d);
+  - the unity of the virtues is named, with Protagoras 329c–334c and 349a–360e;
+  - *elenchus* and *aporia* are glossed;
+  - the claim about the method's purpose is softened ("as the method is presented here").
+- **Vocabulary:** 6 anchored terms (virtue, Socratic method, elenchus, equivocation, unity of the virtues, aporia).
+- **Notes:** three notes:
+  - Laches and Nicias as historical generals: Mantinea; Nicias' opposition to the Sicilian expedition, his co-command and the eclipse; the irony of 198e–199a.
+  - Vlastos's problem of the elenchus, with the Gorgias passages he relied on and the critics' doubts.
+  - Aristotle on courage as a mean, including the unnamed excess and his remark that Socrates thought courage was knowledge (1116b4–5).
+- **Summary** added; it labels the paralysis case as a modern example.
+- **References:** the Lamb translation on Perseus (opened this session, numbered) replaces an unverified alternate. The Modern Translation Project copy of the same translation is retained (its US public-domain status was checked on the page).
+- **Questions:**
+  - All 17 previous items were archived unchanged: the correct answer was the unique longest in 13 and much of the feedback restated the key.
+  - There are 18 new -ed3- items. tests/content.test.cjs now pins intro-05-ed3-diagnosis and checks that its ed2 predecessor is archived.
+  - The correct option is the unique longest in 3 of 18. Answer positions are 4/4/5/5.
+- **Cold review:** a separate reviewer context checked prose, notes, glossary and all 18 items. Fixed:
+  - the well-diver key and prose (what troubles the account is that Laches calls the less wise man more courageous, 193b–d);
+  - absolute-worded distractors set against hedged keys;
+  - hints and stems that gave answers away (the necessity, Nicias, unity and transfer items);
+  - a transfer key that assumed the notion being defined;
+  - the order-dependent stem in the conflict item;
+  - overstatements in the Vlastos and Aristotle notes;
+  - the historical irony;
+  - the self-contradictory virtue gloss (piety added);
+  - the glossary entries for elenchus and aporia;
+  - "contradictions" in the objectives.
+- **Test adjustment:** the glossary-search check in tests/textbook_browser.py now searches "Euthyphro" (unique to the Piety entry), because "piety" also matches the new Virtue definition. Search of definitions is intended behavior.
+- **Verified:**
+  - 56/56 Node tests;
+  - whole-library, benchmark and reconstruction browser suites (intro-02 to intro-05);
+  - seven volumes rebuilt and validated;
+  - offline cache edition-15.
+- **Overlap recorded for Phase IV:** the debate note on thought experiments added to Chapter 3 (Norton and Brown) duplicates Section 4 of Chapter 6. Resolve this when Chapter 6 is reconstructed.
+- **Next:** intro-06. Section 0 repeats Glaucon's ring from Chapter 3 and should open with a different classic case (Galileo's falling bodies). Name Kripke, Putnam, Russell's stopped clock, the safety theorists, Foot's and Thomson's cases, and the order-effect studies. The question bank needs rewriting (11 of 15 keys longest).
+
 ### Completed increment · December 11 · intro-04 reconstructed; question bank replaced
 
 **intro-04 · Arguments, Reasons and Justification — status: internally revised; technically verified; not independently reviewed.** Read in full as rendered, including all 19 active questions, before editing. About 3,100 prose words.
@@ -137,7 +179,7 @@
 
 The Chapter 1 reading now uses bold terms at first introduction and a dedicated **Chapter definitions** section after the reading and references. Clicking or keyboard activation is no longer needed. The master glossary remains searchable. Node tests pass; the browser regression was updated but could not be rerun in this environment because its temporary Chromium executable is unavailable. Edition regeneration is pending the next environment with Chromium; existing downloadable editions should not be described as regenerated for this follow-up.
 
-This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 5, then Chapters 6–12 in curriculum order, before advanced volumes (Chapters 2–4 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
+This entry supersedes older Chapter 1 inventory, release-testing statements and continuation priorities below. The complete library transformation remains in progress. **Next: Chapter 6, then Chapters 7–12 in curriculum order, before advanced volumes (Chapters 2–5 completed December 11; see below).** Existing assessment improvements in Chapters 2, 3, 8 and 11 should be retained unless a full current read identifies a specific defect.
 
 ### Completed increment: intro-01 and shared textbook rendering
 
@@ -253,6 +295,8 @@ The regression suite checks every chapter/section route and the existing learnin
 - **Remaining limitations:** Actual reader/browser usability, direct learner comprehension, independent scholarly review and downloadable edition regeneration remain outstanding.
 - **Technical verification:** All thirteen synchronous content tests passed in adapted V8 evaluation. New test checks guided refutation, its limits, section order and preservation. All other chapter revision objects unchanged; all 121 historical objects passed exact comparison and synthetic restoration/mastery-exclusion checks. Native Node, browser, deployment and exports not verified.
 - **Independent scholarly review:** Not performed.
+
+- **December 11 reconstruction (supersedes the stage and inventory lines above):** Internally revised and technically verified; see the December 11 increment at the top of this register. About 2,900 prose words; 18 new active questions; 30 archived items; 6 glossary terms; three notes; summary. Independent scholarly review not performed.
 
 ### intro-06 · Philosophical Thought Experiments
 

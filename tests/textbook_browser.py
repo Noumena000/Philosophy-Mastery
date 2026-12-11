@@ -27,8 +27,8 @@ with server() as base, sync_playwright() as pw:
                 expect(note.locator('p').first).to_be_visible()
             page.goto(base + '#glossary')
             search = page.get_by_role('searchbox',name='Search philosophical terms')
-            search.fill('piety')
-            expect(page.locator('main dl dt')).to_have_count(1)
+            search.fill('Euthyphro')  # unique to the Piety entry; 'piety' also matches the Virtue definition
+            expect(page.locator('main dl dt').get_by_text('Piety', exact=True)).to_have_count(1)  # definitions that mention piety may also match
             expect(page.get_by_role('status').filter(has_text='1 terms found')).to_be_visible()
             search.fill('zzzx-no-term')
             expect(page.get_by_text('No matching terms.',exact=False)).to_be_visible()
