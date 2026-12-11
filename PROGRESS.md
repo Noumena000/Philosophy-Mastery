@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 11 · Chapter 7 reconstructed
+
+intro-07 (Appearance and Reality) brought to the benchmark: attributed arguments, Austin's objections, four notes, summary, 16 glossary terms, a new 20-question bank and an argument-from-illusion component (18 components in total). Next: intro-08.
+
 ## December 11 · Interactive pedagogy framework
 
 Added reusable local components (interactives.js, interactives-data.js, INTERACTIVES.md) and 17 components across intro-01 to intro-12; library audit in TEXTBOOK_AUDIT.md (6 benchmark, 12 prose-complete, 39 stubs). Static equivalents in all editions. 70/70 Node tests, new and existing browser suites, seven editions rebuilt and validated. No independent review. Next: intro-07 apparatus (notes, summary, glossary, new questions), then the stub reconstructions.

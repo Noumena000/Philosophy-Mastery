@@ -2,6 +2,18 @@
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 
+### Completed increment · December 11 · intro-07 reconstructed; question bank replaced
+
+**intro-07 · Appearance and Reality — status: internally revised; technically verified; not independently reviewed.** Self-review only; no separate-context review was run.
+
+- **Prose.** The wax passage now says imagination cannot run through the wax's possible changes and quotes Descartes' "mind alone" (AT VII 31). The argument from illusion is set out in steps with Broad, Price and Ayer; a new paragraph gives Austin's objections (lectures 1947, published 1962). Indirect realism is defined where first used; Russell (1912) and Berkeley (1713) are dated; Harman, Dretske, Tye, Martin, Campbell, Hinton, Snowdon, McDowell and Robinson are named where their positions appear.
+- **Apparatus.** Four notes (imagination and intellect; Austin profile; is transparency enough; the common kind assumption and the causal argument), two-paragraph summary, three objectives, sixteen glossary terms with anchors, two added SEP references, extended navigation, and an argument component for section 3 (premises, an unstated assumption, three replies).
+- **Questions.** Twenty new `intro-07-ed2-` items replace the sixteen active ed1 items, which moved unchanged into `retiredChecks`. Correct option is the unique longest in 6 of 20 (limit 7); no key/longest ratio at or above 1.25; answer positions 5/5/5/5.
+- **Sources checked.** Attributions were checked against SEP entries on the perception problem, disjunctivism and sense-data. Moore's role in transparency, Chisholm's and Sellars's dates, Dretske's low-level view, Peacocke's rich contents, Block on qualia, Siegel's criticism of Martin and Johnston's version of the causal argument are from general knowledge or only partly seen and need a specialist check.
+- **Verification.** 74/74 Node tests; browser suites passed; editions rebuilt, validated and installed byte-identical.
+- **Defect found.** A duplicate `"intro-07"` key in the component data would have silently dropped the existing matrix; merged into one array (18 components).
+- **Not checked.** Independent scholarly review, axe-core, screen readers, devices, learners, the deployed site.
+
 ### Completed increment · December 11 · interactive pedagogy framework; 17 components in intro-01 to intro-12; library audit
 
 **Status: internally authored; technically verified; not independently reviewed; not tested with learners.** No separate-context ("cold") review was run for this increment: the components were checked by their author against the chapter text, by automated tests and by looking at rendered screenshots. Earlier entries that record a cold review do not carry over to this work.
