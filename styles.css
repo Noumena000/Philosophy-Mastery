@@ -76,14 +76,10 @@ figure th,figure td{text-align:left;vertical-align:top;border:1px solid var(--li
 main dt{font-weight:700;margin-top:1rem}
 main dd{margin:.15rem 0 .7rem}
 
-/* Textbook vocabulary: unobtrusive inline disclosure. */
-button.textbook-term { display:inline; font:inherit; font-weight:700; color:inherit; background:none; border:0; border-bottom:1px dotted currentColor; padding:0; margin:0; border-radius:0; cursor:pointer; min-height:0; }
-button.textbook-term:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
-.textbook-definition { font-weight:400; font-size:.94em; }
-@media print { button.textbook-term { border:0; color:inherit; display:inline; } .textbook-definition { display:none; } }
+/* Textbook vocabulary: bold at first introduction, defined in the chapter section below. */
+main strong { font-weight:700; }
 
 .textbook-note { border-left:2px solid var(--line); margin:1.2rem 0; padding:0 1rem; }
 .textbook-note details { border:0; padding:0; }
 .textbook-note summary { color:var(--muted); }
-.textbook-definition[hidden] { display:none; }
 @media print { .textbook-note details > * { display:block; } }

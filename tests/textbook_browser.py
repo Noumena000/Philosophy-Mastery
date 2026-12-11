@@ -15,24 +15,12 @@ with server() as base, sync_playwright() as pw:
         for theme in ('light','dark'):
             page.goto(base + '#intro-01')
             page.evaluate('(theme) => document.documentElement.dataset.theme = theme', theme)
-            expect(page.locator('main .textbook-term')).to_have_count(22)
+            expect(page.locator('main strong')).to_have_count(22)
             expect(page.get_by_role('heading', name='Chapter summary', exact=True)).to_be_visible()
             expect(page.locator('main .textbook-note')).to_have_count(3)
             expect(page.locator('#section-1 + p strong')).to_have_count(0)
-            for term in page.locator('main .textbook-term').all():
-                definition = page.locator('#' + term.get_attribute('aria-controls'))
-                expect(definition).to_be_hidden()
-                term.focus()
-                term.press('Enter')
-                expect(term).to_have_attribute('aria-expanded','true')
-                expect(definition).to_be_visible()
-                term.press('Escape')
-                expect(term).to_be_focused()
-                expect(definition).to_be_hidden()
-                term.press('Space')
-                expect(definition).to_be_visible()
-                term.click()
-                expect(definition).to_be_hidden()
+            expect(page.get_by_role('heading', name='Chapter definitions', exact=True)).to_be_visible()
+            expect(page.locator('main button.textbook-term')).to_have_count(0)
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             for note in page.locator('main .textbook-note details').all():
                 note.locator('summary').click()
@@ -60,6 +48,7 @@ with server() as base, sync_playwright() as pw:
     expect(exported.locator('article strong')).to_have_count(22)
     expect(exported.locator('article aside')).to_have_count(3)
     expect(exported.get_by_role('heading',name='Chapter summary',exact=True)).to_be_visible()
+    expect(exported.get_by_role('heading',name='Chapter definitions',exact=True)).to_be_visible()
     expect(exported.locator('article dl dt')).to_have_count(22)
     expect(exported.locator('button, script')).to_have_count(0)
     # A superseded benchmark answer remains visible and survives a backup round trip.
@@ -72,4 +61,4 @@ with server() as base, sync_playwright() as pw:
     expect(old).to_contain_text('What makes a promise binding?')
     assert not errors, errors
     browser.close()
-print('Benchmark browser checks passed: keyboard definitions, themes, phone layout, glossary, static export and visible archive.')
+print('Benchmark browser checks passed: end-of-chapter definitions, themes, phone layout, glossary, static export and visible archive.')

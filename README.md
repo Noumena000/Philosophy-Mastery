@@ -12,7 +12,7 @@
 
 ## Noumena Open Education Initiative
 
-Knowledge should be freely accessible. Intellectual rigor should not be a luxury. Philosophy Mastery is being developed as an original open textbook series: connected philosophical prose, clearly introduced terminology, primary readings and substantive untimed practice. The current Chapter 1 benchmark adds selected interactive definitions, a chapter glossary, summary and optional philosopher/concept/debate notes. The searchable master glossary will grow during sequential chapter review; the full-library transformation is still in progress.
+Knowledge should be freely accessible. Intellectual rigor should not be a luxury. Philosophy Mastery is being developed as an original open textbook series: connected philosophical prose, clearly introduced terminology, primary readings and substantive untimed practice. The current Chapter 1 benchmark bolds terms at their first substantive introduction and collects their definitions in a chapter section at the end, alongside a summary and optional philosopher/concept/debate notes. The searchable master glossary will grow during sequential chapter review; the full-library transformation is still in progress.
 
 ## Reading and practice
 
