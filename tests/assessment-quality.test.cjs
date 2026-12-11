@@ -31,7 +31,7 @@ for (const id of ["intro-09", "intro-10", "intro-12"]) {
 }
 
 test("length diagnostics distinguish both extremes and ties", () => {
-  const q = {id:"fixture",answer:0,options:["short","a much longer option","middle","middle length"],feedback:["a","b","c","d"]};
+  const q = {id:"fixture",answer:0,options:["tiny","a much longer option","middle","middle length"],feedback:["a","b","c","d"]};
   const short = analyse(q);
   assert.ok(short.shortestUnique && short.wordShortestUnique === false && short.shortRatio <= 0.75);
   const long = analyse({...q,answer:1});
