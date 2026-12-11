@@ -1,5 +1,13 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
+### Candidate increment · December 11 · Foundations assessment integrity
+
+- intro-09: 17 questions; 4/17 uniquely longest, 4/17 uniquely shortest; 0 extreme long and 0 extreme short cues; word-length extremes 4 longest / 3 shortest.
+- intro-10: 20 questions; 6/20 uniquely longest, 4/20 uniquely shortest; 0 extreme long and 0 extreme short cues; word-length extremes 6 longest / 2 shortest.
+- intro-12: 18 questions; 5/18 uniquely longest, 5/18 uniquely shortest; 0 extreme long and 0 extreme short cues; word-length extremes 4 longest / 4 shortest.
+
+Assessment-only replacement pass; earlier prose and chapter apparatus unchanged. New IDs, immutable archive, and test extensions are included. No independent or full rendered review claimed. Full regression, browser and edition validation pending. See [evidence and remaining work](docs-foundations-assessment-integrity.md).
+
 ## Current continuation · December 10, 2026 · textbook benchmark
 
 ### Completed increment · December 11 · intro-07 reconstructed; question bank replaced

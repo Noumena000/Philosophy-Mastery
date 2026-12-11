@@ -1,5 +1,7 @@
 # Assessment-bias diagnostics
 
+**Historical December 10 snapshot, not the current assembled bank.** See [December 11 candidate replacement metrics](docs-foundations-assessment-integrity.md); regenerate the whole-library report after running the updated script. The earlier expected-chance estimate below used an approximation that did not exclude tied longest options.
+
 Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled reader data (all overlays applied). These are surface-cue flags for human review, not judgments of question quality.
 
 ## Whole bank

@@ -1,5 +1,9 @@
 # Editorial continuation record
 
+## December 11 · Foundations assessment integrity candidate
+
+Replaced the 55 active questions in intro-09, intro-10 and intro-12, preserving all prior records with new IDs. See [candidate evidence](docs-foundations-assessment-integrity.md). Assessment-only pass; no complete chapter reconstruction or independent review claimed. Full regression, browser and edition checks pending. Continue the existing reconstruction sequence.
+
 ## December 11 · Chapter 7 reconstructed
 
 intro-07 (Appearance and Reality) brought to the benchmark: attributed arguments, Austin's objections, four notes, summary, 16 glossary terms, a new 20-question bank and an argument-from-illusion component (18 components in total). Next: intro-08.
