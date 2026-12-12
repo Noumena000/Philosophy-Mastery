@@ -21,6 +21,7 @@ LEGACY = {
     "answers": {"intro-04-a": 1},
     "questionBookmarks": {"intro-04-a": True},
     "theme": "dark",
+    "readerMode": "continuous",
     "readingFont": "sans",
     "lastChapter": "intro-04",
 }
@@ -135,6 +136,7 @@ def run(base, browser):
         expect(page.get_by_role("table", name="Countervaluation to explosion in LP")).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), page.url
 
+    page.locator("details.chapter-tools > summary").click()
     with page.expect_download() as event:
         page.get_by_role("button", name="Download HTML").click()
     with TemporaryDirectory() as directory:
