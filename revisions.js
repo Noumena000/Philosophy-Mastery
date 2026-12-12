@@ -1148,7 +1148,7 @@
 })();
 
 // Critical Thinking and Rational Inquiry: initial, readable development edition.
-// First-draft questions are retained verbatim for historical records; improved choices have new IDs.
+// First and second draft items are archived; active choices use parallel, concept-based alternatives.
 window.PHILOSOPHY_NEW_CHAPTERS.push(...[
   {
     "id": "critical-01",
@@ -1217,22 +1217,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-01-v2-q1",
+        "id": "critical-01-v3-q1",
         "section": 0,
         "concept": "Purpose of inquiry",
         "question": "Which response best illustrates critical thinking?",
         "options": [
           "Seek evidence that might challenge one's own proposal.",
-          "Reject the proposal whenever its assumptions are contested.",
-          "Develop the most persuasive defense of one's preferred conclusion.",
-          "Accept the proposal if its advocate has carefully considered it."
+          "Reject a proposal whenever its assumptions are contested.",
+          "Develop a defense of one's preferred conclusion.",
+          "Accept a proposal when its advocate is articulate."
         ],
         "answer": 0,
         "feedback": [
-          "The aim is truth-directed examination rather than defense.",
-          "Automatic opposition need not involve examination.",
-          "One-sided search can insulate a belief from correction.",
-          "Articulation is not by itself evidential support."
+          "Correction is an aim of critical inquiry.",
+          "A challenge warrants examination, not automatic rejection.",
+          "Defense alone need not expose the belief to correction.",
+          "Articulation does not establish support."
         ],
         "hint": "Consider what would make a person revise a judgment.",
         "difficulty": "foundational",
@@ -1240,22 +1240,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-01-v2-q2",
+        "id": "critical-01-v3-q2",
         "section": 1,
         "concept": "Autonomy",
         "question": "A non-specialist trusts a specialist after checking relevant expertise and independent evidence. What follows?",
         "options": [
-          "Reliance on another person's judgment undermines autonomy.",
+          "Reliance on testimony undermines intellectual autonomy.",
           "Responsible reliance can exercise intellectual autonomy.",
-          "Specialized expertise removes the possibility of error.",
-          "The recipient acquires the same competence as the specialist."
+          "Expertise makes checking unnecessary in this domain.",
+          "The recipient gains the specialist's competence."
         ],
         "answer": 1,
         "feedback": [
-          "Responsible trust is consistent with independence of judgment.",
-          "The reliance itself is subject to rational assessment.",
-          "Experts can make mistakes.",
-          "Trust does not transfer technical competence."
+          "Reasoned reliance can be consistent with autonomy.",
+          "The decision to trust is itself subject to rational judgment.",
+          "Expert testimony is defeasible, not infallible.",
+          "Acquiring information does not transfer technical expertise."
         ],
         "hint": "Distinguish reliance from uncritical submission.",
         "difficulty": "foundational",
@@ -1263,22 +1263,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-01-v2-q3",
+        "id": "critical-01-v3-q3",
         "section": 2,
         "concept": "Humility",
         "question": "A researcher has strong evidence but acknowledges an outstanding uncertainty. What is the most appropriate assessment?",
         "options": [
-          "Acknowledging uncertainty shows that the researcher lacks sufficient grounds.",
-          "Confidence requires a method that excludes the possibility of error.",
-          "Confidence can be warranted yet revisable.",
-          "Humility requires suspending judgment until competing explanations are eliminated."
+          "Uncertainty shows the researcher lacks good grounds.",
+          "Confidence requires excluding possible errors.",
+          "Strong confidence can be warranted yet revisable.",
+          "Humility requires suspending the conclusion."
         ],
         "answer": 2,
         "feedback": [
-          "Uncertainty can be compatible with substantial evidence.",
-          "Knowledge and reasonable belief need not be infallible.",
-          "Confidence can be proportionate to evidence and open to correction.",
-          "Humility does not require universal suspension."
+          "Strong grounds can coexist with uncertainty.",
+          "Reasonable confidence need not require infallibility.",
+          "Confidence may reflect evidence without becoming dogmatic.",
+          "Suspension is not warranted merely by residual uncertainty."
         ],
         "hint": "Consider whether confidence and revisability can coexist.",
         "difficulty": "intermediate",
@@ -1286,22 +1286,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-01-v2-q4",
+        "id": "critical-01-v3-q4",
         "section": 2,
         "concept": "Transfer",
         "question": "Which habit is most consistent with the purpose of this volume?",
         "options": [
-          "Treat disagreement as a contest between competing intellectual abilities.",
-          "Avoid forming beliefs about personally significant controversies.",
-          "Use sophisticated concepts to strengthen a favored interpretation.",
+          "Evaluate disagreement by the skill of its participants.",
+          "Avoid forming beliefs about personally important issues.",
+          "Develop the strongest defense of one's initial view.",
           "Identify evidence that would warrant revising one's belief."
         ],
         "answer": 3,
         "feedback": [
-          "The goal is not victory over an opponent.",
-          "Personal importance does not itself defeat inquiry.",
-          "Technical language cannot substitute for reasons.",
-          "A willingness to recognize adverse evidence supports correction."
+          "Intelligence does not settle the truth of a claim.",
+          "Personal significance calls for scrutiny, not abandonment.",
+          "A defense is insufficient if contrary evidence is ignored.",
+          "This makes the judgment answerable to potential correction."
         ],
         "hint": "Focus on the relationship between reasons and correction.",
         "difficulty": "intermediate",
@@ -1401,6 +1401,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-01-v2-q1",
+        "section": 0,
+        "concept": "Purpose of inquiry",
+        "question": "Which response best illustrates critical thinking?",
+        "options": [
+          "Seek evidence that might challenge one's own proposal.",
+          "Reject the proposal whenever its assumptions are contested.",
+          "Develop the most persuasive defense of one's preferred conclusion.",
+          "Accept the proposal if its advocate has carefully considered it."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The aim is truth-directed examination rather than defense.",
+          "Automatic opposition need not involve examination.",
+          "One-sided search can insulate a belief from correction.",
+          "Articulation is not by itself evidential support."
+        ],
+        "hint": "Consider what would make a person revise a judgment.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v2-q2",
+        "section": 1,
+        "concept": "Autonomy",
+        "question": "A non-specialist trusts a specialist after checking relevant expertise and independent evidence. What follows?",
+        "options": [
+          "Reliance on another person's judgment undermines autonomy.",
+          "Responsible reliance can exercise intellectual autonomy.",
+          "Specialized expertise removes the possibility of error.",
+          "The recipient acquires the same competence as the specialist."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Responsible trust is consistent with independence of judgment.",
+          "The reliance itself is subject to rational assessment.",
+          "Experts can make mistakes.",
+          "Trust does not transfer technical competence."
+        ],
+        "hint": "Distinguish reliance from uncritical submission.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v2-q3",
+        "section": 2,
+        "concept": "Humility",
+        "question": "A researcher has strong evidence but acknowledges an outstanding uncertainty. What is the most appropriate assessment?",
+        "options": [
+          "Acknowledging uncertainty shows that the researcher lacks sufficient grounds.",
+          "Confidence requires a method that excludes the possibility of error.",
+          "Confidence can be warranted yet revisable.",
+          "Humility requires suspending judgment until competing explanations are eliminated."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Uncertainty can be compatible with substantial evidence.",
+          "Knowledge and reasonable belief need not be infallible.",
+          "Confidence can be proportionate to evidence and open to correction.",
+          "Humility does not require universal suspension."
+        ],
+        "hint": "Consider whether confidence and revisability can coexist.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v2-q4",
+        "section": 2,
+        "concept": "Transfer",
+        "question": "Which habit is most consistent with the purpose of this volume?",
+        "options": [
+          "Treat disagreement as a contest between competing intellectual abilities.",
+          "Avoid forming beliefs about personally significant controversies.",
+          "Use sophisticated concepts to strengthen a favored interpretation.",
+          "Identify evidence that would warrant revising one's belief."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The goal is not victory over an opponent.",
+          "Personal importance does not itself defeat inquiry.",
+          "Technical language cannot substitute for reasons.",
+          "A willingness to recognize adverse evidence supports correction."
+        ],
+        "hint": "Focus on the relationship between reasons and correction.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -1470,22 +1562,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-02-v2-q1",
+        "id": "critical-02-v3-q1",
         "section": 0,
         "concept": "Epistemic reasons",
         "question": "Which consideration bears directly on whether a bridge is safe?",
         "options": [
-          "The alternative crossing adds forty minutes to the journey.",
-          "A structural inspection found no defects.",
-          "The traveler strongly prefers the shorter and more convenient route.",
-          "The other route has become increasingly inconvenient for local residents."
+          "A shorter crossing would benefit local residents.",
+          "A structural inspection found no relevant defects.",
+          "The bridge is the travelers' preferred route.",
+          "An alternative route is costly to maintain."
         ],
         "answer": 1,
         "feedback": [
-          "Convenience supports wanting to cross, not the safety belief.",
-          "The inspection supplies evidence concerning the structure.",
-          "Desire does not establish safety.",
-          "Inconvenience is a practical consideration."
+          "Convenience concerns the desirability of crossing.",
+          "Inspection bears on the physical condition of the bridge.",
+          "Preference is not evidence of structural safety.",
+          "Maintenance costs do not establish this bridge's safety."
         ],
         "hint": "Ask which reason bears on the truth of the proposition.",
         "difficulty": "foundational",
@@ -1493,22 +1585,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-02-v2-q2",
+        "id": "critical-02-v3-q2",
         "section": 1,
         "concept": "Evidence",
         "question": "A careful search finds no large object in a small empty room. Why is this significant?",
         "options": [
-          "Absence of evidence is sufficient to establish the falsity of any claim.",
-          "The search changes the criteria for classifying objects in the room.",
-          "Detection was likely if the object was present.",
-          "A negative report deserves the same weight as a direct positive observation."
+          "Missing evidence generally establishes falsity.",
+          "The search defines the meaning of the object.",
+          "The object would probably have been detected if present.",
+          "Negative reports are stronger than positive ones."
         ],
         "answer": 2,
         "feedback": [
-          "Missing evidence matters under appropriate detection conditions.",
-          "The search concerns existence, not meaning.",
-          "The search makes non-detection unlikely if the object is present.",
-          "Reliability depends on how the search was conducted."
+          "Non-detection matters only under appropriate conditions.",
+          "The search concerns existence, not the concept's meaning.",
+          "That makes the failed search evidence against presence.",
+          "Evidential strength depends on the circumstances."
         ],
         "hint": "Consider expected evidence under the hypothesis.",
         "difficulty": "foundational",
@@ -1516,22 +1608,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-02-v2-q3",
+        "id": "critical-02-v3-q3",
         "section": 2,
         "concept": "Defeaters",
         "question": "A photograph supporting a delivery claim is found to be mislabeled. What kind of defeater is this?",
         "options": [
           "An undercutting defeater.",
           "A necessary condition.",
-          "A rebutting defeater establishing the opposite claim.",
+          "A rebutting defeater.",
           "An independent confirmation."
         ],
         "answer": 0,
         "feedback": [
-          "It attacks the evidential connection rather than directly establishing falsity.",
-          "It is a challenge to support, not a condition of the event.",
-          "Mislabelling alone need not show the delivery claim false.",
-          "The discovery reduces the photograph's evidential force."
+          "The discovery undermines the photograph's support.",
+          "It is not a requirement for the delivery event.",
+          "The discovery need not directly support the opposite claim.",
+          "It reduces rather than adds support."
         ],
         "hint": "Distinguish attacking a claim from attacking its evidence.",
         "difficulty": "intermediate",
@@ -1539,22 +1631,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-02-v2-q4",
+        "id": "critical-02-v3-q4",
         "section": 2,
         "concept": "Scope",
         "question": "One verified delivery error most directly supports which conclusion?",
         "options": [
-          "Delivery services in general have become less reliable.",
-          "The service performs worse than its principal competitors.",
-          "This incident exhausts the possible errors made by the service.",
-          "At least one delivery was mishandled."
+          "The delivery industry has become unreliable.",
+          "This service is less reliable than its competitors.",
+          "The service is generally unreliable.",
+          "At least one delivery was handled incorrectly."
         ],
         "answer": 3,
         "feedback": [
-          "A single case cannot establish a universal comparison.",
-          "Comparative reliability requires comparative evidence.",
-          "One error does not exclude other errors.",
-          "The conclusion matches the scope of the evidence."
+          "A single case does not establish an industry-wide trend.",
+          "Comparison requires evidence about other providers.",
+          "One failure does not establish a general rate.",
+          "This is the limited conclusion supported directly."
         ],
         "hint": "Do not generalize further than the observation warrants.",
         "difficulty": "intermediate",
@@ -1654,6 +1746,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-02-v2-q1",
+        "section": 0,
+        "concept": "Epistemic reasons",
+        "question": "Which consideration bears directly on whether a bridge is safe?",
+        "options": [
+          "The alternative crossing adds forty minutes to the journey.",
+          "A structural inspection found no defects.",
+          "The traveler strongly prefers the shorter and more convenient route.",
+          "The other route has become increasingly inconvenient for local residents."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Convenience supports wanting to cross, not the safety belief.",
+          "The inspection supplies evidence concerning the structure.",
+          "Desire does not establish safety.",
+          "Inconvenience is a practical consideration."
+        ],
+        "hint": "Ask which reason bears on the truth of the proposition.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v2-q2",
+        "section": 1,
+        "concept": "Evidence",
+        "question": "A careful search finds no large object in a small empty room. Why is this significant?",
+        "options": [
+          "Absence of evidence is sufficient to establish the falsity of any claim.",
+          "The search changes the criteria for classifying objects in the room.",
+          "Detection was likely if the object was present.",
+          "A negative report deserves the same weight as a direct positive observation."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Missing evidence matters under appropriate detection conditions.",
+          "The search concerns existence, not meaning.",
+          "The search makes non-detection unlikely if the object is present.",
+          "Reliability depends on how the search was conducted."
+        ],
+        "hint": "Consider expected evidence under the hypothesis.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v2-q3",
+        "section": 2,
+        "concept": "Defeaters",
+        "question": "A photograph supporting a delivery claim is found to be mislabeled. What kind of defeater is this?",
+        "options": [
+          "An undercutting defeater.",
+          "A necessary condition.",
+          "A rebutting defeater establishing the opposite claim.",
+          "An independent confirmation."
+        ],
+        "answer": 0,
+        "feedback": [
+          "It attacks the evidential connection rather than directly establishing falsity.",
+          "It is a challenge to support, not a condition of the event.",
+          "Mislabelling alone need not show the delivery claim false.",
+          "The discovery reduces the photograph's evidential force."
+        ],
+        "hint": "Distinguish attacking a claim from attacking its evidence.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v2-q4",
+        "section": 2,
+        "concept": "Scope",
+        "question": "One verified delivery error most directly supports which conclusion?",
+        "options": [
+          "Delivery services in general have become less reliable.",
+          "The service performs worse than its principal competitors.",
+          "This incident exhausts the possible errors made by the service.",
+          "At least one delivery was mishandled."
+        ],
+        "answer": 3,
+        "feedback": [
+          "A single case cannot establish a universal comparison.",
+          "Comparative reliability requires comparative evidence.",
+          "One error does not exclude other errors.",
+          "The conclusion matches the scope of the evidence."
+        ],
+        "hint": "Do not generalize further than the observation warrants.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -1723,22 +1907,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-03-v2-q1",
+        "id": "critical-03-v3-q1",
         "section": 0,
         "concept": "Argument and explanation",
         "question": "Which statement most directly explains why a window broke, given that it broke?",
         "options": [
-          "A witness reported that the window had broken.",
-          "The repair bill records the extent of the damage.",
-          "A falling branch struck the glass.",
-          "Several independent observers believe it broke."
+          "A witness reported that the window broke.",
+          "The repair bill records the damage.",
+          "A falling branch struck the window.",
+          "Several observers confirmed the breakage."
         ],
         "answer": 2,
         "feedback": [
-          "The report can provide evidence of the event.",
-          "The bill provides evidence of damage.",
-          "The impact supplies a causal explanation.",
-          "Agreement is evidential, not a causal explanation."
+          "This can establish the event, not explain its cause.",
+          "The bill supplies evidence that damage occurred.",
+          "The impact provides a causal account of the damage.",
+          "Agreement supports belief in the event."
         ],
         "hint": "Distinguish reasons for believing from reasons why.",
         "difficulty": "foundational",
@@ -1746,22 +1930,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-03-v2-q2",
+        "id": "critical-03-v3-q2",
         "section": 1,
         "concept": "Hidden premises",
         "question": "The library improves access; therefore evening hours should be offered. Which assumption bridges the inference?",
         "options": [
-          "Public libraries generally contain materials relevant to many interests.",
-          "The library has established opening hours during the daytime.",
-          "Evening opening would take place after the existing afternoon sessions.",
-          "Improved access warrants additional hours at reasonable cost."
+          "Public libraries exist primarily to preserve materials.",
+          "The institution is responsible for preserving its budget.",
+          "Evening opening changes the existing schedule.",
+          "Improving access warrants additional hours at reasonable cost."
         ],
         "answer": 3,
         "feedback": [
-          "Shelves do not connect access to obligation.",
-          "The schedule alone does not justify expanding it.",
-          "The temporal observation supplies no normative bridge.",
-          "The premise connects the benefit to a qualified practical judgment."
+          "This does not connect access to the proposed hours.",
+          "Budget responsibility alone does not favor expanded access.",
+          "A description of the change supplies no normative bridge.",
+          "This connects the benefit to a qualified practical judgment."
         ],
         "hint": "Find a principle connecting facts to the proposed action.",
         "difficulty": "foundational",
@@ -1769,22 +1953,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-03-v2-q3",
+        "id": "critical-03-v3-q3",
         "section": 2,
         "concept": "Independent support",
         "question": "Two independent arguments support a proposal. One is refuted. What follows?",
         "options": [
-          "Evaluate the other argument independently.",
-          "The proposal is false because one supporting argument failed.",
-          "The remaining argument probably shares the same inferential defect.",
-          "The proposal is established unless its remaining argument is disproved."
+          "Evaluate the other argument on its own merits.",
+          "Reject the proposal because its defense failed.",
+          "Reject both arguments as sharing the same defect.",
+          "Accept the proposal unless both arguments are refuted."
         ],
         "answer": 0,
         "feedback": [
-          "Independent support can survive the failure of another argument.",
-          "Failure of one argument does not entail falsity.",
-          "Independence permits different strengths and defects.",
-          "Surviving support is not automatically decisive."
+          "Independent support may survive the failure of one argument.",
+          "A single failed defense does not establish falsity.",
+          "Their independence does not establish shared defects.",
+          "The remaining argument must still provide adequate support."
         ],
         "hint": "Ask what happens to the other line of support.",
         "difficulty": "intermediate",
@@ -1792,22 +1976,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-03-v2-q4",
+        "id": "critical-03-v3-q4",
         "section": 1,
         "concept": "Charity",
         "question": "Which reconstruction is most defensible when a speaker omits an assumption?",
         "options": [
-          "Insert whichever assumption makes the conclusion easiest to establish.",
+          "Supply the premise that guarantees the conclusion.",
           "Recover an assumption supported by the words and context.",
-          "Treat the omission as evidence that the speaker rejects the premise.",
-          "Replace the conclusion with a more defensible position."
+          "Assume the speaker rejects the unstated premise.",
+          "Replace the conclusion with a stronger claim."
         ],
         "answer": 1,
         "feedback": [
-          "Validity alone cannot establish faithful interpretation.",
-          "Charity remains constrained by attribution evidence.",
-          "Implicit premises can be true or false.",
-          "Changing the conclusion changes the argument's target."
+          "Validity alone does not establish faithful attribution.",
+          "A charitable reconstruction must be textually and contextually warranted.",
+          "Silence does not establish rejection.",
+          "Changing the claim changes the target of reconstruction."
         ],
         "hint": "Distinguish a better argument from an accurate reconstruction.",
         "difficulty": "intermediate",
@@ -1907,6 +2091,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-03-v2-q1",
+        "section": 0,
+        "concept": "Argument and explanation",
+        "question": "Which statement most directly explains why a window broke, given that it broke?",
+        "options": [
+          "A witness reported that the window had broken.",
+          "The repair bill records the extent of the damage.",
+          "A falling branch struck the glass.",
+          "Several independent observers believe it broke."
+        ],
+        "answer": 2,
+        "feedback": [
+          "The report can provide evidence of the event.",
+          "The bill provides evidence of damage.",
+          "The impact supplies a causal explanation.",
+          "Agreement is evidential, not a causal explanation."
+        ],
+        "hint": "Distinguish reasons for believing from reasons why.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v2-q2",
+        "section": 1,
+        "concept": "Hidden premises",
+        "question": "The library improves access; therefore evening hours should be offered. Which assumption bridges the inference?",
+        "options": [
+          "Public libraries generally contain materials relevant to many interests.",
+          "The library has established opening hours during the daytime.",
+          "Evening opening would take place after the existing afternoon sessions.",
+          "Improved access warrants additional hours at reasonable cost."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Shelves do not connect access to obligation.",
+          "The schedule alone does not justify expanding it.",
+          "The temporal observation supplies no normative bridge.",
+          "The premise connects the benefit to a qualified practical judgment."
+        ],
+        "hint": "Find a principle connecting facts to the proposed action.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v2-q3",
+        "section": 2,
+        "concept": "Independent support",
+        "question": "Two independent arguments support a proposal. One is refuted. What follows?",
+        "options": [
+          "Evaluate the other argument independently.",
+          "The proposal is false because one supporting argument failed.",
+          "The remaining argument probably shares the same inferential defect.",
+          "The proposal is established unless its remaining argument is disproved."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Independent support can survive the failure of another argument.",
+          "Failure of one argument does not entail falsity.",
+          "Independence permits different strengths and defects.",
+          "Surviving support is not automatically decisive."
+        ],
+        "hint": "Ask what happens to the other line of support.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v2-q4",
+        "section": 1,
+        "concept": "Charity",
+        "question": "Which reconstruction is most defensible when a speaker omits an assumption?",
+        "options": [
+          "Insert whichever assumption makes the conclusion easiest to establish.",
+          "Recover an assumption supported by the words and context.",
+          "Treat the omission as evidence that the speaker rejects the premise.",
+          "Replace the conclusion with a more defensible position."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Validity alone cannot establish faithful interpretation.",
+          "Charity remains constrained by attribution evidence.",
+          "Implicit premises can be true or false.",
+          "Changing the conclusion changes the argument's target."
+        ],
+        "hint": "Distinguish a better argument from an accurate reconstruction.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -1988,22 +2264,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-04-v2-q1",
+        "id": "critical-04-v3-q1",
         "section": 0,
         "concept": "Validity",
         "question": "Every committee member has access. Maya is a member. Therefore Maya has access. What makes the inference valid?",
         "options": [
-          "The conclusion has a high probability given what we know about committees.",
-          "True premises rule out a false conclusion.",
-          "Maya's identity and membership are independently established by evidence.",
-          "The rules governing the committee are reasonable and consistently applied."
+          "The conclusion is likely given typical committee practices.",
+          "If the premises are true, the conclusion cannot be false.",
+          "Maya's membership is independently verified.",
+          "The policy is reasonable and consistently applied."
         ],
         "answer": 1,
         "feedback": [
-          "Probability alone is not deductive validity.",
-          "The stated consequence holds in every case with true premises.",
-          "The structure does not require independent knowledge of Maya.",
-          "The policy's reasonableness is not part of the validity test."
+          "Likelihood is not the standard of deductive validity.",
+          "This is the defining consequence relation.",
+          "Premise truth matters for soundness, not validity itself.",
+          "Policy merit does not determine the argument's logical form."
         ],
         "hint": "Imagine both premises true and test whether the conclusion could fail.",
         "difficulty": "foundational",
@@ -2011,7 +2287,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-04-v2-q2",
+        "id": "critical-04-v3-q2",
         "section": 0,
         "concept": "Soundness",
         "question": "A valid argument relies on a false premise. Which assessment is correct?",
@@ -2023,10 +2299,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "answer": 2,
         "feedback": [
-          "Premise truth is distinct from validity.",
-          "A valid argument with false premises may conclude truly.",
-          "Soundness requires valid form and true premises.",
-          "A true conclusion can be reached from false premises."
+          "Validity is distinct from premise truth.",
+          "False premises do not force a false conclusion.",
+          "Soundness requires validity and true premises.",
+          "A valid argument with false premises may conclude truly."
         ],
         "hint": "Separate the structure from the truth of its starting points.",
         "difficulty": "foundational",
@@ -2034,22 +2310,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-04-v2-q3",
+        "id": "critical-04-v3-q3",
         "section": 1,
         "concept": "Induction",
         "question": "Which observation best supports an expectation about buses throughout the week?",
         "options": [
-          "One carefully observed journey that arrived exactly on time.",
-          "Ten recorded journeys during the same holiday morning.",
-          "An established policy requiring buses to operate punctually.",
+          "One carefully observed journey on a weekday.",
+          "Ten recorded journeys on one holiday morning.",
+          "A rule requiring buses to operate punctually.",
           "Observations across different days and conditions."
         ],
         "answer": 3,
         "feedback": [
-          "One observation supplies limited evidence.",
-          "The cases are concentrated in a narrow context.",
-          "A normative judgment does not establish punctuality.",
-          "Varied observations better represent the intended range."
+          "One trip provides limited coverage.",
+          "The observations are concentrated in a narrow context.",
+          "The rule does not establish compliance.",
+          "The observations better represent the intended range."
         ],
         "hint": "Consider the population about which the conclusion generalizes.",
         "difficulty": "intermediate",
@@ -2057,22 +2333,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-04-v2-q4",
+        "id": "critical-04-v3-q4",
         "section": 2,
         "concept": "Abduction",
         "question": "Replacing a bulb restores a lamp's operation. What does this establish?",
         "options": [
-          "The faulty-bulb explanation gains support.",
+          "The faulty-bulb explanation gains support without becoming certain.",
           "The observation establishes that every competing cause was absent.",
-          "The observation supports a general rule about the causes of lamp failures.",
-          "It turns the original explanatory inference into a deductively valid proof."
+          "The observation supports a rule about all lamp failures.",
+          "The observation establishes deductive validity."
         ],
         "answer": 0,
         "feedback": [
-          "The observation discriminates among explanations without guaranteeing one.",
-          "Other circumstances or coincidental changes remain possible.",
-          "The evidence concerns the particular lamp.",
-          "An explanatory preference is not a verdict about deductive form."
+          "The intervention favors that explanation without excluding every rival.",
+          "Other circumstances or coincidences remain possible.",
+          "One case cannot establish such a generalization.",
+          "Explanatory support is not deductive validity."
         ],
         "hint": "Think about which hypothesis best accounts for the observation.",
         "difficulty": "intermediate",
@@ -2172,6 +2448,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-04-v2-q1",
+        "section": 0,
+        "concept": "Validity",
+        "question": "Every committee member has access. Maya is a member. Therefore Maya has access. What makes the inference valid?",
+        "options": [
+          "The conclusion has a high probability given what we know about committees.",
+          "True premises rule out a false conclusion.",
+          "Maya's identity and membership are independently established by evidence.",
+          "The rules governing the committee are reasonable and consistently applied."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Probability alone is not deductive validity.",
+          "The stated consequence holds in every case with true premises.",
+          "The structure does not require independent knowledge of Maya.",
+          "The policy's reasonableness is not part of the validity test."
+        ],
+        "hint": "Imagine both premises true and test whether the conclusion could fail.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v2-q2",
+        "section": 0,
+        "concept": "Soundness",
+        "question": "A valid argument relies on a false premise. Which assessment is correct?",
+        "options": [
+          "It is invalid because the premise is false.",
+          "It must have a false conclusion.",
+          "It is not sound.",
+          "It cannot contain a true conclusion."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Premise truth is distinct from validity.",
+          "A valid argument with false premises may conclude truly.",
+          "Soundness requires valid form and true premises.",
+          "A true conclusion can be reached from false premises."
+        ],
+        "hint": "Separate the structure from the truth of its starting points.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v2-q3",
+        "section": 1,
+        "concept": "Induction",
+        "question": "Which observation best supports an expectation about buses throughout the week?",
+        "options": [
+          "One carefully observed journey that arrived exactly on time.",
+          "Ten recorded journeys during the same holiday morning.",
+          "An established policy requiring buses to operate punctually.",
+          "Observations across different days and conditions."
+        ],
+        "answer": 3,
+        "feedback": [
+          "One observation supplies limited evidence.",
+          "The cases are concentrated in a narrow context.",
+          "A normative judgment does not establish punctuality.",
+          "Varied observations better represent the intended range."
+        ],
+        "hint": "Consider the population about which the conclusion generalizes.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v2-q4",
+        "section": 2,
+        "concept": "Abduction",
+        "question": "Replacing a bulb restores a lamp's operation. What does this establish?",
+        "options": [
+          "The faulty-bulb explanation gains support.",
+          "The observation establishes that every competing cause was absent.",
+          "The observation supports a general rule about the causes of lamp failures.",
+          "It turns the original explanatory inference into a deductively valid proof."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The observation discriminates among explanations without guaranteeing one.",
+          "Other circumstances or coincidental changes remain possible.",
+          "The evidence concerns the particular lamp.",
+          "An explanatory preference is not a verdict about deductive form."
+        ],
+        "hint": "Think about which hypothesis best accounts for the observation.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -2241,22 +2609,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-05-v2-q1",
+        "id": "critical-05-v3-q1",
         "section": 0,
         "concept": "Relevance",
         "question": "A road-safety proposal is dismissed because its author is rude. Which criticism is most appropriate?",
         "options": [
-          "The personal attack establishes that the proposal deserves to be accepted.",
-          "The author's personal conduct is irrelevant to any claim they might make.",
+          "The attack establishes that the proposal is correct.",
+          "Personal conduct is irrelevant to any claim.",
           "The author's rudeness has not been linked to road safety.",
-          "The criticism supplies an alternative causal account of the intersection's problems."
+          "The attack supplies a competing causal explanation."
         ],
         "answer": 2,
         "feedback": [
-          "An irrelevant objection does not prove the proposal correct.",
-          "Character can matter to relevant testimony or conduct.",
-          "The defect is the unsupported connection to the target claim.",
-          "The reply supplies no causal evidence about traffic safety."
+          "An irrelevant objection does not prove a proposal sound.",
+          "Character can matter when assessing relevant testimony.",
+          "The criticism supplies no relevant support for the conclusion.",
+          "No causal mechanism has been offered."
         ],
         "hint": "Ask whether the observation bears on the conclusion.",
         "difficulty": "foundational",
@@ -2264,22 +2632,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-05-v2-q2",
+        "id": "critical-05-v3-q2",
         "section": 1,
         "concept": "Straw man",
         "question": "A limited examination policy is criticized as if it prohibited technology in all classrooms. What has happened?",
         "options": [
-          "The critic has derived an inconsistency from the proposal's stated assumptions.",
-          "The criticism establishes the speaker's authority to resolve the question.",
-          "The critic identifies the causal consequences of the limited regulation.",
-          "The criticism misrepresents the policy's scope."
+          "The critic has exposed an internal contradiction.",
+          "The critic has challenged the speaker's expertise.",
+          "The critic has evaluated the limited policy's consequences.",
+          "The critic has misrepresented the policy's scope."
         ],
         "answer": 3,
         "feedback": [
-          "The actual proposal has not been tested for inconsistency.",
-          "Authority is unrelated to the change in target.",
-          "No causal claim is established.",
-          "The criticism misrepresents the scope of the original position."
+          "The original proposal has not been shown inconsistent.",
+          "The issue is the substitution of a different target.",
+          "The response concerns a broader policy.",
+          "The objection attacks a stronger proposal than was made."
         ],
         "hint": "Compare the original and criticized claims.",
         "difficulty": "foundational",
@@ -2287,22 +2655,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-05-v2-q3",
+        "id": "critical-05-v3-q3",
         "section": 1,
         "concept": "False dilemma",
         "question": "Which response best challenges the choice between allowing every technology use and banning all uses?",
         "options": [
           "Identify a feasible policy distinguishing uses.",
-          "Show that permission and prohibition are equivalent under a different description.",
-          "Question whether the author sincerely intends to promote educational benefits.",
-          "Establish that the effects of technology are similar across relevant uses."
+          "Show that the two policies use different terminology.",
+          "Question the author's motives for proposing a restriction.",
+          "Show that the two policies have similar effects."
         ],
         "answer": 0,
         "feedback": [
-          "A viable third option challenges exhaustiveness.",
-          "The policies are not equivalent.",
-          "Sincerity does not settle the range of options.",
-          "Identical effects would require evidence and would not by itself establish the dilemma."
+          "A feasible third alternative challenges exhaustiveness.",
+          "Different wording does not establish a third option.",
+          "Motive does not settle the range of available policies.",
+          "Similar effects do not establish whether other policies exist."
         ],
         "hint": "Look for an omitted alternative.",
         "difficulty": "intermediate",
@@ -2310,22 +2678,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-05-v2-q4",
+        "id": "critical-05-v3-q4",
         "section": 2,
         "concept": "Circularity",
         "question": "A person says a report is reliable because it is trustworthy, offering no further grounds. What is missing?",
         "options": [
-          "A more explicit and confident formulation of the conclusion.",
+          "A more explicit formulation of the conclusion.",
           "Independent grounds for trusting the report.",
-          "An alternative expression with the same meaning as reliable.",
-          "Evidence that competing reports have also been shown to contain errors."
+          "A synonym for the term reliable.",
+          "Evidence that rival reports contain mistakes."
         ],
         "answer": 1,
         "feedback": [
-          "Confidence does not supply independent evidence.",
-          "The argument restates its starting assumption rather than supporting it.",
-          "Synonyms cannot provide a new reason.",
-          "The objection is limited to the unsupported claim."
+          "Repetition does not add independent grounds.",
+          "The premise currently depends on accepting what is at issue.",
+          "Changing the vocabulary leaves the reasoning circular.",
+          "Rival errors alone do not establish this report's reliability."
         ],
         "hint": "Ask what would justify the belief without already accepting it.",
         "difficulty": "intermediate",
@@ -2425,6 +2793,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-05-v2-q1",
+        "section": 0,
+        "concept": "Relevance",
+        "question": "A road-safety proposal is dismissed because its author is rude. Which criticism is most appropriate?",
+        "options": [
+          "The personal attack establishes that the proposal deserves to be accepted.",
+          "The author's personal conduct is irrelevant to any claim they might make.",
+          "The author's rudeness has not been linked to road safety.",
+          "The criticism supplies an alternative causal account of the intersection's problems."
+        ],
+        "answer": 2,
+        "feedback": [
+          "An irrelevant objection does not prove the proposal correct.",
+          "Character can matter to relevant testimony or conduct.",
+          "The defect is the unsupported connection to the target claim.",
+          "The reply supplies no causal evidence about traffic safety."
+        ],
+        "hint": "Ask whether the observation bears on the conclusion.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v2-q2",
+        "section": 1,
+        "concept": "Straw man",
+        "question": "A limited examination policy is criticized as if it prohibited technology in all classrooms. What has happened?",
+        "options": [
+          "The critic has derived an inconsistency from the proposal's stated assumptions.",
+          "The criticism establishes the speaker's authority to resolve the question.",
+          "The critic identifies the causal consequences of the limited regulation.",
+          "The criticism misrepresents the policy's scope."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The actual proposal has not been tested for inconsistency.",
+          "Authority is unrelated to the change in target.",
+          "No causal claim is established.",
+          "The criticism misrepresents the scope of the original position."
+        ],
+        "hint": "Compare the original and criticized claims.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v2-q3",
+        "section": 1,
+        "concept": "False dilemma",
+        "question": "Which response best challenges the choice between allowing every technology use and banning all uses?",
+        "options": [
+          "Identify a feasible policy distinguishing uses.",
+          "Show that permission and prohibition are equivalent under a different description.",
+          "Question whether the author sincerely intends to promote educational benefits.",
+          "Establish that the effects of technology are similar across relevant uses."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A viable third option challenges exhaustiveness.",
+          "The policies are not equivalent.",
+          "Sincerity does not settle the range of options.",
+          "Identical effects would require evidence and would not by itself establish the dilemma."
+        ],
+        "hint": "Look for an omitted alternative.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v2-q4",
+        "section": 2,
+        "concept": "Circularity",
+        "question": "A person says a report is reliable because it is trustworthy, offering no further grounds. What is missing?",
+        "options": [
+          "A more explicit and confident formulation of the conclusion.",
+          "Independent grounds for trusting the report.",
+          "An alternative expression with the same meaning as reliable.",
+          "Evidence that competing reports have also been shown to contain errors."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Confidence does not supply independent evidence.",
+          "The argument restates its starting assumption rather than supporting it.",
+          "Synonyms cannot provide a new reason.",
+          "The objection is limited to the unsupported claim."
+        ],
+        "hint": "Ask what would justify the belief without already accepting it.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -2494,22 +2954,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-06-v2-q1",
+        "id": "critical-06-v3-q1",
         "section": 0,
         "concept": "Confirmation bias",
         "question": "Which search strategy most directly risks confirmation bias?",
         "options": [
-          "Assess favorable and unfavorable reports using identical evidential standards.",
-          "Ask someone who disagrees which observations are relevant to the hypothesis.",
-          "Specify a comparison and the criteria for evaluating it before collecting outcomes.",
-          "Seek reports that favor the existing belief."
+          "Apply the same criteria to favorable and unfavorable reports.",
+          "Ask a critic what observations matter.",
+          "Specify comparison criteria before collecting outcomes.",
+          "Search primarily for reports that favor the existing belief."
         ],
         "answer": 3,
         "feedback": [
-          "Symmetric criteria help mitigate selective search.",
+          "Symmetric criteria mitigate selective evaluation.",
           "Criticism can reveal neglected evidence.",
-          "Advance specification constrains selective evaluation.",
-          "The search selects evidence based on its agreement with a belief."
+          "Advance specification constrains selective judgment.",
+          "This selects evidence according to its agreement with the belief."
         ],
         "hint": "Consider whether opposing evidence has a fair chance to enter.",
         "difficulty": "foundational",
@@ -2517,22 +2977,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-06-v2-q2",
+        "id": "critical-06-v3-q2",
         "section": 1,
         "concept": "Availability",
         "question": "A vivid news story leads someone to infer that an event is common. What evidence would best improve the estimate?",
         "options": [
-          "Representative frequency data.",
-          "Additional detailed descriptions of the event that appeared in the news.",
-          "Evidence of how strongly readers reacted to the original report.",
-          "A similarly memorable instance of an event occurring in another setting."
+          "Representative frequency data over a relevant period.",
+          "More detailed descriptions of the same event.",
+          "Evidence about readers' reactions to the report.",
+          "Another memorable example of the event."
         ],
         "answer": 0,
         "feedback": [
-          "Representative observations bear on actual frequency.",
-          "Repeating a salient case does not establish prevalence.",
-          "Emotion is not a frequency measure.",
-          "A different memorable case may be similarly unrepresentative."
+          "Such data address the actual frequency.",
+          "Detail does not establish how often it happens.",
+          "Emotional reaction is not a measure of incidence.",
+          "A second salient example may remain unrepresentative."
         ],
         "hint": "Distinguish ease of recall from observed frequency.",
         "difficulty": "foundational",
@@ -2540,22 +3000,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-06-v2-q3",
+        "id": "critical-06-v3-q3",
         "section": 2,
         "concept": "Corrective inquiry",
         "question": "Why agree on outcome measures before examining results?",
         "options": [
-          "It establishes the truth of the hypothesis before data collection begins.",
-          "It constrains opportunistic changes to the criteria.",
-          "It rules out all methodological errors arising during the investigation.",
-          "It makes examining the collected evidence unnecessary for evaluating success."
+          "It makes the hypothesis more likely to be true.",
+          "It reduces opportunities to redefine success after seeing the results.",
+          "It prevents measurement errors during the study.",
+          "It establishes the independence of the evidence."
         ],
         "answer": 1,
         "feedback": [
-          "A procedure cannot establish a hypothesis in advance.",
-          "The agreement constrains opportunistic changes to criteria.",
-          "Other methodological problems may remain.",
-          "The evidence is still needed to evaluate outcomes."
+          "The hypothesis's truth does not depend on the procedure.",
+          "Advance criteria constrain opportunistic interpretation.",
+          "Measurement errors can still occur.",
+          "Dependence requires separate evaluation."
         ],
         "hint": "Think about how preferences might influence standards.",
         "difficulty": "intermediate",
@@ -2563,22 +3023,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-06-v2-q4",
+        "id": "critical-06-v3-q4",
         "section": 0,
         "concept": "Bias and truth",
         "question": "Evidence suggests an investigator wanted a particular conclusion. What follows?",
         "options": [
-          "The hypothesis is false because the investigator had a preference.",
-          "The investigator's evidence loses its warrant regardless of how it was collected.",
-          "Scrutinize the method and evaluate the claim.",
-          "The preference supplies positive evidence for the opposing conclusion."
+          "The preference establishes that the hypothesis is false.",
+          "The preference defeats all the investigator's evidence.",
+          "Examine whether the preference distorted the inquiry.",
+          "The preference establishes the competing hypothesis."
         ],
         "answer": 2,
         "feedback": [
-          "Motivation alone does not entail falsity.",
-          "Evidence must be assessed on its merits and provenance.",
-          "The concern is whether motivation distorted the inquiry.",
-          "A psychological explanation is not a refutation."
+          "Motivation does not entail falsity.",
+          "The actual methods and evidence must be assessed.",
+          "Motivation matters through its possible effect on evidential evaluation.",
+          "A preference is not evidence of the rival's truth."
         ],
         "hint": "Separate the causes of belief from its truth.",
         "difficulty": "intermediate",
@@ -2678,6 +3138,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-06-v2-q1",
+        "section": 0,
+        "concept": "Confirmation bias",
+        "question": "Which search strategy most directly risks confirmation bias?",
+        "options": [
+          "Assess favorable and unfavorable reports using identical evidential standards.",
+          "Ask someone who disagrees which observations are relevant to the hypothesis.",
+          "Specify a comparison and the criteria for evaluating it before collecting outcomes.",
+          "Seek reports that favor the existing belief."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Symmetric criteria help mitigate selective search.",
+          "Criticism can reveal neglected evidence.",
+          "Advance specification constrains selective evaluation.",
+          "The search selects evidence based on its agreement with a belief."
+        ],
+        "hint": "Consider whether opposing evidence has a fair chance to enter.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v2-q2",
+        "section": 1,
+        "concept": "Availability",
+        "question": "A vivid news story leads someone to infer that an event is common. What evidence would best improve the estimate?",
+        "options": [
+          "Representative frequency data.",
+          "Additional detailed descriptions of the event that appeared in the news.",
+          "Evidence of how strongly readers reacted to the original report.",
+          "A similarly memorable instance of an event occurring in another setting."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Representative observations bear on actual frequency.",
+          "Repeating a salient case does not establish prevalence.",
+          "Emotion is not a frequency measure.",
+          "A different memorable case may be similarly unrepresentative."
+        ],
+        "hint": "Distinguish ease of recall from observed frequency.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v2-q3",
+        "section": 2,
+        "concept": "Corrective inquiry",
+        "question": "Why agree on outcome measures before examining results?",
+        "options": [
+          "It establishes the truth of the hypothesis before data collection begins.",
+          "It constrains opportunistic changes to the criteria.",
+          "It rules out all methodological errors arising during the investigation.",
+          "It makes examining the collected evidence unnecessary for evaluating success."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A procedure cannot establish a hypothesis in advance.",
+          "The agreement constrains opportunistic changes to criteria.",
+          "Other methodological problems may remain.",
+          "The evidence is still needed to evaluate outcomes."
+        ],
+        "hint": "Think about how preferences might influence standards.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v2-q4",
+        "section": 0,
+        "concept": "Bias and truth",
+        "question": "Evidence suggests an investigator wanted a particular conclusion. What follows?",
+        "options": [
+          "The hypothesis is false because the investigator had a preference.",
+          "The investigator's evidence loses its warrant regardless of how it was collected.",
+          "Scrutinize the method and evaluate the claim.",
+          "The preference supplies positive evidence for the opposing conclusion."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Motivation alone does not entail falsity.",
+          "Evidence must be assessed on its merits and provenance.",
+          "The concern is whether motivation distorted the inquiry.",
+          "A psychological explanation is not a refutation."
+        ],
+        "hint": "Separate the causes of belief from its truth.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -2751,22 +3303,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-07-v2-q1",
+        "id": "critical-07-v3-q1",
         "section": 0,
         "concept": "Confounding",
         "question": "Cold-drink sales and pool visits rise together during hot weather. Which hypothesis is a plausible rival to drinks causing swimming?",
         "options": [
-          "Swimming attendance necessarily produces an increase in purchases.",
-          "Warm weather influences both activities.",
-          "The measurements are inconsistent because they concern different activities.",
-          "The pattern is best understood as accidental because association is not causation."
+          "Pool attendance necessarily entails a drink purchase.",
+          "Warm weather increases both purchases and swimming.",
+          "The measurements cannot represent both activities accurately.",
+          "The association must be a statistical coincidence."
         ],
         "answer": 1,
         "feedback": [
-          "No such logical entailment is given.",
-          "A shared cause can produce the observed association.",
-          "The observations are consistent.",
-          "Association may have a causal explanation without the proposed direction."
+          "The observations do not establish this necessary relationship.",
+          "A shared cause explains the association without the proposed causal path.",
+          "The observations are mutually compatible.",
+          "Association need not be accidental; the pattern suggests a common factor."
         ],
         "hint": "Consider a third variable.",
         "difficulty": "foundational",
@@ -2774,22 +3326,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-07-v2-q2",
+        "id": "critical-07-v3-q2",
         "section": 1,
         "concept": "Counterfactuals",
         "question": "Which question most directly examines whether lack of water caused a plant to wilt?",
         "options": [
-          "How does the appearance of the pot compare with other plants' containers?",
-          "What was the plant's general condition before the period being studied?",
-          "Would adequate water have prevented the wilting, other things equal?",
-          "What kinds of plants are most commonly selected for indoor cultivation?"
+          "Did the plant receive less water than other plants?",
+          "Was the plant healthy before the period in question?",
+          "Would adequate water have prevented wilting under comparable conditions?",
+          "Are plants of this kind usually watered frequently?"
         ],
         "answer": 2,
         "feedback": [
-          "The pot's color is not specified as a relevant causal factor.",
-          "Naming does not test the proposed cause.",
-          "The alternative varies the suspected cause while holding relevant conditions comparable.",
-          "Preference is unrelated to the causal mechanism."
+          "This may supply evidence, but is not the direct counterfactual test.",
+          "Prior health matters but does not alone identify the effect of water.",
+          "This varies the proposed cause while retaining relevant circumstances.",
+          "General practice does not settle the cause of this plant's outcome."
         ],
         "hint": "Vary the proposed cause.",
         "difficulty": "foundational",
@@ -2797,22 +3349,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-07-v2-q3",
+        "id": "critical-07-v3-q3",
         "section": 2,
         "concept": "Selection",
         "question": "Students choosing a resource score higher. Which concern should be examined?",
         "options": [
-          "Whether the recorded scores distinguish the students according to performance.",
-          "Whether successful students can be characterized by their study behavior.",
-          "Whether the groups were recruited from comparable educational institutions.",
-          "Whether preparation influenced both use and scores."
+          "Whether the scores were reported in comparable units.",
+          "Whether the resource covered material included on the test.",
+          "Whether participants used the resource for similar periods.",
+          "Whether prior preparation influenced both resource use and scores."
         ],
         "answer": 3,
         "feedback": [
-          "The observation already establishes the comparison of scores.",
-          "The causal question is not settled by a definition.",
-          "Institutional similarity alone does not address selection.",
-          "Preparation could explain both participation and outcomes."
+          "Measurement matters but does not directly address self-selection.",
+          "This concerns the potential mechanism, not baseline differences.",
+          "Exposure variation matters but does not directly address initial selection.",
+          "This identifies a factor that could produce the association."
         ],
         "hint": "Consider how the groups were formed.",
         "difficulty": "intermediate",
@@ -2820,22 +3372,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-07-v2-q4",
+        "id": "critical-07-v3-q4",
         "section": 2,
         "concept": "Evidence",
         "question": "Which claim is warranted by the association alone?",
         "options": [
-          "Users scored higher in this sample.",
-          "The resource accounts for the observed difference in academic performance.",
-          "The difference must reflect selection rather than any benefit of the resource.",
-          "The observed difference will generalize to future students who use the resource."
+          "Resource users scored higher in the observed comparison.",
+          "The resource produced the entire performance difference.",
+          "Selection explains the difference rather than the resource.",
+          "Future resource users will obtain higher scores."
         ],
         "answer": 0,
         "feedback": [
-          "This reports the observation without a causal leap.",
-          "Other explanations have not been excluded.",
-          "Uncertainty about an effect does not establish its absence.",
-          "The observation does not guarantee individual future results."
+          "This restates the descriptive finding without a causal leap.",
+          "Causal alternatives have not been excluded.",
+          "The association alone cannot establish that explanation.",
+          "Generalization requires further evidence."
         ],
         "hint": "Keep the descriptive finding separate from causal interpretation.",
         "difficulty": "intermediate",
@@ -2935,6 +3487,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-07-v2-q1",
+        "section": 0,
+        "concept": "Confounding",
+        "question": "Cold-drink sales and pool visits rise together during hot weather. Which hypothesis is a plausible rival to drinks causing swimming?",
+        "options": [
+          "Swimming attendance necessarily produces an increase in purchases.",
+          "Warm weather influences both activities.",
+          "The measurements are inconsistent because they concern different activities.",
+          "The pattern is best understood as accidental because association is not causation."
+        ],
+        "answer": 1,
+        "feedback": [
+          "No such logical entailment is given.",
+          "A shared cause can produce the observed association.",
+          "The observations are consistent.",
+          "Association may have a causal explanation without the proposed direction."
+        ],
+        "hint": "Consider a third variable.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v2-q2",
+        "section": 1,
+        "concept": "Counterfactuals",
+        "question": "Which question most directly examines whether lack of water caused a plant to wilt?",
+        "options": [
+          "How does the appearance of the pot compare with other plants' containers?",
+          "What was the plant's general condition before the period being studied?",
+          "Would adequate water have prevented the wilting, other things equal?",
+          "What kinds of plants are most commonly selected for indoor cultivation?"
+        ],
+        "answer": 2,
+        "feedback": [
+          "The pot's color is not specified as a relevant causal factor.",
+          "Naming does not test the proposed cause.",
+          "The alternative varies the suspected cause while holding relevant conditions comparable.",
+          "Preference is unrelated to the causal mechanism."
+        ],
+        "hint": "Vary the proposed cause.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v2-q3",
+        "section": 2,
+        "concept": "Selection",
+        "question": "Students choosing a resource score higher. Which concern should be examined?",
+        "options": [
+          "Whether the recorded scores distinguish the students according to performance.",
+          "Whether successful students can be characterized by their study behavior.",
+          "Whether the groups were recruited from comparable educational institutions.",
+          "Whether preparation influenced both use and scores."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The observation already establishes the comparison of scores.",
+          "The causal question is not settled by a definition.",
+          "Institutional similarity alone does not address selection.",
+          "Preparation could explain both participation and outcomes."
+        ],
+        "hint": "Consider how the groups were formed.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v2-q4",
+        "section": 2,
+        "concept": "Evidence",
+        "question": "Which claim is warranted by the association alone?",
+        "options": [
+          "Users scored higher in this sample.",
+          "The resource accounts for the observed difference in academic performance.",
+          "The difference must reflect selection rather than any benefit of the resource.",
+          "The observed difference will generalize to future students who use the resource."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This reports the observation without a causal leap.",
+          "Other explanations have not been excluded.",
+          "Uncertainty about an effect does not establish its absence.",
+          "The observation does not guarantee individual future results."
+        ],
+        "hint": "Keep the descriptive finding separate from causal interpretation.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -3008,21 +3652,21 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-08-v2-q1",
+        "id": "critical-08-v3-q1",
         "section": 0,
         "concept": "Risk",
         "question": "Two people estimate the same rain probability but choose differently about umbrellas. Why might both choices be reasonable?",
         "options": [
-          "At least one person's estimate of the probability of rain must be mistaken.",
-          "Each person must face a different objective probability of the same event.",
-          "The decisions are rational only if the expected consequences are identical.",
-          "They face different consequences if it rains."
+          "At least one estimate of rain probability is inaccurate.",
+          "The two people face different probabilities of rain.",
+          "Both people attach the same value to avoiding rain.",
+          "The consequences of rain differ for the two people."
         ],
         "answer": 3,
         "feedback": [
-          "Different actions need not reflect different factual estimates.",
-          "The example stipulates equal probability judgments.",
-          "Consequences are central to evaluating risk.",
+          "Different actions need not reflect different probabilities.",
+          "The case stipulates equal probability judgments.",
+          "Equal stakes alone do not explain their different choices.",
           "Different stakes can justify different actions despite shared evidence."
         ],
         "hint": "Separate likelihood from what is at stake.",
@@ -3031,7 +3675,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-08-v2-q2",
+        "id": "critical-08-v3-q2",
         "section": 1,
         "concept": "Base rates",
         "question": "In the screening example, 9 documents with errors and 99 error-free documents are flagged. What fraction of flags contain errors?",
@@ -3043,9 +3687,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "answer": 0,
         "feedback": [
-          "The denominator is all flagged documents.",
-          "This is the fraction of erroneous documents flagged.",
-          "This is the false-positive fraction among error-free documents.",
+          "There are 108 flags, including nine true positives.",
+          "This conditions on erroneous documents rather than flags.",
+          "This conditions on error-free documents.",
           "This is the overall flag rate."
         ],
         "hint": "Identify the group on which the probability is conditioned.",
@@ -3054,7 +3698,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-08-v2-q3",
+        "id": "critical-08-v3-q3",
         "section": 2,
         "concept": "Expected value",
         "question": "An option offers a 50 percent chance of 10 units and otherwise zero. What is its expected value under that measure?",
@@ -3066,10 +3710,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "answer": 1,
         "feedback": [
-          "Ten is the favorable outcome, not the probability-weighted value.",
-          "One half times ten plus one half times zero equals five.",
-          "Four is the alternative described in the chapter.",
-          "Zero is one possible outcome rather than the expected value."
+          "This is the favorable outcome, not the weighted average.",
+          "Half of ten plus half of zero equals five.",
+          "This is the guaranteed alternative.",
+          "This is the unfavorable outcome."
         ],
         "hint": "Weight each outcome by its probability.",
         "difficulty": "intermediate",
@@ -3077,22 +3721,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-08-v2-q4",
+        "id": "critical-08-v3-q4",
         "section": 2,
         "concept": "Uncertainty",
         "question": "A precise probability is reported despite poorly understood assumptions. What is the best next step?",
         "options": [
-          "Accept the number because a precise estimate reflects careful measurement.",
-          "Abandon numerical models in favor of judgments expressed in ordinary language.",
-          "Examine the assumptions and qualify the estimate.",
-          "Adjust the estimate toward the outcome that seems most plausible intuitively."
+          "Accept the estimate because it is precise.",
+          "Replace the estimate with a qualitative judgment.",
+          "Examine the assumptions and acknowledge uncertainty in the estimate.",
+          "Adjust the estimate toward the intuitively likely result."
         ],
         "answer": 2,
         "feedback": [
-          "Precision and accuracy can diverge.",
-          "Quantitative reasoning can remain useful under stated assumptions.",
-          "The estimate's warrant depends on the model and evidence.",
-          "Reassurance does not justify changing a probability."
+          "Numerical precision does not establish warrant.",
+          "A quantitative model may be useful if properly qualified.",
+          "The quality of the estimate depends on its evidential basis.",
+          "Intuition needs a defensible relation to the evidence."
         ],
         "hint": "Ask what supports the number rather than how exact it looks.",
         "difficulty": "intermediate",
@@ -3192,6 +3836,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-08-v2-q1",
+        "section": 0,
+        "concept": "Risk",
+        "question": "Two people estimate the same rain probability but choose differently about umbrellas. Why might both choices be reasonable?",
+        "options": [
+          "At least one person's estimate of the probability of rain must be mistaken.",
+          "Each person must face a different objective probability of the same event.",
+          "The decisions are rational only if the expected consequences are identical.",
+          "They face different consequences if it rains."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Different actions need not reflect different factual estimates.",
+          "The example stipulates equal probability judgments.",
+          "Consequences are central to evaluating risk.",
+          "Different stakes can justify different actions despite shared evidence."
+        ],
+        "hint": "Separate likelihood from what is at stake.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v2-q2",
+        "section": 1,
+        "concept": "Base rates",
+        "question": "In the screening example, 9 documents with errors and 99 error-free documents are flagged. What fraction of flags contain errors?",
+        "options": [
+          "9 out of 108.",
+          "9 out of 10.",
+          "99 out of 990.",
+          "108 out of 1,000."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The denominator is all flagged documents.",
+          "This is the fraction of erroneous documents flagged.",
+          "This is the false-positive fraction among error-free documents.",
+          "This is the overall flag rate."
+        ],
+        "hint": "Identify the group on which the probability is conditioned.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v2-q3",
+        "section": 2,
+        "concept": "Expected value",
+        "question": "An option offers a 50 percent chance of 10 units and otherwise zero. What is its expected value under that measure?",
+        "options": [
+          "Ten units.",
+          "Five units.",
+          "Four units.",
+          "Zero units."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Ten is the favorable outcome, not the probability-weighted value.",
+          "One half times ten plus one half times zero equals five.",
+          "Four is the alternative described in the chapter.",
+          "Zero is one possible outcome rather than the expected value."
+        ],
+        "hint": "Weight each outcome by its probability.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v2-q4",
+        "section": 2,
+        "concept": "Uncertainty",
+        "question": "A precise probability is reported despite poorly understood assumptions. What is the best next step?",
+        "options": [
+          "Accept the number because a precise estimate reflects careful measurement.",
+          "Abandon numerical models in favor of judgments expressed in ordinary language.",
+          "Examine the assumptions and qualify the estimate.",
+          "Adjust the estimate toward the outcome that seems most plausible intuitively."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Precision and accuracy can diverge.",
+          "Quantitative reasoning can remain useful under stated assumptions.",
+          "The estimate's warrant depends on the model and evidence.",
+          "Reassurance does not justify changing a probability."
+        ],
+        "hint": "Ask what supports the number rather than how exact it looks.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -3265,22 +4001,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-09-v2-q1",
+        "id": "critical-09-v3-q1",
         "section": 0,
         "concept": "Implicature",
         "question": "A reference says a candidate is punctual when asked about qualifications. What is a reasonable interpretation?",
         "options": [
-          "The literal meaning of the reply establishes that the candidate is unqualified.",
-          "It may convey a reservation without asserting it.",
-          "The word punctual has no determinate meaning in an employment context.",
-          "The reply logically excludes every other qualification the candidate might possess."
+          "The reply entails that the candidate is unqualified.",
+          "It may convey a reservation without asserting one.",
+          "The word punctual has become ambiguous.",
+          "The reply establishes that punctuality is the relevant criterion."
         ],
         "answer": 1,
         "feedback": [
           "The literal statement does not entail a lack of competence.",
-          "Context may support a further pragmatic inference.",
-          "The statement has ordinary literal content.",
-          "A conversational inference is not a definition."
+          "Context may support a pragmatic inference beyond the words.",
+          "The example does not require ambiguity of literal meaning.",
+          "The statement does not establish a standard for qualifications."
         ],
         "hint": "Distinguish what is asserted from what is suggested.",
         "difficulty": "foundational",
@@ -3288,22 +4024,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-09-v2-q2",
+        "id": "critical-09-v3-q2",
         "section": 1,
         "concept": "Framing",
         "question": "The same procedure has 90 successes and 10 failures in 100 cases. What differs between emphasizing successes and failures?",
         "options": [
-          "The population to which the numerical information refers.",
-          "The number of participants meeting the stipulated definition of success.",
-          "Which outcome is emphasized.",
-          "The arithmetic relationship between the two descriptions of the results."
+          "The population to which the numbers refer.",
+          "The number of participants who succeeded.",
+          "The aspect of the outcome made salient.",
+          "The numerical relation between success and failure."
         ],
         "answer": 2,
         "feedback": [
           "The population is unchanged.",
-          "The numerical facts remain the same.",
-          "The presentation directs attention toward different aspects.",
-          "Both descriptions express equivalent information."
+          "The numerical facts remain identical.",
+          "Presentation directs attention toward different aspects.",
+          "Both descriptions express the same arithmetic relationship."
         ],
         "hint": "Distinguish informational content from emphasis.",
         "difficulty": "foundational",
@@ -3311,22 +4047,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-09-v2-q3",
+        "id": "critical-09-v3-q3",
         "section": 1,
         "concept": "Equivocation",
         "question": "An argument switches between freedom from coercion and freedom as effective capacity. What must be established?",
         "options": [
-          "That both uses of freedom lack any sufficiently precise meaning.",
-          "That the conclusion follows from a widely accepted political conception of freedom.",
-          "That the speaker sincerely endorses both conceptions as worthwhile ideals.",
-          "A warranted connection between the meanings."
+          "That the two meanings are individually precise.",
+          "That one conception is more politically popular.",
+          "That the speaker sincerely endorses both conceptions.",
+          "That the inference has a justified connection between the meanings."
         ],
         "answer": 3,
         "feedback": [
-          "Multiple meanings do not make an expression meaningless.",
-          "Popularity does not repair the shift.",
-          "Sincerity does not establish the inference.",
-          "The argument must justify the transition rather than quietly assume equivalence."
+          "Precision alone does not license a shift between meanings.",
+          "Popularity does not repair the inference.",
+          "Sincerity is not inferential support.",
+          "The argument must justify the transition rather than assume equivalence."
         ],
         "hint": "Track the term's meaning at each step.",
         "difficulty": "intermediate",
@@ -3334,22 +4070,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-09-v2-q4",
+        "id": "critical-09-v3-q4",
         "section": 2,
         "concept": "Rhetoric",
         "question": "A description of suffering is used in a moral argument. When is it relevant?",
         "options": [
-          "When the suffering bears on the moral issue.",
-          "Whenever the description produces a sufficiently powerful emotional response.",
-          "Only when the description makes the moral conclusion deductively certain.",
-          "Never, because emotional responses cannot coexist with philosophical reasons."
+          "When the suffering bears on the interests or obligations under evaluation.",
+          "When the description elicits the strongest reaction.",
+          "When the description guarantees the moral conclusion.",
+          "When the audience has no prior emotional response."
         ],
         "answer": 0,
         "feedback": [
           "The experience can be a morally relevant consideration.",
           "Intensity of feeling alone is not support.",
           "Moral arguments may involve relevant but nondecisive reasons.",
-          "Emotional attention can illuminate genuine reasons."
+          "Prior emotion does not determine the relevance of the suffering."
         ],
         "hint": "Consider whether the emotion directs attention to a relevant fact.",
         "difficulty": "intermediate",
@@ -3449,6 +4185,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-09-v2-q1",
+        "section": 0,
+        "concept": "Implicature",
+        "question": "A reference says a candidate is punctual when asked about qualifications. What is a reasonable interpretation?",
+        "options": [
+          "The literal meaning of the reply establishes that the candidate is unqualified.",
+          "It may convey a reservation without asserting it.",
+          "The word punctual has no determinate meaning in an employment context.",
+          "The reply logically excludes every other qualification the candidate might possess."
+        ],
+        "answer": 1,
+        "feedback": [
+          "The literal statement does not entail a lack of competence.",
+          "Context may support a further pragmatic inference.",
+          "The statement has ordinary literal content.",
+          "A conversational inference is not a definition."
+        ],
+        "hint": "Distinguish what is asserted from what is suggested.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v2-q2",
+        "section": 1,
+        "concept": "Framing",
+        "question": "The same procedure has 90 successes and 10 failures in 100 cases. What differs between emphasizing successes and failures?",
+        "options": [
+          "The population to which the numerical information refers.",
+          "The number of participants meeting the stipulated definition of success.",
+          "Which outcome is emphasized.",
+          "The arithmetic relationship between the two descriptions of the results."
+        ],
+        "answer": 2,
+        "feedback": [
+          "The population is unchanged.",
+          "The numerical facts remain the same.",
+          "The presentation directs attention toward different aspects.",
+          "Both descriptions express equivalent information."
+        ],
+        "hint": "Distinguish informational content from emphasis.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v2-q3",
+        "section": 1,
+        "concept": "Equivocation",
+        "question": "An argument switches between freedom from coercion and freedom as effective capacity. What must be established?",
+        "options": [
+          "That both uses of freedom lack any sufficiently precise meaning.",
+          "That the conclusion follows from a widely accepted political conception of freedom.",
+          "That the speaker sincerely endorses both conceptions as worthwhile ideals.",
+          "A warranted connection between the meanings."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Multiple meanings do not make an expression meaningless.",
+          "Popularity does not repair the shift.",
+          "Sincerity does not establish the inference.",
+          "The argument must justify the transition rather than quietly assume equivalence."
+        ],
+        "hint": "Track the term's meaning at each step.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v2-q4",
+        "section": 2,
+        "concept": "Rhetoric",
+        "question": "A description of suffering is used in a moral argument. When is it relevant?",
+        "options": [
+          "When the suffering bears on the moral issue.",
+          "Whenever the description produces a sufficiently powerful emotional response.",
+          "Only when the description makes the moral conclusion deductively certain.",
+          "Never, because emotional responses cannot coexist with philosophical reasons."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The experience can be a morally relevant consideration.",
+          "Intensity of feeling alone is not support.",
+          "Moral arguments may involve relevant but nondecisive reasons.",
+          "Emotional attention can illuminate genuine reasons."
+        ],
+        "hint": "Consider whether the emotion directs attention to a relevant fact.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -3522,22 +4350,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-10-v2-q1",
+        "id": "critical-10-v3-q1",
         "section": 0,
         "concept": "Expertise",
         "question": "Which consideration best supports trusting a person's report about an event?",
         "options": [
-          "The speaker has an impressive professional reputation outside the relevant field.",
-          "The speaker communicates the details with great fluency and confidence.",
-          "The speaker has access and a credible basis.",
-          "The speaker's assessment agrees closely with the recipient's expectations."
+          "The speaker's reputation in another profession.",
+          "The speaker's confidence and expressive fluency.",
+          "The speaker's relevant access and grounds for the claim.",
+          "The speaker's agreement with the recipient's expectations."
         ],
         "answer": 2,
         "feedback": [
-          "Prestige outside the relevant domain is insufficient.",
-          "Confidence can be mistaken.",
-          "Access and a credible basis are relevant to testimony.",
-          "Agreement with preferences does not establish reliability."
+          "Prestige outside the domain is not sufficient.",
+          "Confidence and fluency can accompany error.",
+          "These bear directly on the warrant of the testimony.",
+          "Agreement with expectations is not itself reliability."
         ],
         "hint": "Ask why the speaker is well placed to know.",
         "difficulty": "foundational",
@@ -3545,22 +4373,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-10-v2-q2",
+        "id": "critical-10-v3-q2",
         "section": 1,
         "concept": "Independence",
         "question": "Three reports all copy the same unverified claim. How should the apparent corroboration be evaluated?",
         "options": [
-          "As three observations independently confirming the same factual proposition.",
-          "As strong evidence that the original claim is factually incorrect.",
-          "As evidence that the original author knowingly fabricated the account.",
+          "As three independent observations of the event.",
+          "As evidence that the underlying claim is false.",
+          "As evidence that the original author acted dishonestly.",
           "As repetition of one unverified source."
         ],
         "answer": 3,
         "feedback": [
           "Copying does not create independent observations.",
-          "Dependence does not itself show falsity.",
-          "The source's intent has not been established.",
-          "Shared provenance limits the additional evidential support."
+          "Dependence does not establish falsity.",
+          "The author's intention is not established.",
+          "Shared provenance limits corroborative force."
         ],
         "hint": "Trace each report to its original basis.",
         "difficulty": "foundational",
@@ -3568,22 +4396,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-10-v2-q3",
+        "id": "critical-10-v3-q3",
         "section": 1,
         "concept": "Misinformation",
         "question": "A person unknowingly shares a false report. Which description best fits the stated facts?",
         "options": [
           "Misinformation.",
-          "Disinformation established by the report's falsity.",
-          "Reliable testimony on the basis of the person's sincere belief.",
-          "An independent corroboration of the original report."
+          "Disinformation.",
+          "Reliable testimony.",
+          "Independent corroboration."
         ],
         "answer": 0,
         "feedback": [
-          "The content is false and the stated intent is not deceptive.",
-          "Intentional deception is not established.",
-          "The report is false and the person's expertise is unspecified.",
-          "No verification or correction occurred."
+          "The report is false, and deception is not intended.",
+          "Deliberate deceptive intent is not established.",
+          "Sincerity does not make a false report reliable.",
+          "Sharing a report does not independently verify it."
         ],
         "hint": "Separate falsity from intention.",
         "difficulty": "intermediate",
@@ -3591,22 +4419,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-10-v2-q4",
+        "id": "critical-10-v3-q4",
         "section": 2,
         "concept": "Citations",
         "question": "A generated explanation cites an apparently scholarly article. What is the strongest next check?",
         "options": [
-          "Ask a second system whether the same reference can be reproduced.",
-          "Locate the article and check its actual support.",
-          "Count the references to assess the breadth of the apparent research.",
-          "Evaluate whether the prose resembles specialist academic writing."
+          "Ask a second system to reproduce the reference.",
+          "Locate the article and assess its support for the claim.",
+          "Count references across the explanation.",
+          "Assess the text against typical academic writing."
         ],
         "answer": 1,
         "feedback": [
-          "Another generated response may repeat the same error.",
-          "Checking existence and relevance verifies the citation's evidential role.",
-          "Quantity does not establish accuracy.",
-          "Fluency is not evidence of source validity."
+          "A second answer may repeat the same source error.",
+          "Existence and relevance are directly checked.",
+          "Reference count does not establish accuracy.",
+          "Style is not evidence of citation validity."
         ],
         "hint": "Distinguish citation format from genuine support.",
         "difficulty": "intermediate",
@@ -3706,6 +4534,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-10-v2-q1",
+        "section": 0,
+        "concept": "Expertise",
+        "question": "Which consideration best supports trusting a person's report about an event?",
+        "options": [
+          "The speaker has an impressive professional reputation outside the relevant field.",
+          "The speaker communicates the details with great fluency and confidence.",
+          "The speaker has access and a credible basis.",
+          "The speaker's assessment agrees closely with the recipient's expectations."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Prestige outside the relevant domain is insufficient.",
+          "Confidence can be mistaken.",
+          "Access and a credible basis are relevant to testimony.",
+          "Agreement with preferences does not establish reliability."
+        ],
+        "hint": "Ask why the speaker is well placed to know.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v2-q2",
+        "section": 1,
+        "concept": "Independence",
+        "question": "Three reports all copy the same unverified claim. How should the apparent corroboration be evaluated?",
+        "options": [
+          "As three observations independently confirming the same factual proposition.",
+          "As strong evidence that the original claim is factually incorrect.",
+          "As evidence that the original author knowingly fabricated the account.",
+          "As repetition of one unverified source."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Copying does not create independent observations.",
+          "Dependence does not itself show falsity.",
+          "The source's intent has not been established.",
+          "Shared provenance limits the additional evidential support."
+        ],
+        "hint": "Trace each report to its original basis.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v2-q3",
+        "section": 1,
+        "concept": "Misinformation",
+        "question": "A person unknowingly shares a false report. Which description best fits the stated facts?",
+        "options": [
+          "Misinformation.",
+          "Disinformation established by the report's falsity.",
+          "Reliable testimony on the basis of the person's sincere belief.",
+          "An independent corroboration of the original report."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The content is false and the stated intent is not deceptive.",
+          "Intentional deception is not established.",
+          "The report is false and the person's expertise is unspecified.",
+          "No verification or correction occurred."
+        ],
+        "hint": "Separate falsity from intention.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v2-q4",
+        "section": 2,
+        "concept": "Citations",
+        "question": "A generated explanation cites an apparently scholarly article. What is the strongest next check?",
+        "options": [
+          "Ask a second system whether the same reference can be reproduced.",
+          "Locate the article and check its actual support.",
+          "Count the references to assess the breadth of the apparent research.",
+          "Evaluate whether the prose resembles specialist academic writing."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Another generated response may repeat the same error.",
+          "Checking existence and relevance verifies the citation's evidential role.",
+          "Quantity does not establish accuracy.",
+          "Fluency is not evidence of source validity."
+        ],
+        "hint": "Distinguish citation format from genuine support.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -3779,22 +4699,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-11-v2-q1",
+        "id": "critical-11-v3-q1",
         "section": 0,
         "concept": "Higher-order evidence",
         "question": "A competent colleague reaches a different total using the same bill. What does the disagreement immediately give you reason to do?",
         "options": [
-          "Conclude that both totals are equally correct interpretations of the bill.",
-          "Assume your original calculation is false because someone disagrees with it.",
-          "Treat the midpoint between the totals as the most reliable conclusion.",
-          "Recheck how you evaluated the bill."
+          "Treat both totals as equally correct.",
+          "Conclude that your original total is false.",
+          "Average the two totals to resolve the issue.",
+          "Reexamine whether you evaluated the bill correctly."
         ],
         "answer": 3,
         "feedback": [
-          "The differing totals cannot both be correct for the same bill.",
-          "The disagreement does not yet identify which person erred.",
-          "Averaging does not resolve a calculation error.",
-          "The contrary judgment can bear on the reliability of one's assessment."
+          "Different totals cannot both be correct for the same bill.",
+          "The disagreement does not establish who erred.",
+          "A midpoint does not establish the arithmetic.",
+          "Disagreement is a reason to check one's handling of the evidence."
         ],
         "hint": "Consider what the disagreement shows before the error is located.",
         "difficulty": "foundational",
@@ -3802,22 +4722,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-11-v2-q2",
+        "id": "critical-11-v3-q2",
         "section": 1,
         "concept": "Peerhood",
         "question": "Which circumstance matters most to whether a person is an epistemic peer on a specific question?",
         "options": [
-          "Comparable evidence and competence.",
-          "Affiliation with the same professional or academic organization.",
-          "Similar levels of confidence in the competing judgments.",
-          "A shared interest in arriving at a particular practical outcome."
+          "Comparable evidence and relevant competence.",
+          "Affiliation with the same institution.",
+          "Equal confidence in competing judgments.",
+          "Shared interests in a particular outcome."
         ],
         "answer": 0,
         "feedback": [
-          "Peerhood concerns the person's epistemic position on the issue.",
+          "Peerhood concerns the person's epistemic position on the question.",
           "Shared affiliation need not imply comparable competence.",
           "Confidence does not establish equal grounds.",
-          "Shared interests do not establish access to evidence."
+          "Shared interests do not establish relevant access."
         ],
         "hint": "Focus on the person's position to assess this question.",
         "difficulty": "foundational",
@@ -3825,22 +4745,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-11-v2-q3",
+        "id": "critical-11-v3-q3",
         "section": 1,
         "concept": "Compromise",
         "question": "One person calculates ten and another twenty. Is fifteen established by the disagreement alone?",
         "options": [
-          "Yes, because choosing a midpoint gives equal weight to both judgments.",
-          "No, averaging does not establish the sum.",
-          "Yes, because both people sincerely believe their calculations are accurate.",
-          "No, because even a competent disagreement is irrelevant to calculation."
+          "Yes, because choosing a midpoint is impartial.",
+          "No, because compromise does not supply evidence for the sum.",
+          "Yes, because both people sincerely believe their results.",
+          "No, because disagreement cannot matter to calculation."
         ],
         "answer": 1,
         "feedback": [
-          "An impartial procedure is not a calculation.",
-          "The correct result depends on the arithmetic, not averaging judgments.",
-          "Sincerity does not validate the result.",
-          "Discussion can reveal where the calculation failed."
+          "Impartiality does not determine a mathematical sum.",
+          "The correct result depends on the calculation.",
+          "Sincerity does not establish either total.",
+          "Disagreement can reveal possible mistakes."
         ],
         "hint": "Ask what grounds the proposed third answer.",
         "difficulty": "intermediate",
@@ -3848,22 +4768,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-11-v2-q4",
+        "id": "critical-11-v3-q4",
         "section": 2,
         "concept": "Mill",
         "question": "Why might confronting objections matter even if one's belief is true?",
         "options": [
-          "It establishes that every opposing position deserves equal confidence.",
-          "It makes further examination of the evidence unnecessary.",
-          "It can clarify the belief's grounds.",
-          "It demonstrates that the original belief was false before the objection."
+          "It makes competing positions equally credible.",
+          "It removes the need to examine evidence.",
+          "It can clarify the grounds of a belief already held.",
+          "It demonstrates that the original belief was false."
         ],
         "answer": 2,
         "feedback": [
-          "Competing propositions need not both be true.",
-          "Objections invite closer examination of evidence.",
-          "A true belief can be held without understanding why it is true.",
-          "Improved understanding is compatible with the original belief being true."
+          "Competing positions need not deserve equal confidence.",
+          "Objections invite closer examination.",
+          "A true belief can be held without understanding its reasons.",
+          "Improved understanding is compatible with prior truth."
         ],
         "hint": "Distinguish holding a true opinion from understanding its reasons.",
         "difficulty": "intermediate",
@@ -3963,6 +4883,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "intermediate",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-11-v2-q1",
+        "section": 0,
+        "concept": "Higher-order evidence",
+        "question": "A competent colleague reaches a different total using the same bill. What does the disagreement immediately give you reason to do?",
+        "options": [
+          "Conclude that both totals are equally correct interpretations of the bill.",
+          "Assume your original calculation is false because someone disagrees with it.",
+          "Treat the midpoint between the totals as the most reliable conclusion.",
+          "Recheck how you evaluated the bill."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The differing totals cannot both be correct for the same bill.",
+          "The disagreement does not yet identify which person erred.",
+          "Averaging does not resolve a calculation error.",
+          "The contrary judgment can bear on the reliability of one's assessment."
+        ],
+        "hint": "Consider what the disagreement shows before the error is located.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v2-q2",
+        "section": 1,
+        "concept": "Peerhood",
+        "question": "Which circumstance matters most to whether a person is an epistemic peer on a specific question?",
+        "options": [
+          "Comparable evidence and competence.",
+          "Affiliation with the same professional or academic organization.",
+          "Similar levels of confidence in the competing judgments.",
+          "A shared interest in arriving at a particular practical outcome."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Peerhood concerns the person's epistemic position on the issue.",
+          "Shared affiliation need not imply comparable competence.",
+          "Confidence does not establish equal grounds.",
+          "Shared interests do not establish access to evidence."
+        ],
+        "hint": "Focus on the person's position to assess this question.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v2-q3",
+        "section": 1,
+        "concept": "Compromise",
+        "question": "One person calculates ten and another twenty. Is fifteen established by the disagreement alone?",
+        "options": [
+          "Yes, because choosing a midpoint gives equal weight to both judgments.",
+          "No, averaging does not establish the sum.",
+          "Yes, because both people sincerely believe their calculations are accurate.",
+          "No, because even a competent disagreement is irrelevant to calculation."
+        ],
+        "answer": 1,
+        "feedback": [
+          "An impartial procedure is not a calculation.",
+          "The correct result depends on the arithmetic, not averaging judgments.",
+          "Sincerity does not validate the result.",
+          "Discussion can reveal where the calculation failed."
+        ],
+        "hint": "Ask what grounds the proposed third answer.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v2-q4",
+        "section": 2,
+        "concept": "Mill",
+        "question": "Why might confronting objections matter even if one's belief is true?",
+        "options": [
+          "It establishes that every opposing position deserves equal confidence.",
+          "It makes further examination of the evidence unnecessary.",
+          "It can clarify the belief's grounds.",
+          "It demonstrates that the original belief was false before the objection."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Competing propositions need not both be true.",
+          "Objections invite closer examination of evidence.",
+          "A true belief can be held without understanding why it is true.",
+          "Improved understanding is compatible with the original belief being true."
+        ],
+        "hint": "Distinguish holding a true opinion from understanding its reasons.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "visuals": [],
@@ -4038,22 +5050,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "checks": [
       {
-        "id": "critical-12-v2-q1",
+        "id": "critical-12-v3-q1",
         "section": 0,
         "concept": "Kinds of question",
         "question": "Which question is primarily normative in evaluating a public-service policy?",
         "options": [
-          "How many residents have accessed the service during the current year?",
+          "How many residents currently use the service?",
           "Which distribution of benefits and burdens is just?",
-          "What was the observed effect of the policy in the preceding year?",
-          "Which data did the authors omit from their published report?"
+          "What was the measured effect last year?",
+          "Which data were omitted from the report?"
         ],
         "answer": 1,
         "feedback": [
-          "This asks for a descriptive count.",
-          "The question concerns the standards of justice.",
-          "This asks for a historical empirical result.",
-          "This asks about evidence and method."
+          "This requests a descriptive count.",
+          "This asks for a normative standard.",
+          "This asks for an empirical result.",
+          "This concerns evidence and method."
         ],
         "hint": "Identify the question about what ought to matter.",
         "difficulty": "foundational",
@@ -4061,22 +5073,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-12-v2-q2",
+        "id": "critical-12-v3-q2",
         "section": 1,
         "concept": "Prediction and intervention",
         "question": "A tool predicts which patrons currently receive help. What further evidence is needed to show the tool improves access?",
         "options": [
-          "A larger collection of predictions about which patrons currently receive assistance.",
-          "Evidence that the model has a sophisticated and computationally efficient design.",
-          "Evidence of deployment effects against alternatives.",
-          "Confirmation that the model expresses its predictions using consistent numerical scores."
+          "More predictions about patrons already receiving help.",
+          "A demonstration of the model's technical efficiency.",
+          "Evidence about deployment effects compared with alternatives.",
+          "A consistent numerical scale for all model outputs."
         ],
         "answer": 2,
         "feedback": [
-          "Additional predictions do not establish an intervention's effect.",
-          "Design elegance is not evidence of improved access.",
-          "A relevant comparison can address the causal claim.",
-          "Numerical output is not evidence of beneficial consequences."
+          "Predictions do not establish the intervention's effect.",
+          "Efficiency is not evidence of improved access.",
+          "The comparison addresses the causal claim.",
+          "Numerical consistency is not evidence of beneficial effects."
         ],
         "hint": "Separate predicting a pattern from changing the pattern.",
         "difficulty": "foundational",
@@ -4084,22 +5096,22 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-12-v2-q3",
+        "id": "critical-12-v3-q3",
         "section": 1,
         "concept": "Ethical judgment",
         "question": "An intervention increases total benefit but concentrates avoidable burdens on one group. What remains open?",
         "options": [
-          "Whether the magnitude of the total benefit can be represented numerically.",
-          "Whether the benefits would give anyone a reason to consider the policy desirable.",
-          "Whether the reported distribution is part of the description of the outcome.",
-          "Whether the distribution is morally acceptable."
+          "Whether total benefit can be measured numerically.",
+          "Whether the intervention provides any benefit.",
+          "Whether the burdens were part of the observed outcome.",
+          "Whether the distribution of benefits and burdens is morally acceptable."
         ],
         "answer": 3,
         "feedback": [
-          "The issue is not merely the ability to calculate a total.",
-          "Benefits can matter even when distribution is disputed.",
-          "The distribution is stipulated in the case.",
-          "A normative judgment requires considering fairness as well as total benefit."
+          "The question concerns moral evaluation, not only measurement.",
+          "Increased benefit is stipulated.",
+          "The example stipulates their concentration.",
+          "This requires a further normative assessment."
         ],
         "hint": "Distinguish aggregate benefit from its distribution.",
         "difficulty": "intermediate",
@@ -4107,21 +5119,21 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": false
       },
       {
-        "id": "critical-12-v2-q4",
+        "id": "critical-12-v3-q4",
         "section": 2,
         "concept": "Action under uncertainty",
         "question": "A limited reversible trial is chosen because evidence is promising but incomplete. What does the choice establish?",
         "options": [
-          "A decision can be justified without certainty.",
-          "The favorable outcomes predicted before the trial are guaranteed to occur.",
-          "The reversibility of the trial makes every possible harm insignificant.",
-          "Choosing the trial settles the question and removes the need for further evaluation."
+          "A decision can be justified without certainty of the outcome.",
+          "The anticipated benefits are guaranteed to occur.",
+          "Reversibility establishes that potential harms are insignificant.",
+          "Further evaluation is unnecessary once a trial is chosen."
         ],
         "answer": 0,
         "feedback": [
-          "The decision can reflect evidence, stakes and safeguards without guaranteeing success.",
+          "The decision may reflect evidence, stakes and safeguards without guaranteeing success.",
           "Promising evidence leaves room for error.",
-          "The case requires evaluating harms rather than dismissing them.",
+          "Some harms may persist despite reversing the policy.",
           "The trial is intended to enable further evaluation."
         ],
         "hint": "Separate the justification of an action from knowledge of its outcome.",
@@ -4210,6 +5222,98 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "The anticipated benefits are guaranteed.",
           "Every possible harm is insignificant.",
           "Further evaluation is unnecessary."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The decision can reflect evidence, stakes and safeguards without guaranteeing success.",
+          "Promising evidence leaves room for error.",
+          "The case requires evaluating harms rather than dismissing them.",
+          "The trial is intended to enable further evaluation."
+        ],
+        "hint": "Separate the justification of an action from knowledge of its outcome.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-12-v2-q1",
+        "section": 0,
+        "concept": "Kinds of question",
+        "question": "Which question is primarily normative in evaluating a public-service policy?",
+        "options": [
+          "How many residents have accessed the service during the current year?",
+          "Which distribution of benefits and burdens is just?",
+          "What was the observed effect of the policy in the preceding year?",
+          "Which data did the authors omit from their published report?"
+        ],
+        "answer": 1,
+        "feedback": [
+          "This asks for a descriptive count.",
+          "The question concerns the standards of justice.",
+          "This asks for a historical empirical result.",
+          "This asks about evidence and method."
+        ],
+        "hint": "Identify the question about what ought to matter.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v2-q2",
+        "section": 1,
+        "concept": "Prediction and intervention",
+        "question": "A tool predicts which patrons currently receive help. What further evidence is needed to show the tool improves access?",
+        "options": [
+          "A larger collection of predictions about which patrons currently receive assistance.",
+          "Evidence that the model has a sophisticated and computationally efficient design.",
+          "Evidence of deployment effects against alternatives.",
+          "Confirmation that the model expresses its predictions using consistent numerical scores."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Additional predictions do not establish an intervention's effect.",
+          "Design elegance is not evidence of improved access.",
+          "A relevant comparison can address the causal claim.",
+          "Numerical output is not evidence of beneficial consequences."
+        ],
+        "hint": "Separate predicting a pattern from changing the pattern.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v2-q3",
+        "section": 1,
+        "concept": "Ethical judgment",
+        "question": "An intervention increases total benefit but concentrates avoidable burdens on one group. What remains open?",
+        "options": [
+          "Whether the magnitude of the total benefit can be represented numerically.",
+          "Whether the benefits would give anyone a reason to consider the policy desirable.",
+          "Whether the reported distribution is part of the description of the outcome.",
+          "Whether the distribution is morally acceptable."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The issue is not merely the ability to calculate a total.",
+          "Benefits can matter even when distribution is disputed.",
+          "The distribution is stipulated in the case.",
+          "A normative judgment requires considering fairness as well as total benefit."
+        ],
+        "hint": "Distinguish aggregate benefit from its distribution.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v2-q4",
+        "section": 2,
+        "concept": "Action under uncertainty",
+        "question": "A limited reversible trial is chosen because evidence is promising but incomplete. What does the choice establish?",
+        "options": [
+          "A decision can be justified without certainty.",
+          "The favorable outcomes predicted before the trial are guaranteed to occur.",
+          "The reversibility of the trial makes every possible harm insignificant.",
+          "Choosing the trial settles the question and removes the need for further evaluation."
         ],
         "answer": 0,
         "feedback": [
