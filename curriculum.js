@@ -283,6 +283,14 @@ window.PHILOSOPHY_VOLUMES = [
           "critical-11",
           "critical-12"
         ]
+      },
+      {
+        "title": "Applied logic and argument analysis",
+        "chapters": [
+          "critical-13",
+          "critical-14",
+          "critical-15"
+        ]
       }
     ]
   }
