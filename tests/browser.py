@@ -44,7 +44,7 @@ def run(base, browser):
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     expect(page.get_by_role("link", name="Continue Arguments, Reasons and Justification")).to_be_visible()
     manifest = page.evaluate("window.PHILOSOPHY_VOLUMES")
-    assert len(manifest) == 7
+    assert len(manifest) == 8
     routes = set()
     for volume in manifest:
         go(page, base, "book-" + volume["id"], volume["title"])
@@ -129,9 +129,19 @@ def run(base, browser):
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     for viewport in [{"width": 320, "height": 720}, {"width": 390, "height": 844}]:
         page.set_viewport_size(viewport)
+        go(page, base, "adv-logic-05/continuous", "Nonclassical consequence")
+        page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        before_menu = page.evaluate("window.scrollY")
         page.get_by_role("button", name="Contents").click()
         expect(page.get_by_role("navigation", name="Book chapters")).to_be_visible()
-        page.get_by_role("button", name="Contents").click()
+        assert page.evaluate("document.documentElement.classList.contains('contents-lock')")
+        assert page.evaluate("document.querySelector('.reading-column').inert")
+        assert page.evaluate("window.scrollY") == before_menu
+        page.keyboard.press("Tab")
+        assert page.evaluate("document.querySelector('#sidebar').contains(document.activeElement)")
+        page.keyboard.press("Escape")
+        assert page.evaluate("!document.documentElement.classList.contains('contents-lock')")
+        assert page.evaluate("(y) => Math.abs(window.scrollY - y) < 2", before_menu)
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), page.url
         go(page, base, "adv-logic-05/continuous", "Nonclassical consequence")
         expect(page.get_by_role("table", name="Countervaluation to explosion in LP")).to_be_visible()
