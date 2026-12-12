@@ -1,6 +1,6 @@
 # Philosophy Mastery
 
-[Open Philosophy Mastery](https://noumena000.github.io/Philosophy-Mastery/). This development edition is a seven-volume textbook library for advanced independent study, with optional foundational refreshers and untimed multiple-choice practice.
+[Open Philosophy Mastery](https://noumena000.github.io/Philosophy-Mastery/). [Critical Thinking and Rational Inquiry](https://noumena000.github.io/Philosophy-Mastery/#book-critical-thinking) is recommended directly after Foundations; its published volume number is VIII to preserve existing numbering. This development edition is an eight-volume textbook library for advanced independent study, with optional foundational refreshers and untimed multiple-choice practice.
 
 - [Version 1.0 coverage and completion audit](COMPLETION.md)
 - [Curriculum manifest](curriculum.js) defines the published chapter order and stable IDs.
@@ -28,7 +28,7 @@ Chapters include small interactive components (argument maps, sorting tasks, the
 
 ## Editions
 
-The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for all seven volumes. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
+The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for the seven previously published volumes. Volume VIII, Critical Thinking and Rational Inquiry, is an initial online and standalone HTML development edition; packaged PDF and EPUB editions remain pending. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
 
 ```sh
 python -m playwright install chromium
