@@ -1,4 +1,18 @@
-# Library audit: textbook or encyclopedia? · December 11, 2026
+# Current assembled audit · December 12, 2026
+
+This leading section supersedes the historical inventory below. It is generated from the current assembled reader data after the Version 2.0 editorial overlay.
+
+- 72 chapters across 8 volumes; approximately 113,223 instructional words.
+- 36 chapters remain under 1,000 words; 52 remain under 1,500 words.
+- 37 chapters have a chapter summary; 25 have textbook notes; all 72 have primary-reading metadata and references.
+- Critical Thinking Chapters 13–15 now contain expanded translation, conditional, quantifier, assumption and countermodel prose, summaries and notes, but remain shorter than the benchmark chapters and require a second scholarly pass.
+- Logic Chapters 3–7 now contain expanded explanations, worked examples, summaries and notes. Chapters 4–5 remain especially compressed and require further reconstruction.
+- Foundations Chapters 8–12 now have summaries and optional notes. Their assessment banks have not yet been replaced.
+- No independent scholarly review, learner study, or complete browser/device verification has been performed for this editorial overlay.
+
+The remaining table is retained as historical evidence from the December 11 audit and should not be read as the current count.
+
+# Historical library audit: textbook or encyclopedia? · December 11, 2026
 
 Status: internal editorial audit, generated from the repository data by a script (not by reading every chapter in full). Not an independent review.
 
