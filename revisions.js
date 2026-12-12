@@ -1155,7 +1155,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     "title": "What Does It Mean to Think Critically?",
     "objectives": [
       "Distinguish critical thinking from habitual disagreement",
-      "Explain the relationship between intellectual autonomy and rational correction"
+      "Explain the relationship between intellectual autonomy and rational correction",
+      "Explain how Socratic examination and reflective inquiry expose assumptions",
+      "Distinguish intellectual virtues from indiscriminate skepticism"
     ],
     "sections": [
       [
@@ -1163,7 +1165,20 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Consider two people who disagree about whether a particular educational policy is worth adopting. Both are intelligent, both have read extensively, and both can offer reasons for their positions. Yet one seeks only evidence that will strengthen a position already adopted, while the other is willing to discover that the position is mistaken. What separates these two people is not necessarily their knowledge or their intelligence. It is the purpose for which they employ their intelligence.",
           "Critical thinking is the disciplined examination of beliefs, reasons and judgments in light of standards that make them answerable to correction. The word critical does not mean hostile. A person can think critically about a proposal and ultimately conclude that it is excellent. Likewise, a person who rejects every proposed explanation is not necessarily thinking critically. Indiscriminate distrust can be as unreflective as indiscriminate acceptance.",
-          "Socrates' description of his inquiry in Plato's Apology gives this distinction a historical depth. The difficulty with those who claim wisdom is not simply that they possess false beliefs. It is that they may lack awareness of the limits of their understanding. The inquiry turns toward one's own convictions as much as toward the convictions of others."
+          "Socrates' description of his inquiry in Plato's Apology gives this distinction a historical depth. The difficulty with those who claim wisdom is not simply that they possess false beliefs. It is that they may lack awareness of the limits of their understanding. The inquiry turns toward one's own convictions as much as toward the convictions of others.",
+          "Imagine that the policy in question is a requirement that every university student complete an examination without access to notes. One instructor defends the requirement because examinations should demonstrate independent knowledge; another objects that professionals routinely consult reference materials. Neither consideration settles the matter. We first need to distinguish the purpose of the examination from the means chosen to achieve it. If the purpose is to assess immediate recall, removing notes may be appropriate. If the purpose is to assess the ability to evaluate unfamiliar evidence, the same restriction may be less useful. A disagreement that initially appears to concern educational values may partly concern the meaning of competence.",
+          "This is why critical thinking often begins before the evaluation of evidence. We must identify the question to which the evidence is supposed to provide an answer. A study showing that students remember more facts after closed-book examinations would bear on one question, but it would not by itself establish that those examinations produce better professional judgment. The study could be accurate and the inference drawn from it mistaken. Reasoning well requires attention to the relationship between a claim and the grounds offered for it.",
+          "There is also a distinction between the origin of a belief and its justification. I might first believe a mathematical proposition because a teacher told me it was true, and later understand a proof of it. The historical explanation of how I acquired the belief differs from the reasons that now warrant it. Conversely, discovering that a belief originated in a prejudice gives us reason to investigate its grounds, but does not by itself demonstrate that the proposition is false. We must still examine what supports it.",
+          "One way of recognizing inquiry is to ask what would count against a judgment. This does not mean that every philosophical claim must be refutable by a single observation. A moral principle, for example, might be challenged by a counterexample, an internal inconsistency or a conflict with another well-supported principle. Different questions call for different forms of criticism. What matters is that the thinker can distinguish a genuine difficulty from a mere expression of opposition."
+        ]
+      ],
+      [
+        "Socrates and the discovery of ignorance",
+        [
+          "In Plato's Apology, Socrates recounts how an oracle at Delphi declared that no one was wiser than he was. The report puzzled him because he did not regard himself as possessing wisdom. His response was not simply to accept the declaration or dismiss it. He sought to understand it by examining people reputed to be wise. In the account at 20e–23b, he describes encounters with politicians, poets and craftsmen. His treatment of the craftsmen is particularly instructive: he recognizes that they possess knowledge he lacks, while questioning the movement from competence in a particular craft to claims of wisdom in other matters.",
+          "The distinction remains familiar. Someone may be an excellent engineer without possessing special insight into the moral permissibility of a technology. Likewise, a philosopher's training in argumentation does not establish competence in interpreting a medical scan. The Socratic problem is not expertise itself, but the failure to recognize its boundaries. A person may know a great deal and nevertheless misunderstand what that knowledge entitles them to conclude.",
+          "Consider how a Socratic conversation might proceed when someone claims that fairness requires treating everyone identically. We could ask whether a fair examination should provide identical conditions to a student who cannot see the printed questions. If the speaker accepts a reasonable accommodation, the original formulation may require revision. Perhaps fairness requires equal consideration rather than identical treatment. The example is not a proof of a complete theory of justice. It shows how examining a particular case can reveal a distinction hidden by a familiar generalization.",
+          "This practice is sometimes called the elenchus, a method of examination in which questions expose tensions among a person's commitments. It is not identical to all philosophical inquiry, and identifying an inconsistency does not tell us automatically which commitment to abandon. Its value lies in making the difficulty visible. A successful exchange can leave both participants with a better question even when neither has a final answer."
         ]
       ],
       [
@@ -1171,7 +1186,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "It is tempting to understand intellectual autonomy as the refusal to accept anyone else's judgment. But almost everything we know about distant places, history and specialized sciences depends upon others. A person who insisted on verifying every astronomical observation personally would possess much less justified knowledge, not necessarily more.",
           "Autonomy is better understood as the responsible exercise of judgment. We can have good reasons for trusting an expert without possessing that expert's abilities. What matters is whether the trust is appropriate to the claim, whether there are relevant counterindications, and whether we remain able to revise it. An independent thinker need not be an intellectually isolated person.",
-          "John Dewey's account of reflective thought emphasizes the movement from a difficulty toward inquiry into its conditions and possible resolution. A judgment is not improved simply by thinking about it for a longer time. It is improved by asking questions that bring relevant evidence and alternatives into view."
+          "John Dewey's account of reflective thought emphasizes the movement from a difficulty toward inquiry into its conditions and possible resolution. A judgment is not improved simply by thinking about it for a longer time. It is improved by asking questions that bring relevant evidence and alternatives into view.",
+          "Suppose a historian tells us that a manuscript was written in the seventeenth century. Most readers cannot independently date the paper or interpret every feature of the handwriting. They can nevertheless examine whether the historian works in the relevant field, whether the dating method is explained, and whether other investigators have raised substantial objections. The appropriate degree of scrutiny depends on the significance of the claim and the availability of further evidence. Intellectual autonomy does not require reproducing an entire discipline before learning from it.",
+          "The opposite mistake is to treat independence as a guarantee of accuracy. A person can construct an explanation entirely alone and be wrong. Independent judgment is valuable because it makes our commitments answerable to reasons we can examine, not because a belief becomes more reliable merely by being unusual. This is especially important when we encounter communities that regard disagreement with established knowledge as evidence of intellectual courage. Courage may be required to challenge an established view, but courage is not evidence that the challenge is correct.",
+          "In Democracy and Education, chapters 11 and 12, Dewey connects thinking with the difficulties encountered in experience. Consider a teacher whose students appear to understand a topic during discussion but repeatedly misunderstand it in unfamiliar cases. The teacher might initially attribute the problem to inadequate effort. Reflective inquiry begins when this explanation becomes a question rather than a settled answer. Perhaps the examples are too similar, or the assessment tests a skill that was never practiced. Trying a different example and examining the result can help distinguish these possibilities.",
+          "The point is not that every inquiry follows a fixed sequence. Rather, a difficulty can transform an ordinary habit into an object of examination. Where previously we acted on an assumption, we now consider its grounds and consequences. The ability to recognize such occasions is itself an intellectual achievement."
         ]
       ],
       [
@@ -1179,6 +1198,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine that a carefully conducted investigation challenges a belief that has been important to your understanding of yourself. You might recognize the strength of the evidence while feeling reluctant to accept its implications. This distinction between what we have reason to believe and what we want to believe will recur throughout the volume.",
           "Intellectual humility is not the belief that one's own judgments are worthless. It is the recognition that even a well-grounded judgment may have limits. A confident conclusion can be reasonable when the evidence is strong, while a tentative conclusion can be reasonable when the evidence is incomplete. In both cases the confidence should reflect the grounds, rather than the importance of appearing certain.",
+          "Intellectual humility needs to be distinguished from an indiscriminate lowering of confidence. If a student has correctly demonstrated a simple mathematical result, it would not be a virtue to treat an unsupported denial as equally credible. Humility instead concerns the relation between the strength of one's judgment and the strength of its grounds. It includes recognizing when a criticism merits attention and when a demand for further proof imposes an unreasonable standard.",
+          "Other intellectual virtues help sustain inquiry. Intellectual courage can enable us to consider an unwelcome conclusion; intellectual perseverance can keep us investigating a problem after an attractive answer has failed; intellectual charity can help us understand an opposing argument in its strongest plausible form. These dispositions can also come into tension. Perseverance can become stubbornness, charity can become an excuse for ignoring a genuine defect, and courage can become a preference for controversy. Judgment is required in exercising the virtues themselves.",
+          "Consider a person who has long maintained that a particular charitable program is effective. A new evaluation suggests that it produces fewer benefits than previously believed. The person has at least three distinguishable commitments: a belief about the program's effectiveness, a moral concern for its beneficiaries, and a personal attachment to the organization. Revising the first commitment does not require abandoning the second. Indeed, the moral concern may provide a reason to investigate alternative programs. Recognizing this separation can make correction less threatening without making truth subordinate to comfort.",
+          "There are times when inquiry must end provisionally because action cannot wait. A committee may need to decide before all the relevant research is available. It can identify what is reasonably established, what remains disputed and what evidence would justify revisiting the decision. Such a judgment is neither a claim to certainty nor an abandonment of rational standards. It is an attempt to act responsibly under the conditions in which human beings actually live.",
           "The aim of this volume is not to teach a collection of tricks for winning arguments. It is to develop the ability to distinguish good reasons from merely attractive ones, to understand why that distinction matters, and to exercise judgment when our knowledge is incomplete. We begin with the relationship between belief, evidence and reasons."
         ]
       ]
@@ -1213,7 +1236,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "The aim of this volume is not to teach a collection of tricks for winning arguments. It is to develop the ability to distinguish good reasons from merely attractive ones, to understand why that distinction matters, and to exercise judgment when our knowledge is incomplete. We begin with the relationship between belief, evidence and reasons."
+      "Critical thinking makes beliefs answerable to reasons and correction. Socratic examination reveals tensions and the limits of expertise; Deweyan inquiry turns difficulties into questions that can be investigated. Intellectual autonomy is compatible with justified reliance on others. Intellectual virtues support confidence calibrated to evidence and responsible provisional judgment."
     ],
     "checks": [
       {
@@ -1241,7 +1264,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-01-v3-q2",
-        "section": 1,
+        "section": 2,
         "concept": "Autonomy",
         "question": "A non-specialist trusts a specialist after checking relevant expertise and independent evidence. What follows?",
         "options": [
@@ -1264,7 +1287,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-01-v3-q3",
-        "section": 2,
+        "section": 3,
         "concept": "Humility",
         "question": "A researcher has strong evidence but acknowledges an outstanding uncertainty. What is the most appropriate assessment?",
         "options": [
@@ -1287,7 +1310,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-01-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Transfer",
         "question": "Which habit is most consistent with the purpose of this volume?",
         "options": [
@@ -1305,6 +1328,282 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Focus on the relationship between reasons and correction.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-01-v4-q5",
+        "section": 0,
+        "concept": "Question identification",
+        "question": "A study finds that closed-book exams improve factual recall. What remains unresolved?",
+        "options": [
+          "Whether the study reports a result.",
+          "Whether students took the examination.",
+          "Whether recall establishes professional competence.",
+          "Whether recall can be assessed at all."
+        ],
+        "answer": 2,
+        "feedback": [
+          "A result is stipulated.",
+          "Participation is not the disputed issue.",
+          "The evidence concerns recall, not necessarily professional judgment.",
+          "The study already measures recall."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q6",
+        "section": 0,
+        "concept": "Origin and justification",
+        "question": "A belief was initially acquired from an unreliable source but is later independently proved. Which assessment follows?",
+        "options": [
+          "Its current grounds can justify it.",
+          "Its origin makes it permanently false.",
+          "Its proof establishes the source's reliability.",
+          "Its acquisition and proof are equivalent."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Current warrant can differ from historical origin.",
+          "An origin does not determine truth.",
+          "A single true claim does not establish reliability.",
+          "Acquisition and justification are distinct."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q7",
+        "section": 1,
+        "concept": "Socratic examination",
+        "question": "A person claims fairness always requires identical treatment, but accepts accommodations for disability. What has the discussion established?",
+        "options": [
+          "Identical treatment is never appropriate.",
+          "Every accommodation is necessarily fair.",
+          "The person has abandoned concern for equality.",
+          "The original principle needs clarification."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The example does not exclude identical treatment in other cases.",
+          "The merits of each accommodation remain open.",
+          "Equal consideration may motivate the revision.",
+          "The commitments reveal a tension requiring examination."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q8",
+        "section": 1,
+        "concept": "Limits of expertise",
+        "question": "An engineer understands a device's operation but asserts that its use is morally permissible. What should a critic examine?",
+        "options": [
+          "Whether engineering is a genuine discipline.",
+          "Whether the moral conclusion has adequate grounds.",
+          "Whether the device was invented recently.",
+          "Whether technical knowledge should be discarded."
+        ],
+        "answer": 1,
+        "feedback": [
+          "The issue is the scope of expertise.",
+          "Technical competence alone does not establish moral permissibility.",
+          "Age does not settle the ethical question.",
+          "Technical facts may be relevant to the moral inquiry."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q9",
+        "section": 1,
+        "concept": "Elenchus",
+        "question": "A conversation exposes two inconsistent commitments. What does this result establish?",
+        "options": [
+          "The commitments cannot both stand unchanged.",
+          "The earlier commitment must be abandoned.",
+          "The later commitment must be retained.",
+          "The questioner has proved a rival theory."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Inconsistency requires revision somewhere.",
+          "Priority in time does not settle which to revise.",
+          "The later claim is not automatically preferable.",
+          "Exposing inconsistency does not prove a rival account."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q10",
+        "section": 2,
+        "concept": "Reflective inquiry",
+        "question": "Students perform well on familiar examples but poorly on unfamiliar ones. Which response best reflects Dewey's approach?",
+        "options": [
+          "Increase the existing exercises without investigating.",
+          "Treat familiar performance as decisive evidence.",
+          "Investigate whether practice supports transfer.",
+          "Attribute the difference to student character."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Repeating practice assumes the explanation.",
+          "The unfamiliar cases pose a difficulty.",
+          "Inquiry tests competing explanations of the difficulty.",
+          "Character is an unsupported explanation."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q11",
+        "section": 2,
+        "concept": "Autonomy",
+        "question": "A reader accepts a historian's dating of a manuscript after examining the method and relevant objections. What does the case illustrate?",
+        "options": [
+          "Autonomy requires firsthand dating of manuscripts.",
+          "Responsible judgment can include reliance on testimony.",
+          "Agreement with a historian establishes certainty.",
+          "Specialized testimony eliminates the need for criticism."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Independent replication is not always necessary.",
+          "The reliance is itself rationally assessed.",
+          "Agreement is compatible with error.",
+          "Testimony remains open to correction."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q12",
+        "section": 3,
+        "concept": "Intellectual virtues",
+        "question": "A researcher persists with a hypothesis despite increasingly strong contrary evidence. Which distinction is most relevant?",
+        "options": [
+          "Courage and intellectual independence.",
+          "Charity and interpretive accuracy.",
+          "Confidence and public disagreement.",
+          "Perseverance and stubbornness."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Neither directly captures refusal to revise.",
+          "The issue is not interpretation of a rival.",
+          "Public disagreement does not explain the persistence.",
+          "Perseverance becomes stubborn when it resists warranted correction."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q13",
+        "section": 3,
+        "concept": "Belief revision",
+        "question": "An evaluation undermines a donor's belief that a program is effective. Which response preserves the distinction between factual and moral commitments?",
+        "options": [
+          "Reconsider the program while retaining concern for beneficiaries.",
+          "Reject the evaluation to preserve the moral commitment.",
+          "Abandon concern because the program may be ineffective.",
+          "Accept effectiveness as a matter of personal preference."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The factual judgment can change while the moral concern persists.",
+          "Moral concern does not warrant rejecting evidence.",
+          "The moral concern need not depend on this program.",
+          "Effectiveness is a factual question."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-v4-q14",
+        "section": 3,
+        "concept": "Provisional judgment",
+        "question": "A committee must act before all relevant evidence is available. Which procedure is most defensible?",
+        "options": [
+          "Delay every decision until certainty is attained.",
+          "Treat the available evidence as conclusive.",
+          "State the grounds, uncertainties and revision conditions.",
+          "Choose the proposal with the strongest advocate."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Action may be required before certainty.",
+          "Incomplete evidence does not become conclusive.",
+          "This makes a provisional decision accountable to reasons.",
+          "Advocacy skill does not establish merit."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-01-v4-q15",
+        "section": 0,
+        "concept": "Standards of criticism",
+        "question": "Which objection most directly challenges a general moral principle?",
+        "options": [
+          "Its author has an unpopular reputation.",
+          "Its wording is unfamiliar to the reader.",
+          "Its defenders disagree about unrelated matters.",
+          "It conflicts with a well-supported judgment in a relevant case."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Reputation is not itself a refutation.",
+          "Unfamiliar wording does not show error.",
+          "Unrelated disagreements do not bear on the principle.",
+          "A relevant counterexample can motivate revision."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-01-v4-q16",
+        "section": 3,
+        "concept": "Calibrated confidence",
+        "question": "A student has a valid proof and receives an unsupported denial of its conclusion. What does intellectual humility require?",
+        "options": [
+          "Treat both positions as equally credible.",
+          "Remain open to a specific defect in the proof.",
+          "Withdraw the conclusion until consensus develops.",
+          "Assume the critic lacks intellectual ability."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Equal credibility is not warranted by denial alone.",
+          "A warranted conclusion can remain revisable.",
+          "Consensus is not required for deductive warrant.",
+          "The critic's ability is not at issue."
+        ],
+        "hint": "Identify the distinction that matters to the reasoning in this case.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -1497,7 +1796,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-02",
