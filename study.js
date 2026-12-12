@@ -3,8 +3,8 @@
   const day = 86_400_000;
   const intervals = [1, 3, 7, 14, 30];
   const recordFields = ["done", "notes", "answers", "bookmarks", "cards", "map", "readingNotes",
-    "confidence", "attempts", "questionBookmarks"];
-  const preferences = ["theme", "readingSize", "readingFont", "lastChapter", "showScores"];
+    "confidence", "attempts", "questionBookmarks", "readingPositions"];
+  const preferences = ["theme", "readingSize", "readingFont", "lastChapter", "showScores", "readerMode"];
   const isRecord = value => Boolean(value && typeof value === "object" && !Array.isArray(value));
 
   function merge(current, incoming) {
