@@ -336,13 +336,70 @@
     return glossaryItems.filter(item => item[2] === chapter.id || (item[3] || []).includes(chapter.id));
   }
 
+  // Local dictionary dialog. Native modal behavior supplies keyboard focus containment
+  // and Escape dismissal, without changing the route, prose or progress records.
+  let definitionDialog, definitionTrigger, definitionTitle, definitionBody, definitionClose;
+  function dismissDefinition(restoreFocus = true) {
+    if (!definitionDialog?.open) return;
+    const trigger = definitionTrigger;
+    definitionTrigger = null;
+    if (typeof definitionDialog.close === "function") definitionDialog.close();
+    else definitionDialog.removeAttribute("open");
+    if (restoreFocus && trigger?.isConnected) trigger.focus({ preventScroll: true });
+  }
+  function showDefinition(term, trigger) {
+    if (!definitionDialog) {
+      definitionDialog = el("dialog", "", document.body);
+      definitionDialog.className = "definition-dialog";
+      definitionDialog.setAttribute("aria-labelledby", "definition-title");
+      definitionDialog.setAttribute("aria-describedby", "definition-body");
+      const inner = el("div", "", definitionDialog);
+      inner.className = "definition-inner";
+      const top = el("div", "", inner);
+      top.className = "definition-top";
+      el("p", "PHILOSOPHICAL DICTIONARY", top).className = "definition-eyebrow";
+      definitionClose = button("Close", top, () => dismissDefinition());
+      definitionClose.setAttribute("aria-label", "Close definition");
+      definitionTitle = heading("", inner, "h2");
+      definitionTitle.id = "definition-title";
+      definitionBody = el("p", "", inner);
+      definitionBody.id = "definition-body";
+      el("p", "Return to the same place in your reading.", inner).className = "definition-footer";
+      definitionDialog.addEventListener("cancel", event => { event.preventDefault(); dismissDefinition(); });
+      definitionDialog.addEventListener("click", event => {
+        if (event.target === definitionDialog) dismissDefinition();
+      });
+    }
+    definitionTitle.textContent = term[0];
+    definitionBody.textContent = term[1];
+    definitionTrigger = trigger;
+    if (!definitionDialog.open) {
+      if (typeof definitionDialog.showModal === "function") definitionDialog.showModal();
+      else definitionDialog.setAttribute("open", "");
+    }
+    definitionClose.focus({ preventScroll: true });
+  }
+
   function textbookParagraphs(content, parent, chapter, seen) {
+    // Standalone HTML / print exports retain normal text and original bold introductions.
+    const live = parent.ownerDocument === document;
+    const sectionSeen = new Set();
     for (const prose of Array.isArray(content) ? content : [content]) {
       const p = el("p", "", parent);
       let offset = 0;
-      for (const { index, text, term } of window.PHILOSOPHY_TEXTBOOK.introductions(chapter, prose, seen)) {
+      const vocabulary = window.PHILOSOPHY_TEXTBOOK;
+      const anchors = vocabulary.introductions(chapter, prose, seen);
+      const hits = live && vocabulary.lookupHits ? vocabulary.lookupHits(chapter, prose, sectionSeen, anchors) : anchors;
+      for (const { index, text, term, anchored } of hits) {
         p.append(parent.ownerDocument.createTextNode(prose.slice(offset, index)));
-        el("strong", text, p);
+        if (live && vocabulary.lookupHits) {
+          const container = anchored ? el("strong", "", p) : p;
+          const control = button(text, container, () => showDefinition(term, control));
+          control.className = "textbook-term";
+          control.setAttribute("aria-label", text + " — definition");
+          control.setAttribute("aria-haspopup", "dialog");
+          control.dataset.term = term[0];
+        } else el("strong", text, p);
         offset = index + text.length;
       }
       p.append(parent.ownerDocument.createTextNode(prose.slice(offset)));
@@ -380,8 +437,9 @@
 
   let printNotes = [];
   window.addEventListener("beforeprint", () => {
+    dismissDefinition(false);
     if (printNotes.length) return;
-    printNotes = [...document.querySelectorAll(".textbook-note details:not([open]), .ix-text:not([open]), .reader-extras:not([open])")];
+    printNotes = [...document.querySelectorAll(".textbook-note details:not([open]), .ix-text:not([open]), .reader-extras:not([open]), .chapter-dictionary:not([open])")];
     printNotes.forEach(note => { note.open = true; });
   });
   window.addEventListener("afterprint", () => {
@@ -399,7 +457,10 @@
     const relevant = terms.slice();
     if (!relevant.length) return;
     heading("Chapter definitions", parent, level);
-    const list = el("dl", "", parent);
+    const live = parent.ownerDocument === document;
+    const container = live ? details("Browse " + relevant.length + " key philosophical concepts", parent) : parent;
+    if (live) container.className = "chapter-dictionary";
+    const list = el("dl", "", container);
     for (const [term, meaning] of relevant.sort((a,b) => a[0].localeCompare(b[0]))) {
       el("dt", term, list); el("dd", meaning, list);
     }
@@ -1003,7 +1064,7 @@
     }
   }
 
-  const glossaryItems = window.PHILOSOPHY_TEXTBOOK.terms;
+  const glossaryItems = window.PHILOSOPHY_TEXTBOOK.lookupTerms || window.PHILOSOPHY_TEXTBOOK.terms;
 
   function glossary() {
     heading("Philosophical glossary");
@@ -1070,6 +1131,7 @@
   }
 
   function render() {
+    dismissDefinition(false);
     const [id, ...parts] = location.hash.slice(1).split("/");
     const chapter = byId.get(id);
     const book = books.find(b => id === "book-" + b.id);
