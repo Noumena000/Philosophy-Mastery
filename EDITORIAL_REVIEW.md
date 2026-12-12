@@ -1001,3 +1001,16 @@ Diagnostics: correct option unique longest in 6 of 18, never 25% longer. Invento
 - **Remaining limitations:** Read the complete current text, diagnose title–content fit and narrative coherence, then substantively revise arguments, primary literature and the assessment bank.
 - **Technical verification:** Included in all-route structural/browser regressions and rebuilt volume editions; technical success does not certify academic accuracy.
 - **Independent scholarly review:** Not performed.
+# Version 2.0 editorial continuation · December 12, 2026
+
+The current assembled library has 72 chapters, 113,223 instructional words and 674 active questions. This increment preserves all stable routes and question identifiers while adding a backward-compatible overlay to the existing editorial layers.
+
+Implemented in this increment:
+
+- Foundations Chapters 8–12: summaries and optional scholarly notes.
+- Method Chapters 1–3 and Logic Chapters 1–2: synthesis, transfer guidance and notes.
+- Logic Chapters 3–7: expanded explanations, worked examples, summaries and notes; Chapter 3 now has primary-reading metadata.
+- Critical Thinking Chapters 13–15: substantially expanded prose on translation, scope, conditionals, necessary and sufficient conditions, quantifiers, assumptions, countermodels and argument evaluation, with summaries and notes.
+- Audit documents refreshed to distinguish the current 72-chapter state from historical inventories.
+
+The overlay is an editorial reconstruction pass, not an independent scholarly certification. The new chapters remain shorter than the strongest Foundations chapters, and their assessment questions have not yet been replaced. The whole-bank assessment audit still identifies surface cues requiring manual review. Historical chapters, Research and Scholarship, and the remaining short advanced chapters remain pending.
