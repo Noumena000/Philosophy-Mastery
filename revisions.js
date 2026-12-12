@@ -1204,11 +1204,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-02"
       ],
       [
-        "Related reading: intro-02",
+        "Related reading: Philosophical Inquiry and the Examined Life",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-02"
       ],
       [
-        "Related reading: adv-education-01",
+        "Related reading: Education, indoctrination and epistemic autonomy",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-education-01"
       ]
     ],
@@ -1364,11 +1364,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-03"
       ],
       [
-        "Related reading: intro-09",
+        "Related reading: The Nature of Knowledge",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-09"
       ],
       [
-        "Related reading: adv-epistemology-01",
+        "Related reading: Knowledge, epistemic luck and safety",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-epistemology-01"
       ]
     ],
@@ -1524,11 +1524,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-04"
       ],
       [
-        "Related reading: intro-04",
+        "Related reading: Arguments, Reasons and Justification",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-04"
       ],
       [
-        "Related reading: adv-method-01",
+        "Related reading: Argument reconstruction and interpretive charity",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-method-01"
       ]
     ],
@@ -1692,15 +1692,15 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-05"
       ],
       [
-        "Related reading: intro-04",
+        "Related reading: Arguments, Reasons and Justification",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-04"
       ],
       [
-        "Related reading: adv-logic-01",
+        "Related reading: Semantic consequence and countermodels",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01"
       ],
       [
-        "Related reading: adv-logic-06",
+        "Related reading: Probability, Bayesian confirmation and dependent evidence",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-06"
       ]
     ],
@@ -1856,11 +1856,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-06"
       ],
       [
-        "Related reading: adv-method-01",
+        "Related reading: Argument reconstruction and interpretive charity",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-method-01"
       ],
       [
-        "Related reading: intro-05",
+        "Related reading: The Socratic Method",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-05"
       ]
     ],
@@ -2016,11 +2016,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-07"
       ],
       [
-        "Related reading: intro-03",
+        "Related reading: Philosophical Questions and Methods",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-03"
       ],
       [
-        "Related reading: adv-research-02",
+        "Related reading: Peer review, interpretation and methodological limits",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-research-02"
       ]
     ],
@@ -2176,15 +2176,15 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-08"
       ],
       [
-        "Related reading: intro-11",
+        "Related reading: Rationalism and Empiricism",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-11"
       ],
       [
-        "Related reading: adv-metaphysics-02",
+        "Related reading: Persistence, time and causal dependence",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-metaphysics-02"
       ],
       [
-        "Related reading: adv-science-01",
+        "Related reading: Scientific realism and underdetermination",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-science-01"
       ]
     ],
@@ -2344,11 +2344,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-09"
       ],
       [
-        "Related reading: adv-logic-06",
+        "Related reading: Probability, Bayesian confirmation and dependent evidence",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-06"
       ],
       [
-        "Related reading: adv-normative-01",
+        "Related reading: Contractualism, aggregation and individual complaints",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-normative-01"
       ]
     ],
@@ -2508,11 +2508,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-10"
       ],
       [
-        "Related reading: adv-language-01",
+        "Related reading: Meaning, implicature and contextual constraint",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-language-01"
       ],
       [
-        "Related reading: adv-language-02",
+        "Related reading: Reference, descriptions and semantic externalism",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-language-02"
       ]
     ],
@@ -2672,11 +2672,11 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-11"
       ],
       [
-        "Related reading: adv-socialep-01",
+        "Related reading: Testimony, expertise and epistemic injustice",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-socialep-01"
       ],
       [
-        "Related reading: adv-ai-01",
+        "Related reading: Machine understanding and epistemic responsibility",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-01"
       ]
     ],
@@ -2832,15 +2832,15 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#critical-12"
       ],
       [
-        "Related reading: intro-02",
+        "Related reading: Philosophical Inquiry and the Examined Life",
         "https://noumena000.github.io/Philosophy-Mastery/#intro-02"
       ],
       [
-        "Related reading: adv-method-03",
+        "Related reading: Reflective equilibrium and theory choice",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-method-03"
       ],
       [
-        "Related reading: adv-socialep-01",
+        "Related reading: Testimony, expertise and epistemic injustice",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-socialep-01"
       ]
     ],
@@ -2998,15 +2998,15 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01"
       ],
       [
-        "Related reading: adv-method-03",
+        "Related reading: Reflective equilibrium and theory choice",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-method-03"
       ],
       [
-        "Related reading: adv-ai-02",
+        "Related reading: AI governance, measurement and accountable delegation",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-02"
       ],
       [
-        "Related reading: adv-normative-02",
+        "Related reading: Consequences, duties and virtue in practical judgment",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-normative-02"
       ]
     ],
