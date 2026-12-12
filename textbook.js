@@ -639,7 +639,283 @@
     "adv-socialep-01"
   ]
 };
-  const lookupTerms = [...terms.map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || [])])]]), ...supplementalTerms];
+  const criticalThinkingTerms = [
+  [
+    "Critical thinking",
+    "Disciplined examination of beliefs and judgments through relevant reasons, evidence and standards of correction.",
+    "critical-01"
+  ],
+  [
+    "Intellectual autonomy",
+    "Responsible exercise of one's own judgment, compatible with reasoned reliance on others.",
+    "critical-01"
+  ],
+  [
+    "Epistemic reason",
+    "A consideration that supports believing a proposition to be true.",
+    "critical-02"
+  ],
+  [
+    "Practical reason",
+    "A consideration that counts in favor of acting in a particular way.",
+    "critical-02"
+  ],
+  [
+    "Suspension of judgment",
+    "Withholding acceptance and rejection of a proposition when one's grounds do not warrant settling it.",
+    "critical-02",
+    [],
+    [
+      "suspend judgment"
+    ]
+  ],
+  [
+    "Linked argument",
+    "An argument whose premises work together to provide the intended support.",
+    "critical-03"
+  ],
+  [
+    "Convergent argument",
+    "An argument containing distinct lines of support for the same conclusion.",
+    "critical-03"
+  ],
+  [
+    "Inductive strength",
+    "The degree to which an argument's premises make its conclusion reasonable without guaranteeing it.",
+    "critical-04"
+  ],
+  [
+    "Fallacy",
+    "A defect in reasoning that undermines the support an argument appears to provide.",
+    "critical-05"
+  ],
+  [
+    "Ad hominem",
+    "An argument that inappropriately substitutes an attack on a person for a relevant assessment of their claim.",
+    "critical-05"
+  ],
+  [
+    "Straw man",
+    "A misrepresentation of an actual position in order to attack a different, easier target.",
+    "critical-05"
+  ],
+  [
+    "False dilemma",
+    "An argument that treats insufficiently justified alternatives as exhaustive.",
+    "critical-05"
+  ],
+  [
+    "Circular reasoning",
+    "Reasoning whose offered grounds depend on accepting the very claim they are supposed to establish.",
+    "critical-05"
+  ],
+  [
+    "Confirmation bias",
+    "A tendency to seek, interpret or retain information in ways that favor existing beliefs.",
+    "critical-06"
+  ],
+  [
+    "Motivated reasoning",
+    "Reasoning influenced by desires, interests or identity-related commitments, potentially distorting evaluation.",
+    "critical-06"
+  ],
+  [
+    "Availability heuristic",
+    "Judging frequency or plausibility partly by how readily examples come to mind.",
+    "critical-06"
+  ],
+  [
+    "Anchoring",
+    "The influence of an initial value on later estimates, even when the initial value may be irrelevant.",
+    "critical-06"
+  ],
+  [
+    "Heuristic",
+    "An economical strategy for making judgments that can be useful but does not guarantee correctness.",
+    "critical-06",
+    [],
+    [
+      "heuristics"
+    ]
+  ],
+  [
+    "Correlation",
+    "An association between variables; it does not by itself identify a causal relationship.",
+    "critical-07"
+  ],
+  [
+    "Confounder",
+    "A factor that can distort an estimated causal relationship because of its associations with exposure and outcome.",
+    "critical-07"
+  ],
+  [
+    "Counterfactual comparison",
+    "Comparison of what actually occurred with what would occur under a specified alternative circumstance.",
+    "critical-07"
+  ],
+  [
+    "Base rate",
+    "The underlying prevalence of an event or condition in the population under consideration.",
+    "critical-08"
+  ],
+  [
+    "Conditional probability",
+    "Probability of an event given that a specified condition obtains.",
+    "critical-08",
+    [],
+    [
+      "conditional probabilities"
+    ]
+  ],
+  [
+    "Expected value",
+    "The sum of possible numerical outcomes weighted by their probabilities.",
+    "critical-08"
+  ],
+  [
+    "Expected utility",
+    "The probability-weighted evaluation of possible outcomes using a utility measure.",
+    "critical-08"
+  ],
+  [
+    "Framing",
+    "Presentation that makes some aspects of a matter more salient than others, potentially affecting judgment.",
+    "critical-09"
+  ],
+  [
+    "Ambiguity",
+    "The availability of more than one meaning or interpretation for an expression.",
+    "critical-09"
+  ],
+  [
+    "Testimony",
+    "Information conveyed by another person or source and accepted in virtue of that report.",
+    "critical-10"
+  ],
+  [
+    "Source independence",
+    "The extent to which reports supply distinct evidential support rather than merely repeating a common source.",
+    "critical-10"
+  ],
+  [
+    "Misinformation",
+    "False or misleading information, regardless of whether deception was intended.",
+    "critical-10"
+  ],
+  [
+    "Disinformation",
+    "False or misleading information communicated with deliberate deceptive intent.",
+    "critical-10"
+  ],
+  [
+    "Provenance",
+    "The origin and evidential history of a claim, document or other item of information.",
+    "critical-10"
+  ],
+  [
+    "First-order evidence",
+    "Evidence bearing directly on the truth or falsity of a proposition.",
+    "critical-11"
+  ],
+  [
+    "Higher-order evidence",
+    "Evidence concerning the quality of one's inquiry, reasoning or assessment of first-order evidence.",
+    "critical-11"
+  ],
+  [
+    "Epistemic peer",
+    "A person comparably well positioned to evaluate a particular question in evidence and relevant competence.",
+    "critical-11"
+  ],
+  [
+    "Conciliationism",
+    "A family of views according to which certain disagreements, especially among epistemic peers, rationally call for reduced confidence or revision.",
+    "critical-11",
+    [],
+    [
+      "conciliationist"
+    ]
+  ],
+  [
+    "Normative premise",
+    "A premise about what is good, right, permissible or otherwise worth doing, used to support an evaluative conclusion.",
+    "critical-12"
+  ],
+  [
+    "Reversibility",
+    "The extent to which an action or policy can be undone or corrected if its results prove undesirable.",
+    "critical-12",
+    [],
+    [
+      "reversible"
+    ]
+  ]
+];
+  const criticalThinkingShared = {
+  "Intellectual humility": [
+    "critical-01",
+    "critical-11"
+  ],
+  "Examined life": [
+    "critical-01",
+    "critical-12"
+  ],
+  "Argument": [
+    "critical-03"
+  ],
+  "Premise": [
+    "critical-03",
+    "critical-04"
+  ],
+  "Conclusion": [
+    "critical-03",
+    "critical-04"
+  ],
+  "Enthymeme": [
+    "critical-03"
+  ],
+  "Interpretive charity": [
+    "critical-03"
+  ],
+  "Deductive validity": [
+    "critical-04"
+  ],
+  "Sound argument": [
+    "critical-04"
+  ],
+  "Countermodel": [
+    "critical-04"
+  ],
+  "Induction": [
+    "critical-04"
+  ],
+  "Problem of induction": [
+    "critical-04"
+  ],
+  "Abduction": [
+    "critical-04"
+  ],
+  "Rebutting defeater": [
+    "critical-02"
+  ],
+  "Undercutting defeater": [
+    "critical-02"
+  ],
+  "Equivocation": [
+    "critical-05",
+    "critical-09"
+  ],
+  "Implicature": [
+    "critical-09"
+  ],
+  "Epistemic injustice": [
+    "critical-10"
+  ],
+  "Reflective equilibrium": [
+    "critical-12"
+  ]
+};
+  const lookupTerms = [...terms, ...supplementalTerms, ...criticalThinkingTerms].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
   function termsForChapter(chapter) {
     return lookupTerms.filter(t => t[2] === chapter.id || (t[3] || []).includes(chapter.id));
   }
