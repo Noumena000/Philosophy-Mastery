@@ -3457,7 +3457,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "A fallacy is a defect in reasoning, often one that makes an argument appear more compelling than its support warrants. Learning their names is useful only if we understand the underlying failure. A person who announces that an argument contains an ad hominem but never explains why the disputed consideration is irrelevant has not yet offered a criticism of the argument.",
           "Consider a proposal to redesign a dangerous intersection. A critic replies that the person who proposed the change is unpleasant. The critic's observation might be true, but it does not ordinarily show that the design will fail to reduce collisions. This is a familiar ad hominem move: an attack on the person is substituted for an assessment of the claim.",
-          "The relevance of personal characteristics is not always absent. If the only evidence for a claim is a witness's report, reliable evidence that the witness had no opportunity to observe the event may matter. The mistake is not discussing a person; it is treating a consideration as bearing on a conclusion when it does not have the required connection."
+          "The relevance of personal characteristics is not always absent. If the only evidence for a claim is a witness's report, reliable evidence that the witness had no opportunity to observe the event may matter. The mistake is not discussing a person; it is treating a consideration as bearing on a conclusion when it does not have the required connection.",
+          "The appearance of persuasion is not the same as the presence of support. Consider a proposal to extend a bus route. A critic observes that the proposal comes from someone who would benefit personally. This observation is not irrelevant in every respect: the person's interests might explain why particular costs were omitted from the report. Yet an interest in the outcome does not establish that the route would be wasteful. The appropriate response is to examine the report's evidence, especially where there is reason to suspect selective presentation. A conflict of interest is a reason for scrutiny, not a substitute for it.",
+          "The genetic fallacy consists in evaluating a claim on the basis of its origin when that origin does not warrant the evaluation. Someone may discover a valid mathematical proof in a work containing many errors. The origin of the proof may give a reader reason to check it carefully, but if the proof is valid, its validity does not disappear because of the author. In arguments involving testimony, however, origin can be relevant. A report produced by a witness who was not present has a different evidential basis from an account by someone who observed the event. The task is to determine how the origin bears on this particular claim.",
+          "Another form of irrelevant support occurs when someone argues that a belief must be true because the consequences of its falsity would be unpleasant. A town's budget might depend on a factory remaining open, but that need does not establish that the factory will remain open. The consequences of closure can be reasons to prepare for it or try to prevent it. They cannot by themselves settle the prediction. We encountered the distinction between epistemic and practical reasons in Chapter 2; many apparent fallacies are best understood by returning to that distinction."
         ]
       ],
       [
@@ -3465,7 +3468,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "A colleague proposes regulating the use of a new technology in examinations. Someone replies that prohibiting technology everywhere would prevent useful learning. The objection might be reasonable against a universal prohibition, but it does not address the narrower proposal. A straw man argument replaces an actual position with a different and more easily defeated one.",
           "A false dilemma presents a restricted set of alternatives as exhaustive without adequate grounds. Consider the claim that an institution must either permit every possible use of technology or prohibit it completely. Distinguishing uses according to their purposes, contexts and effects is another possible approach. If the alternatives are not exhaustive, eliminating one does not establish the other.",
-          "Some alternatives really are exhaustive under a specified description. A proposition either has a given classical truth value or does not, and some formal proofs legitimately proceed by exhaustive cases. The problem with a false dilemma is not the use of two alternatives; it is the unsupported claim that no relevant alternative exists."
+          "Some alternatives really are exhaustive under a specified description. A proposition either has a given classical truth value or does not, and some formal proofs legitimately proceed by exhaustive cases. The problem with a false dilemma is not the use of two alternatives; it is the unsupported claim that no relevant alternative exists.",
+          "A false dilemma can be particularly persuasive when the alternatives are expressed in emotionally charged language. An institution either embraces innovation or remains trapped in the past, we are told. Yet the institution could adopt some innovations, reject others, or postpone a decision until an appropriate evaluation is complete. These possibilities are not merely compromises between two positions. They may reflect a different understanding of the problem. Before choosing between alternatives, ask whether the proposed classification exhausts the relevant possibilities.",
+          "Consider the slippery slope. Someone objects to a minor policy change on the grounds that it will eventually lead to an unacceptable practice. The reasoning is not automatically defective. A precedent can alter incentives, and one decision can make another more likely. The argument becomes weak when it assumes a chain of consequences without establishing the relevant links. We should ask what mechanism would produce the next step, whether there are barriers to further change and whether similar decisions have actually led to the predicted outcome. A remote possibility does not establish inevitability.",
+          "The straw man is related to a failure of interpretive charity. To understand why a criticism is misdirected, we should state the original claim and the claim actually attacked. A proposal to reduce the number of examinations is not necessarily a proposal to eliminate standards. The latter can be criticized successfully without the former receiving any serious examination. The strength of a rebuttal depends in part on whether it reaches its intended target."
+        ]
+      ],
+      [
+        "The illusion of evidence",
+        [
+          "A hasty generalization extends a conclusion beyond what the sample warrants. If two deliveries arrive late, we have evidence about two deliveries. Whether we have evidence of a generally unreliable service depends on the number, circumstances and representativeness of the observations. Even a true generalization can be poorly supported by the evidence offered for it. To repair the argument, we might gather a broader sample or narrow the conclusion.",
+          "The fallacy of composition occurs when a feature of individual parts is transferred without adequate grounds to the whole. Every component of a machine might be light enough to carry separately, while the assembled machine is too heavy to lift. Division reverses the direction: a wealthy institution need not have wealthy members. In each case the error arises because the property does not distribute in the assumed manner. Some properties do distribute, so the mere movement between whole and part is not sufficient to diagnose a fallacy.",
+          "An appeal to ignorance takes a lack of proof as sufficient grounds for an opposing conclusion. No one has established that a certain document is authentic; therefore it is forged. That inference overlooks suspension of judgment. But absence of evidence can matter if a reliable search would have detected the evidence were the claim true. The principle from Chapter 2 applies here: we need to know why the evidence should be expected. A failed search of an indexed archive is not the same thing as never having looked."
         ]
       ],
       [
@@ -3473,6 +3487,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Arguments from authority, analogy and consequences can all be legitimate. An appropriately qualified expert's report may supply strong testimony. An analogy can reveal a morally relevant similarity between two cases. Consequences may matter to evaluating an action. None is automatically fallacious simply because its form resembles a textbook category.",
           "Circular reasoning presents a different difficulty. Suppose someone argues that a report is reliable because everything it says is trustworthy, and explains that everything it says is trustworthy because the report is reliable. The reasons do not give independent grounds for the conclusion. A logically valid inference can nevertheless fail to advance the inquiry if it merely assumes what is at issue.",
+          "Fallacies are often classified as formal or informal. A formal fallacy can be identified through an invalid inferential pattern, such as affirming the consequent. Informal fallacies depend on features such as meaning, relevance, evidence or context. The distinction does not imply that informal reasoning is inherently defective. Most practical and ethical arguments require attention to the meaning of premises, not merely their symbolic form.",
+          "One final danger is the fallacy fallacy: assuming that because an argument for a conclusion is defective, the conclusion itself is false. A person might give a poor reason for a sound recommendation. If we reject the recommendation merely because we have identified the error, we make the same mistake in reverse. The proper conclusion is narrower: this particular argument does not provide the support claimed for it. Other arguments may succeed. Aristotle's concern with apparent refutations is valuable precisely because it directs us toward the difference between exposing an error and establishing a rival position.",
           "Aristotle's investigation of apparent refutations reminds us that the appearance of an argument and its actual inferential force can differ. The most useful response to a suspicious argument is to reconstruct it, identify the precise claim or inferential step that fails, and explain what would repair it. This requires more patience than attaching a label, but it also gives us a reason to change our view. In the next chapter we turn to failures that may arise even before an argument is presented."
         ]
       ]
@@ -3577,7 +3593,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-05-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Circularity",
         "question": "A person says a report is reliable because it is trustworthy, offering no further grounds. What is missing?",
         "options": [
@@ -3595,6 +3611,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Ask what would justify the belief without already accepting it.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-05-v4-q5",
+        "section": 0,
+        "concept": "Genetic reasoning",
+        "question": "A proof appears in a book containing many factual errors. What best determines the proof's validity?",
+        "options": [
+          "The publisher's record of factual accuracy.",
+          "The reputation of the book's other contributors.",
+          "The frequency of mistakes elsewhere in the book.",
+          "Its inferential structure."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Validity depends on whether the premises entail the conclusion.",
+          "Not quite. Validity depends on whether the premises entail the conclusion.",
+          "Not quite. Validity depends on whether the premises entail the conclusion.",
+          "Validity depends on whether the premises entail the conclusion."
+        ],
+        "hint": "Focus on genetic reasoning and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v4-q6",
+        "section": 0,
+        "concept": "Appeal to consequences",
+        "question": "A community needs a factory to remain open; a speaker concludes it will remain open. What is missing?",
+        "options": [
+          "Evidence about whether it will close.",
+          "A description of why jobs matter to residents.",
+          "A more emphatic statement of the economic stakes.",
+          "Agreement that the community values employment."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A desirable outcome is not evidence that the outcome will occur.",
+          "Not quite. A desirable outcome is not evidence that the outcome will occur.",
+          "Not quite. A desirable outcome is not evidence that the outcome will occur.",
+          "Not quite. A desirable outcome is not evidence that the outcome will occur."
+        ],
+        "hint": "Focus on appeal to consequences and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v4-q7",
+        "section": 1,
+        "concept": "Slippery slope",
+        "question": "A policy is opposed because it might trigger three further changes. What would strengthen the objection?",
+        "options": [
+          "A vivid account of the last and worst outcome.",
+          "The number of critics who dislike the initial policy.",
+          "Evidence for the proposed causal links.",
+          "A restatement of the initial proposal in stronger terms."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. A slope argument needs support for the successive links.",
+          "Not quite. A slope argument needs support for the successive links.",
+          "A slope argument needs support for the successive links.",
+          "Not quite. A slope argument needs support for the successive links."
+        ],
+        "hint": "Focus on slippery slope and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v4-q8",
+        "section": 1,
+        "concept": "False dilemma",
+        "question": "A school must either use every AI tool or forbid all of them. Which response exposes the problem?",
+        "options": [
+          "Both unrestricted use and prohibition have disadvantages.",
+          "Schools disagree over the history of educational technology.",
+          "Different uses can be regulated separately.",
+          "The decision may be difficult for administrators to explain."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. The alternatives omit relevant intermediate and differentiated policies.",
+          "Not quite. The alternatives omit relevant intermediate and differentiated policies.",
+          "The alternatives omit relevant intermediate and differentiated policies.",
+          "Not quite. The alternatives omit relevant intermediate and differentiated policies."
+        ],
+        "hint": "Focus on false dilemma and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v4-q9",
+        "section": 2,
+        "concept": "Composition",
+        "question": "Every member of a team is talented; therefore the team works well together. What must be established?",
+        "options": [
+          "How individual abilities combine.",
+          "Whether each individual has some identifiable talent.",
+          "Whether other teams have members with similar skills.",
+          "Whether talent is generally a desirable characteristic."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Individual qualities do not automatically transfer to group performance.",
+          "Not quite. Individual qualities do not automatically transfer to group performance.",
+          "Not quite. Individual qualities do not automatically transfer to group performance.",
+          "Not quite. Individual qualities do not automatically transfer to group performance."
+        ],
+        "hint": "Focus on composition and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v4-q10",
+        "section": 2,
+        "concept": "Appeal to ignorance",
+        "question": "A document has not been authenticated. What follows from that fact alone?",
+        "options": [
+          "The document is probably a deliberate forgery.",
+          "The document must be treated as unquestionably authentic.",
+          "The competing attribution has been demonstrated to be true.",
+          "Authenticity remains unestablished."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Failure to establish one claim does not establish its contrary.",
+          "Not quite. Failure to establish one claim does not establish its contrary.",
+          "Not quite. Failure to establish one claim does not establish its contrary.",
+          "Failure to establish one claim does not establish its contrary."
+        ],
+        "hint": "Focus on appeal to ignorance and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-v4-q11",
+        "section": 3,
+        "concept": "Fallacy fallacy",
+        "question": "A weak argument supports a proposal. What does identifying the weakness establish?",
+        "options": [
+          "The proposal cannot have any defensible grounds.",
+          "That argument is inadequate.",
+          "The opposite proposal is therefore the correct one.",
+          "Every person supporting the proposal is reasoning poorly."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. A defective argument does not by itself refute its conclusion.",
+          "A defective argument does not by itself refute its conclusion.",
+          "Not quite. A defective argument does not by itself refute its conclusion.",
+          "Not quite. A defective argument does not by itself refute its conclusion."
+        ],
+        "hint": "Focus on fallacy fallacy and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-05-v4-q12",
+        "section": 3,
+        "concept": "Repairing reasoning",
+        "question": "A service is declared unreliable after two late deliveries. Which revision improves the argument?",
+        "options": [
+          "Add a description of how irritating late deliveries are.",
+          "Limit the claim or broaden the sample.",
+          "Describe the two cases using more confident language.",
+          "List additional complaints about unrelated companies."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. The remedy is to match the conclusion to representative evidence.",
+          "The remedy is to match the conclusion to representative evidence.",
+          "Not quite. The remedy is to match the conclusion to representative evidence.",
+          "Not quite. The remedy is to match the conclusion to representative evidence."
+        ],
+        "hint": "Focus on repairing reasoning and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -3787,7 +3987,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-06",
@@ -3802,7 +4002,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "One of the more uncomfortable discoveries we make when studying philosophy is that intelligence does not necessarily make us rational. A highly intelligent person may be remarkably skilled at defending a belief without ever seriously considering whether that belief is true. Intelligence can be used to uncover difficulties in one's own thinking, but it can also be used to construct elaborate defenses against correction.",
           "Confirmation bias is a tendency to seek, interpret or remember information in ways that favor an existing belief. Imagine comparing two proposed explanations for an event. You search carefully for evidence supporting your preferred account while dismissing similar evidence for the rival. The resulting evidence collection may be impressive in size and still fail to represent the evidence fairly.",
-          "Motivated reasoning emphasizes how interests, desires or commitments can influence the processes through which we reach conclusions. The fact that someone benefits from a belief does not establish that it is false. It does give us a reason to ask whether their method of inquiry would have been equally demanding had they preferred the opposite result."
+          "Motivated reasoning emphasizes how interests, desires or commitments can influence the processes through which we reach conclusions. The fact that someone benefits from a belief does not establish that it is false. It does give us a reason to ask whether their method of inquiry would have been equally demanding had they preferred the opposite result.",
+          "Confirmation bias can arise at different stages of an inquiry. A person might select only favorable sources, interpret ambiguous information in a favorable way, or recall supportive observations more readily afterward. These are different failures with different remedies. A search strategy that includes contrary material will not help much if all contrary material is subsequently evaluated by a harsher standard. We need to examine both the information we encounter and the standards by which we judge it.",
+          "Suppose two instructors disagree about a new teaching method. Each receives a report showing that it helped some students and hindered others. One emphasizes the improvements while the other emphasizes the failures. Their preferences alone do not establish which interpretation is mistaken. The relevant questions concern the distribution of outcomes, the objectives of the instruction and whether the same standards would be applied to a different method. Motivated reasoning becomes visible when the method of evaluating evidence changes with the desired result.",
+          "Beliefs can also become entangled with social identities. Revising a factual judgment may feel like disloyalty to a community. This helps explain why an argument that is logically adequate may be psychologically ineffective. It does not show that the belief in question is false, nor does it mean that group membership is necessarily a barrier to knowledge. Communities can preserve expertise and encourage correction. The epistemic question is whether belonging makes certain conclusions immune to examination."
         ]
       ],
       [
@@ -3810,7 +4013,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Human beings cannot deliberate about every possibility before forming an ordinary judgment. We rely upon heuristics: comparatively economical strategies that often work well but can produce errors in particular circumstances. Tversky and Kahneman's influential 1974 study discusses availability, representativeness and anchoring as examples.",
           "The availability heuristic can influence estimates of frequency when examples are especially easy to remember. A striking event may be easier to recall than hundreds of unremarkable ones. Its memorability alone does not establish how common it is. Anchoring describes the influence of a starting value on a subsequent numerical estimate. A starting value can be relevant information, but it can also be arbitrary or misleading.",
-          "These distinctions do not establish that every intuitive judgment is suspect or that deliberate reasoning is always superior. The question is whether a particular method is suited to its task. An experienced professional may recognize a familiar pattern rapidly because extensive experience has made the relevant distinctions accessible. We should investigate whether the environment provides useful opportunities for learning and correction rather than treating speed alone as evidence of error."
+          "These distinctions do not establish that every intuitive judgment is suspect or that deliberate reasoning is always superior. The question is whether a particular method is suited to its task. An experienced professional may recognize a familiar pattern rapidly because extensive experience has made the relevant distinctions accessible. We should investigate whether the environment provides useful opportunities for learning and correction rather than treating speed alone as evidence of error.",
+          "Consider the representativeness heuristic. A description portrays a person as quiet, precise and interested in books. A reader concludes that the person is more likely to be a librarian than a sales representative. The description resembles a stereotype of a librarian, but we have not considered the relative number of people in the occupations or the frequency of those traits within each group. Resemblance can supply information; it cannot replace the relevant probability judgments.",
+          "Anchoring can affect estimates even when the initial figure is not a reliable guide. Imagine pricing a used bicycle after seeing a much higher asking price on another listing. The initial figure may shape subsequent judgments even if the other bicycle differs in age and condition. The corrective strategy is not to ignore all prices, but to seek independent comparisons and examine whether the anchor is relevant. An informed starting point can be useful; an arbitrary starting point deserves less weight.",
+          "Fast judgment is not necessarily irrational. A skilled musician recognizes an incorrect note without consciously analyzing its frequency. Experience in a regular environment with meaningful feedback can support accurate intuition. But confidence gained through experience in one environment may not transfer to another. A person who reliably predicts familiar events may become overconfident when the circumstances change. We should ask what experience actually supports the judgment rather than assuming that deliberation always beats intuition."
+        ]
+      ],
+      [
+        "Why good thinkers need good environments",
+        [
+          "Imagine an investigator who announces a hypothesis before examining the data. She then specifies which outcomes would count as support and which would count against it. This does not prevent every error, but it makes it harder to redefine success once results arrive. A colleague who does not know which outcome the investigator prefers can examine the data independently. A later replication can reveal whether the initial result depended on unusual circumstances.",
+          "This illustrates a philosophical point: rationality is not exclusively a property of isolated minds. A group can establish procedures that reveal errors individuals would otherwise overlook. Peer criticism, transparency about assumptions and independent evaluation are valuable because they create opportunities for correction. Yet a group can also reinforce shared mistakes. Ten reviewers trained in the same method may share a blind spot. The quality of collective inquiry depends on how criticism enters the process, not merely on the number of participants.",
+          "A useful everyday procedure is to imagine that the evidence supports the opposite conclusion. Would the same sample, source or method still seem persuasive? If the answer changes, identify the reason for the difference. There may be a legitimate asymmetry, such as stronger prior evidence for one hypothesis. The exercise is not a demand to give every possibility equal weight; it is a way of distinguishing evidential asymmetries from preferences."
         ]
       ],
       [
@@ -3818,6 +4032,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose two investigators disagree about the effectiveness of an intervention. Before examining the outcomes, they agree on what would count as an improvement, which comparisons matter and what would count against either hypothesis. This arrangement helps reduce the opportunity to adjust the standard merely because a result is inconvenient.",
           "A less formal version is available in everyday life. Ask what would make you reconsider an important belief. Then consider whether you would accept equivalent evidence if it favored the opposite conclusion. Seek independent sources and distinguish the strength of a reason from the emotional comfort of accepting it.",
+          "Bias terminology itself can tempt us into bad reasoning. Calling someone biased may feel like a complete answer to their argument. But the accusation needs a connection to the evidence: were relevant cases omitted, were comparison criteria changed, or was a rival explanation dismissed without examination? Even a person with a strong motivation to believe something can have excellent grounds for it.",
+          "The same applies to our own discomfort. Feeling threatened by a criticism does not establish that the criticism is sound. It does provide an occasion to examine whether we are rejecting it for evidential reasons or because accepting it would be costly. Intellectual self-knowledge can improve inquiry, but it is not a substitute for checking the inference. The most useful account of cognitive bias is therefore not a catalogue of human irrationality. It is an explanation of how reasoning can be made more accountable through methods and institutions that help us notice our errors.",
           "It is easy to recognize bias in another person's argument and much harder to examine one's own. Yet a bias diagnosis itself can become a way of avoiding an argument. We should explain how a suspected mechanism affects the evidence or inference instead of substituting a psychological explanation for philosophical criticism. Critical thinking is not simply thinking about other people's limitations; it is establishing conditions under which our own judgments can be corrected."
         ]
       ]
@@ -3899,7 +4115,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-06-v3-q3",
-        "section": 2,
+        "section": 3,
         "concept": "Corrective inquiry",
         "question": "Why agree on outcome measures before examining results?",
         "options": [
@@ -3940,6 +4156,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Separate the causes of belief from its truth.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-06-v4-q5",
+        "section": 0,
+        "concept": "Selective evaluation",
+        "question": "A reviewer demands stronger evidence for a rival theory than for a favored one. What is the central concern?",
+        "options": [
+          "Asymmetric evidential standards.",
+          "A lack of interest in the favored theory.",
+          "An absence of any competing explanations.",
+          "A preference for using published research."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The problem is unequal scrutiny without an adequate justification.",
+          "Not quite. The problem is unequal scrutiny without an adequate justification.",
+          "Not quite. The problem is unequal scrutiny without an adequate justification.",
+          "Not quite. The problem is unequal scrutiny without an adequate justification."
+        ],
+        "hint": "Focus on selective evaluation and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v4-q6",
+        "section": 0,
+        "concept": "Identity and warrant",
+        "question": "A claim is accepted within a close-knit community. What does that fact establish by itself?",
+        "options": [
+          "That its members have no independent judgment.",
+          "That the claim has survived impartial scrutiny.",
+          "Neither its truth nor its falsity.",
+          "That community membership makes the claim reliable."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Social origin is not enough to settle a proposition's warrant.",
+          "Not quite. Social origin is not enough to settle a proposition's warrant.",
+          "Social origin is not enough to settle a proposition's warrant.",
+          "Not quite. Social origin is not enough to settle a proposition's warrant."
+        ],
+        "hint": "Focus on identity and warrant and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v4-q7",
+        "section": 1,
+        "concept": "Representativeness",
+        "question": "A description resembles an occupational stereotype. What else matters to an occupational probability?",
+        "options": [
+          "The vividness of the description to the reader.",
+          "The familiarity of the occupational stereotype.",
+          "Relevant base rates.",
+          "The extent to which the person likes the occupation."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Resemblance must be assessed alongside prevalence and diagnostic evidence.",
+          "Not quite. Resemblance must be assessed alongside prevalence and diagnostic evidence.",
+          "Resemblance must be assessed alongside prevalence and diagnostic evidence.",
+          "Not quite. Resemblance must be assessed alongside prevalence and diagnostic evidence."
+        ],
+        "hint": "Focus on representativeness and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v4-q8",
+        "section": 1,
+        "concept": "Anchoring",
+        "question": "A buyer's estimate is shaped by an unrelated expensive listing. What would improve the estimate?",
+        "options": [
+          "Comparable independent prices.",
+          "Repeated exposure to the original asking price.",
+          "A more elaborate explanation of the seller's preferences.",
+          "The buyer's initial emotional reaction to the listing."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Independent relevant comparisons reduce reliance on an inappropriate anchor.",
+          "Not quite. Independent relevant comparisons reduce reliance on an inappropriate anchor.",
+          "Not quite. Independent relevant comparisons reduce reliance on an inappropriate anchor.",
+          "Not quite. Independent relevant comparisons reduce reliance on an inappropriate anchor."
+        ],
+        "hint": "Focus on anchoring and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v4-q9",
+        "section": 2,
+        "concept": "Advance criteria",
+        "question": "Researchers specify success measures before looking at outcomes. Which problem does this address?",
+        "options": [
+          "All errors arising from inaccurate instruments.",
+          "Every difference between the research sample and population.",
+          "Uncertainty about whether the participants followed instructions.",
+          "Selective redefinition of success."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Advance criteria constrain outcome-dependent changes in evaluation.",
+          "Not quite. Advance criteria constrain outcome-dependent changes in evaluation.",
+          "Not quite. Advance criteria constrain outcome-dependent changes in evaluation.",
+          "Advance criteria constrain outcome-dependent changes in evaluation."
+        ],
+        "hint": "Focus on advance criteria and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v4-q10",
+        "section": 2,
+        "concept": "Collective inquiry",
+        "question": "Reviewers share the same training and agree about a result. What could still threaten their judgment?",
+        "options": [
+          "The existence of a written report for each reviewer.",
+          "A shared methodological blind spot.",
+          "Agreement reached after discussing their judgments.",
+          "The use of common terminology within their discipline."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Agreement need not be independent when the same error mechanism is shared.",
+          "Agreement need not be independent when the same error mechanism is shared.",
+          "Not quite. Agreement need not be independent when the same error mechanism is shared.",
+          "Not quite. Agreement need not be independent when the same error mechanism is shared."
+        ],
+        "hint": "Focus on collective inquiry and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-v4-q11",
+        "section": 3,
+        "concept": "Bias and inference",
+        "question": "A researcher hopes a theory is true but publishes strong reproducible evidence for it. How should the evidence be assessed?",
+        "options": [
+          "Reject it because the researcher has a personal preference.",
+          "Examine its method and support.",
+          "Accept it because motivation increases the value of evidence.",
+          "Treat the motivation as proof of deliberate fabrication."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Motivation may warrant scrutiny but does not determine truth.",
+          "Motivation may warrant scrutiny but does not determine truth.",
+          "Not quite. Motivation may warrant scrutiny but does not determine truth.",
+          "Not quite. Motivation may warrant scrutiny but does not determine truth."
+        ],
+        "hint": "Focus on bias and inference and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-06-v4-q12",
+        "section": 3,
+        "concept": "Symmetric scrutiny",
+        "question": "Would accepting opposite results using the same method expose a problem in one's evaluation?",
+        "options": [
+          "It proves the competing hypothesis is the correct one.",
+          "It requires assigning equal probability to every hypothesis.",
+          "It eliminates the relevance of prior evidence to the inquiry.",
+          "It can reveal inconsistent standards."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. The reversal test examines consistency while allowing legitimate evidential differences.",
+          "Not quite. The reversal test examines consistency while allowing legitimate evidential differences.",
+          "Not quite. The reversal test examines consistency while allowing legitimate evidential differences.",
+          "The reversal test examines consistency while allowing legitimate evidential differences."
+        ],
+        "hint": "Focus on symmetric scrutiny and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -4132,7 +4532,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-07",
@@ -4147,7 +4547,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose a town finds that sales of cold drinks and visits to public swimming pools rise during the same weeks. It would be strange to conclude from this observation alone that purchasing a cold drink causes people to visit a pool. A more plausible explanation is that warm weather influences both activities.",
           "Correlation describes an association between variables. Causation concerns whether one factor helps bring about another. The distinction is important because very different causal structures can produce the same observed association. One factor may influence the other, both may be influenced by a third factor, or the association may arise through selection or coincidence.",
-          "A confounder is a factor associated with both a proposed cause and an outcome that can distort an attempt to estimate the causal relationship. Warm weather plays this role in the example if our aim is to estimate the effect of drink purchasing on swimming. Recognizing a possible confounder does not show there is no causal effect; it shows that the observed association alone does not identify it."
+          "A confounder is a factor associated with both a proposed cause and an outcome that can distort an attempt to estimate the causal relationship. Warm weather plays this role in the example if our aim is to estimate the effect of drink purchasing on swimming. Recognizing a possible confounder does not show there is no causal effect; it shows that the observed association alone does not identify it.",
+          "Reverse causation occurs when the direction of influence differs from the one proposed. Imagine a survey finding that people who use an online support forum report more difficulty with a subject. Perhaps the forum creates confusion; perhaps students who already struggle are more likely to seek assistance. The correlation is compatible with both stories. The second account need not imply that the forum is ineffective. It means that the observed comparison may partly reflect the conditions that lead people to use it.",
+          "Selection can produce surprising associations. Suppose a tutoring program accepts students on the basis of either excellent prior grades or strong recommendations. Within the selected group, students with lower grades may disproportionately have stronger recommendations, even if the two features are unrelated in the full applicant population. The admission process creates the pattern. This example illustrates why a sample defined by an outcome influenced by two factors can produce an association that does not represent their ordinary relationship.",
+          "A causal question must specify both the proposed change and the outcome. Does offering tutoring improve performance, or does actually attending tutoring improve it? Does the outcome mean a final grade, retention of knowledge or success on an unfamiliar problem? Different versions of a seemingly identical question can require different comparisons. Precision about the causal claim prevents a study from being treated as an answer to a question it never investigated."
         ]
       ],
       [
@@ -4155,7 +4558,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "David Hume's discussion of necessary connection begins from a difficulty in ordinary experience. We observe events occurring in succession, but what do we observe that establishes a necessary connection between them? Repeated conjunction gives rise to expectations, yet those expectations are not simply the perception of an invisible bond between events.",
           "Contemporary causal inquiry often asks what would have happened had a particular factor been different while relevant background conditions were suitably held fixed. This is a counterfactual comparison. If a plant would not have wilted had it received sufficient water, that comparison can support a causal account of its wilting. The challenge is to determine what the relevant alternative circumstances are.",
-          "Counterfactual reasoning becomes difficult when several causes can produce the same result. If two independent failures are sufficient to stop a machine, correcting one may not have prevented the outcome, even if that failure played a genuine causal role. A theory of causation must accommodate such complications rather than identify every cause with a simple necessary condition."
+          "Counterfactual reasoning becomes difficult when several causes can produce the same result. If two independent failures are sufficient to stop a machine, correcting one may not have prevented the outcome, even if that failure played a genuine causal role. A theory of causation must accommodate such complications rather than identify every cause with a simple necessary condition.",
+          "In section VII of the Enquiry, Hume turns from the observation of successive events to the idea of necessary connection. Seeing one billiard ball move after being struck by another does not give us a sensory impression of necessity separate from the observed motion. Repetition produces an expectation of the customary sequence. Hume's account raises a difficulty about what our causal concepts add to descriptions of regularity.",
+          "John Stuart Mill's System of Logic later describes methods for investigating causal connections. The method of difference compares cases that differ in a relevant factor while otherwise resembling one another; the method of agreement looks for common circumstances across cases sharing an outcome. These methods are useful ideals, but their success depends on whether the comparisons truly isolate the relevant factor. Unknown differences and multiple causal pathways can complicate the inference.",
+          "Counterfactual comparisons make this difficulty especially clear. We cannot observe the very same student both taking and not taking a course during the same period under identical conditions. The missing outcome is counterfactual. Study designs attempt to approximate the comparison through other students, other periods or models. Each approach has assumptions. Causal confidence depends on whether those assumptions are credible, not simply on whether a mathematical estimate is available."
+        ]
+      ],
+      [
+        "Prediction, intervention and causal mechanisms",
+        [
+          "A factor can be useful for prediction without being useful as a target for intervention. An umbrella predicts rain on a street because people respond to the weather. Removing umbrellas would not stop the rain. In the same way, an institution might find that requests for additional help predict poor performance. Preventing students from requesting help would not thereby improve their understanding. The predictor may be an effect of an underlying problem rather than a cause of it.",
+          "Mechanisms can supply a further kind of support. If changing a tutoring schedule improves attendance, and improved attendance creates more opportunities for practice, this offers a plausible pathway from the intervention to learning. But a plausible mechanism is not conclusive by itself. We need evidence that the relevant intermediate changes occurred and that alternatives are less convincing. A mechanism complements informative comparisons; it does not make them unnecessary.",
+          "Multiple causes can interact. A plant may tolerate a short period of dryness in cool weather but wilt in heat. Neither the lack of water nor the temperature alone need be sufficient under ordinary conditions. A causal explanation may therefore depend on an interaction among factors. The question is not always which single thing caused the outcome. Sometimes the more illuminating question is how several conditions combined."
         ]
       ],
       [
@@ -4163,6 +4577,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose students who voluntarily use a study resource perform better than students who do not. It may be that the resource improves their understanding. It may also be that students who already have greater preparation, more time or stronger motivation are more likely to use it. A useful comparison must address these differences.",
           "Random assignment, where appropriate and ethically feasible, can help distribute pre-existing factors between groups. It does not automatically solve problems of measurement, small samples, differences in participation or applicability to another population. Observational studies can also support causal judgments through careful designs and converging evidence; the important question is what assumptions make the comparison informative.",
+          "Imagine that a school introduces a study resource and observes that average examination scores rise from 70 to 76. The increase is a fact about the two groups of scores, assuming the measurements are accurate. It is not yet a six-point causal effect. Examination difficulty, the students' preparation or other changes in instruction might differ. A comparison group undergoing the same broader changes could make the inference stronger, provided the groups would otherwise have followed reasonably similar trends.",
+          "Random assignment can reduce systematic differences at the beginning of a study. However, if many participants assigned to one group leave, or if the outcome is measured differently across groups, the resulting comparison may be distorted. Even a well-conducted experiment may not generalize to another setting. We should distinguish internal validity, which concerns the credibility of the causal inference within the study, from external validity, which concerns its applicability elsewhere. The distinction makes it possible to appreciate the strength of an experiment without claiming more than it supports.",
           "The practical lesson is to distinguish three questions. What pattern was observed? What causal explanation has been proposed? And what evidence would discriminate that explanation from its rivals? We often need to act before the last question is fully resolved, which brings us to the role of probability, uncertainty and risk."
         ]
       ]
@@ -4248,7 +4664,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-07-v3-q3",
-        "section": 2,
+        "section": 3,
         "concept": "Selection",
         "question": "Students choosing a resource score higher. Which concern should be examined?",
         "options": [
@@ -4271,7 +4687,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-07-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Evidence",
         "question": "Which claim is warranted by the association alone?",
         "options": [
@@ -4289,6 +4705,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Keep the descriptive finding separate from causal interpretation.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-07-v4-q5",
+        "section": 0,
+        "concept": "Reverse causation",
+        "question": "Students receiving more tutoring initially have lower grades. Which explanation reverses the proposed effect of tutoring on grades?",
+        "options": [
+          "Tutoring changes the content of examinations.",
+          "The study uses grades as a measure of performance.",
+          "Low grades prompt tutoring.",
+          "The tutoring program has limited available appointments."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. The outcome may influence exposure rather than the reverse.",
+          "Not quite. The outcome may influence exposure rather than the reverse.",
+          "The outcome may influence exposure rather than the reverse.",
+          "Not quite. The outcome may influence exposure rather than the reverse."
+        ],
+        "hint": "Focus on reverse causation and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v4-q6",
+        "section": 0,
+        "concept": "Selection",
+        "question": "Admission depends on either high grades or strong recommendations. Why might these variables appear negatively associated among admitted students?",
+        "options": [
+          "Recommendations necessarily reduce a student's grades.",
+          "High grades always lead to weaker recommendations.",
+          "Selection alters the comparison group.",
+          "The two variables cannot be associated outside the selected group."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Conditioning on a shared selection criterion can induce an association.",
+          "Not quite. Conditioning on a shared selection criterion can induce an association.",
+          "Conditioning on a shared selection criterion can induce an association.",
+          "Not quite. Conditioning on a shared selection criterion can induce an association."
+        ],
+        "hint": "Focus on selection and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v4-q7",
+        "section": 1,
+        "concept": "Counterfactual comparison",
+        "question": "To estimate the effect of attending a class on one student, which outcome is unavailable directly?",
+        "options": [
+          "That student's outcome without attendance.",
+          "The student's measured outcome after attending the class.",
+          "The attendance records of other students in the program.",
+          "The instructional materials used during the student's attendance."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The alternative outcome for the same unit under another condition is unobserved.",
+          "Not quite. The alternative outcome for the same unit under another condition is unobserved.",
+          "Not quite. The alternative outcome for the same unit under another condition is unobserved.",
+          "Not quite. The alternative outcome for the same unit under another condition is unobserved."
+        ],
+        "hint": "Focus on counterfactual comparison and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v4-q8",
+        "section": 1,
+        "concept": "Method of difference",
+        "question": "Two otherwise comparable conditions differ in one proposed causal factor. What is the main advantage?",
+        "options": [
+          "The observed difference establishes a universal causal law.",
+          "All possible hidden differences are excluded by definition.",
+          "The comparison proves the factor is necessary in every setting.",
+          "The comparison helps isolate that factor."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Comparable cases can reduce rival explanations, subject to assumptions.",
+          "Not quite. Comparable cases can reduce rival explanations, subject to assumptions.",
+          "Not quite. Comparable cases can reduce rival explanations, subject to assumptions.",
+          "Comparable cases can reduce rival explanations, subject to assumptions."
+        ],
+        "hint": "Focus on method of difference and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v4-q9",
+        "section": 2,
+        "concept": "Prediction and intervention",
+        "question": "Umbrella use predicts rain. Which inference is unwarranted?",
+        "options": [
+          "Umbrella use may contain information about weather.",
+          "Removing umbrellas would reduce rain.",
+          "Rain can explain why people carry umbrellas.",
+          "Prediction need not reveal the direction of influence."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. A predictor may be a consequence rather than a cause of the predicted event.",
+          "A predictor may be a consequence rather than a cause of the predicted event.",
+          "Not quite. A predictor may be a consequence rather than a cause of the predicted event.",
+          "Not quite. A predictor may be a consequence rather than a cause of the predicted event."
+        ],
+        "hint": "Focus on prediction and intervention and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v4-q10",
+        "section": 2,
+        "concept": "Interaction",
+        "question": "Dryness harms plants primarily during hot weather. What does this suggest?",
+        "options": [
+          "Dryness cannot play any genuine causal role.",
+          "The effect depends on background conditions.",
+          "Temperature must be the sole cause of wilting.",
+          "The relation between heat and water is purely coincidental."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Causal effects can vary with other factors.",
+          "Causal effects can vary with other factors.",
+          "Not quite. Causal effects can vary with other factors.",
+          "Not quite. Causal effects can vary with other factors."
+        ],
+        "hint": "Focus on interaction and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-v4-q11",
+        "section": 3,
+        "concept": "Before-after comparison",
+        "question": "Scores rise after a new resource is introduced. What makes a comparison group useful?",
+        "options": [
+          "It ensures that all test scores are measured without error.",
+          "It removes the need to examine whether the tests changed.",
+          "It establishes that every student benefited equally.",
+          "It helps assess changes that would otherwise occur."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. A comparison can estimate the relevant alternative trend.",
+          "Not quite. A comparison can estimate the relevant alternative trend.",
+          "Not quite. A comparison can estimate the relevant alternative trend.",
+          "A comparison can estimate the relevant alternative trend."
+        ],
+        "hint": "Focus on before-after comparison and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-07-v4-q12",
+        "section": 3,
+        "concept": "External validity",
+        "question": "An intervention works in a small supervised study. What remains uncertain about a different institution?",
+        "options": [
+          "Whether the effect transfers.",
+          "Whether the original study had any participants.",
+          "Whether the intervention could produce the observed scores.",
+          "Whether a causal question can ever be investigated experimentally."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Evidence within one context does not guarantee transportability.",
+          "Not quite. Evidence within one context does not guarantee transportability.",
+          "Not quite. Evidence within one context does not guarantee transportability.",
+          "Not quite. Evidence within one context does not guarantee transportability."
+        ],
+        "hint": "Focus on external validity and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -4481,7 +5081,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-08",
@@ -4496,7 +5096,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose two people must decide whether to carry an umbrella. Both judge the chance of rain to be modest. One will be outside for a long period and would be badly inconvenienced by a downpour; the other will be inside most of the day. Their evidence about rain may be identical while their decisions are different.",
           "Probability concerns how likely an event is under a specified interpretation or model. Risk concerns the possible consequences and their likelihoods. A low-probability event with grave consequences may deserve more attention than a frequent event with trivial consequences. This is not a reason to ignore probability, but a reason to distinguish factual estimates from judgments about what matters.",
-          "Philosophers disagree about how probabilities should be understood, whether in terms of frequencies, rational degrees of belief or other notions. For practical reasoning we often need only a clear account of the quantity being estimated and of the assumptions under which it is meaningful."
+          "Philosophers disagree about how probabilities should be understood, whether in terms of frequencies, rational degrees of belief or other notions. For practical reasoning we often need only a clear account of the quantity being estimated and of the assumptions under which it is meaningful.",
+          "Probability statements require an account of what the numbers concern. A fair coin has probability one half of landing heads on a specified toss under the model. That does not mean every pair of tosses contains one head and one tail. Nor does a long run of tails imply that the next independent toss is more likely to be heads. The gambler's fallacy arises when we expect a sequence to correct its previous imbalance as though the next outcome had a memory of the earlier ones.",
+          "The assumption of independence matters. If two events influence one another, we cannot multiply their probabilities as though they were independent. Drawing two cards without replacement differs from drawing with replacement, because the first draw changes the composition of the deck. A probability calculation is only as appropriate as its model of the circumstances. Precise arithmetic does not repair an inappropriate assumption about how events are related.",
+          "There is also a distinction between the frequency of an event and our uncertainty about a particular proposition. We might ask how frequently a certain defect occurs in manufactured parts, or how confident we should be that the part before us is defective. Frequencies can inform the latter judgment, especially when the part comes from a relevant population, but we may have additional information about this particular part. Philosophical interpretations of probability differ partly because these uses are not obviously identical."
         ]
       ],
       [
@@ -4504,7 +5107,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine a hypothetical document screening tool. Out of 1,000 documents, 10 contain a particular error. The tool flags 9 of those 10. It also flags 99 of the 990 error-free documents. Its sensitivity is 90 percent, but a flagged document is not thereby 90 percent likely to contain the error.",
           "Among the 108 flagged documents, 9 contain the error. The proportion is about 8.3 percent. The distinction is between the probability of a flag given an error and the probability of an error given a flag. Confusing these conditional probabilities neglects the base rate: the underlying prevalence of the event in the population under consideration.",
-          "Bayesian reasoning provides a way of updating an initial probability in light of new evidence. If an observation is much more likely under one hypothesis than another, it can increase the relative support of the first. But its final probability also depends on the initial probabilities. The example uses stipulated numbers to illustrate the arithmetic; it makes no empirical claim about any real screening system."
+          "Bayesian reasoning provides a way of updating an initial probability in light of new evidence. If an observation is much more likely under one hypothesis than another, it can increase the relative support of the first. But its final probability also depends on the initial probabilities. The example uses stipulated numbers to illustrate the arithmetic; it makes no empirical claim about any real screening system.",
+          "Return to the screening example. The tool detects 9 of 10 erroneous documents, and wrongly flags 99 of 990 error-free documents. Its false-positive rate is 10 percent among error-free documents. But the probability that a flagged document is erroneous is 9 divided by 108, not 90 percent. Both calculations are correct because their denominators refer to different populations. In ordinary reasoning, identifying the denominator is often more important than memorizing a formula.",
+          "Consider a second hypothetical population of 1,000 documents in which 100 contain an error. Keep sensitivity at 90 percent and the false-positive rate at 10 percent. There will be 90 true flags and 90 false flags. Now half the flagged documents contain errors. The tool has not become technically more accurate on either conditional rate; the prevalence has changed. This is why a screening result cannot be interpreted without considering the population in which the tool is used.",
+          "Bayesian updating combines a prior probability with the likelihood of evidence under competing hypotheses. In the second example, the evidence is nine times as probable when an error is present as when it is absent. The prior odds are one to nine, so the posterior odds are one to one. The arithmetic expresses a familiar philosophical idea: evidence changes the relative credibility of hypotheses, but its effect depends on what was reasonable to believe before observing it."
+        ]
+      ],
+      [
+        "Reading numbers without being misled",
+        [
+          "Suppose a news report announces that a problem has increased by 100 percent. If the count rose from one event to two, the relative increase is indeed 100 percent. If it rose from 100 events to 200, the relative increase is the same but the practical implications may be quite different. Relative change should therefore be considered alongside absolute change, the population at risk and the period being compared.",
+          "Averages can also conceal differences. The mean of five values, 10, 10, 10, 10 and 60, is 20. The median is 10. Neither figure is inherently deceptive; each answers a different question about the distribution. If the values represent waiting times, the mean describes the arithmetic average while the median describes the middle observation. A policy designed around the typical experience might require one measure, while estimating total waiting time might require another.",
+          "Statistical significance must be distinguished from practical importance. A very large study can detect a small difference with considerable precision, even if the difference is too small to matter for a particular decision. Conversely, an imprecisely estimated effect may be important enough to justify further investigation. A p-value, under its statistical assumptions, concerns how unusual the observed or more extreme test statistic would be if the null hypothesis held; it is not the probability that the null hypothesis is true. Interpretation requires the size and uncertainty of the effect as well as the design of the study."
         ]
       ],
       [
@@ -4512,6 +5126,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose one option offers a 50 percent chance of gaining ten units of value and a 50 percent chance of gaining nothing. Its expected value under that simple measure is five units. Another option guarantees four. The first has a higher expected value, although a person may reasonably prefer the certain option if the units represent something whose value is nonlinear or if losses matter in a way the simple measure omits.",
           "Expected value weights possible outcomes by their probabilities. Expected utility theories use a representation of the decision-maker's preferences or evaluations rather than assuming that each numerical unit has equal value. Neither calculation decides by itself what should count as a benefit, whether certain risks are permissible, or whose interests should receive priority.",
+          "Expected value describes a weighted average over possible outcomes. Suppose a reversible trial has a 70 percent chance of yielding a benefit valued at ten units and a 30 percent chance of incurring a cost valued at five units. The expected net value on that simplified scale is 0.7 times ten minus 0.3 times five, or 5.5 units. Yet this calculation leaves open whether the probabilities are credible, whether the units capture all relevant interests, and whether the risks fall on the same people who receive the benefits.",
+          "A decision may also depend on sensitivity to assumptions. If a modest change in the estimated probability reverses the preferred option, the decision is fragile. It may be worth obtaining further information before committing resources. If an option remains reasonable across a wide range of plausible estimates, the decision is more robust. These judgments do not remove uncertainty, but they make its practical significance visible. The aim of quantitative reasoning is not to replace philosophical judgment with numbers. It is to clarify what follows from stated assumptions and what still requires judgment.",
           "There is also a difference between risk represented by a reasonably established probability and uncertainty for which the probability itself is poorly known. Assigning an exact number to a poorly understood possibility can conceal ignorance rather than reduce it. A responsible conclusion may be conditional, expressed as a range or accompanied by a plan for obtaining better information. In the next chapter we examine how language can obscure precisely these distinctions."
         ]
       ]
@@ -4597,7 +5213,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-08-v3-q3",
-        "section": 2,
+        "section": 3,
         "concept": "Expected value",
         "question": "An option offers a 50 percent chance of 10 units and otherwise zero. What is its expected value under that measure?",
         "options": [
@@ -4620,7 +5236,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-08-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Uncertainty",
         "question": "A precise probability is reported despite poorly understood assumptions. What is the best next step?",
         "options": [
@@ -4638,6 +5254,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Ask what supports the number rather than how exact it looks.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-08-v4-q5",
+        "section": 0,
+        "concept": "Independence",
+        "question": "A fair coin lands tails five times in independent tosses. What is the chance of heads next?",
+        "options": [
+          "Greater than one half because heads is overdue.",
+          "Less than one half because the previous tosses favor tails.",
+          "One half.",
+          "Unknown unless an equal number of heads has occurred already."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Independence means the earlier outcomes do not alter the next probability.",
+          "Not quite. Independence means the earlier outcomes do not alter the next probability.",
+          "Independence means the earlier outcomes do not alter the next probability.",
+          "Not quite. Independence means the earlier outcomes do not alter the next probability."
+        ],
+        "hint": "Focus on independence and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v4-q6",
+        "section": 0,
+        "concept": "Conditional models",
+        "question": "Two cards are drawn without replacement. Why can independence not be assumed?",
+        "options": [
+          "The first draw changes the deck.",
+          "Both cards belong to the same original deck.",
+          "The number of possible ranks remains finite.",
+          "The two draws occur at different moments in time."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Removal changes the distribution for the second draw.",
+          "Not quite. Removal changes the distribution for the second draw.",
+          "Not quite. Removal changes the distribution for the second draw.",
+          "Not quite. Removal changes the distribution for the second draw."
+        ],
+        "hint": "Focus on conditional models and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v4-q7",
+        "section": 1,
+        "concept": "Base rates",
+        "question": "100 of 1,000 documents contain errors; 90 true and 90 false flags occur. What fraction of flags contain errors?",
+        "options": [
+          "90/100.",
+          "90/900.",
+          "180/1,000.",
+          "90/180."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. The denominator is all flags, 180.",
+          "Not quite. The denominator is all flags, 180.",
+          "Not quite. The denominator is all flags, 180.",
+          "The denominator is all flags, 180."
+        ],
+        "hint": "Focus on base rates and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v4-q8",
+        "section": 1,
+        "concept": "Bayesian updating",
+        "question": "A finding is equally likely whether a hypothesis is true or false. What does this finding alone do to the prior odds?",
+        "options": [
+          "Doubles the odds in favor of the hypothesis.",
+          "Leaves them unchanged.",
+          "Makes both hypotheses equally probable regardless of priors.",
+          "Reverses the prior ordering of the competing hypotheses."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. A likelihood ratio of one leaves the odds unchanged.",
+          "A likelihood ratio of one leaves the odds unchanged.",
+          "Not quite. A likelihood ratio of one leaves the odds unchanged.",
+          "Not quite. A likelihood ratio of one leaves the odds unchanged."
+        ],
+        "hint": "Focus on bayesian updating and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v4-q9",
+        "section": 2,
+        "concept": "Relative versus absolute change",
+        "question": "Incidents rise from two to four in comparable periods. Which description is correct?",
+        "options": [
+          "An increase of four, or 50%.",
+          "An increase of two, or 100%.",
+          "An increase of two, or 50%.",
+          "An increase of four, or 200%."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Relative change is two divided by the original count of two.",
+          "Relative change is two divided by the original count of two.",
+          "Not quite. Relative change is two divided by the original count of two.",
+          "Not quite. Relative change is two divided by the original count of two."
+        ],
+        "hint": "Focus on relative versus absolute change and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v4-q10",
+        "section": 2,
+        "concept": "Mean and median",
+        "question": "Values are 10, 10, 10, 10 and 60. Which pair is correct?",
+        "options": [
+          "Mean 10; median 20.",
+          "Mean 20; median 20.",
+          "Mean 10; median 10.",
+          "Mean 20; median 10."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. The total is 100; the middle ordered value is 10.",
+          "Not quite. The total is 100; the middle ordered value is 10.",
+          "Not quite. The total is 100; the middle ordered value is 10.",
+          "The total is 100; the middle ordered value is 10."
+        ],
+        "hint": "Focus on mean and median and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-v4-q11",
+        "section": 3,
+        "concept": "Expected value",
+        "question": "An option gives a 70% chance of +10 and 30% chance of −5. What is its expected value?",
+        "options": [
+          "5.5 units.",
+          "7.0 units.",
+          "1.5 units.",
+          "8.5 units."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The weighted net value is 7 minus 1.5.",
+          "Not quite. The weighted net value is 7 minus 1.5.",
+          "Not quite. The weighted net value is 7 minus 1.5.",
+          "Not quite. The weighted net value is 7 minus 1.5."
+        ],
+        "hint": "Focus on expected value and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-08-v4-q12",
+        "section": 3,
+        "concept": "Decision robustness",
+        "question": "A preferred option changes when an uncertain probability estimate shifts slightly. What does this indicate?",
+        "options": [
+          "That all probability models are mathematically inconsistent.",
+          "That the original option has been proved morally unacceptable.",
+          "Sensitivity to the estimate.",
+          "That gathering more information cannot improve the decision."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. A fragile choice may warrant further investigation of the uncertain input.",
+          "Not quite. A fragile choice may warrant further investigation of the uncertain input.",
+          "A fragile choice may warrant further investigation of the uncertain input.",
+          "Not quite. A fragile choice may warrant further investigation of the uncertain input."
+        ],
+        "hint": "Focus on decision robustness and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -4830,7 +5630,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-09",
