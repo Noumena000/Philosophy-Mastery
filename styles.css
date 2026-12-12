@@ -247,18 +247,24 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
 
 /* Mobile Safari: explicit viewport-sized scrollport and gesture isolation. */
 @media(max-width:850px){
-  html:has(#sidebar.contents-open),body:has(#sidebar.contents-open){
-    overflow:hidden;overscroll-behavior:none;
+  html.contents-lock{overflow:hidden;overscroll-behavior:none}
+  html.contents-lock body{
+    position:fixed;top:var(--contents-scroll-top,0px);left:0;right:0;
+    width:100%;overflow:hidden;overscroll-behavior:none;
+    padding-top:var(--contents-toolbar-height,60px);
   }
+  html.contents-lock .toolbar{position:fixed;top:0;left:0;right:0}
+  html.contents-lock .reading-column,html.contents-lock footer{pointer-events:none}
   #sidebar.contents-open{
     bottom:auto;
     height:calc(100vh - var(--contents-top,76px) - 12px);
     height:calc(100dvh - var(--contents-top,76px) - max(12px,env(safe-area-inset-bottom,0px)));
-    max-height:calc(100dvh - var(--contents-top,76px));
+    height:var(--contents-height,calc(100dvh - var(--contents-top,76px) - 12px));
+    max-height:none;
     overflow-y:scroll;touch-action:pan-y;
     overscroll-behavior-y:contain;
     padding-bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));
   }
-  body:has(#sidebar.contents-open) .reading-column,
-  body:has(#sidebar.contents-open) footer{pointer-events:none}
+  #sidebar.contents-open a,#sidebar.contents-open summary{min-height:44px}
+  #sidebar.contents-open summary{padding-block:.45rem}
 }
