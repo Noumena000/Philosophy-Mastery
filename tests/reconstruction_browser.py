@@ -10,6 +10,8 @@ CHAPTERS = ['intro-02', 'intro-03', 'intro-04', 'intro-05', 'intro-06', 'intro-0
 with server() as base, sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=browser_executable())
     page = browser.new_page(service_workers='block')
+    # These regression tests exercise the legacy continuous reader, including off-screen components.
+    page.add_init_script("localStorage.setItem('philosophy-mastery:v1', JSON.stringify({...JSON.parse(localStorage.getItem('philosophy-mastery:v1') || '{}'), readerMode:'continuous'}))")
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
     page.goto(base + '#library')
