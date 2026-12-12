@@ -28,7 +28,7 @@
   const selected = chapters => chapters.flatMap(c => c.checks.map(q => questionLookup.get(q.id)));
   const allChapters = book => book.parts.flatMap(p => p.chapters);
   const defaults = { done: {}, notes: {}, answers: {}, bookmarks: {}, cards: {}, map: {},
-    readingNotes: {}, confidence: {}, attempts: {}, questionBookmarks: {}, theme: "light" };
+    readingNotes: {}, confidence: {}, attempts: {}, questionBookmarks: {}, readingPositions: {}, theme: "light" };
   const state = study.merge(defaults, {});
   let storageError = false;
   try {
@@ -118,6 +118,47 @@
   function readingRoute(chapter, section) {
     return "#" + chapter.id + (section == null ? "" : "/section-" + (section + 1));
   }
+
+  // A chapter URL always remains a valid entry point. Existing section URLs are unchanged.
+  const compactReader = window.matchMedia("(max-width: 850px)");
+  function readerMode() {
+    return ["sections", "continuous"].includes(state.readerMode) ? state.readerMode :
+      (compactReader.matches ? "sections" : "continuous");
+  }
+  function sectionMinutes(prose) {
+    return Math.max(1, Math.ceil((Array.isArray(prose) ? prose.join(" ") : prose).trim().split(/\s+/).length / 190));
+  }
+  function resumeRoute(chapter) {
+    return state.readingPositions?.[chapter.id] ? readingRoute(chapter) + "/resume" : readingRoute(chapter);
+  }
+  let activeReader = null, readingTimer;
+  function rememberPosition(index, paragraph) {
+    if (!activeReader || storageError) return;
+    const id = activeReader.chapter.id;
+    const old = state.readingPositions[id];
+    if (old?.section === index && old?.paragraph === paragraph) return;
+    state.readingPositions[id] = { section: index, paragraph };
+    save();
+  }
+  function captureReadingPosition() {
+    if (!activeReader) return;
+    const marker = document.querySelector(".toolbar").getBoundingClientRect().bottom + 20;
+    const index = activeReader.sections.findIndex(section => {
+      if (section.classList.contains("is-inactive")) return false;
+      const rect = section.getBoundingClientRect();
+      return rect.top <= marker && rect.bottom > marker;
+    });
+    if (index < 0) return;
+    const paragraphs = [...activeReader.sections[index].querySelectorAll(":scope > p")];
+    let paragraph = -1;
+    paragraphs.forEach((p, i) => { if (p.getBoundingClientRect().top <= marker) paragraph = i; });
+    rememberPosition(index, paragraph);
+  }
+  window.addEventListener("scroll", () => {
+    clearTimeout(readingTimer);
+    readingTimer = setTimeout(captureReadingPosition, 180);
+  }, { passive: true });
+  window.addEventListener("pagehide", captureReadingPosition);
 
   function chapterLabel(chapter) {
     return chapterInfo.get(chapter.id).number + " · " + chapter.title;
@@ -366,22 +407,65 @@
 
   function renderChapter(chapter, sectionTarget) {
     const { book, part } = chapterInfo.get(chapter.id);
+    const track = allChapters(book);
+    const chapterIndex = track.indexOf(chapter);
+    const count = chapter.sections.length;
+    const saved = state.readingPositions[chapter.id];
+    const validSaved = Number.isInteger(saved?.section) && saved.section >= 0 && saved.section < count;
+    const resume = sectionTarget === "resume" && validSaved;
+    const match = /^section-(\d+)$/.exec(sectionTarget || "");
+    const requested = match ? Number(match[1]) - 1 : -1;
+    const explicit = requested >= 0 && requested < count;
+    const index = resume ? saved.section : explicit ? requested : 0;
+    const overview = sectionTarget === "contents";
+    const endPage = sectionTarget === "endmatter";
+    const paged = readerMode() === "sections" || overview;
+    main.classList.toggle("section-reader", paged);
+    main.classList.toggle("reader-overview", overview);
     state.lastChapter = chapter.id;
     if (!storageError) save();
+
     const breadcrumb = el("nav", "", main);
-    breadcrumb.className = "breadcrumbs";
+    breadcrumb.className = "breadcrumbs reader-breadcrumbs";
     breadcrumb.setAttribute("aria-label", "Book location");
     link("Library", "#library", breadcrumb);
     link(book.title, "#book-" + book.id, breadcrumb);
-    el("p", "PART " + roman[part.number - 1] + " · " + part.title, main).className = "eyebrow";
-    heading(chapterLabel(chapter)).className = "chapter-title";
-    const actions = el("div", "", main);
+    const cover = el("header", "", main);
+    cover.className = "chapter-opening";
+    el("p", "VOLUME " + book.numeral + " · PART " + roman[part.number - 1], cover).className = "eyebrow";
+    el("p", "Chapter " + (chapterIndex + 1), cover).className = "chapter-number";
+    const title = heading(chapter.title, cover);
+    title.className = "chapter-title";
+    // Preserve existing part label for the full reading edition.
+    el("p", part.title, cover).className = "chapter-part";
+    const total = chapter.sections.reduce((sum, [, prose]) => sum + sectionMinutes(prose), 0);
+    el("p", count + " sections · about " + total + " min", cover).className = "chapter-time";
+
+    const controls = el("nav", "", main);
+    controls.className = "section-controls";
+    controls.setAttribute("aria-label", "Reader controls");
+    link(overview ? "Start reading" : "Chapter contents", overview ? readingRoute(chapter, 0) : readingRoute(chapter) + "/contents", controls);
+    if (overview && validSaved) link("Resume reading", resumeRoute(chapter), controls);
+    const mode = button(readerMode() === "sections" ? "Read continuously" : "Read by section", controls, () => {
+      captureReadingPosition();
+      state.readerMode = readerMode() === "sections" ? "continuous" : "sections";
+      save();
+      const position = state.readingPositions[chapter.id];
+      const route = overview ? readingRoute(chapter, 0) : endPage ? readingRoute(chapter) + "/endmatter" :
+        position ? resumeRoute(chapter) : readingRoute(chapter, index);
+      if (location.hash === route) {
+        const target = render();
+        finishReaderNavigation(target, true);
+      } else location.hash = route;
+    });
+    mode.className = "reader-mode-toggle";
+    const tools = details("Chapter tools", main);
+    tools.className = "chapter-tools";
+    const actions = el("div", "", tools);
     actions.className = "book-actions";
     const pin = button("", actions, () => {
       state.bookmarks[chapter.id] = !state.bookmarks[chapter.id];
-      save();
-      updatePin();
-      refresh();
+      save(); updatePin(); refresh();
     });
     function updatePin() {
       pin.textContent = state.bookmarks[chapter.id] ? "Remove bookmark" : "Bookmark chapter";
@@ -391,29 +475,57 @@
     button("Download HTML", actions, () => exportEdition(chapter.title, [chapter], chapter.id));
     button("Print / Save PDF", actions, () => window.print());
     const jump = details("Chapter contents", main);
+    jump.className = "chapter-section-list";
+    jump.open = overview;
     const toc = el("nav", "", jump);
     toc.setAttribute("aria-label", "Chapter sections");
-    chapter.sections.forEach(([title], i) => link((i + 1) + ". " + title, readingRoute(chapter, i), toc));
+    chapter.sections.forEach(([name, prose], i) => {
+      const a = link("", readingRoute(chapter, i), toc);
+      a.className = "chapter-section-link";
+      el("span", (i + 1) + ".", a).className = "section-index";
+      el("span", name, a);
+      el("small", sectionMinutes(prose) + " min", a);
+      if (!overview && !endPage && i === index) a.setAttribute("aria-current", "location");
+    });
+    link("Summary, definitions and references", readingRoute(chapter) + "/endmatter", toc);
     link("Chapter assessment", "#practice/chapter/" + chapter.id, toc);
-    const obj = el("ul", "", details("Topics in this chapter", main));
+    const objectives = details("Topics in this chapter", tools);
+    const obj = el("ul", "", objectives);
     obj.setAttribute("aria-label", "Learning objectives");
     chapter.objectives.forEach(o => el("li", o, obj));
-    const terms = textbookTerms(chapter), seen = new Set();
-    chapter.sections.forEach(([title, prose], i) => {
+
+    const terms = textbookTerms(chapter), seen = new Set(), sections = [];
+    chapter.sections.forEach(([name, prose], i) => {
       const section = el("section", "", main);
-      const h = heading((i + 1) + ". " + title, section, "h2");
+      sections.push(section);
+      section.className = "reader-section";
+      if (overview || (paged && (endPage || i !== index))) section.classList.add("is-inactive");
+      const meta = el("div", "", section);
+      meta.className = "section-meta";
+      el("span", "Section " + (i + 1) + " of " + count, meta);
+      el("span", "About " + sectionMinutes(prose) + " min", meta);
+      const h = heading((i + 1) + ". " + name, section, "h2");
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
       textbookParagraphs(prose, section, chapter, seen);
-      components(chapter, i, section, "live");
-      textbookNotes(chapter, i, section, "h3");
-      window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
-      for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
+      const extras = el("div", "", section);
+      extras.className = "reader-extras";
+      components(chapter, i, extras, "live");
+      textbookNotes(chapter, i, extras, "h3");
+      window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, extras, { el, select, details });
+      for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, extras);
+      // A section is a reading page, not a new assessment unit.
     });
-    sources(chapter, main);
-    chapterSummary(chapter, main);
-    chapterVocabulary(terms, seen, main);
-    const assessment = el("section", "", main);
+    const endmatter = el("section", "", main);
+    endmatter.id = "chapter-endmatter";
+    endmatter.tabIndex = -1;
+    endmatter.className = "reader-endmatter";
+    if (overview || (paged && !endPage)) endmatter.classList.add("is-inactive");
+    heading("Chapter review and further reading", endmatter, "h2").className = "endmatter-title";
+    sources(chapter, endmatter);
+    chapterSummary(chapter, endmatter);
+    chapterVocabulary(terms, seen, endmatter);
+    const assessment = el("section", "", endmatter);
     heading("Optional chapter assessment", assessment, "h2");
     el("p", "Continue reading whenever you like, or revisit the ideas in this chapter with untimed multiple-choice questions.", assessment);
     const questions = selected([chapter]);
@@ -422,11 +534,11 @@
       questions.forEach(q => question(q, review));
     }
     if (connections[chapter.id]) {
-      const list = el("ul", "", details("Related chapters and optional refreshers", main));
+      const list = el("ul", "", details("Related chapters and optional refreshers", endmatter));
       connections[chapter.id].forEach(id => link(byId.get(id).title, "#" + id, el("li", "", list)));
     }
-    link("Practice this chapter", "#practice/chapter/" + chapter.id, main);
-    const status = el("section", "", main);
+    link("Practice this chapter", "#practice/chapter/" + chapter.id, endmatter);
+    const status = el("section", "", endmatter);
     heading("Reading progress", status, "h2");
     const progress = el("p", "", status);
     progress.id = "reading-progress";
@@ -451,15 +563,42 @@
       state.confidence[chapter.id] = confidence.value;
       save();
     });
-    const track = allChapters(book);
-    const i = track.indexOf(chapter);
+
     const turn = el("nav", "", main);
-    turn.className = "page-turn";
-    turn.setAttribute("aria-label", "Chapter navigation");
-    if (i > 0) link("← " + track[i - 1].title, readingRoute(track[i - 1]), turn);
-    link("Volume contents", "#book-" + book.id, turn);
-    if (i + 1 < track.length) link(track[i + 1].title + " →", readingRoute(track[i + 1]), turn);
-    return sectionTarget && document.getElementById(sectionTarget);
+    turn.className = "page-turn section-turn";
+    turn.setAttribute("aria-label", "Reading navigation");
+    if (overview) {
+      link("Start section 1 →", readingRoute(chapter, 0), turn);
+    } else if (paged && !endPage) {
+      link(index > 0 ? "← Previous section" : "← Chapter contents",
+        index > 0 ? readingRoute(chapter, index - 1) : readingRoute(chapter) + "/contents", turn);
+      el("span", (index + 1) + " / " + count, turn).className = "section-count";
+      link(index + 1 < count ? "Next section →" : "Chapter review →",
+        index + 1 < count ? readingRoute(chapter, index + 1) : readingRoute(chapter) + "/endmatter", turn);
+    } else {
+      if (paged) link("← Last section", readingRoute(chapter, count - 1), turn);
+      else if (chapterIndex > 0) link("← " + track[chapterIndex - 1].title, readingRoute(track[chapterIndex - 1]), turn);
+      link("Volume contents", "#book-" + book.id, turn);
+      if (chapterIndex + 1 < track.length) link(track[chapterIndex + 1].title + " →", readingRoute(track[chapterIndex + 1]), turn);
+    }
+    if (paged && !overview && !endPage) {
+      const progress = el("progress", "", turn);
+      progress.className = "section-progress";
+      progress.max = count;
+      progress.value = index + 1;
+      progress.setAttribute("aria-label", "Section " + (index + 1) + " of " + count);
+    }
+    if (!overview && !endPage) {
+      activeReader = { chapter, sections };
+      if (paged && !resume) rememberPosition(index, -1);
+    }
+    if (overview) return jump;
+    if (endPage) return endmatter;
+    if (resume && Number.isInteger(saved.paragraph) && saved.paragraph >= 0) {
+      const p = sections[index].querySelectorAll(":scope > p")[saved.paragraph];
+      if (p) { p.tabIndex = -1; return p; }
+    }
+    return explicit || resume ? document.getElementById("section-" + (index + 1)) : null;
   }
 
   function volume(book) {
@@ -470,7 +609,7 @@
     const resume = chapters.find(c => c.id === state.lastChapter) || chapters.find(c => !state.done[c.id]) || chapters[0];
     const actions = el("div", "", main);
     actions.className = "book-actions";
-    link("Open " + resume.title, readingRoute(resume), actions).className = "primary-link";
+    link("Open " + resume.title, resumeRoute(resume), actions).className = "primary-link";
     link("Volume assessment", "#practice/volume/" + book.id, actions);
     button("Download volume HTML", actions, () => exportEdition(book.title, chapters, book.id));
     editionLinks(book, main);
@@ -495,7 +634,7 @@
     const actions = el("div", "", main);
     actions.className = "book-actions";
     const last = byId.get(state.lastChapter);
-    if (last) link("Continue " + last.title, readingRoute(last), actions).className = "primary-link";
+    if (last) link("Continue " + last.title, resumeRoute(last), actions).className = "primary-link";
     link("Study pathways", "#pathways", actions);
     link("Practice and review", "#practice", actions);
     link("Download volumes", "#editions", actions);
@@ -848,7 +987,7 @@
     const primary = el("ul", "", main);
     for (const c of lessons.filter(c => c.primaryReading)) {
       const item = el("li", c.primaryReading.citation + " ", primary);
-      link("Chapter reading guide", readingRoute(c), item);
+      link("Chapter reading guide", readingRoute(c) + "/endmatter", item);
     }
     heading("Reference works", main, "h2");
     const refs = new Map();
@@ -935,7 +1074,10 @@
     const [id, ...parts] = location.hash.slice(1).split("/");
     const chapter = byId.get(id);
     const book = books.find(b => id === "book-" + b.id);
+    clearTimeout(readingTimer);
+    activeReader = null;
     main.replaceChildren();
+    main.classList.remove("section-reader", "reader-overview");
     main.classList.toggle("chapter-page", Boolean(chapter));
     if (chapter) return renderChapter(chapter, parts[0]);
     if (book) return volume(book);
@@ -971,6 +1113,16 @@
   preference("larger", () => { state.readingSize = Math.min(25, size() + 1); });
   preference("readingfont", () => { state.readingFont = state.readingFont === "sans" ? "serif" : "sans"; });
   preference("theme", () => { state.theme = state.theme === "dark" ? "light" : "dark"; });
+  const prefs = document.getElementById("readerprefs");
+  const readerTools = document.getElementById("reader-tools");
+  function closeReaderPreferences() {
+    readerTools.classList.remove("preferences-open");
+    prefs.setAttribute("aria-expanded", "false");
+  }
+  prefs.addEventListener("click", () => {
+    const open = readerTools.classList.toggle("preferences-open");
+    prefs.setAttribute("aria-expanded", String(open));
+  });
   toggle.addEventListener("click", () => {
     const open = sidebar.classList.toggle("contents-open");
     toggle.setAttribute("aria-expanded", String(open));
@@ -980,13 +1132,22 @@
     main.focus();
     main.scrollIntoView({ block: "start" });
   });
-  window.addEventListener("hashchange", () => {
-    closeContents();
-    refresh();
-    const target = render();
-    (target || main).focus({ preventScroll: true });
+  function finishReaderNavigation(target, focus) {
+    if (focus) (target || main).focus({ preventScroll: true });
     if (target) target.scrollIntoView({ block: "start" });
     else window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", () => {
+    captureReadingPosition();
+    closeContents();
+    closeReaderPreferences();
+    refresh();
+    finishReaderNavigation(render(), true);
+  });
+  compactReader.addEventListener("change", () => {
+    if (state.readerMode || !byId.has(location.hash.slice(1).split("/")[0])) return;
+    captureReadingPosition();
+    finishReaderNavigation(render(), false);
   });
   window.addEventListener("storage", event => {
     if (event.key !== key || !event.newValue) return;
@@ -1000,8 +1161,7 @@
   });
   applyPreferences();
   refresh();
-  const target = render();
-  if (target) target.scrollIntoView({ block: "start" });
+  finishReaderNavigation(render(), false);
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("./offline.js").catch(() => {});
   }
