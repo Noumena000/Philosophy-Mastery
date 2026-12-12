@@ -1,5 +1,9 @@
 # Verification record · 2026.12-editorial-1
 
+## December 11 · Section reader integration and follow-up
+
+The section reader on main now also saves position before route transitions, resumes the previous paragraph on a reload of the same reading section, and links bibliography reading guides directly to chapter review. Verified JavaScript syntax and 16 direct route, reload, storage and integration checks on main. The parallel reader implementation on reader/section-navigation passed 15 simulated-DOM checks and first/last/review route rendering across 57 chapters (interactive components and browser layout not exercised); it was deliberately not merged after main acquired a competing implementation. Added reload coverage to the existing targeted Playwright test and bumped the offline cache to edition 20. The full browser test suite and live iPhone deployment remain unverified: the container could not retrieve the GitHub repository. No chapter data, assessment IDs or downloadable editions changed.
+
 ## December 11 · Section reader increment
 
 Added responsive section navigation, chapter overview and review routes, a local per-chapter paragraph bookmark, and full-chapter reading as an option. JavaScript syntax, route calculations and storage/backup merge behavior checked directly. Added targeted browser regression coverage and adjusted existing whole-chapter checks to use explicit continuous routes. Full Chromium suites, native printing, device accessibility and live deployment remain unverified in this increment; no textbook content or release-labelled downloads changed.
