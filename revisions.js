@@ -1335,19 +1335,19 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "id": "critical-01-v4-q5",
         "section": 0,
         "concept": "Question identification",
-        "question": "A study finds that closed-book exams improve factual recall. What remains unresolved?",
+        "question": "A study finds that closed-book exams improve factual recall compared with open-book exams. Which broader conclusion needs further evidence?",
         "options": [
-          "Whether the study reports a result.",
-          "Whether students took the examination.",
-          "Whether recall establishes professional competence.",
-          "Whether recall can be assessed at all."
+          "They produced greater factual recall in the study.",
+          "They outperformed open-book exams on the recall measure.",
+          "They improve professional judgment in unfamiliar cases.",
+          "The study can compare the two formats on its recall test."
         ],
         "answer": 2,
         "feedback": [
-          "A result is stipulated.",
-          "Participation is not the disputed issue.",
-          "The evidence concerns recall, not necessarily professional judgment.",
-          "The study already measures recall."
+          "The question asks for a broader claim that goes beyond the reported recall finding.",
+          "The question asks for a broader claim that goes beyond the reported recall finding.",
+          "Recall is distinct from professional judgment; a transfer claim requires further evidence.",
+          "The question asks for a broader claim that goes beyond the reported recall finding."
         ],
         "hint": "Identify the distinction that matters to the reasoning in this case.",
         "difficulty": "foundational",
@@ -1429,7 +1429,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Elenchus",
         "question": "A conversation exposes two inconsistent commitments. What does this result establish?",
         "options": [
-          "The commitments cannot both stand unchanged.",
+          "At least one commitment needs revision.",
           "The earlier commitment must be abandoned.",
           "The later commitment must be retained.",
           "The questioner has proved a rival theory."
@@ -1546,7 +1546,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "options": [
           "Delay every decision until certainty is attained.",
           "Treat the available evidence as conclusive.",
-          "State the grounds, uncertainties and revision conditions.",
+          "State the grounds and conditions for revision.",
           "Choose the proposal with the strongest advocate."
         ],
         "answer": 2,
@@ -1570,7 +1570,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "Its author has an unpopular reputation.",
           "Its wording is unfamiliar to the reader.",
           "Its defenders disagree about unrelated matters.",
-          "It conflicts with a well-supported judgment in a relevant case."
+          "It conflicts with a defensible counterexample."
         ],
         "answer": 3,
         "feedback": [
@@ -1872,7 +1872,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "The degree of justification appropriate to a conclusion can also depend on how much the conclusion claims. Evidence that one letter was misplaced does not establish that the delivery service is generally unreliable. The stronger generalization requires broader support. The task of critical thinking is partly to match the scope of our conclusions to the scope of our reasons. In the next chapter we examine how those reasons are organized into arguments."
+      "Truth, justification and the psychological force of conviction are distinct; epistemic reasons support beliefs, while practical reasons support actions.",
+      "Evidence is informative when it discriminates among hypotheses. The burden of proof depends on the claim and context.",
+      "Rebutting and undercutting defeaters call for different forms of belief revision; a defeater may itself be defeated."
     ],
     "checks": [
       {
@@ -1882,7 +1884,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "question": "Which consideration bears directly on whether a bridge is safe?",
         "options": [
           "A shorter crossing would benefit local residents.",
-          "A structural inspection found no relevant defects.",
+          "A recent inspection found no structural defects.",
           "The bridge is the travelers' preferred route.",
           "An alternative route is costly to maintain."
         ],
@@ -1906,7 +1908,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "options": [
           "Missing evidence generally establishes falsity.",
           "The search defines the meaning of the object.",
-          "The object would probably have been detected if present.",
+          "A search would likely have detected the object.",
           "Negative reports are stronger than positive ones."
         ],
         "answer": 2,
@@ -1997,7 +1999,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "question": "A researcher owns good evidence but believes a claim solely because a friend endorses it. What is missing?",
         "options": [
           "A source of potentially relevant evidence.",
-          "An appropriate evidential basis for the belief.",
+          "A proper evidential basis for believing it.",
           "A true proposition to serve as the conclusion.",
           "A practical motive for consulting the friend."
         ],
@@ -2090,7 +2092,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "options": [
           "Inspection makes the leak more probable.",
           "Inspection warrants belief that a leak exists.",
-          "Inspection may be justified despite a low probability.",
+          "Inspection is warranted even at low probability.",
           "Inspection requires a conclusive diagnosis first."
         ],
         "answer": 2,
@@ -2113,7 +2115,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "options": [
           "The photograph establishes the claim is false.",
           "The attachment error proves deliberate deception.",
-          "The photograph no longer supports the claim as before.",
+          "The photograph's original support is undermined.",
           "The attachment error defeats every other source."
         ],
         "answer": 2,
@@ -2134,7 +2136,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Defeating a defeater",
         "question": "A witness is dismissed for poor visibility, but a recording establishes an unobstructed view. What is the recording's role?",
         "options": [
-          "It defeats a specific objection to the witness's reliability.",
+          "It defeats the objection concerning visibility.",
           "It establishes the truth of every reported detail.",
           "It establishes that the original criticism was dishonest.",
           "It proves recordings always outrank testimony."
@@ -2417,7 +2419,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "The purpose of reconstruction is not to force every conversation into a rigid formal structure. It is to reveal what must be defended. When a conclusion appears persuasive, we can ask which propositions provide support, whether they require additional assumptions, and what would remain if one assumption turned out to be mistaken. The next chapter considers the different kinds of support arguments can provide."
+      "An argument offers premises in support of a conclusion. Reconstruct the claim being defended rather than merely the topic.",
+      "Make implicit premises explicit, including normative assumptions. Interpretive charity requires fidelity to the author's commitments.",
+      "Distinguish linked, convergent and chained support; evaluate premise acceptability, relevance and sufficiency."
     ],
     "checks": [
       {
@@ -2452,7 +2456,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "Public libraries exist primarily to preserve materials.",
           "The institution is responsible for preserving its budget.",
           "Evening opening changes the existing schedule.",
-          "Improving access warrants additional hours at reasonable cost."
+          "Equitable access warrants reasonable added costs."
         ],
         "answer": 3,
         "feedback": [
@@ -2567,7 +2571,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "Crowds indicate that the shop is currently open.",
           "The shop offers goods at an affordable price.",
           "Some customers prefer to shop during busy hours.",
-          "Crowd size reliably indicates the quality of products."
+          "Popularity reliably indicates product quality."
         ],
         "answer": 3,
         "feedback": [
@@ -2587,7 +2591,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Normative premise",
         "question": "A policy reduces costs, so the institution ought to adopt it. Which issue remains?",
         "options": [
-          "Whether the savings justify adoption given other obligations.",
+          "Whether the savings warrant adopting the policy.",
           "Whether the policy has an identifiable financial effect.",
           "Whether the institution has proposed a change.",
           "Whether the conclusion concerns a future action."
@@ -2635,7 +2639,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "options": [
           "The policy fails to maximize the critic's preferred revenue.",
           "The author is unpopular with some local residents.",
-          "The proposed policy denies equal access to comparable applicants.",
+          "The policy denies access to comparable applicants.",
           "A nearby institution pursues a different goal."
         ],
         "answer": 2,
@@ -2974,7 +2978,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "Deduction, induction and abduction are not rival names for the same intellectual activity. Deduction can establish consequences of a hypothesis, induction can support expectations, and abduction can help select a hypothesis to investigate. In practice the three often cooperate. A scientist may infer a prediction deductively from a proposed explanation, compare it with observations, and then revise the relative support of competing hypotheses. In the following chapter we examine what happens when such patterns of reasoning are used poorly."
+      "Deductive validity guarantees that true premises cannot have a false conclusion; soundness additionally requires true premises.",
+      "Inductive reasoning supplies defeasible support; analogy depends on relevant similarities, and Hume's problem concerns the justification of induction.",
+      "Abduction compares explanations. Deduction, induction and abduction cooperate in testing hypotheses, and countermodels expose deductive invalidity."
     ],
     "checks": [
       {
@@ -3052,7 +3058,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Abduction",
         "question": "Replacing a bulb restores a lamp's operation. What does this establish?",
         "options": [
-          "The faulty-bulb explanation gains support without becoming certain.",
+          "The faulty-bulb explanation gains provisional support.",
           "The observation establishes that every competing cause was absent.",
           "The observation supports a rule about all lamp failures.",
           "The observation establishes deductive validity."
@@ -3519,7 +3525,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "Aristotle's investigation of apparent refutations reminds us that the appearance of an argument and its actual inferential force can differ. The most useful response to a suspicious argument is to reconstruct it, identify the precise claim or inferential step that fails, and explain what would repair it. This requires more patience than attaching a label, but it also gives us a reason to change our view. In the next chapter we turn to failures that may arise even before an argument is presented."
+      "Fallacies undermine the support offered by an argument; their names do not substitute for explaining the defect.",
+      "Evaluate relevance, alternatives, assumptions, causal links and the scope of generalizations rather than labeling by surface form.",
+      "A defective argument does not establish that its conclusion is false. Repair the inference or seek independent grounds."
     ],
     "checks": [
       {
@@ -4064,7 +4072,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "It is easy to recognize bias in another person's argument and much harder to examine one's own. Yet a bias diagnosis itself can become a way of avoiding an argument. We should explain how a suspected mechanism affects the evidence or inference instead of substituting a psychological explanation for philosophical criticism. Critical thinking is not simply thinking about other people's limitations; it is establishing conditions under which our own judgments can be corrected."
+      "Cognitive biases can influence the selection, interpretation and memory of evidence. A motivation does not establish falsity.",
+      "Heuristics can be useful but may mislead when familiarity, resemblance or arbitrary anchors substitute for relevant evidence.",
+      "Advance criteria, independent evaluation and symmetric scrutiny help make individual and collective inquiry corrigible."
     ],
     "checks": [
       {
@@ -4096,7 +4106,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Availability",
         "question": "A vivid news story leads someone to infer that an event is common. What evidence would best improve the estimate?",
         "options": [
-          "Representative frequency data over a relevant period.",
+          "Representative data about event frequency.",
           "More detailed descriptions of the same event.",
           "Evidence about readers' reactions to the report.",
           "Another memorable example of the event."
@@ -4324,7 +4334,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "id": "critical-06-v4-q12",
         "section": 3,
         "concept": "Symmetric scrutiny",
-        "question": "Would accepting opposite results using the same method expose a problem in one's evaluation?",
+        "question": "A reviewer would reject the same method if its results favored a rival theory. What could this reveal?",
         "options": [
           "It establishes the opposite conclusion as true.",
           "It eliminates legitimate differences in prior evidence.",
@@ -4333,10 +4343,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "answer": 3,
         "feedback": [
-          "Not quite. The reversal test examines consistency while allowing legitimate evidential differences.",
-          "Not quite. The reversal test examines consistency while allowing legitimate evidential differences.",
-          "Not quite. The reversal test examines consistency while allowing legitimate evidential differences.",
-          "The reversal test examines consistency while allowing legitimate evidential differences."
+          "The reversal test concerns inconsistent standards; it does not establish a rival conclusion or require equal prior probabilities.",
+          "The reversal test concerns inconsistent standards; it does not establish a rival conclusion or require equal prior probabilities.",
+          "The reversal test concerns inconsistent standards; it does not establish a rival conclusion or require equal prior probabilities.",
+          "Changing evidential standards with the preferred outcome can reveal motivated reasoning; legitimate prior differences still need to be considered."
         ],
         "hint": "Focus on symmetric scrutiny and the precise claim being evaluated.",
         "difficulty": "advanced",
@@ -4613,7 +4623,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "The practical lesson is to distinguish three questions. What pattern was observed? What causal explanation has been proposed? And what evidence would discriminate that explanation from its rivals? We often need to act before the last question is fully resolved, which brings us to the role of probability, uncertainty and risk."
+      "An association may reflect direct influence, reverse causation, common causes, selection or other processes.",
+      "Counterfactual comparison clarifies causal questions; mechanisms and study designs provide complementary evidence.",
+      "Prediction differs from intervention. Internal validity and external validity address distinct limits on causal conclusions."
     ],
     "checks": [
       {
@@ -4830,7 +4842,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "question": "Dryness harms plants primarily during hot weather. What does this suggest?",
         "options": [
           "Dryness is unrelated to wilting in every environment.",
-          "The effect of dryness depends on the surrounding temperature.",
+          "Dryness has different effects in different temperatures.",
           "Temperature must be the sole cause of the plants' condition.",
           "The observed pattern rules out multiple contributing causes."
         ],
@@ -5162,7 +5174,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "There is also a difference between risk represented by a reasonably established probability and uncertainty for which the probability itself is poorly known. Assigning an exact number to a poorly understood possibility can conceal ignorance rather than reduce it. A responsible conclusion may be conditional, expressed as a range or accompanied by a plan for obtaining better information. In the next chapter we examine how language can obscure precisely these distinctions."
+      "Probability concerns likelihood, while practical decisions also depend on consequences and the reliability of estimates.",
+      "Conditional probabilities depend on the relevant denominator and base rate; Bayesian updating combines prior odds and evidence.",
+      "Absolute and relative changes, distributions, statistical significance and practical importance answer different questions. Expected value and sensitivity analysis clarify decisions without settling ethical priorities."
     ],
     "checks": [
       {
@@ -5242,7 +5256,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "options": [
           "Accept the estimate because it is precise.",
           "Replace the estimate with a qualitative judgment.",
-          "Examine the assumptions and acknowledge uncertainty in the estimate.",
+          "Check the assumptions and acknowledge uncertainty.",
           "Adjust the estimate toward the intuitively likely result."
         ],
         "answer": 2,
@@ -5712,7 +5726,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "Clear philosophical writing therefore does not require eliminating all persuasive language. It requires making the relation between the language and the reasons visible. We may choose a memorable example because it illuminates a principle, while remaining prepared to consider whether the principle also applies to less vivid cases. The next chapter extends this discipline to the evaluation of testimony and expertise."
+      "Assertion, implicature and presupposition are distinct; an interpretation must be supported by context.",
+      "Ambiguity, vagueness, operationalization and framing can change what a claim appears to establish.",
+      "Conceptual analysis uses definitions and counterexamples; rhetoric can clarify relevant considerations or obscure the need for evidence."
     ],
     "checks": [
       {
@@ -5770,7 +5786,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "That the two meanings are individually precise.",
           "That one conception is more politically popular.",
           "That the speaker sincerely endorses both conceptions.",
-          "That the inference has a justified connection between the meanings."
+          "That the inference can connect the two meanings."
         ],
         "answer": 3,
         "feedback": [
@@ -5883,7 +5899,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "question": "A study measures learning with one short recall test. Which conclusion needs further support?",
         "options": [
           "That the examination generated recorded test scores.",
-          "That recall captures every relevant dimension of learning.",
+          "That recall measures all relevant aspects of learning.",
           "That the study used recall as a measure of achievement.",
           "That a particular operational definition was selected."
         ],
@@ -6262,7 +6278,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "A person's ability to recognize reliable testimony should also be distinguished from their willingness to hear it. Miranda Fricker's discussion of epistemic injustice raises the concern that prejudice can lead people to assign unfairly low credibility to speakers. Sound evaluation requires attention both to grounds for trust and to whether the standards are applied consistently. In the next chapter we consider what rational inquiry requires when apparently reasonable people disagree."
+      "Testimony enables social knowledge, but warranted reliance depends on the claim, evidence and possible defeaters.",
+      "Trace claims to their origins and distinguish independent corroboration from repeated reporting. Check whether a source supports the particular inference.",
+      "Evaluate generated content and media through provenance and context; avoid unjust credibility deficits while maintaining appropriate scrutiny."
     ],
     "checks": [
       {
@@ -6812,7 +6830,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "There are practical limits. Not every conversation is conducted in good faith, and no person can investigate every alternative. The question is how to allocate attention in a way proportionate to the significance of the issue and the evidential strength of the objection. The value of disagreement is not that every disagreement must continue indefinitely. It is that other minds can reveal limits in our understanding that we could not easily discover alone."
+      "Disagreement can supply higher-order evidence about our reasoning without deciding the underlying issue.",
+      "Conciliationist and steadfast views differ on how peer disagreement should affect confidence.",
+      "Separate factual, conceptual, evidential and normative disagreements. Serious objections can improve our understanding even when we retain a belief."
     ],
     "checks": [
       {
@@ -6868,7 +6888,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "question": "One person calculates ten and another twenty. Is fifteen established by the disagreement alone?",
         "options": [
           "Yes, because choosing a midpoint is impartial.",
-          "No, because compromise does not supply evidence for the sum.",
+          "No, a midpoint supplies no evidence for the sum.",
           "Yes, because both people sincerely believe their results.",
           "No, because disagreement cannot matter to calculation."
         ],
@@ -6892,7 +6912,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "options": [
           "It makes competing positions equally credible.",
           "It removes the need to examine evidence.",
-          "It can clarify the grounds of a belief already held.",
+          "It clarifies the grounds of the true belief.",
           "It demonstrates that the original belief was false."
         ],
         "answer": 2,
@@ -7366,7 +7386,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       ]
     ],
     "summary": [
-      "The value of critical thinking is ultimately not confined to recognizing defective arguments. It is the ability to develop judgments for which we can offer reasons, understand the limits of those reasons and recognize what would warrant changing our minds. This returns us to the Socratic concern for the examined life. Philosophy begins in the discovery that familiar things deserve examination. Critical thinking is one way of sustaining that examination in the world we inhabit."
+      "Practical decisions combine descriptive, causal, epistemological and normative questions; separate ends from means.",
+      "Evaluate measurements, individual evidence, error consequences and the threshold appropriate to each decision.",
+      "Reflective equilibrium and practical wisdom connect general principles with particular judgments. Rational action can be provisional and revisable without being arbitrary."
     ],
     "checks": [
       {
