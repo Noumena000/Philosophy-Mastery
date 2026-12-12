@@ -1,5 +1,9 @@
 # Verification record · 2026.12-editorial-1
 
+## December 11 · Section reader increment
+
+Added responsive section navigation, chapter overview and review routes, a local per-chapter paragraph bookmark, and full-chapter reading as an option. JavaScript syntax, route calculations and storage/backup merge behavior checked directly. Added targeted browser regression coverage and adjusted existing whole-chapter checks to use explicit continuous routes. Full Chromium suites, native printing, device accessibility and live deployment remain unverified in this increment; no textbook content or release-labelled downloads changed.
+
 ## December 11 · Chapter 7 reconstruction
 
 74/74 Node tests; whole-library, benchmark, reconstruction (intro-02 to intro-07) and component (18 in 12 chapters) browser suites passed; seven volume editions rebuilt, validated and installed byte-identical with regenerated checksums. Axe-core, screen readers and devices not checked.

@@ -75,7 +75,7 @@ with server() as base, sync_playwright() as pw:
             for theme in ('light', 'dark'):
                 page.set_viewport_size({'width': width, 'height': 900})
                 page.goto(base + '#library')
-                page.goto(base + '#' + cid)
+                page.goto(base + '#' + cid + '/continuous')
                 page.evaluate('(t) => document.documentElement.dataset.theme = t', theme)
                 expect(page.locator('main figure.ix')).to_have_count(len(specs))
                 for sid, kind in specs:
@@ -90,7 +90,7 @@ with server() as base, sync_playwright() as pw:
         # keyboard: the first control in each component takes focus and responds to Enter/Space
         page.set_viewport_size({'width': 1280, 'height': 900})
         page.goto(base + '#library')
-        page.goto(base + '#' + cid)
+        page.goto(base + '#' + cid + '/continuous')
         for sid, kind in specs:
             fig = page.locator(f'figure[data-ix-id="{sid}"]')
             control = fig.locator('.ix-live button, .ix-live input').first

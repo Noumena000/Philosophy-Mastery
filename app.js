@@ -28,7 +28,7 @@
   const selected = chapters => chapters.flatMap(c => c.checks.map(q => questionLookup.get(q.id)));
   const allChapters = book => book.parts.flatMap(p => p.chapters);
   const defaults = { done: {}, notes: {}, answers: {}, bookmarks: {}, cards: {}, map: {},
-    readingNotes: {}, confidence: {}, attempts: {}, questionBookmarks: {}, theme: "light" };
+    readingNotes: {}, confidence: {}, attempts: {}, questionBookmarks: {}, readingPositions: {}, theme: "light" };
   const state = study.merge(defaults, {});
   let storageError = false;
   try {
@@ -117,6 +117,47 @@
 
   function readingRoute(chapter, section) {
     return "#" + chapter.id + (section == null ? "" : "/section-" + (section + 1));
+  }
+
+  // Bare chapter links remain valid. Explicit section routes always open a focused section.
+  function readerMode() {
+    return state.readerMode === "continuous" || state.readerMode === "sections" ? state.readerMode :
+      (window.matchMedia("(max-width: 850px)").matches ? "sections" : "continuous");
+  }
+
+  function readerRoute(chapter, parts) {
+    const n = chapter.sections.length;
+    const validSection = value => {
+      const match = /^section-([1-9]\d*)$/.exec(value || "");
+      const index = match ? Number(match[1]) - 1 : -1;
+      return index >= 0 && index < n ? index : null;
+    };
+    const mode = parts[0] === "continuous" ? "continuous" :
+      parts[0] === "contents" ? "contents" :
+      parts[0] === "review" ? "review" :
+      validSection(parts[0]) !== null ? "sections" : readerMode();
+    const section = validSection(mode === "continuous" ? parts[1] : parts[0]) ?? 0;
+    const p = /^p-([1-9]\d*)$/.exec(parts[mode === "continuous" ? 2 : 1] || "");
+    const prose = chapter.sections[section]?.[1];
+    const count = Array.isArray(prose) ? prose.length : 1;
+    const paragraph = p && Number(p[1]) <= count ? Number(p[1]) - 1 : null;
+    return { mode, section, paragraph, explicit: validSection(mode === "continuous" ? parts[1] : parts[0]) !== null };
+  }
+
+  function resumeRoute(chapter) {
+    const pos = state.readingPositions?.[chapter.id];
+    if (!pos || !Number.isInteger(pos.section) || pos.section < 0 || pos.section >= chapter.sections.length)
+      return readingRoute(chapter);
+    const prose = chapter.sections[pos.section][1];
+    const count = Array.isArray(prose) ? prose.length : 1;
+    const paragraph = Number.isInteger(pos.paragraph) && pos.paragraph >= 0 && pos.paragraph < count ?
+      "/p-" + (pos.paragraph + 1) : "";
+    return "#" + chapter.id + (readerMode() === "continuous" ? "/continuous" : "") +
+      "/section-" + (pos.section + 1) + paragraph;
+  }
+
+  function readingMinutes(prose) {
+    return Math.max(1, Math.ceil((Array.isArray(prose) ? prose.join(" ") : String(prose || "")).trim().split(/\s+/).length / 200));
   }
 
   function chapterLabel(chapter) {
@@ -340,7 +381,7 @@
   let printNotes = [];
   window.addEventListener("beforeprint", () => {
     if (printNotes.length) return;
-    printNotes = [...document.querySelectorAll(".textbook-note details:not([open]), .ix-text:not([open])")];
+    printNotes = [...document.querySelectorAll(".textbook-note details:not([open]), .ix-text:not([open]), .reader-extras:not([open])")];
     printNotes.forEach(note => { note.open = true; });
   });
   window.addEventListener("afterprint", () => {
@@ -364,24 +405,82 @@
     }
   }
 
-  function renderChapter(chapter, sectionTarget) {
+  let activeReadingChapter = null;
+  let scrollTimer = 0;
+  let restoringPosition = false;
+  function rememberPosition() {
+    if (!activeReadingChapter || restoringPosition || storageError) return;
+    if (!["sections", "continuous"].includes(main.dataset.readerView)) return;
+    const top = document.querySelector(".toolbar").getBoundingClientRect().bottom + 12;
+    const panes = [...main.querySelectorAll(".reader-section:not(.reader-inactive)")];
+    const pane = panes.find(node => node.getBoundingClientRect().bottom > top) || panes.at(-1);
+    if (!pane) return;
+    const paragraphs = [...pane.querySelectorAll(":scope > p[id]")];
+    const p = paragraphs.findIndex(node => node.getBoundingClientRect().bottom > top);
+    const pos = { section: Number(pane.dataset.sectionIndex), paragraph: p < 0 ? Math.max(0, paragraphs.length - 1) : p };
+    const previous = state.readingPositions[activeReadingChapter.id];
+    if (previous?.section === pos.section && previous?.paragraph === pos.paragraph) return;
+    state.readingPositions[activeReadingChapter.id] = pos;
+    save();
+  }
+  window.addEventListener("scroll", () => {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(rememberPosition, 250);
+  }, { passive: true });
+  window.addEventListener("pagehide", rememberPosition);
+
+  function renderChapter(chapter, parts) {
     const { book, part } = chapterInfo.get(chapter.id);
+    const route = readerRoute(chapter, parts);
+    const { mode, section: current, paragraph, explicit } = route;
+    const focused = mode === "sections";
+    const count = chapter.sections.length;
+    const root = "#" + chapter.id;
+    main.dataset.readerView = mode;
+    activeReadingChapter = chapter;
     state.lastChapter = chapter.id;
     if (!storageError) save();
+
     const breadcrumb = el("nav", "", main);
-    breadcrumb.className = "breadcrumbs";
+    breadcrumb.className = "breadcrumbs reader-crumbs";
     breadcrumb.setAttribute("aria-label", "Book location");
     link("Library", "#library", breadcrumb);
-    link(book.title, "#book-" + book.id, breadcrumb);
-    el("p", "PART " + roman[part.number - 1] + " · " + part.title, main).className = "eyebrow";
-    heading(chapterLabel(chapter)).className = "chapter-title";
-    const actions = el("div", "", main);
+    link("Volume " + book.numeral, "#book-" + book.id, breadcrumb);
+    link("Chapter contents", root + "/contents", breadcrumb);
+    const opening = el("header", "", main);
+    opening.className = "reader-opening";
+    el("p", "VOLUME " + book.numeral + " · PART " + roman[part.number - 1], opening).className = "eyebrow";
+    heading(chapterLabel(chapter), opening).className = "chapter-title";
+    const minutes = chapter.sections.reduce((sum, [, prose]) => sum + readingMinutes(prose), 0);
+    el("p", count + " sections · about " + minutes + " min reading", opening).className = "reader-meta";
+
+    const controls = el("div", "", main);
+    controls.className = "reader-controls";
+    const jump = details("Chapter contents", controls);
+    jump.className = "reader-toc";
+    const toc = el("nav", "", jump);
+    toc.setAttribute("aria-label", "Chapter sections");
+    chapter.sections.forEach(([title, prose], i) => {
+      const a = link((i + 1) + ". " + title, readingRoute(chapter, i), toc);
+      el("span", readingMinutes(prose) + " min", a).className = "reader-time";
+      if (focused && i === current) a.setAttribute("aria-current", "page");
+    });
+    link("Summary, definitions and practice", root + "/review", toc);
+    const toolGroup = details("Reading & study tools", controls);
+    toolGroup.className = "reader-toolbox";
+    if (mode === "continuous") toolGroup.open = true;
+    const actions = el("div", "", toolGroup);
     actions.className = "book-actions";
+    button(mode === "continuous" ? "Read one section at a time" : "Read full chapter", actions, () => {
+      rememberPosition();
+      state.readerMode = mode === "continuous" ? "sections" : "continuous";
+      save();
+      location.hash = resumeRoute(chapter);
+      if (location.hash === root) location.hash = state.readerMode === "continuous" ? root + "/continuous" : readingRoute(chapter, current);
+    });
     const pin = button("", actions, () => {
       state.bookmarks[chapter.id] = !state.bookmarks[chapter.id];
-      save();
-      updatePin();
-      refresh();
+      save(); updatePin(); refresh();
     });
     function updatePin() {
       pin.textContent = state.bookmarks[chapter.id] ? "Remove bookmark" : "Bookmark chapter";
@@ -390,30 +489,56 @@
     updatePin();
     button("Download HTML", actions, () => exportEdition(chapter.title, [chapter], chapter.id));
     button("Print / Save PDF", actions, () => window.print());
-    const jump = details("Chapter contents", main);
-    const toc = el("nav", "", jump);
-    toc.setAttribute("aria-label", "Chapter sections");
-    chapter.sections.forEach(([title], i) => link((i + 1) + ". " + title, readingRoute(chapter, i), toc));
-    link("Chapter assessment", "#practice/chapter/" + chapter.id, toc);
-    const obj = el("ul", "", details("Topics in this chapter", main));
+    link("Practice this chapter", "#practice/chapter/" + chapter.id, actions);
+    const obj = el("ul", "", details("Topics in this chapter", toolGroup));
     obj.setAttribute("aria-label", "Learning objectives");
     chapter.objectives.forEach(o => el("li", o, obj));
+
+    const overview = el("section", "", main);
+    overview.className = "reader-overview reader-pane" + (mode === "contents" ? "" : " reader-inactive");
+    const resume = link(state.readingPositions[chapter.id] ? "Resume reading" : "Begin reading", resumeRoute(chapter) === root ? readingRoute(chapter, 0) : resumeRoute(chapter), overview);
+    resume.className = "primary-link";
+    heading("In this chapter", overview, "h2");
+    const list = el("ol", "", overview);
+    list.className = "reader-section-list";
+    chapter.sections.forEach(([title, prose], i) => {
+      const a = link(title, readingRoute(chapter, i), el("li", "", list));
+      el("span", readingMinutes(prose) + " min", a).className = "reader-time";
+    });
+    link("Read the entire chapter", root + "/continuous", overview);
+    link("Summary, definitions and practice", root + "/review", el("p", "", overview));
+
     const terms = textbookTerms(chapter), seen = new Set();
     chapter.sections.forEach(([title, prose], i) => {
       const section = el("section", "", main);
+      section.className = "reader-section reader-pane" +
+        (mode === "continuous" || focused && i === current ? "" : " reader-inactive");
+      section.dataset.sectionIndex = String(i);
+      if (focused) el("p", "SECTION " + (i + 1) + " OF " + count + " · " + readingMinutes(prose) + " MIN", section).className = "reader-section-kicker";
       const h = heading((i + 1) + ". " + title, section, "h2");
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
       textbookParagraphs(prose, section, chapter, seen);
-      components(chapter, i, section, "live");
-      textbookNotes(chapter, i, section, "h3");
+      [...section.querySelectorAll(":scope > p:not(.reader-section-kicker)")].forEach((p, index) => {
+        p.id = "section-" + (i + 1) + "-p-" + (index + 1);
+        p.tabIndex = -1;
+      });
+      const hasExtras = (componentData[chapter.id] || []).some(spec => spec.section === i) ||
+        (chapter.textbookNotes || []).some(note => note.section === i);
+      const extras = focused && hasExtras ? details("Explore further · optional notes and activities", section) : section;
+      if (extras !== section) extras.className = "reader-extras";
+      components(chapter, i, extras, "live");
+      textbookNotes(chapter, i, extras, "h3");
       window.PHILOSOPHY_EXPERIMENTS.render(chapter.id, i, section, { el, select, details });
       for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, section);
     });
-    sources(chapter, main);
-    chapterSummary(chapter, main);
-    chapterVocabulary(terms, seen, main);
-    const assessment = el("section", "", main);
+
+    const reviewPage = el("section", "", main);
+    reviewPage.className = "reader-review reader-pane" + (mode === "review" || mode === "continuous" ? "" : " reader-inactive");
+    chapterSummary(chapter, reviewPage);
+    chapterVocabulary(terms, seen, reviewPage);
+    sources(chapter, reviewPage);
+    const assessment = el("section", "", reviewPage);
     heading("Optional chapter assessment", assessment, "h2");
     el("p", "Continue reading whenever you like, or revisit the ideas in this chapter with untimed multiple-choice questions.", assessment);
     const questions = selected([chapter]);
@@ -422,20 +547,18 @@
       questions.forEach(q => question(q, review));
     }
     if (connections[chapter.id]) {
-      const list = el("ul", "", details("Related chapters and optional refreshers", main));
+      const list = el("ul", "", details("Related chapters and optional refreshers", reviewPage));
       connections[chapter.id].forEach(id => link(byId.get(id).title, "#" + id, el("li", "", list)));
     }
-    link("Practice this chapter", "#practice/chapter/" + chapter.id, main);
-    const status = el("section", "", main);
+    link("Practice this chapter", "#practice/chapter/" + chapter.id, reviewPage);
+    const status = el("section", "", reviewPage);
     heading("Reading progress", status, "h2");
     const progress = el("p", "", status);
     progress.id = "reading-progress";
     showMetrics(chapter, progress);
     const read = button("", status, () => {
       state.done[chapter.id] = !state.done[chapter.id];
-      save();
-      updateRead();
-      refresh();
+      save(); updateRead(); refresh();
     });
     function updateRead() {
       read.textContent = state.done[chapter.id] ? "Marked read · Undo" : "Mark chapter read";
@@ -444,22 +567,37 @@
     updateRead();
     const confidence = select("Chapter confidence (self-rating)", [
       ["", "Unrated"], ["1", "Need a refresher"], ["2", "Can follow a worked example"],
-      ["3", "Can explain the main argument"], ["4", "Can apply independently"],
-      ["5", "Can defend against objections"]], status);
+      ["3", "Can explain the main argument"], ["4", "Can apply independently"], ["5", "Can defend against objections"]], status);
     confidence.value = state.confidence[chapter.id] || "";
-    confidence.addEventListener("change", () => {
-      state.confidence[chapter.id] = confidence.value;
-      save();
-    });
+    confidence.addEventListener("change", () => { state.confidence[chapter.id] = confidence.value; save(); });
     const track = allChapters(book);
     const i = track.indexOf(chapter);
     const turn = el("nav", "", main);
-    turn.className = "page-turn";
+    turn.className = "page-turn reader-chapter-turn" + (focused || mode === "contents" ? " reader-inactive" : "");
     turn.setAttribute("aria-label", "Chapter navigation");
     if (i > 0) link("← " + track[i - 1].title, readingRoute(track[i - 1]), turn);
     link("Volume contents", "#book-" + book.id, turn);
     if (i + 1 < track.length) link(track[i + 1].title + " →", readingRoute(track[i + 1]), turn);
-    return sectionTarget && document.getElementById(sectionTarget);
+    if (focused) {
+      const dock = el("nav", "", main);
+      dock.className = "reader-dock";
+      dock.setAttribute("aria-label", "Section navigation");
+      link(current > 0 ? "← Previous" : "← Contents", current > 0 ? readingRoute(chapter, current - 1) : root + "/contents", dock);
+      const center = el("div", "", dock);
+      link((current + 1) + " / " + count, root + "/contents", center).setAttribute("aria-label", "Section " + (current + 1) + " of " + count + "; chapter contents");
+      const progressBar = el("progress", "", center);
+      progressBar.max = count; progressBar.value = current + 1;
+      progressBar.setAttribute("aria-label", "Section position in chapter, not mastery");
+      link(current + 1 < count ? "Next →" : "Review →", current + 1 < count ? readingRoute(chapter, current + 1) : root + "/review", dock);
+    } else if (mode === "review") {
+      link("← Last reading section", readingRoute(chapter, count - 1), reviewPage);
+    }
+
+    if (focused || mode === "continuous") {
+      if (paragraph !== null) return document.getElementById("section-" + (current + 1) + "-p-" + (paragraph + 1));
+      if (explicit) return document.getElementById("section-" + (current + 1));
+    }
+    return null;
   }
 
   function volume(book) {
@@ -470,7 +608,7 @@
     const resume = chapters.find(c => c.id === state.lastChapter) || chapters.find(c => !state.done[c.id]) || chapters[0];
     const actions = el("div", "", main);
     actions.className = "book-actions";
-    link("Open " + resume.title, readingRoute(resume), actions).className = "primary-link";
+    link("Open " + resume.title, resumeRoute(resume), actions).className = "primary-link";
     link("Volume assessment", "#practice/volume/" + book.id, actions);
     button("Download volume HTML", actions, () => exportEdition(book.title, chapters, book.id));
     editionLinks(book, main);
@@ -495,7 +633,7 @@
     const actions = el("div", "", main);
     actions.className = "book-actions";
     const last = byId.get(state.lastChapter);
-    if (last) link("Continue " + last.title, readingRoute(last), actions).className = "primary-link";
+    if (last) link("Continue " + last.title, resumeRoute(last), actions).className = "primary-link";
     link("Study pathways", "#pathways", actions);
     link("Practice and review", "#practice", actions);
     link("Download volumes", "#editions", actions);
@@ -935,9 +1073,12 @@
     const [id, ...parts] = location.hash.slice(1).split("/");
     const chapter = byId.get(id);
     const book = books.find(b => id === "book-" + b.id);
+    clearTimeout(scrollTimer);
+    activeReadingChapter = null;
+    delete main.dataset.readerView;
     main.replaceChildren();
     main.classList.toggle("chapter-page", Boolean(chapter));
-    if (chapter) return renderChapter(chapter, parts[0]);
+    if (chapter) return renderChapter(chapter, parts);
     if (book) return volume(book);
     if (["", "home", "library", "catalog", "advanced"].includes(id)) return library();
     if (id === "search") return search();
@@ -953,6 +1094,12 @@
     link("Open the textbook library", "#library", main);
   }
 
+  const settingsToggle = document.getElementById("reader-settings-toggle");
+  const readerTools = document.querySelector(".reader-tools");
+  settingsToggle.addEventListener("click", () => {
+    const open = readerTools.classList.toggle("reader-tools-open");
+    settingsToggle.setAttribute("aria-expanded", String(open));
+  });
   const size = () => Math.min(25, Math.max(15, Number(state.readingSize) || 18));
   function applyPreferences() {
     const sans = state.readingFont === "sans";
@@ -980,13 +1127,20 @@
     main.focus();
     main.scrollIntoView({ block: "start" });
   });
-  window.addEventListener("hashchange", () => {
-    closeContents();
-    refresh();
+  function showReadingRoute(focus = false) {
+    restoringPosition = true;
     const target = render();
-    (target || main).focus({ preventScroll: true });
+    if (focus) (target || main).focus({ preventScroll: true });
     if (target) target.scrollIntoView({ block: "start" });
     else window.scrollTo(0, 0);
+    requestAnimationFrame(() => { restoringPosition = false; rememberPosition(); });
+  }
+  window.addEventListener("hashchange", () => {
+    closeContents();
+    readerTools.classList.remove("reader-tools-open");
+    settingsToggle.setAttribute("aria-expanded", "false");
+    refresh();
+    showReadingRoute(true);
   });
   window.addEventListener("storage", event => {
     if (event.key !== key || !event.newValue) return;
@@ -1000,8 +1154,7 @@
   });
   applyPreferences();
   refresh();
-  const target = render();
-  if (target) target.scrollIntoView({ block: "start" });
+  showReadingRoute();
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("./offline.js").catch(() => {});
   }

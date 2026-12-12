@@ -25,7 +25,7 @@ with server() as base, sync_playwright() as pw:
             for theme in ('light', 'dark'):
                 page.set_viewport_size({'width': width, 'height': 900})
                 page.goto(base + '#library')
-                page.goto(base + '#' + cid)
+                page.goto(base + '#' + cid + '/continuous')
                 page.evaluate('(theme) => document.documentElement.dataset.theme = theme', theme)
                 expect(page.locator('main p strong')).to_have_count(owned)
                 expect(page.locator('main .textbook-note')).to_have_count(notes)
@@ -36,7 +36,7 @@ with server() as base, sync_playwright() as pw:
         assert 'Chapter definitions' in html and 'Chapter summary' in html, cid
         assert html.count('<strong>') >= owned, cid
     # A term listed in another chapter appears in that chapter's definitions without being bolded there.
-    page.goto(base + '#adv-method-03')
+    page.goto(base + '#adv-method-03/continuous')
     expect(page.locator('main dl dt').get_by_text('Reflective equilibrium', exact=True)).to_have_count(1)
     assert not errors, errors
     browser.close()

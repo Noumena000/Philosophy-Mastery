@@ -60,7 +60,8 @@ def run(base, browser):
         page.goto(base + "#" + route)
         expect(page.locator("main h1")).not_to_contain_text("Page unavailable")
         if "/section-" in route:
-            expect(page.locator("#" + route.split("/")[-1])).to_be_visible()
+            section = next(p for p in route.split("/") if p.startswith("section-"))
+            expect(page.locator("#" + section)).to_be_visible()
 
     go(page, base, "intro-04", "Arguments")
     expect(page.locator("#question-intro-04-a")).to_have_count(0)
@@ -72,6 +73,7 @@ def run(base, browser):
     expect(old_question.get_by_text("Previously bookmarked question", exact=True)).to_be_visible()
     go(page, base, "adv-logic-02/section-2", "Natural deduction")
     expect(page.locator("#section-2")).to_be_visible()
+    go(page, base, "adv-logic-02/review", "Natural deduction")
     page.locator("main summary", has_text="questions and explanations").first.click()
     q = page.locator("#question-adv-logic-02-scope")
     expect(q.get_by_role("radio")).to_have_count(4)
@@ -131,7 +133,7 @@ def run(base, browser):
         expect(page.get_by_role("navigation", name="Book chapters")).to_be_visible()
         page.get_by_role("button", name="Contents").click()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), page.url
-        go(page, base, "adv-logic-05", "Nonclassical consequence")
+        go(page, base, "adv-logic-05/continuous", "Nonclassical consequence")
         expect(page.get_by_role("table", name="Countervaluation to explosion in LP")).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), page.url
 
@@ -147,7 +149,7 @@ def run(base, browser):
           .every(a => document.getElementById(a.hash.slice(1)))""")
         expect(export.get_by_role("heading", name="Answer explanations")).to_be_visible()
         export.close()
-    go(page, base, "adv-logic-06", "Probability")
+    go(page, base, "adv-logic-06/continuous", "Probability")
     experiment = page.locator("details.experiment")
     experiment.locator("summary").click()
     expect(experiment.get_by_role("status")).to_contain_text("9.17%")

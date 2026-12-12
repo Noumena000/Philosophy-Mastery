@@ -13,7 +13,7 @@ with server() as base, sync_playwright() as pw:
     for width in (1280, 390):
         page.set_viewport_size({'width':width,'height':900})
         for theme in ('light','dark'):
-            page.goto(base + '#intro-01')
+            page.goto(base + '#intro-01/continuous')
             page.evaluate('(theme) => document.documentElement.dataset.theme = theme', theme)
             expect(page.locator('main strong')).to_have_count(22)
             expect(page.get_by_role('heading', name='Chapter summary', exact=True)).to_be_visible()
@@ -32,7 +32,7 @@ with server() as base, sync_playwright() as pw:
             expect(page.get_by_role('status').filter(has_text='1 terms found')).to_be_visible()
             search.fill('zzzx-no-term')
             expect(page.get_by_text('No matching terms.',exact=False)).to_be_visible()
-    page.goto(base + '#intro-01')
+    page.goto(base + '#intro-01/continuous')
     # Native printing includes closed supporting notes, then restores the reading state.
     expect(page.locator('.textbook-note details[open]')).to_have_count(0)
     page.evaluate("window.dispatchEvent(new Event('beforeprint'))")

@@ -16,6 +16,8 @@ Knowledge should be freely accessible. Intellectual rigor should not be a luxury
 
 ## Reading and practice
 
+On phones, chapters open one reading section at a time, with previous/next navigation, estimated reading times, and a separate chapter review page. Use **Chapter contents** for the section list or **Reading & study tools** to switch to continuous reading. Desktop defaults to the full chapter. The library's Continue link resumes at the last recorded paragraph on this browser. Reading position and preferences are included in progress backups; they do not count as assessment or mastery.
+
 The chapter, part, and volume views offer practice sets. Practice and review offers a short diagnostic, cross-disciplinary questions, difficulty filters, and queues for missed, bookmarked, and due questions. A correct answer after the scheduled interval counts as evidence of delayed recall. Marking a chapter read records exposure. Confidence is self-reported.
 
 Progress, preferences, assessment attempts, bookmarks, and prior notes are stored in the browser. The practice page separates first attempts, retries and delayed recall by concept. The backup page lets you hide numerical scores. Use **Progress and backups** to export or restore them. A restore merges attempts and uses imported values for overlapping note and preference records. Earlier notes and maps can be read from that page. Replaced questions retain their saved answers and bookmarks in an earlier-assessment archive; they no longer count toward current mastery. Offline reading becomes available after the browser installs the service worker online.
