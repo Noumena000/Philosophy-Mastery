@@ -243,3 +243,22 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
     box-shadow:0 10px 32px #0004;
   }
 }
+
+
+/* Mobile Safari: explicit viewport-sized scrollport and gesture isolation. */
+@media(max-width:850px){
+  html:has(#sidebar.contents-open),body:has(#sidebar.contents-open){
+    overflow:hidden;overscroll-behavior:none;
+  }
+  #sidebar.contents-open{
+    bottom:auto;
+    height:calc(100vh - var(--contents-top,76px) - 12px);
+    height:calc(100dvh - var(--contents-top,76px) - max(12px,env(safe-area-inset-bottom,0px)));
+    max-height:calc(100dvh - var(--contents-top,76px));
+    overflow-y:scroll;touch-action:pan-y;
+    overscroll-behavior-y:contain;
+    padding-bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));
+  }
+  body:has(#sidebar.contents-open) .reading-column,
+  body:has(#sidebar.contents-open) footer{pointer-events:none}
+}
