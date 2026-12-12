@@ -50,3 +50,40 @@ test('summary and selective supporting notes have content and stable section tar
   const ids = new Set(chapters.map(c => c.id));
   for (const [,meaning,id] of terms) {assert.ok(meaning); assert.ok(ids.has(id));}
 });
+
+
+test('contextual dictionary covers every chapter without changing prose or explicit anchors', () => {
+  const { lookupTerms, termsForChapter, lookupHits } = window.PHILOSOPHY_TEXTBOOK;
+  assert.equal(new Set(lookupTerms.map(t => t[0].toLowerCase())).size, lookupTerms.length);
+  const ids = new Set(chapters.map(c => c.id));
+  for (const [term, meaning, id] of lookupTerms) {
+    assert.ok(term && meaning.trim());
+    assert.ok(ids.has(id));
+  }
+  for (const c of chapters) {
+    const seen = new Set();
+    let count = 0;
+    for (const [, prose] of c.sections) {
+      const sectionSeen = new Set();
+      for (const p of Array.isArray(prose) ? prose : [prose]) {
+        const bold = introductions(c, p, seen);
+        const hits = lookupHits(c, p, sectionSeen, bold);
+        let last = 0, reconstructed = '';
+        for (const hit of hits) {
+          assert.ok(hit.index >= last, c.id);
+          assert.equal(p.slice(hit.index, hit.index + hit.text.length), hit.text);
+          assert.ok(termsForChapter(c).some(t => t[0] === hit.term[0]));
+          reconstructed += p.slice(last, hit.index) + hit.text;
+          last = hit.index + hit.text.length;
+        }
+        assert.equal(reconstructed + p.slice(last), p, c.id);
+        assert.equal(hits.filter(h => h.anchored).length, bold.length);
+        count += hits.length;
+      }
+    }
+    assert.ok(count > 0, 'No interactive vocabulary: ' + c.id);
+  }
+  const c9 = chapters.find(c => c.id === 'intro-09');
+  const hits = lookupHits(c9, 'Knowledge is factive; epistemic luck is a problem.', new Set());
+  assert.deepEqual(hits.map(h => h.term[0]), ['Factivity', 'Epistemic luck']);
+});
