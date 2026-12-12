@@ -472,7 +472,7 @@
   let scrollTimer = 0;
   let restoringPosition = false;
   function rememberPosition() {
-    if (!activeReadingChapter || restoringPosition || storageError) return;
+    if (!activeReadingChapter || restoringPosition || storageError || document.documentElement.classList.contains("contents-lock")) return;
     if (!["sections", "continuous"].includes(main.dataset.readerView)) return;
     const top = document.querySelector(".toolbar").getBoundingClientRect().bottom + 12;
     const panes = [...main.querySelectorAll(".reader-section:not(.reader-inactive)")];
@@ -1112,15 +1112,37 @@
   const sidebar = document.getElementById("sidebar");
   const toolbar = document.querySelector(".toolbar");
   const mobileContents = window.matchMedia("(max-width: 850px)");
+  let lockedReadingY = null;
   function positionContents() {
-    // Match the visible sticky toolbar, including wrapped text and mobile browser chrome.
-    const bottom = Math.max(0, toolbar.getBoundingClientRect().bottom);
-    sidebar.style.setProperty("--contents-top", Math.ceil(bottom + 8) + "px");
+    const viewport = window.visualViewport;
+    const bottom = Math.ceil(Math.max(0, toolbar.getBoundingClientRect().bottom) + 8);
+    const visibleBottom = viewport ? viewport.offsetTop + viewport.height : window.innerHeight;
+    sidebar.style.setProperty("--contents-top", bottom + "px");
+    sidebar.style.setProperty("--contents-height", Math.max(1, Math.floor(visibleBottom - bottom - 12)) + "px");
+  }
+  function lockContentsBackground() {
+    if (!mobileContents.matches || lockedReadingY !== null) return;
+    rememberPosition();
+    clearTimeout(scrollTimer);
+    lockedReadingY = window.scrollY;
+    document.body.style.setProperty("--contents-scroll-top", -lockedReadingY + "px");
+    document.body.style.setProperty("--contents-toolbar-height", toolbar.getBoundingClientRect().height + "px");
+    document.documentElement.classList.add("contents-lock");
+  }
+  function unlockContentsBackground() {
+    if (lockedReadingY === null) return;
+    const y = lockedReadingY;
+    lockedReadingY = null;
+    document.documentElement.classList.remove("contents-lock");
+    document.body.style.removeProperty("--contents-scroll-top");
+    document.body.style.removeProperty("--contents-toolbar-height");
+    window.scrollTo(0, y);
   }
   function closeContents(restoreFocus = false) {
     const wasOpen = sidebar.classList.contains("contents-open");
     sidebar.classList.remove("contents-open");
     toggle.setAttribute("aria-expanded", "false");
+    unlockContentsBackground();
     if (wasOpen && restoreFocus && mobileContents.matches) toggle.focus({ preventScroll: true });
   }
   window.addEventListener("resize", positionContents, { passive: true });
@@ -1128,7 +1150,10 @@
     if (sidebar.classList.contains("contents-open")) positionContents();
   }, { passive: true });
   if ("ResizeObserver" in window) new ResizeObserver(positionContents).observe(toolbar);
-  if (window.visualViewport) window.visualViewport.addEventListener("resize", positionContents, { passive: true });
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", positionContents, { passive: true });
+    window.visualViewport.addEventListener("scroll", positionContents, { passive: true });
+  }
   mobileContents.addEventListener("change", () => closeContents());
 
   function refresh() {
@@ -1212,8 +1237,9 @@
     }
     readerTools.classList.remove("reader-tools-open");
     settingsToggle.setAttribute("aria-expanded", "false");
-    positionContents();
+    lockContentsBackground();
     sidebar.classList.add("contents-open");
+    positionContents();
     toggle.setAttribute("aria-expanded", "true");
     // Focus without moving the underlying page. The panel scrolls independently.
     const first = sidebar.querySelector("a[href], summary");
