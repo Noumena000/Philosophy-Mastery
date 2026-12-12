@@ -1146,3 +1146,1970 @@
     }
   ];
 })();
+
+// Critical Thinking and Rational Inquiry: initial, readable development edition.
+// IDs and assessment indices are permanent. No prior chapter objects are changed.
+window.PHILOSOPHY_NEW_CHAPTERS.push(...[
+  {
+    "id": "critical-01",
+    "title": "What Does It Mean to Think Critically?",
+    "objectives": [
+      "Distinguish critical thinking from habitual disagreement",
+      "Explain the relationship between intellectual autonomy and rational correction"
+    ],
+    "sections": [
+      [
+        "The difference between defending a belief and examining it",
+        [
+          "Consider two people who disagree about whether a particular educational policy is worth adopting. Both are intelligent, both have read extensively, and both can offer reasons for their positions. Yet one seeks only evidence that will strengthen a position already adopted, while the other is willing to discover that the position is mistaken. What separates these two people is not necessarily their knowledge or their intelligence. It is the purpose for which they employ their intelligence.",
+          "Critical thinking is the disciplined examination of beliefs, reasons and judgments in light of standards that make them answerable to correction. The word critical does not mean hostile. A person can think critically about a proposal and ultimately conclude that it is excellent. Likewise, a person who rejects every proposed explanation is not necessarily thinking critically. Indiscriminate distrust can be as unreflective as indiscriminate acceptance.",
+          "Socrates' description of his inquiry in Plato's Apology gives this distinction a historical depth. The difficulty with those who claim wisdom is not simply that they possess false beliefs. It is that they may lack awareness of the limits of their understanding. The inquiry turns toward one's own convictions as much as toward the convictions of others."
+        ]
+      ],
+      [
+        "Intellectual autonomy and the need for other people",
+        [
+          "It is tempting to understand intellectual autonomy as the refusal to accept anyone else's judgment. But almost everything we know about distant places, history and specialized sciences depends upon others. A person who insisted on verifying every astronomical observation personally would possess much less justified knowledge, not necessarily more.",
+          "Autonomy is better understood as the responsible exercise of judgment. We can have good reasons for trusting an expert without possessing that expert's abilities. What matters is whether the trust is appropriate to the claim, whether there are relevant counterindications, and whether we remain able to revise it. An independent thinker need not be an intellectually isolated person.",
+          "John Dewey's account of reflective thought emphasizes the movement from a difficulty toward inquiry into its conditions and possible resolution. A judgment is not improved simply by thinking about it for a longer time. It is improved by asking questions that bring relevant evidence and alternatives into view."
+        ]
+      ],
+      [
+        "Rational inquiry as a way of living",
+        [
+          "Imagine that a carefully conducted investigation challenges a belief that has been important to your understanding of yourself. You might recognize the strength of the evidence while feeling reluctant to accept its implications. This distinction between what we have reason to believe and what we want to believe will recur throughout the volume.",
+          "Intellectual humility is not the belief that one's own judgments are worthless. It is the recognition that even a well-grounded judgment may have limits. A confident conclusion can be reasonable when the evidence is strong, while a tentative conclusion can be reasonable when the evidence is incomplete. In both cases the confidence should reflect the grounds, rather than the importance of appearing certain.",
+          "The aim of this volume is not to teach a collection of tricks for winning arguments. It is to develop the ability to distinguish good reasons from merely attractive ones, to understand why that distinction matters, and to exercise judgment when our knowledge is incomplete. We begin with the relationship between belief, evidence and reasons."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Plato, Apology 20e–23b; John Dewey, Democracy and Education (1916), chapters 11–12.",
+      "url": "https://www.gutenberg.org/ebooks/852"
+    },
+    "readingAnalysis": "Compare Dewey's account of reflective inquiry with Socrates' examination of purported wisdom. Why is inquiry more than either passive acceptance or automatic rejection?",
+    "references": [
+      [
+        "Plato, Apology (primary)",
+        "https://www.gutenberg.org/ebooks/1656"
+      ],
+      [
+        "John Dewey (secondary; SEP)",
+        "https://plato.stanford.edu/entries/dewey/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Beliefs, Evidence and Reasons",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-02"
+      ],
+      [
+        "Related reading: intro-02",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-02"
+      ],
+      [
+        "Related reading: adv-education-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-education-01"
+      ]
+    ],
+    "summary": [
+      "The aim of this volume is not to teach a collection of tricks for winning arguments. It is to develop the ability to distinguish good reasons from merely attractive ones, to understand why that distinction matters, and to exercise judgment when our knowledge is incomplete. We begin with the relationship between belief, evidence and reasons."
+    ],
+    "checks": [
+      {
+        "id": "critical-01-q1",
+        "section": 0,
+        "concept": "Purpose of inquiry",
+        "question": "Which response best illustrates critical thinking?",
+        "options": [
+          "Ask whether the evidence could show one's favored proposal is mistaken.",
+          "Reject the proposal because others support it.",
+          "Gather persuasive evidence only for one's initial view.",
+          "Accept the proposal because its advocate is articulate."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The aim is truth-directed examination rather than defense.",
+          "Automatic opposition need not involve examination.",
+          "One-sided search can insulate a belief from correction.",
+          "Articulation is not by itself evidential support."
+        ],
+        "hint": "Consider what would make a person revise a judgment.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-q2",
+        "section": 1,
+        "concept": "Autonomy",
+        "question": "A non-specialist trusts a specialist after checking relevant expertise and independent evidence. What follows?",
+        "options": [
+          "The non-specialist has surrendered all intellectual autonomy.",
+          "Reasoned reliance can be an exercise of autonomy.",
+          "Expertise guarantees that the conclusion is true.",
+          "The non-specialist now possesses the specialist's practical skill."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Responsible trust is consistent with independence of judgment.",
+          "The reliance itself is subject to rational assessment.",
+          "Experts can make mistakes.",
+          "Trust does not transfer technical competence."
+        ],
+        "hint": "Distinguish reliance from uncritical submission.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-q3",
+        "section": 2,
+        "concept": "Humility",
+        "question": "A researcher has strong evidence but acknowledges an outstanding uncertainty. What is the most appropriate assessment?",
+        "options": [
+          "Acknowledging uncertainty makes the research worthless.",
+          "Confidence is irrational unless error is impossible.",
+          "Confidence may be justified while remaining revisable.",
+          "Intellectual humility requires withholding every conclusion."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Uncertainty can be compatible with substantial evidence.",
+          "Knowledge and reasonable belief need not be infallible.",
+          "Confidence can be proportionate to evidence and open to correction.",
+          "Humility does not require universal suspension."
+        ],
+        "hint": "Consider whether confidence and revisability can coexist.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-01-q4",
+        "section": 2,
+        "concept": "Transfer",
+        "question": "Which habit is most consistent with the purpose of this volume?",
+        "options": [
+          "Treat disagreements as contests of intelligence.",
+          "Avoid beliefs on questions that matter personally.",
+          "Use elaborate vocabulary to make arguments impressive.",
+          "Identify what evidence would count against one's conclusion."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The goal is not victory over an opponent.",
+          "Personal importance does not itself defeat inquiry.",
+          "Technical language cannot substitute for reasons.",
+          "A willingness to recognize adverse evidence supports correction."
+        ],
+        "hint": "Focus on the relationship between reasons and correction.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-02",
+    "title": "Beliefs, Evidence and Reasons",
+    "objectives": [
+      "Separate truth, belief and evidential support",
+      "Distinguish epistemic reasons from reasons for action and recognize defeaters"
+    ],
+    "sections": [
+      [
+        "Being convinced and being justified",
+        [
+          "Someone believes that a bridge is safe because crossing it would make a journey much shorter. Another believes that it is safe because an inspection has found its structure sound. Both beliefs may turn out to be true. But the convenience of crossing a bridge is not evidence that the bridge will bear one's weight. It is a reason for wanting the bridge to be safe.",
+          "An epistemic reason is a consideration that counts in favor of believing a proposition to be true. A practical reason counts in favor of performing an action. These can be related without being identical. If the bridge is safe, that fact can be a reason to cross it; wishing to cross it is not a reason to believe it is safe.",
+          "The distinction helps explain why sincerity is insufficient for justification. W. K. Clifford opens The Ethics of Belief with a shipowner who suppresses doubts about the condition of a vessel. Clifford asks us to consider whether the owner's responsibility for the belief would change if the voyage happened to end safely. The example challenges the tendency to evaluate intellectual conduct solely by its outcome."
+        ]
+      ],
+      [
+        "What makes something evidence?",
+        [
+          "Suppose a person claims that a missing letter was delivered to the wrong address. A delivery photograph showing an unfamiliar entrance provides some evidence for the claim. A neighbor's report that a letter bearing the correct name arrived nearby may provide further support. The evidence matters because these observations are more readily explained if the claim is true than if it is false.",
+          "Evidence can also support several competing explanations. An unfamiliar photograph could be an incorrectly attached photograph of a different delivery. The report might concern another letter. We should distinguish the question of whether an observation supports a hypothesis from the question of whether it establishes the hypothesis sufficiently for the conclusion we wish to draw.",
+          "The mere absence of evidence may or may not count against a claim. If a thorough search of an expected location fails to reveal a large object, the failure matters. If nobody has searched the location, the absence of a report tells us much less. What makes missing evidence significant is a reason to expect the evidence would have appeared had the hypothesis been true."
+        ]
+      ],
+      [
+        "When evidence changes its meaning",
+        [
+          "Imagine learning that the delivery photograph was drawn from a malfunctioning archive. This need not show that the letter went to the correct address. It instead undermines the connection between the photograph and the claim. An undercutting defeater attacks the support supplied by a reason. A rebutting defeater supplies evidence against the proposition itself.",
+          "This distinction is important because changing one's mind does not always involve accepting the opposite conclusion. Sometimes the rational response is to suspend judgment while investigating further. If a witness proves unreliable, we may lose our reason to accept the witness's report without gaining a reason to believe the report false.",
+          "The degree of justification appropriate to a conclusion can also depend on how much the conclusion claims. Evidence that one letter was misplaced does not establish that the delivery service is generally unreliable. The stronger generalization requires broader support. The task of critical thinking is partly to match the scope of our conclusions to the scope of our reasons. In the next chapter we examine how those reasons are organized into arguments."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "W. K. Clifford, The Ethics of Belief (1877), part I, opening shipowner example.",
+      "url": "https://infidels.org/library/historical/w-k-clifford-ethics-of-belief/"
+    },
+    "readingAnalysis": "Consider why Clifford's criticism concerns how a belief was formed, not merely whether it happens to be true. The full ethical principle he defends remains open to philosophical disagreement.",
+    "references": [
+      [
+        "Epistemology (secondary; SEP)",
+        "https://plato.stanford.edu/entries/epistemology/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: The Anatomy of an Argument",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-03"
+      ],
+      [
+        "Related reading: intro-09",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-09"
+      ],
+      [
+        "Related reading: adv-epistemology-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-epistemology-01"
+      ]
+    ],
+    "summary": [
+      "The degree of justification appropriate to a conclusion can also depend on how much the conclusion claims. Evidence that one letter was misplaced does not establish that the delivery service is generally unreliable. The stronger generalization requires broader support. The task of critical thinking is partly to match the scope of our conclusions to the scope of our reasons. In the next chapter we examine how those reasons are organized into arguments."
+    ],
+    "checks": [
+      {
+        "id": "critical-02-q1",
+        "section": 0,
+        "concept": "Epistemic reasons",
+        "question": "Which consideration bears directly on whether a bridge is safe?",
+        "options": [
+          "Crossing would save time.",
+          "A structural inspection found no relevant defects.",
+          "A traveler strongly wants to cross.",
+          "The alternative route is inconvenient."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Convenience supports wanting to cross, not the safety belief.",
+          "The inspection supplies evidence concerning the structure.",
+          "Desire does not establish safety.",
+          "Inconvenience is a practical consideration."
+        ],
+        "hint": "Ask which reason bears on the truth of the proposition.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-q2",
+        "section": 1,
+        "concept": "Evidence",
+        "question": "A careful search finds no large object in a small empty room. Why is this significant?",
+        "options": [
+          "Absence of evidence always establishes falsity.",
+          "A search changes the definition of the object.",
+          "The object would ordinarily be detected if present.",
+          "Every negative report is as reliable as observation."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Missing evidence matters under appropriate detection conditions.",
+          "The search concerns existence, not meaning.",
+          "The search makes non-detection unlikely if the object is present.",
+          "Reliability depends on how the search was conducted."
+        ],
+        "hint": "Consider expected evidence under the hypothesis.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-q3",
+        "section": 2,
+        "concept": "Defeaters",
+        "question": "A photograph supporting a delivery claim is found to be mislabeled. What kind of defeater is this?",
+        "options": [
+          "An undercutting defeater.",
+          "A necessary condition.",
+          "A rebutting defeater establishing the opposite claim.",
+          "An independent confirmation."
+        ],
+        "answer": 0,
+        "feedback": [
+          "It attacks the evidential connection rather than directly establishing falsity.",
+          "It is a challenge to support, not a condition of the event.",
+          "Mislabelling alone need not show the delivery claim false.",
+          "The discovery reduces the photograph's evidential force."
+        ],
+        "hint": "Distinguish attacking a claim from attacking its evidence.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-q4",
+        "section": 2,
+        "concept": "Scope",
+        "question": "One verified delivery error most directly supports which conclusion?",
+        "options": [
+          "All delivery services are unreliable.",
+          "The service is worse than every competitor.",
+          "No other delivery could have gone wrong.",
+          "At least one delivery was handled incorrectly."
+        ],
+        "answer": 3,
+        "feedback": [
+          "A single case cannot establish a universal comparison.",
+          "Comparative reliability requires comparative evidence.",
+          "One error does not exclude other errors.",
+          "The conclusion matches the scope of the evidence."
+        ],
+        "hint": "Do not generalize further than the observation warrants.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-03",
+    "title": "The Anatomy of an Argument",
+    "objectives": [
+      "Distinguish argument from assertion and explanation",
+      "Reconstruct unstated premises without changing the claim"
+    ],
+    "sections": [
+      [
+        "From assertions to reasons",
+        [
+          "Imagine reading the statement that public libraries should remain open in the evening. It may be a reasonable proposal, but by itself it is an assertion rather than an argument. If the writer adds that evening access allows people who work during the day to use resources they could not otherwise access, we begin to see a reason for the proposal.",
+          "An argument is a set of claims offered in support of a conclusion. The claims doing the supporting are premises. An argument need not be hostile or elaborate. A quiet conversation about what to do on a rainy afternoon can contain several arguments. Nor does an argument become good merely because it contains premises and a conclusion. The premises may be untrue, irrelevant or insufficient.",
+          "There is an important difference between giving reasons to believe that an event occurred and explaining why it occurred. A witness's report may be a reason to believe a window broke. The collision of a branch with the glass may explain why it broke. The same facts may play both roles in different contexts, so the distinction concerns the purpose of the reasoning."
+        ]
+      ],
+      [
+        "The assumptions between premises and conclusions",
+        [
+          "Return to the library proposal. The premise about evening access does not deductively establish that libraries should stay open. It leaves out a normative assumption connecting access to an obligation. Perhaps public institutions should provide equitable access when they can do so at reasonable cost. This is a more informative principle than the unexplained movement from a factual observation to a policy.",
+          "An enthymeme is an argument with a component left implicit in ordinary presentation. Aristotle's treatment of rhetorical argument provides a historical point of departure, though modern uses of the term often emphasize unstated premises. Making an assumption explicit does not establish its truth. It makes the claim available for examination.",
+          "Several different assumptions could support a proposed conclusion. One person may value equal opportunity; another may emphasize aggregate benefits. If we insert whichever assumption we happen to endorse, we risk turning another person's argument into our own. Interpretive charity requires a plausible, fair reconstruction constrained by the text and the circumstances."
+        ]
+      ],
+      [
+        "The structure of support",
+        [
+          "Suppose the librarian presents two reasons for evening hours: people who work during the day need access, and the building is already staffed for unrelated purposes. These reasons might work together, since the low additional cost strengthens the case for making services available. Alternatively, the writer might present two independent grounds for a more modest conclusion. Understanding the structure requires asking what each reason is supposed to establish.",
+          "A linked argument uses premises together in support of a conclusion. In a convergent argument, distinct lines of reasoning provide independent support. The distinction matters when we criticize an argument. Refuting one of two independent reasons does not establish that the conclusion is false, and it may not remove the other reason.",
+          "The purpose of reconstruction is not to force every conversation into a rigid formal structure. It is to reveal what must be defended. When a conclusion appears persuasive, we can ask which propositions provide support, whether they require additional assumptions, and what would remain if one assumption turned out to be mistaken. The next chapter considers the different kinds of support arguments can provide."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Aristotle, Rhetoric I.2, especially the discussion of rhetorical reasoning and enthymemes.",
+      "url": "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"
+    },
+    "readingAnalysis": "Compare the kind of reasoning Aristotle associates with rhetoric to the reconstruction of ordinary-language arguments. Distinguish the historical notion of an enthymeme from the modern practice of supplying implicit premises.",
+    "references": [
+      [
+        "Aristotle, Prior Analytics I.1 (primary)",
+        "https://classics.mit.edu/Aristotle/prior.1.i.html"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Deductive and Inductive Reasoning",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-04"
+      ],
+      [
+        "Related reading: intro-04",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-04"
+      ],
+      [
+        "Related reading: adv-method-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-method-01"
+      ]
+    ],
+    "summary": [
+      "The purpose of reconstruction is not to force every conversation into a rigid formal structure. It is to reveal what must be defended. When a conclusion appears persuasive, we can ask which propositions provide support, whether they require additional assumptions, and what would remain if one assumption turned out to be mistaken. The next chapter considers the different kinds of support arguments can provide."
+    ],
+    "checks": [
+      {
+        "id": "critical-03-q1",
+        "section": 0,
+        "concept": "Argument and explanation",
+        "question": "Which statement most directly explains why a window broke, given that it broke?",
+        "options": [
+          "A witness reported broken glass.",
+          "The repair bill confirms damage.",
+          "A falling branch struck the glass.",
+          "Several people believe it broke."
+        ],
+        "answer": 2,
+        "feedback": [
+          "The report can provide evidence of the event.",
+          "The bill provides evidence of damage.",
+          "The impact supplies a causal explanation.",
+          "Agreement is evidential, not a causal explanation."
+        ],
+        "hint": "Distinguish reasons for believing from reasons why.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-q2",
+        "section": 1,
+        "concept": "Hidden premises",
+        "question": "The library improves access; therefore evening hours should be offered. Which assumption bridges the inference?",
+        "options": [
+          "Any library has shelves.",
+          "The library is already open during the day.",
+          "Evening occurs after afternoon.",
+          "Improving access gives a reason to offer hours when costs permit."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Shelves do not connect access to obligation.",
+          "The schedule alone does not justify expanding it.",
+          "The temporal observation supplies no normative bridge.",
+          "The premise connects the benefit to a qualified practical judgment."
+        ],
+        "hint": "Find a principle connecting facts to the proposed action.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-q3",
+        "section": 2,
+        "concept": "Independent support",
+        "question": "Two independent arguments support a proposal. One is refuted. What follows?",
+        "options": [
+          "The remaining argument still requires evaluation.",
+          "The proposal is conclusively false.",
+          "Both arguments must have the same defect.",
+          "The proposal is established by default."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Independent support can survive the failure of another argument.",
+          "Failure of one argument does not entail falsity.",
+          "Independence permits different strengths and defects.",
+          "Surviving support is not automatically decisive."
+        ],
+        "hint": "Ask what happens to the other line of support.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-q4",
+        "section": 1,
+        "concept": "Charity",
+        "question": "Which reconstruction is most defensible when a speaker omits an assumption?",
+        "options": [
+          "Insert whichever premise proves the conclusion most quickly.",
+          "Recover a plausible assumption supported by the speaker's words and context.",
+          "Treat every omitted premise as false.",
+          "Replace the conclusion with one the reader prefers."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Validity alone cannot establish faithful interpretation.",
+          "Charity remains constrained by attribution evidence.",
+          "Implicit premises can be true or false.",
+          "Changing the conclusion changes the argument's target."
+        ],
+        "hint": "Distinguish a better argument from an accurate reconstruction.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-04",
+    "title": "Deductive and Inductive Reasoning",
+    "objectives": [
+      "Explain validity, soundness and inductive strength",
+      "Evaluate explanatory inferences without treating them as proof"
+    ],
+    "sections": [
+      [
+        "What a conclusion can owe to its premises",
+        [
+          "Some arguments make a remarkable promise. If their premises are true, their conclusions cannot be false. Consider the claim that every member of an archive committee has access to a catalogue, together with the claim that Maya is a member. It follows that Maya has access. We do not need to discover anything else about Maya to establish the connection.",
+          "Deductive validity concerns that connection rather than the actual truth of the premises. An argument is valid when there is no possible situation in which its premises are all true and its conclusion false. A sound argument is a valid argument with true premises. An argument can be valid while relying upon false assumptions, and a conclusion can be true even when the argument offered for it is invalid.",
+          "Aristotle's investigations of deduction in the Prior Analytics helped make this distinction central to philosophy. In contemporary reasoning we can test it with a countermodel: a situation in which the premises hold while the conclusion fails. Such a situation exposes invalidity, even if the argument's actual conclusion happens to be true."
+        ]
+      ],
+      [
+        "The uncertainty of ordinary experience",
+        [
+          "Most decisions about the world cannot be justified through deduction from established general truths. Suppose every bus you have taken along a particular route has arrived within ten minutes of its announced time. You might reasonably expect the next bus to do the same, although the past observations do not make a late arrival impossible.",
+          "Induction extends our judgments beyond the cases observed. Its strength depends partly on the quality, number and representativeness of those observations. Ten journeys on the same quiet morning may provide less useful evidence about an entire route than observations across many different conditions.",
+          "Hume's Enquiry asks what justifies the movement from past experience to expectations about unobserved events. Reasoning from the premise that past regularities will continue raises a question about our grounds for accepting that premise. The problem of induction is not simply the observation that forecasts sometimes fail. It concerns the philosophical justification of the pattern of inference itself. It remains possible to regard inductive reasoning as indispensable and rational without having solved that deeper problem."
+        ]
+      ],
+      [
+        "Reasoning toward the best explanation",
+        [
+          "Imagine discovering that a previously functioning lamp has stopped working. The bulb may have burned out; the electrical supply may have failed; the switch may be defective. If other lamps in the room remain lit, a general power failure becomes less attractive. If a replacement bulb restores the light, the burnt-out bulb gains support as an explanation.",
+          "Abduction, often understood as inference to the best explanation, compares explanations in light of their fit with evidence, scope, simplicity and other considerations. A successful explanation may still be wrong. The best member of a poorly chosen set of alternatives may be inferior to a possibility nobody considered.",
+          "Deduction, induction and abduction are not rival names for the same intellectual activity. Deduction can establish consequences of a hypothesis, induction can support expectations, and abduction can help select a hypothesis to investigate. In practice the three often cooperate. A scientist may infer a prediction deductively from a proposed explanation, compare it with observations, and then revise the relative support of competing hypotheses. In the following chapter we examine what happens when such patterns of reasoning are used poorly."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "David Hume, An Enquiry concerning Human Understanding, section IV, part II; compare Aristotle, Prior Analytics I.1.",
+      "url": "https://davidhume.org/texts/e/4"
+    },
+    "readingAnalysis": "Ask what Hume thinks deductive reasoning cannot establish about future experience, and why appealing to past success would itself rely on the kind of inference under examination.",
+    "references": [
+      [
+        "Aristotle, Prior Analytics I (primary)",
+        "https://classics.mit.edu/Aristotle/prior.1.i.html"
+      ],
+      [
+        "The Problem of Induction (secondary; SEP)",
+        "https://plato.stanford.edu/entries/induction-problem/"
+      ],
+      [
+        "Abduction (secondary; SEP)",
+        "https://plato.stanford.edu/entries/abduction/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Fallacies and Misleading Arguments",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-05"
+      ],
+      [
+        "Related reading: intro-04",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-04"
+      ],
+      [
+        "Related reading: adv-logic-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01"
+      ],
+      [
+        "Related reading: adv-logic-06",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-06"
+      ]
+    ],
+    "summary": [
+      "Deduction, induction and abduction are not rival names for the same intellectual activity. Deduction can establish consequences of a hypothesis, induction can support expectations, and abduction can help select a hypothesis to investigate. In practice the three often cooperate. A scientist may infer a prediction deductively from a proposed explanation, compare it with observations, and then revise the relative support of competing hypotheses. In the following chapter we examine what happens when such patterns of reasoning are used poorly."
+    ],
+    "checks": [
+      {
+        "id": "critical-04-q1",
+        "section": 0,
+        "concept": "Validity",
+        "question": "Every committee member has access. Maya is a member. Therefore Maya has access. What makes the inference valid?",
+        "options": [
+          "The conclusion sounds likely.",
+          "The premises could not both be true while the conclusion is false.",
+          "Maya's identity is known independently.",
+          "All committee policies are reasonable."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Probability alone is not deductive validity.",
+          "The stated consequence holds in every case with true premises.",
+          "The structure does not require independent knowledge of Maya.",
+          "The policy's reasonableness is not part of the validity test."
+        ],
+        "hint": "Imagine both premises true and test whether the conclusion could fail.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-q2",
+        "section": 0,
+        "concept": "Soundness",
+        "question": "A valid argument relies on a false premise. Which assessment is correct?",
+        "options": [
+          "It is invalid because the premise is false.",
+          "It must have a false conclusion.",
+          "It is not sound.",
+          "It cannot contain a true conclusion."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Premise truth is distinct from validity.",
+          "A valid argument with false premises may conclude truly.",
+          "Soundness requires valid form and true premises.",
+          "A true conclusion can be reached from false premises."
+        ],
+        "hint": "Separate the structure from the truth of its starting points.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-q3",
+        "section": 1,
+        "concept": "Induction",
+        "question": "Which observation best supports an expectation about buses throughout the week?",
+        "options": [
+          "A single journey that arrived on time.",
+          "Ten journeys on one holiday morning.",
+          "A belief that buses ought to be punctual.",
+          "Observations across weekdays, weekends and different conditions."
+        ],
+        "answer": 3,
+        "feedback": [
+          "One observation supplies limited evidence.",
+          "The cases are concentrated in a narrow context.",
+          "A normative judgment does not establish punctuality.",
+          "Varied observations better represent the intended range."
+        ],
+        "hint": "Consider the population about which the conclusion generalizes.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-q4",
+        "section": 2,
+        "concept": "Abduction",
+        "question": "Replacing a bulb restores a lamp's operation. What does this establish?",
+        "options": [
+          "It supports the faulty-bulb explanation without making every rival impossible.",
+          "It proves no other fault could have existed.",
+          "It shows all lamps fail for the same reason.",
+          "It establishes that the original explanation was deductively valid."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The observation discriminates among explanations without guaranteeing one.",
+          "Other circumstances or coincidental changes remain possible.",
+          "The evidence concerns the particular lamp.",
+          "An explanatory preference is not a verdict about deductive form."
+        ],
+        "hint": "Think about which hypothesis best accounts for the observation.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-05",
+    "title": "Fallacies and Misleading Arguments",
+    "objectives": [
+      "Diagnose specific failures of support rather than label opponents",
+      "Distinguish fallacious uses of authority, character and alternatives from legitimate reasoning"
+    ],
+    "sections": [
+      [
+        "When persuasion exceeds support",
+        [
+          "A fallacy is a defect in reasoning, often one that makes an argument appear more compelling than its support warrants. Learning their names is useful only if we understand the underlying failure. A person who announces that an argument contains an ad hominem but never explains why the disputed consideration is irrelevant has not yet offered a criticism of the argument.",
+          "Consider a proposal to redesign a dangerous intersection. A critic replies that the person who proposed the change is unpleasant. The critic's observation might be true, but it does not ordinarily show that the design will fail to reduce collisions. This is a familiar ad hominem move: an attack on the person is substituted for an assessment of the claim.",
+          "The relevance of personal characteristics is not always absent. If the only evidence for a claim is a witness's report, reliable evidence that the witness had no opportunity to observe the event may matter. The mistake is not discussing a person; it is treating a consideration as bearing on a conclusion when it does not have the required connection."
+        ]
+      ],
+      [
+        "Misrepresenting the alternatives",
+        [
+          "A colleague proposes regulating the use of a new technology in examinations. Someone replies that prohibiting technology everywhere would prevent useful learning. The objection might be reasonable against a universal prohibition, but it does not address the narrower proposal. A straw man argument replaces an actual position with a different and more easily defeated one.",
+          "A false dilemma presents a restricted set of alternatives as exhaustive without adequate grounds. Consider the claim that an institution must either permit every possible use of technology or prohibit it completely. Distinguishing uses according to their purposes, contexts and effects is another possible approach. If the alternatives are not exhaustive, eliminating one does not establish the other.",
+          "Some alternatives really are exhaustive under a specified description. A proposition either has a given classical truth value or does not, and some formal proofs legitimately proceed by exhaustive cases. The problem with a false dilemma is not the use of two alternatives; it is the unsupported claim that no relevant alternative exists."
+        ]
+      ],
+      [
+        "A label is the beginning of the analysis",
+        [
+          "Arguments from authority, analogy and consequences can all be legitimate. An appropriately qualified expert's report may supply strong testimony. An analogy can reveal a morally relevant similarity between two cases. Consequences may matter to evaluating an action. None is automatically fallacious simply because its form resembles a textbook category.",
+          "Circular reasoning presents a different difficulty. Suppose someone argues that a report is reliable because everything it says is trustworthy, and explains that everything it says is trustworthy because the report is reliable. The reasons do not give independent grounds for the conclusion. A logically valid inference can nevertheless fail to advance the inquiry if it merely assumes what is at issue.",
+          "Aristotle's investigation of apparent refutations reminds us that the appearance of an argument and its actual inferential force can differ. The most useful response to a suspicious argument is to reconstruct it, identify the precise claim or inferential step that fails, and explain what would repair it. This requires more patience than attaching a label, but it also gives us a reason to change our view. In the next chapter we turn to failures that may arise even before an argument is presented."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Aristotle, On Sophistical Refutations, sections 1 and 4, on apparent refutation and ambiguities in language; compare Rhetoric I.2.",
+      "url": "https://classics.mit.edu/Aristotle/sophist_refut.html"
+    },
+    "readingAnalysis": "Distinguish an apparent proof from an actual refutation. Consider which failures concern the words used and which concern the structure or relevance of the reasoning.",
+    "references": [
+      [
+        "Aristotle, Rhetoric I (primary)",
+        "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Cognitive Biases and Intellectual Limitations",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-06"
+      ],
+      [
+        "Related reading: adv-method-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-method-01"
+      ],
+      [
+        "Related reading: intro-05",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-05"
+      ]
+    ],
+    "summary": [
+      "Aristotle's investigation of apparent refutations reminds us that the appearance of an argument and its actual inferential force can differ. The most useful response to a suspicious argument is to reconstruct it, identify the precise claim or inferential step that fails, and explain what would repair it. This requires more patience than attaching a label, but it also gives us a reason to change our view. In the next chapter we turn to failures that may arise even before an argument is presented."
+    ],
+    "checks": [
+      {
+        "id": "critical-05-q1",
+        "section": 0,
+        "concept": "Relevance",
+        "question": "A road-safety proposal is dismissed because its author is rude. Which criticism is most appropriate?",
+        "options": [
+          "The proposal must be accepted because the author was attacked.",
+          "Personal conduct can never be evidence.",
+          "The objection has not connected the author's behavior to the proposal's effectiveness.",
+          "The objection is a strong causal explanation."
+        ],
+        "answer": 2,
+        "feedback": [
+          "An irrelevant objection does not prove the proposal correct.",
+          "Character can matter to relevant testimony or conduct.",
+          "The defect is the unsupported connection to the target claim.",
+          "The reply supplies no causal evidence about traffic safety."
+        ],
+        "hint": "Ask whether the observation bears on the conclusion.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-q2",
+        "section": 1,
+        "concept": "Straw man",
+        "question": "A limited examination policy is criticized as if it prohibited technology in all classrooms. What has happened?",
+        "options": [
+          "The proposal has been proved inconsistent.",
+          "The speaker's authority has been established.",
+          "A causal mechanism has been discovered.",
+          "The objection targets a stronger policy than the one proposed."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The actual proposal has not been tested for inconsistency.",
+          "Authority is unrelated to the change in target.",
+          "No causal claim is established.",
+          "The criticism misrepresents the scope of the original position."
+        ],
+        "hint": "Compare the original and criticized claims.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-q3",
+        "section": 1,
+        "concept": "False dilemma",
+        "question": "Which response best challenges the choice between allowing every technology use and banning all uses?",
+        "options": [
+          "Identify a feasible policy distinguishing relevant uses.",
+          "Assert that both proposals have the same wording.",
+          "Question whether the author is sincere.",
+          "Prove that every use has the same effect."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A viable third option challenges exhaustiveness.",
+          "The policies are not equivalent.",
+          "Sincerity does not settle the range of options.",
+          "Identical effects would require evidence and would not by itself establish the dilemma."
+        ],
+        "hint": "Look for an omitted alternative.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-05-q4",
+        "section": 2,
+        "concept": "Circularity",
+        "question": "A person says a report is reliable because it is trustworthy, offering no further grounds. What is missing?",
+        "options": [
+          "A more confident statement of the conclusion.",
+          "Independent support for the report's reliability.",
+          "A second word with the same meaning.",
+          "Proof that every report is false."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Confidence does not supply independent evidence.",
+          "The argument restates its starting assumption rather than supporting it.",
+          "Synonyms cannot provide a new reason.",
+          "The objection is limited to the unsupported claim."
+        ],
+        "hint": "Ask what would justify the belief without already accepting it.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-06",
+    "title": "Cognitive Biases and Intellectual Limitations",
+    "objectives": [
+      "Recognize mechanisms that can distort evidence gathering",
+      "Explain why bias labels do not establish that a conclusion is false"
+    ],
+    "sections": [
+      [
+        "Intelligence and the desire to be right",
+        [
+          "One of the more uncomfortable discoveries we make when studying philosophy is that intelligence does not necessarily make us rational. A highly intelligent person may be remarkably skilled at defending a belief without ever seriously considering whether that belief is true. Intelligence can be used to uncover difficulties in one's own thinking, but it can also be used to construct elaborate defenses against correction.",
+          "Confirmation bias is a tendency to seek, interpret or remember information in ways that favor an existing belief. Imagine comparing two proposed explanations for an event. You search carefully for evidence supporting your preferred account while dismissing similar evidence for the rival. The resulting evidence collection may be impressive in size and still fail to represent the evidence fairly.",
+          "Motivated reasoning emphasizes how interests, desires or commitments can influence the processes through which we reach conclusions. The fact that someone benefits from a belief does not establish that it is false. It does give us a reason to ask whether their method of inquiry would have been equally demanding had they preferred the opposite result."
+        ]
+      ],
+      [
+        "Heuristics and the limits of attention",
+        [
+          "Human beings cannot deliberate about every possibility before forming an ordinary judgment. We rely upon heuristics: comparatively economical strategies that often work well but can produce errors in particular circumstances. Tversky and Kahneman's influential 1974 study discusses availability, representativeness and anchoring as examples.",
+          "The availability heuristic can influence estimates of frequency when examples are especially easy to remember. A striking event may be easier to recall than hundreds of unremarkable ones. Its memorability alone does not establish how common it is. Anchoring describes the influence of a starting value on a subsequent numerical estimate. A starting value can be relevant information, but it can also be arbitrary or misleading.",
+          "These distinctions do not establish that every intuitive judgment is suspect or that deliberate reasoning is always superior. The question is whether a particular method is suited to its task. An experienced professional may recognize a familiar pattern rapidly because extensive experience has made the relevant distinctions accessible. We should investigate whether the environment provides useful opportunities for learning and correction rather than treating speed alone as evidence of error."
+        ]
+      ],
+      [
+        "Designing inquiry to withstand our preferences",
+        [
+          "Suppose two investigators disagree about the effectiveness of an intervention. Before examining the outcomes, they agree on what would count as an improvement, which comparisons matter and what would count against either hypothesis. This arrangement helps reduce the opportunity to adjust the standard merely because a result is inconvenient.",
+          "A less formal version is available in everyday life. Ask what would make you reconsider an important belief. Then consider whether you would accept equivalent evidence if it favored the opposite conclusion. Seek independent sources and distinguish the strength of a reason from the emotional comfort of accepting it.",
+          "It is easy to recognize bias in another person's argument and much harder to examine one's own. Yet a bias diagnosis itself can become a way of avoiding an argument. We should explain how a suspected mechanism affects the evidence or inference instead of substituting a psychological explanation for philosophical criticism. Critical thinking is not simply thinking about other people's limitations; it is establishing conditions under which our own judgments can be corrected."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Amos Tversky and Daniel Kahneman, Judgment under Uncertainty: Heuristics and Biases, Science 185 (1974), 1124–1131.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17835457/"
+    },
+    "readingAnalysis": "Compare the three heuristics in the article. Its historical influence does not establish that every reported effect is uniform across contexts; distinguish empirical findings from the philosophical lesson about evidence.",
+    "references": [
+      [
+        "John Dewey, Democracy and Education, chapters 11–12 (primary)",
+        "https://www.gutenberg.org/ebooks/852"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Causation and Correlation",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-07"
+      ],
+      [
+        "Related reading: intro-03",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-03"
+      ],
+      [
+        "Related reading: adv-research-02",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-research-02"
+      ]
+    ],
+    "summary": [
+      "It is easy to recognize bias in another person's argument and much harder to examine one's own. Yet a bias diagnosis itself can become a way of avoiding an argument. We should explain how a suspected mechanism affects the evidence or inference instead of substituting a psychological explanation for philosophical criticism. Critical thinking is not simply thinking about other people's limitations; it is establishing conditions under which our own judgments can be corrected."
+    ],
+    "checks": [
+      {
+        "id": "critical-06-q1",
+        "section": 0,
+        "concept": "Confirmation bias",
+        "question": "Which search strategy most directly risks confirmation bias?",
+        "options": [
+          "Collect favorable and unfavorable evidence by the same criteria.",
+          "Ask a critic what evidence matters.",
+          "Specify a comparison before looking at outcomes.",
+          "Collect only reports supporting a favored view."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Symmetric criteria help mitigate selective search.",
+          "Criticism can reveal neglected evidence.",
+          "Advance specification constrains selective evaluation.",
+          "The search selects evidence based on its agreement with a belief."
+        ],
+        "hint": "Consider whether opposing evidence has a fair chance to enter.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-q2",
+        "section": 1,
+        "concept": "Availability",
+        "question": "A vivid news story leads someone to infer that an event is common. What evidence would best improve the estimate?",
+        "options": [
+          "Representative frequency data over a relevant period.",
+          "More vivid descriptions of the same event.",
+          "The person's emotional reaction to the story.",
+          "A memorable example of a different event."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Representative observations bear on actual frequency.",
+          "Repeating a salient case does not establish prevalence.",
+          "Emotion is not a frequency measure.",
+          "A different memorable case may be similarly unrepresentative."
+        ],
+        "hint": "Distinguish ease of recall from observed frequency.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-q3",
+        "section": 2,
+        "concept": "Corrective inquiry",
+        "question": "Why agree on outcome measures before examining results?",
+        "options": [
+          "It makes the hypothesis true.",
+          "It reduces opportunities to redefine success after seeing the results.",
+          "It prevents every possible research error.",
+          "It removes the need to examine evidence."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A procedure cannot establish a hypothesis in advance.",
+          "The agreement constrains opportunistic changes to criteria.",
+          "Other methodological problems may remain.",
+          "The evidence is still needed to evaluate outcomes."
+        ],
+        "hint": "Think about how preferences might influence standards.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-06-q4",
+        "section": 0,
+        "concept": "Bias and truth",
+        "question": "Evidence suggests an investigator wanted a particular conclusion. What follows?",
+        "options": [
+          "The conclusion is necessarily false.",
+          "All the investigator's evidence is worthless.",
+          "The method merits scrutiny; the conclusion still needs evaluation.",
+          "The investigator's motive proves the opposite conclusion."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Motivation alone does not entail falsity.",
+          "Evidence must be assessed on its merits and provenance.",
+          "The concern is whether motivation distorted the inquiry.",
+          "A psychological explanation is not a refutation."
+        ],
+        "hint": "Separate the causes of belief from its truth.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-07",
+    "title": "Causation and Correlation",
+    "objectives": [
+      "Distinguish association from causal dependence",
+      "Evaluate alternative causal explanations and appropriate comparisons"
+    ],
+    "sections": [
+      [
+        "A pattern is not yet a cause",
+        [
+          "Suppose a town finds that sales of cold drinks and visits to public swimming pools rise during the same weeks. It would be strange to conclude from this observation alone that purchasing a cold drink causes people to visit a pool. A more plausible explanation is that warm weather influences both activities.",
+          "Correlation describes an association between variables. Causation concerns whether one factor helps bring about another. The distinction is important because very different causal structures can produce the same observed association. One factor may influence the other, both may be influenced by a third factor, or the association may arise through selection or coincidence.",
+          "A confounder is a factor associated with both a proposed cause and an outcome that can distort an attempt to estimate the causal relationship. Warm weather plays this role in the example if our aim is to estimate the effect of drink purchasing on swimming. Recognizing a possible confounder does not show there is no causal effect; it shows that the observed association alone does not identify it."
+        ]
+      ],
+      [
+        "Hume and the idea of causal connection",
+        [
+          "David Hume's discussion of necessary connection begins from a difficulty in ordinary experience. We observe events occurring in succession, but what do we observe that establishes a necessary connection between them? Repeated conjunction gives rise to expectations, yet those expectations are not simply the perception of an invisible bond between events.",
+          "Contemporary causal inquiry often asks what would have happened had a particular factor been different while relevant background conditions were suitably held fixed. This is a counterfactual comparison. If a plant would not have wilted had it received sufficient water, that comparison can support a causal account of its wilting. The challenge is to determine what the relevant alternative circumstances are.",
+          "Counterfactual reasoning becomes difficult when several causes can produce the same result. If two independent failures are sufficient to stop a machine, correcting one may not have prevented the outcome, even if that failure played a genuine causal role. A theory of causation must accommodate such complications rather than identify every cause with a simple necessary condition."
+        ]
+      ],
+      [
+        "Comparisons that illuminate causal questions",
+        [
+          "Suppose students who voluntarily use a study resource perform better than students who do not. It may be that the resource improves their understanding. It may also be that students who already have greater preparation, more time or stronger motivation are more likely to use it. A useful comparison must address these differences.",
+          "Random assignment, where appropriate and ethically feasible, can help distribute pre-existing factors between groups. It does not automatically solve problems of measurement, small samples, differences in participation or applicability to another population. Observational studies can also support causal judgments through careful designs and converging evidence; the important question is what assumptions make the comparison informative.",
+          "The practical lesson is to distinguish three questions. What pattern was observed? What causal explanation has been proposed? And what evidence would discriminate that explanation from its rivals? We often need to act before the last question is fully resolved, which brings us to the role of probability, uncertainty and risk."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "David Hume, An Enquiry concerning Human Understanding, section VII, Of the Idea of Necessary Connexion.",
+      "url": "https://davidhume.org/texts/e/7"
+    },
+    "readingAnalysis": "Consider the difference between observing a succession of events and understanding a causal connection. Compare Hume's philosophical concern with the practical task of evaluating competing causal explanations.",
+    "references": [
+      [
+        "Scientific Realism (secondary; SEP)",
+        "https://plato.stanford.edu/entries/scientific-realism/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Probability, Risk and Uncertainty",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-08"
+      ],
+      [
+        "Related reading: intro-11",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-11"
+      ],
+      [
+        "Related reading: adv-metaphysics-02",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-metaphysics-02"
+      ],
+      [
+        "Related reading: adv-science-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-science-01"
+      ]
+    ],
+    "summary": [
+      "The practical lesson is to distinguish three questions. What pattern was observed? What causal explanation has been proposed? And what evidence would discriminate that explanation from its rivals? We often need to act before the last question is fully resolved, which brings us to the role of probability, uncertainty and risk."
+    ],
+    "checks": [
+      {
+        "id": "critical-07-q1",
+        "section": 0,
+        "concept": "Confounding",
+        "question": "Cold-drink sales and pool visits rise together during hot weather. Which hypothesis is a plausible rival to drinks causing swimming?",
+        "options": [
+          "Pool attendance logically entails purchases.",
+          "Temperature influences both activities.",
+          "The measurements cannot both be correct.",
+          "Every association must be accidental."
+        ],
+        "answer": 1,
+        "feedback": [
+          "No such logical entailment is given.",
+          "A shared cause can produce the observed association.",
+          "The observations are consistent.",
+          "Association may have a causal explanation without the proposed direction."
+        ],
+        "hint": "Consider a third variable.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-q2",
+        "section": 1,
+        "concept": "Counterfactuals",
+        "question": "Which question most directly examines whether lack of water caused a plant to wilt?",
+        "options": [
+          "What color is its pot?",
+          "Did the plant have a name?",
+          "Would it have wilted with adequate water under comparable conditions?",
+          "Do people prefer green plants?"
+        ],
+        "answer": 2,
+        "feedback": [
+          "The pot's color is not specified as a relevant causal factor.",
+          "Naming does not test the proposed cause.",
+          "The alternative varies the suspected cause while holding relevant conditions comparable.",
+          "Preference is unrelated to the causal mechanism."
+        ],
+        "hint": "Vary the proposed cause.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-q3",
+        "section": 2,
+        "concept": "Selection",
+        "question": "Students choosing a resource score higher. Which concern should be examined?",
+        "options": [
+          "Whether higher scores are numerically larger.",
+          "Whether studying is definitionally identical to success.",
+          "Whether every student attends the same institution.",
+          "Whether prior preparation influenced resource use and scores."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The observation already establishes the comparison of scores.",
+          "The causal question is not settled by a definition.",
+          "Institutional similarity alone does not address selection.",
+          "Preparation could explain both participation and outcomes."
+        ],
+        "hint": "Consider how the groups were formed.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-07-q4",
+        "section": 2,
+        "concept": "Evidence",
+        "question": "Which claim is warranted by the association alone?",
+        "options": [
+          "Resource users scored higher in the observed comparison.",
+          "The resource caused the entire score difference.",
+          "The resource had no effect.",
+          "Every future user will score higher."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This reports the observation without a causal leap.",
+          "Other explanations have not been excluded.",
+          "Uncertainty about an effect does not establish its absence.",
+          "The observation does not guarantee individual future results."
+        ],
+        "hint": "Keep the descriptive finding separate from causal interpretation.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-08",
+    "title": "Probability, Risk and Uncertainty",
+    "objectives": [
+      "Use base rates and conditional probabilities in ordinary reasoning",
+      "Distinguish likelihood of an outcome from the value or severity of that outcome"
+    ],
+    "sections": [
+      [
+        "Rational judgment without certainty",
+        [
+          "Suppose two people must decide whether to carry an umbrella. Both judge the chance of rain to be modest. One will be outside for a long period and would be badly inconvenienced by a downpour; the other will be inside most of the day. Their evidence about rain may be identical while their decisions are different.",
+          "Probability concerns how likely an event is under a specified interpretation or model. Risk concerns the possible consequences and their likelihoods. A low-probability event with grave consequences may deserve more attention than a frequent event with trivial consequences. This is not a reason to ignore probability, but a reason to distinguish factual estimates from judgments about what matters.",
+          "Philosophers disagree about how probabilities should be understood, whether in terms of frequencies, rational degrees of belief or other notions. For practical reasoning we often need only a clear account of the quantity being estimated and of the assumptions under which it is meaningful."
+        ]
+      ],
+      [
+        "Why base rates matter",
+        [
+          "Imagine a hypothetical document screening tool. Out of 1,000 documents, 10 contain a particular error. The tool flags 9 of those 10. It also flags 99 of the 990 error-free documents. Its sensitivity is 90 percent, but a flagged document is not thereby 90 percent likely to contain the error.",
+          "Among the 108 flagged documents, 9 contain the error. The proportion is about 8.3 percent. The distinction is between the probability of a flag given an error and the probability of an error given a flag. Confusing these conditional probabilities neglects the base rate: the underlying prevalence of the event in the population under consideration.",
+          "Bayesian reasoning provides a way of updating an initial probability in light of new evidence. If an observation is much more likely under one hypothesis than another, it can increase the relative support of the first. But its final probability also depends on the initial probabilities. The example uses stipulated numbers to illustrate the arithmetic; it makes no empirical claim about any real screening system."
+        ]
+      ],
+      [
+        "Expected outcomes and the limits of calculation",
+        [
+          "Suppose one option offers a 50 percent chance of gaining ten units of value and a 50 percent chance of gaining nothing. Its expected value under that simple measure is five units. Another option guarantees four. The first has a higher expected value, although a person may reasonably prefer the certain option if the units represent something whose value is nonlinear or if losses matter in a way the simple measure omits.",
+          "Expected value weights possible outcomes by their probabilities. Expected utility theories use a representation of the decision-maker's preferences or evaluations rather than assuming that each numerical unit has equal value. Neither calculation decides by itself what should count as a benefit, whether certain risks are permissible, or whose interests should receive priority.",
+          "There is also a difference between risk represented by a reasonably established probability and uncertainty for which the probability itself is poorly known. Assigning an exact number to a poorly understood possibility can conceal ignorance rather than reduce it. A responsible conclusion may be conditional, expressed as a range or accompanied by a plan for obtaining better information. In the next chapter we examine how language can obscure precisely these distinctions."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Thomas Bayes and Richard Price, An Essay towards Solving a Problem in the Doctrine of Chances (1763), the inverse probability problem.",
+      "url": "https://doi.org/10.1098/rstl.1763.0053"
+    },
+    "readingAnalysis": "Use the historical paper as context for updating beliefs in light of evidence. The worked document example is original and uses a natural-frequency representation.",
+    "references": [
+      [
+        "Bayesian Epistemology (secondary; SEP)",
+        "https://plato.stanford.edu/entries/epistemology-bayesian/"
+      ],
+      [
+        "Probability Interpretations (secondary; SEP)",
+        "https://plato.stanford.edu/entries/probability-interpret/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Language, Rhetoric and Persuasion",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-09"
+      ],
+      [
+        "Related reading: adv-logic-06",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-06"
+      ],
+      [
+        "Related reading: adv-normative-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-normative-01"
+      ]
+    ],
+    "summary": [
+      "There is also a difference between risk represented by a reasonably established probability and uncertainty for which the probability itself is poorly known. Assigning an exact number to a poorly understood possibility can conceal ignorance rather than reduce it. A responsible conclusion may be conditional, expressed as a range or accompanied by a plan for obtaining better information. In the next chapter we examine how language can obscure precisely these distinctions."
+    ],
+    "checks": [
+      {
+        "id": "critical-08-q1",
+        "section": 0,
+        "concept": "Risk",
+        "question": "Two people estimate the same rain probability but choose differently about umbrellas. Why might both choices be reasonable?",
+        "options": [
+          "One must have miscalculated the probability.",
+          "The weather cannot have one probability for both.",
+          "Risk assessment never depends on consequences.",
+          "The consequences of rain differ for the two people."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Different actions need not reflect different factual estimates.",
+          "The example stipulates equal probability judgments.",
+          "Consequences are central to evaluating risk.",
+          "Different stakes can justify different actions despite shared evidence."
+        ],
+        "hint": "Separate likelihood from what is at stake.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-q2",
+        "section": 1,
+        "concept": "Base rates",
+        "question": "In the screening example, 9 documents with errors and 99 error-free documents are flagged. What fraction of flags contain errors?",
+        "options": [
+          "9 out of 108.",
+          "9 out of 10.",
+          "99 out of 990.",
+          "108 out of 1,000."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The denominator is all flagged documents.",
+          "This is the fraction of erroneous documents flagged.",
+          "This is the false-positive fraction among error-free documents.",
+          "This is the overall flag rate."
+        ],
+        "hint": "Identify the group on which the probability is conditioned.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-q3",
+        "section": 2,
+        "concept": "Expected value",
+        "question": "An option offers a 50 percent chance of 10 units and otherwise zero. What is its expected value under that measure?",
+        "options": [
+          "Ten units.",
+          "Five units.",
+          "Four units.",
+          "Zero units."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Ten is the favorable outcome, not the probability-weighted value.",
+          "One half times ten plus one half times zero equals five.",
+          "Four is the alternative described in the chapter.",
+          "Zero is one possible outcome rather than the expected value."
+        ],
+        "hint": "Weight each outcome by its probability.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-08-q4",
+        "section": 2,
+        "concept": "Uncertainty",
+        "question": "A precise probability is reported despite poorly understood assumptions. What is the best next step?",
+        "options": [
+          "Treat precision as proof of reliability.",
+          "Reject every quantitative analysis.",
+          "Examine the assumptions and acknowledge uncertainty in the estimate.",
+          "Replace the estimate with whichever number is reassuring."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Precision and accuracy can diverge.",
+          "Quantitative reasoning can remain useful under stated assumptions.",
+          "The estimate's warrant depends on the model and evidence.",
+          "Reassurance does not justify changing a probability."
+        ],
+        "hint": "Ask what supports the number rather than how exact it looks.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-09",
+    "title": "Language, Rhetoric and Persuasion",
+    "objectives": [
+      "Distinguish meaning, implication and persuasive framing",
+      "Identify ambiguity without treating rhetoric as intrinsically deceptive"
+    ],
+    "sections": [
+      [
+        "What is said and what is communicated",
+        [
+          "Imagine asking a colleague whether a candidate is well qualified for a position. The colleague replies that the candidate is always punctual. The statement may be true, yet it communicates something beyond its literal content. In context we may infer that the colleague has little else favorable to say.",
+          "H. P. Grice's account of conversational implicature helps explain this phenomenon. Speakers ordinarily rely on shared expectations about relevance and informativeness. A listener can draw inferences from the fact that a speaker chose one statement rather than another. Such an inference can be reasonable without being logically entailed by the words spoken.",
+          "The distinction matters in critical inquiry because our reaction to a statement may concern an implication rather than an assertion. We should ask what the speaker actually committed to, which further message was reasonably conveyed, and whether the context supports that interpretation. These questions are different, especially when an apparent accusation is later denied on the ground that it was never literally stated."
+        ]
+      ],
+      [
+        "Framing and ambiguity",
+        [
+          "Suppose two descriptions of a hypothetical procedure say that 90 of 100 participants succeed and that 10 of 100 do not succeed. Assuming the same definition of success and a complete set of outcomes, the descriptions convey equivalent numerical information. Yet emphasizing success and emphasizing failure may direct attention toward different aspects of the decision.",
+          "Framing refers to presenting a matter in a way that makes certain features salient. Some framing is unavoidable. A responsible presentation of risk may need to make both favorable and unfavorable outcomes visible, especially when one description would systematically obscure a relevant consideration.",
+          "Ambiguity is different. A word or expression may have more than one meaning. If an argument relies on moving between meanings without justification, it equivocates. The term freedom might refer to absence of coercion in one premise and to possession of the resources needed to act in another. Both are philosophically interesting conceptions, but an argument cannot simply slide between them as if they were identical."
+        ]
+      ],
+      [
+        "The legitimate place of persuasion",
+        [
+          "Aristotle's Rhetoric recognizes that persuasion can depend upon reasoning, the character conveyed by a speaker and the emotional orientation of an audience. It would be a mistake to treat every emotional appeal as a logical fallacy. The suffering of a person may be directly relevant to a moral decision. A vivid account can make an overlooked feature of a situation intelligible.",
+          "An emotional appeal becomes problematic when the response it elicits is treated as sufficient evidence for a claim it does not support. Anger at an outcome is not by itself proof that a particular person caused it. Compassion for an individual is a reason to take that individual's interests seriously, but may not establish that every proposed response is effective or just.",
+          "Clear philosophical writing therefore does not require eliminating all persuasive language. It requires making the relation between the language and the reasons visible. We may choose a memorable example because it illuminates a principle, while remaining prepared to consider whether the principle also applies to less vivid cases. The next chapter extends this discipline to the evaluation of testimony and expertise."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "H. P. Grice, Logic and Conversation (1975), 41–58, discussion of conversational implicature and quantity.",
+      "url": "https://doi.org/10.1163/9789004368811_003"
+    },
+    "readingAnalysis": "Identify cases where a listener reasonably infers something beyond the sentence's literal meaning. Explain why the implication can be cancelled by further information.",
+    "references": [
+      [
+        "Implicature (secondary; SEP)",
+        "https://plato.stanford.edu/entries/implicature/"
+      ],
+      [
+        "Aristotle, Rhetoric I.2 (primary)",
+        "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Expertise, Testimony and Misinformation",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-10"
+      ],
+      [
+        "Related reading: adv-language-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-language-01"
+      ],
+      [
+        "Related reading: adv-language-02",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-language-02"
+      ]
+    ],
+    "summary": [
+      "Clear philosophical writing therefore does not require eliminating all persuasive language. It requires making the relation between the language and the reasons visible. We may choose a memorable example because it illuminates a principle, while remaining prepared to consider whether the principle also applies to less vivid cases. The next chapter extends this discipline to the evaluation of testimony and expertise."
+    ],
+    "checks": [
+      {
+        "id": "critical-09-q1",
+        "section": 0,
+        "concept": "Implicature",
+        "question": "A reference says a candidate is punctual when asked about qualifications. What is a reasonable interpretation?",
+        "options": [
+          "The statement logically entails incompetence.",
+          "It may convey a reservation without explicitly asserting one.",
+          "Punctuality has no literal meaning.",
+          "The candidate has no qualifications by definition."
+        ],
+        "answer": 1,
+        "feedback": [
+          "The literal statement does not entail a lack of competence.",
+          "Context may support a further pragmatic inference.",
+          "The statement has ordinary literal content.",
+          "A conversational inference is not a definition."
+        ],
+        "hint": "Distinguish what is asserted from what is suggested.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-q2",
+        "section": 1,
+        "concept": "Framing",
+        "question": "The same procedure has 90 successes and 10 failures in 100 cases. What differs between emphasizing successes and failures?",
+        "options": [
+          "The total number of participants.",
+          "The actual number of successes.",
+          "The aspect of the outcome made salient.",
+          "The arithmetic under the stipulated conditions."
+        ],
+        "answer": 2,
+        "feedback": [
+          "The population is unchanged.",
+          "The numerical facts remain the same.",
+          "The presentation directs attention toward different aspects.",
+          "Both descriptions express equivalent information."
+        ],
+        "hint": "Distinguish informational content from emphasis.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-q3",
+        "section": 1,
+        "concept": "Equivocation",
+        "question": "An argument switches between freedom from coercion and freedom as effective capacity. What must be established?",
+        "options": [
+          "That freedom is a meaningless term.",
+          "That the argument's conclusion is politically popular.",
+          "That the speaker sincerely values freedom.",
+          "A justified connection between the two meanings in the inference."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Multiple meanings do not make an expression meaningless.",
+          "Popularity does not repair the shift.",
+          "Sincerity does not establish the inference.",
+          "The argument must justify the transition rather than quietly assume equivalence."
+        ],
+        "hint": "Track the term's meaning at each step.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-q4",
+        "section": 2,
+        "concept": "Rhetoric",
+        "question": "A description of suffering is used in a moral argument. When is it relevant?",
+        "options": [
+          "When the suffering bears on the interests or obligations under evaluation.",
+          "Whenever it produces the strongest emotional reaction.",
+          "Only if it establishes a deductively certain conclusion.",
+          "Never, because emotions cannot coexist with reasons."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The experience can be a morally relevant consideration.",
+          "Intensity of feeling alone is not support.",
+          "Moral arguments may involve relevant but nondecisive reasons.",
+          "Emotional attention can illuminate genuine reasons."
+        ],
+        "hint": "Consider whether the emotion directs attention to a relevant fact.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-10",
+    "title": "Expertise, Testimony and Misinformation",
+    "objectives": [
+      "Assess testimony in light of expertise, access and independent support",
+      "Recognize the limits of consensus, apparent corroboration and generated citations"
+    ],
+    "sections": [
+      [
+        "Knowledge through the words of others",
+        [
+          "A traveler asks a resident where the railway station is. The resident has made the journey many times and explains the route accurately. The traveler need not investigate the entire town independently before acquiring knowledge through the resident's testimony.",
+          "Testimony is a central source of knowledge. The philosophical question is not simply whether we should trust people, but what makes reliance on a report justified. A speaker may possess firsthand access, specialized competence or reliable records. The recipient may have reasons to trust the speaker and may lack reasons to doubt this particular report.",
+          "Expertise is domain-specific. An accomplished astronomer may deserve special trust concerning stellar evolution while having no particular authority concerning a disputed legal rule. Conversely, a person without academic qualifications may be the best witness to an event they observed. Credentials, access and the claim's subject matter should be examined together."
+        ]
+      ],
+      [
+        "Agreement and independent evidence",
+        [
+          "Suppose three articles report the same surprising result. At first this appears to provide three sources of confirmation. On closer inspection, all three refer to one earlier article that itself quotes an anonymous claim. The apparent agreement is not equivalent to three independent investigations.",
+          "Source independence matters because shared errors can produce agreement. A consensus formed through independent investigations, different methods and scrutiny of competing explanations has a different evidential significance from repetition of the same assertion. We should not infer, however, that agreement is worthless whenever sources share some information. A source may independently evaluate a shared dataset or check a claim by a different method.",
+          "Misinformation is inaccurate or misleading information; disinformation ordinarily involves deliberate deception. The distinction concerns the intent behind the transmission, not simply whether the content is false. Establishing that an assertion is mistaken does not necessarily establish that its author intended to mislead."
+        ]
+      ],
+      [
+        "Evaluating sources in an age of generated text",
+        [
+          "Imagine receiving a fluent explanation that includes several scholarly references. The prose is convincing, and the references appear precise. But a citation can have the form of a legitimate scholarly reference while referring to a publication that does not exist. Even a genuine publication may not support the claim attached to it.",
+          "The relevant inquiry concerns provenance: where the claim came from, what evidence it rests upon and whether the source actually supports the proposition at issue. Checking a reference includes locating the work and examining its relation to the specific claim. A second generated answer repeating the same reference may supply little independent evidence.",
+          "A person's ability to recognize reliable testimony should also be distinguished from their willingness to hear it. Miranda Fricker's discussion of epistemic injustice raises the concern that prejudice can lead people to assign unfairly low credibility to speakers. Sound evaluation requires attention both to grounds for trust and to whether the standards are applied consistently. In the next chapter we consider what rational inquiry requires when apparently reasonable people disagree."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Miranda Fricker, Epistemic Injustice (2007), chapter 1, testimonial injustice. Compare David Hume, Enquiry concerning Human Understanding, section X, part I, on testimony.",
+      "url": "https://davidhume.org/texts/e/10"
+    },
+    "readingAnalysis": "Compare Hume's concern with the evidential force of testimony to Fricker's concern with unjust credibility judgments. The two questions should not be collapsed into one.",
+    "references": [
+      [
+        "Epistemological Problems of Testimony (secondary; SEP)",
+        "https://plato.stanford.edu/entries/testimony-episprob/"
+      ],
+      [
+        "Social Epistemology (secondary; SEP)",
+        "https://plato.stanford.edu/entries/epistemology-social/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Disagreement and Intellectual Humility",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-11"
+      ],
+      [
+        "Related reading: adv-socialep-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-socialep-01"
+      ],
+      [
+        "Related reading: adv-ai-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-01"
+      ]
+    ],
+    "summary": [
+      "A person's ability to recognize reliable testimony should also be distinguished from their willingness to hear it. Miranda Fricker's discussion of epistemic injustice raises the concern that prejudice can lead people to assign unfairly low credibility to speakers. Sound evaluation requires attention both to grounds for trust and to whether the standards are applied consistently. In the next chapter we consider what rational inquiry requires when apparently reasonable people disagree."
+    ],
+    "checks": [
+      {
+        "id": "critical-10-q1",
+        "section": 0,
+        "concept": "Expertise",
+        "question": "Which consideration best supports trusting a person's report about an event?",
+        "options": [
+          "They are well known in an unrelated profession.",
+          "They speak with confidence.",
+          "They had relevant access and a credible basis for the report.",
+          "They agree with the recipient's preferences."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Prestige outside the relevant domain is insufficient.",
+          "Confidence can be mistaken.",
+          "Access and a credible basis are relevant to testimony.",
+          "Agreement with preferences does not establish reliability."
+        ],
+        "hint": "Ask why the speaker is well placed to know.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-q2",
+        "section": 1,
+        "concept": "Independence",
+        "question": "Three reports all copy the same unverified claim. How should the apparent corroboration be evaluated?",
+        "options": [
+          "As three independent observations.",
+          "As proof that the claim is false.",
+          "As proof that the original author acted dishonestly.",
+          "As repetition of a common source rather than three independent checks."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Copying does not create independent observations.",
+          "Dependence does not itself show falsity.",
+          "The source's intent has not been established.",
+          "Shared provenance limits the additional evidential support."
+        ],
+        "hint": "Trace each report to its original basis.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-q3",
+        "section": 1,
+        "concept": "Misinformation",
+        "question": "A person unknowingly shares a false report. Which description best fits the stated facts?",
+        "options": [
+          "Misinformation without established deceptive intent.",
+          "Disinformation necessarily.",
+          "Reliable expert testimony.",
+          "An independently verified correction."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The content is false and the stated intent is not deceptive.",
+          "Intentional deception is not established.",
+          "The report is false and the person's expertise is unspecified.",
+          "No verification or correction occurred."
+        ],
+        "hint": "Separate falsity from intention.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-q4",
+        "section": 2,
+        "concept": "Citations",
+        "question": "A generated explanation cites an apparently scholarly article. What is the strongest next check?",
+        "options": [
+          "Ask another system to repeat the citation.",
+          "Locate the article and check whether it supports the specific claim.",
+          "Count the number of references.",
+          "Assess the sophistication of the prose."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Another generated response may repeat the same error.",
+          "Checking existence and relevance verifies the citation's evidential role.",
+          "Quantity does not establish accuracy.",
+          "Fluency is not evidence of source validity."
+        ],
+        "hint": "Distinguish citation format from genuine support.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-11",
+    "title": "Disagreement and Intellectual Humility",
+    "objectives": [
+      "Distinguish first-order evidence from evidence about one's evaluation",
+      "Explain why rational disagreement need not require either stubbornness or automatic compromise"
+    ],
+    "sections": [
+      [
+        "When another reasonable person disagrees",
+        [
+          "Suppose you and a colleague independently calculate the same bill and arrive at different totals. You have good reason to regard each other as competent, and neither of you initially detects a mistake. Learning of the disagreement changes the situation. You still possess your original calculation, but you now have reason to question whether you have evaluated it correctly.",
+          "Philosophers sometimes distinguish first-order evidence, which bears directly on a proposition, from higher-order evidence, which bears on our handling of that evidence. The colleague's disagreement may be higher-order evidence that your calculation deserves another look, even before you know which step went wrong.",
+          "The force of this consideration depends on the circumstances. If the colleague has used a different bill, the apparent disagreement may concern a different question. If one person has clear evidence that the other lacks, equal confidence need not be appropriate. The mere fact that two people disagree tells us very little without understanding their access to evidence and relevant abilities."
+        ]
+      ],
+      [
+        "What it means to take a rival seriously",
+        [
+          "An epistemic peer is someone who is comparably well positioned with respect to the particular question, given relevant evidence and competence. Philosophers disagree about how far peer disagreement should lead us to reduce confidence. Conciliationist views emphasize the rational importance of another competent person's contrary judgment. More steadfast views allow that one's original reasons can sometimes justify retaining confidence despite disagreement.",
+          "Neither approach licenses treating every opposing opinion as equally credible. Nor does the rational value of compromise follow from the fact that there are two sides. If one person concludes that a mathematical sum is ten and another concludes that it is twenty, averaging their conclusions produces no independent reason for believing it is fifteen.",
+          "The productive response is to understand what each person takes the evidence to establish, where their assessments diverge and whether there is an independent way to resolve the disagreement. We may discover a genuine uncertainty, a difference in starting assumptions or a mistake that neither person initially recognized."
+        ]
+      ],
+      [
+        "Mill and the importance of hearing objections",
+        [
+          "In chapter II of On Liberty, John Stuart Mill argues that freedom of discussion matters not only because suppressed opinions may be true, but because even a true opinion may be held without adequate understanding of its grounds. Encountering a serious objection can deepen our understanding of a belief we ultimately retain.",
+          "This is a demanding conception of intellectual humility. It asks us to distinguish acknowledging a possible defect from conceding that a conclusion is false. A person can defend a claim vigorously while remaining open to a well-supported objection. Indeed, the willingness to make one's reasons explicit is part of what distinguishes a defensible conviction from a merely inherited one.",
+          "There are practical limits. Not every conversation is conducted in good faith, and no person can investigate every alternative. The question is how to allocate attention in a way proportionate to the significance of the issue and the evidential strength of the objection. The value of disagreement is not that every disagreement must continue indefinitely. It is that other minds can reveal limits in our understanding that we could not easily discover alone."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "John Stuart Mill, On Liberty (1859), chapter II, especially the discussion of true beliefs held without understanding their grounds.",
+      "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+    },
+    "readingAnalysis": "Consider why Mill regards objections as valuable even when the accepted opinion is true. Distinguish his argument for discussion from the epistemological claim that every disagreement demands equal confidence.",
+    "references": [
+      [
+        "Epistemology (secondary; SEP)",
+        "https://plato.stanford.edu/entries/epistemology/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Critical Thinking in Everyday Life",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-12"
+      ],
+      [
+        "Related reading: intro-02",
+        "https://noumena000.github.io/Philosophy-Mastery/#intro-02"
+      ],
+      [
+        "Related reading: adv-method-03",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-method-03"
+      ],
+      [
+        "Related reading: adv-socialep-01",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-socialep-01"
+      ]
+    ],
+    "summary": [
+      "There are practical limits. Not every conversation is conducted in good faith, and no person can investigate every alternative. The question is how to allocate attention in a way proportionate to the significance of the issue and the evidential strength of the objection. The value of disagreement is not that every disagreement must continue indefinitely. It is that other minds can reveal limits in our understanding that we could not easily discover alone."
+    ],
+    "checks": [
+      {
+        "id": "critical-11-q1",
+        "section": 0,
+        "concept": "Higher-order evidence",
+        "question": "A competent colleague reaches a different total using the same bill. What does the disagreement immediately give you reason to do?",
+        "options": [
+          "Assume both totals are correct.",
+          "Assume your own total is false.",
+          "Ignore the calculation and average the totals.",
+          "Reexamine whether you evaluated the bill correctly."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The differing totals cannot both be correct for the same bill.",
+          "The disagreement does not yet identify which person erred.",
+          "Averaging does not resolve a calculation error.",
+          "The contrary judgment can bear on the reliability of one's assessment."
+        ],
+        "hint": "Consider what the disagreement shows before the error is located.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-q2",
+        "section": 1,
+        "concept": "Peerhood",
+        "question": "Which circumstance matters most to whether a person is an epistemic peer on a specific question?",
+        "options": [
+          "Comparable evidence and relevant competence.",
+          "Membership in the same organization.",
+          "Equal confidence in different conclusions.",
+          "Similar personal interests."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Peerhood concerns the person's epistemic position on the issue.",
+          "Shared affiliation need not imply comparable competence.",
+          "Confidence does not establish equal grounds.",
+          "Shared interests do not establish access to evidence."
+        ],
+        "hint": "Focus on the person's position to assess this question.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-q3",
+        "section": 1,
+        "concept": "Compromise",
+        "question": "One person calculates ten and another twenty. Is fifteen established by the disagreement alone?",
+        "options": [
+          "Yes, because the midpoint is impartial.",
+          "No, because compromise does not supply evidence for the sum.",
+          "Yes, because both people are sincere.",
+          "No, because arithmetic cannot be discussed."
+        ],
+        "answer": 1,
+        "feedback": [
+          "An impartial procedure is not a calculation.",
+          "The correct result depends on the arithmetic, not averaging judgments.",
+          "Sincerity does not validate the result.",
+          "Discussion can reveal where the calculation failed."
+        ],
+        "hint": "Ask what grounds the proposed third answer.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-q4",
+        "section": 2,
+        "concept": "Mill",
+        "question": "Why might confronting objections matter even if one's belief is true?",
+        "options": [
+          "It makes every opposing belief equally true.",
+          "It removes the need for evidence.",
+          "It can develop understanding of the belief's grounds.",
+          "It proves that the belief was previously false."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Competing propositions need not both be true.",
+          "Objections invite closer examination of evidence.",
+          "A true belief can be held without understanding why it is true.",
+          "Improved understanding is compatible with the original belief being true."
+        ],
+        "hint": "Distinguish holding a true opinion from understanding its reasons.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  },
+  {
+    "id": "critical-12",
+    "title": "Critical Thinking in Everyday Life",
+    "objectives": [
+      "Integrate evidential, inferential and ethical evaluation in practical cases",
+      "Distinguish justified action under uncertainty from certainty about outcomes"
+    ],
+    "sections": [
+      [
+        "The relationship between judgment and action",
+        [
+          "Imagine that a city is considering a new policy intended to improve access to public services. A report predicts substantial benefits. Another report raises concerns about unintended burdens. Residents disagree about which consequences matter most. The decision involves several kinds of question at once.",
+          "There is a descriptive question about what the current conditions are. There is a causal question about what the proposed change would do. There is an epistemological question about the quality of the evidence. And there is a normative question about which benefits and burdens should matter in the decision. A persuasive argument that answers one of these questions may leave the others untouched.",
+          "This is why philosophical reasoning is valuable outside the classroom. We often encounter disagreements in which people appear to be arguing about a single proposition while actually addressing different questions. Identifying the question precisely can change the quality of the conversation before anyone changes their conclusion."
+        ]
+      ],
+      [
+        "A worked decision under uncertainty",
+        [
+          "Consider a hypothetical public library evaluating an automated tool that predicts which patrons might benefit from additional assistance. One argument in favor of the tool appeals to accurate predictions. A critic points out that the predictions may systematically miss people whose difficulties are poorly represented in the available records.",
+          "The first task is evidential. We would want to know what the prediction measures, how accuracy was evaluated, whether the test population resembles the intended users and which errors occur. The next task is causal: does introducing the tool actually improve access, or does it merely change who receives attention? An accurate prediction of an existing pattern is not necessarily an intervention that improves that pattern.",
+          "Finally there is an ethical question. Even if the system increases total benefit, it may distribute errors in ways that raise concerns about fairness or dignity. A claim that accuracy alone settles the decision would require a normative premise establishing that nothing else matters. Someone who rejects that premise need not deny the accuracy data.",
+          "A defensible decision might be to conduct a limited, reversible trial under clear safeguards and evaluate whether access improves without imposing unjust burdens. This is one possible response to the stipulated uncertainty, not a recommendation for every real institution. The suitability of such a trial depends on the seriousness of possible harms, the availability of alternatives and the ability to detect and correct errors."
+        ]
+      ],
+      [
+        "The examined judgment",
+        [
+          "The pattern of reasoning we have developed through this volume is not a formula that can guarantee a correct answer. It is a collection of connected intellectual practices. We distinguish a belief from its grounds, reconstruct reasons into arguments, identify the strength of the inference, evaluate the sources and ask whether the conclusion survives relevant objections.",
+          "Sometimes we must act before we can settle the factual questions. The decision to take a precaution does not establish that the feared outcome is probable. The decision to proceed does not establish that no risk exists. Rational action can be proportionate to the evidence and the stakes without requiring a final resolution of every uncertainty.",
+          "Rawls' discussion of reflective equilibrium supplies a further philosophical connection. We may revise general principles in light of considered judgments, and revise judgments in light of better principles and relevant background theories. The relationship between the general and the particular is part of the inquiry rather than a mechanical application of rules.",
+          "The value of critical thinking is ultimately not confined to recognizing defective arguments. It is the ability to develop judgments for which we can offer reasons, understand the limits of those reasons and recognize what would warrant changing our minds. This returns us to the Socratic concern for the examined life. Philosophy begins in the discovery that familiar things deserve examination. Critical thinking is one way of sustaining that examination in the world we inhabit."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "John Rawls, A Theory of Justice, revised edition (1999), §§4 and 9; Norman Daniels, Wide Reflective Equilibrium and Theory Acceptance in Ethics (1979).",
+      "url": "https://doi.org/10.2307/2025881"
+    },
+    "readingAnalysis": "Consider the interaction of considered judgments, principles and background theories. Distinguish achieving coherence from establishing that every coherent judgment is true or justified.",
+    "references": [
+      [
+        "Reflective Equilibrium (secondary; SEP)",
+        "https://plato.stanford.edu/entries/reflective-equilibrium/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Continue to formal logic",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-01"
+      ],
+      [
+        "Related reading: adv-method-03",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-method-03"
+      ],
+      [
+        "Related reading: adv-ai-02",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-02"
+      ],
+      [
+        "Related reading: adv-normative-02",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-normative-02"
+      ]
+    ],
+    "summary": [
+      "The value of critical thinking is ultimately not confined to recognizing defective arguments. It is the ability to develop judgments for which we can offer reasons, understand the limits of those reasons and recognize what would warrant changing our minds. This returns us to the Socratic concern for the examined life. Philosophy begins in the discovery that familiar things deserve examination. Critical thinking is one way of sustaining that examination in the world we inhabit."
+    ],
+    "checks": [
+      {
+        "id": "critical-12-q1",
+        "section": 0,
+        "concept": "Kinds of question",
+        "question": "Which question is primarily normative in evaluating a public-service policy?",
+        "options": [
+          "How many people currently use it?",
+          "Which distribution of benefits and burdens is just?",
+          "What was the measured effect last year?",
+          "Which data were omitted from the report?"
+        ],
+        "answer": 1,
+        "feedback": [
+          "This asks for a descriptive count.",
+          "The question concerns the standards of justice.",
+          "This asks for a historical empirical result.",
+          "This asks about evidence and method."
+        ],
+        "hint": "Identify the question about what ought to matter.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-q2",
+        "section": 1,
+        "concept": "Prediction and intervention",
+        "question": "A tool predicts which patrons currently receive help. What further evidence is needed to show the tool improves access?",
+        "options": [
+          "A longer list of predicted probabilities.",
+          "Proof that the model has an elegant design.",
+          "Evidence about the effects of deploying it compared with relevant alternatives.",
+          "Confirmation that its output is numerical."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Additional predictions do not establish an intervention's effect.",
+          "Design elegance is not evidence of improved access.",
+          "A relevant comparison can address the causal claim.",
+          "Numerical output is not evidence of beneficial consequences."
+        ],
+        "hint": "Separate predicting a pattern from changing the pattern.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-q3",
+        "section": 1,
+        "concept": "Ethical judgment",
+        "question": "An intervention increases total benefit but concentrates avoidable burdens on one group. What remains open?",
+        "options": [
+          "Whether arithmetic can represent the benefit.",
+          "Whether any person could have a reason to value benefits.",
+          "Whether the descriptive finding exists by definition.",
+          "Whether the distribution is morally acceptable under the relevant principles."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The issue is not merely the ability to calculate a total.",
+          "Benefits can matter even when distribution is disputed.",
+          "The distribution is stipulated in the case.",
+          "A normative judgment requires considering fairness as well as total benefit."
+        ],
+        "hint": "Distinguish aggregate benefit from its distribution.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-q4",
+        "section": 2,
+        "concept": "Action under uncertainty",
+        "question": "A limited reversible trial is chosen because evidence is promising but incomplete. What does the choice establish?",
+        "options": [
+          "A decision may be justified without certainty of the outcome.",
+          "The anticipated benefits are guaranteed.",
+          "Every possible harm is insignificant.",
+          "Further evaluation is unnecessary."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The decision can reflect evidence, stakes and safeguards without guaranteeing success.",
+          "Promising evidence leaves room for error.",
+          "The case requires evaluating harms rather than dismissing them.",
+          "The trial is intended to enable further evaluation."
+        ],
+        "hint": "Separate the justification of an action from knowledge of its outcome.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+  }
+]);
