@@ -228,3 +228,18 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
 .chapter-dictionary dt{font-weight:700}
 @media(max-width:850px){.definition-dialog{width:min(100%,36rem);max-height:70dvh;margin:auto auto max(.5rem,env(safe-area-inset-bottom));border-radius:16px 16px 10px 10px}.definition-inner{padding:1rem 1.25rem calc(1rem + env(safe-area-inset-bottom))}}
 @media print{.definition-dialog{display:none!important}main button.textbook-term{display:inline!important;color:inherit!important;text-decoration:none!important;background:none!important;border:0!important;padding:0!important;font:inherit!important;min-height:0!important;margin:0!important}.chapter-dictionary{border:0!important;padding:0!important}.chapter-dictionary>summary{display:none!important}}
+
+/* Mobile Contents must overlay the current reading position, not expand in document flow. */
+@media(max-width:850px){
+  #sidebar.contents-open{
+    display:block;position:fixed;z-index:9;
+    top:var(--contents-top,76px);left:.5rem;right:.5rem;
+    bottom:max(.5rem,env(safe-area-inset-bottom,0px));
+    width:auto;height:auto;max-height:none;min-height:0;
+    margin:0;padding:1rem;
+    overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+    background:var(--paper);border:1px solid var(--line);border-radius:8px;
+    box-shadow:0 10px 32px #0004;
+  }
+}
