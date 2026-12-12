@@ -139,5 +139,536 @@
       return true;
     });
   }
-  window.PHILOSOPHY_TEXTBOOK = { terms, introductions };
+
+  // Context-specific supplemental vocabulary. Keep original introduction anchors intact.
+  const supplementalTerms = [
+  [
+    "Form of the Good",
+    "In Plato's Republic, the highest intelligible principle, presented as the source of knowledge and intelligibility.",
+    "intro-08"
+  ],
+  [
+    "Eikasia",
+    "Image-thinking, the lowest cognitive condition on Plato's Divided Line, concerned with shadows and reflections.",
+    "intro-08"
+  ],
+  [
+    "Pistis",
+    "Belief concerning ordinary visible objects, the second cognitive condition on Plato's Divided Line.",
+    "intro-08"
+  ],
+  [
+    "Dianoia",
+    "Discursive thought, exemplified by mathematical reasoning from hypotheses on Plato's Divided Line.",
+    "intro-08"
+  ],
+  [
+    "Noesis",
+    "Intellection, associated with dialectical inquiry into first principles on Plato's Divided Line.",
+    "intro-08"
+  ],
+  [
+    "Dialectic",
+    "In Plato's Republic, inquiry that examines hypotheses and seeks their ultimate grounds rather than treating them as unquestioned starting points.",
+    "intro-08"
+  ],
+  [
+    "Factivity",
+    "The requirement that if someone knows that a proposition is true, the proposition is true; this does not require an infallible method.",
+    "intro-09",
+    [
+      "intro-10"
+    ],
+    [
+      "factive"
+    ]
+  ],
+  [
+    "Infallibility",
+    "Freedom from the possibility of error in the relevant respect; stronger than the factivity of an individual knowledge claim.",
+    "intro-09",
+    [
+      "intro-10"
+    ]
+  ],
+  [
+    "Propositional knowledge",
+    "Knowledge that a proposition is true, as distinguished from practical competence or acquaintance.",
+    "intro-09"
+  ],
+  [
+    "Knowledge-how",
+    "Knowledge concerning how to perform an activity or exercise a competence; whether it reduces to propositional knowledge is disputed.",
+    "intro-09"
+  ],
+  [
+    "Propositional justification",
+    "Having adequate grounds available for believing a proposition, regardless of whether one bases a belief on them.",
+    "intro-09"
+  ],
+  [
+    "Doxastic justification",
+    "The epistemic standing of an actual belief appropriately based on its justificatory grounds.",
+    "intro-09"
+  ],
+  [
+    "No-false-lemmas account",
+    "A proposed repair of justified true belief requiring that the belief not essentially depend on a false premise.",
+    "intro-09",
+    [],
+    [
+      "no-false-lemmas"
+    ]
+  ],
+  [
+    "Sensitivity",
+    "Roughly, a belief that p is sensitive if the subject would not believe p in the relevant way were p false.",
+    "intro-09",
+    [
+      "adv-epistemology-01"
+    ]
+  ],
+  [
+    "Process reliabilism",
+    "The view that epistemic justification or knowledge depends in part on the truth-conduciveness of the process producing the belief.",
+    "intro-09",
+    [],
+    [
+      "reliabilism"
+    ]
+  ],
+  [
+    "Virtue epistemology",
+    "Approaches explaining epistemic achievements through intellectual abilities, virtues or competent performance.",
+    "intro-09"
+  ],
+  [
+    "Knowledge-first",
+    "An approach treating knowledge as explanatorily fundamental rather than reducing it to independently specified conditions.",
+    "intro-09"
+  ],
+  [
+    "Skepticism",
+    "Philosophical inquiry challenging whether knowledge or justification is available in a particular domain; it need not assert that every belief is false.",
+    "intro-10"
+  ],
+  [
+    "Fallibilism",
+    "The view that knowledge or justification can be attained without excluding every possibility of error.",
+    "intro-10"
+  ],
+  [
+    "Deductive closure",
+    "The principle that knowledge is preserved through suitably competent deduction of known consequences.",
+    "intro-10",
+    [
+      "intro-09"
+    ],
+    [
+      "closure principle",
+      "closure argument"
+    ]
+  ],
+  [
+    "Contextualism",
+    "In epistemology, the view that standards governing knowledge attributions vary with conversational context.",
+    "intro-10",
+    [],
+    [
+      "contextualists"
+    ]
+  ],
+  [
+    "A priori",
+    "Knowable or justifiable independently of substantive experiential evidence for its truth; this need not exclude experience in acquiring concepts.",
+    "intro-11",
+    [
+      "adv-kant-01"
+    ]
+  ],
+  [
+    "A posteriori",
+    "Knowable or justifiable through substantive experiential evidence.",
+    "intro-11"
+  ],
+  [
+    "Innate ideas",
+    "Ideas or conceptual resources claimed to arise from the mind's native constitution rather than being wholly acquired from experience.",
+    "intro-11",
+    [],
+    [
+      "innate principles"
+    ]
+  ],
+  [
+    "Rationalism",
+    "Views emphasizing intellectual capacities as sources of knowledge not wholly dependent on experience.",
+    "intro-11"
+  ],
+  [
+    "Empiricism",
+    "Views emphasizing experience as a source of concepts, evidence or knowledge.",
+    "intro-11"
+  ],
+  [
+    "Universals",
+    "Repeatable properties or relations that distinct particulars may instantiate, according to realism about universals.",
+    "intro-12"
+  ],
+  [
+    "Numerical identity",
+    "The relation each thing bears only to itself; distinct things may be qualitatively alike without being numerically identical.",
+    "intro-12"
+  ],
+  [
+    "Parsimony",
+    "Economy in posited entities, kinds or assumptions, balanced against explanatory adequacy.",
+    "intro-12"
+  ],
+  [
+    "Conceptual engineering",
+    "Deliberate evaluation and revision of concepts in light of theoretical or practical purposes.",
+    "adv-method-02"
+  ],
+  [
+    "Explicandum",
+    "In Carnapian explication, the imprecise concept to be clarified or replaced for a specified purpose.",
+    "adv-method-02"
+  ],
+  [
+    "Empirical realism",
+    "For Kant, the view that spatial objects are real as objects of possible experience, rather than private mental inventions.",
+    "adv-kant-01"
+  ],
+  [
+    "Transcendental idealism",
+    "Kant's view that space and time characterize objects as they appear under our forms of intuition, not things considered independently of those conditions.",
+    "adv-kant-01"
+  ],
+  [
+    "Contractualism",
+    "Moral theories assessing principles by their justifiability to individuals; Scanlon's version appeals to reasonable rejection.",
+    "adv-normative-01"
+  ],
+  [
+    "Reasonable rejection",
+    "In Scanlonian contractualism, the test of whether individuals have adequate reasons to reject a principle in comparison with alternatives.",
+    "adv-normative-01"
+  ],
+  [
+    "Systems reply",
+    "A response to Searle's Chinese Room that attributes any understanding to the organized whole rather than to its individual operator.",
+    "adv-ai-01"
+  ],
+  [
+    "Physicalism",
+    "The metaphysical view that mental phenomena are physical or appropriately dependent on the physical; formulations differ.",
+    "adv-mind-01"
+  ],
+  [
+    "Knowledge argument",
+    "The argument, exemplified by Frank Jackson's Mary case, that complete physical information may leave out knowledge of phenomenal experience.",
+    "adv-mind-01"
+  ],
+  [
+    "No-self",
+    "Buddhist analyses rejecting an enduring independent self of the kind ordinarily appropriated as 'I' or 'mine'; not a denial of conventional persons.",
+    "adv-comparative-01"
+  ],
+  [
+    "Content-independent reasons",
+    "Reasons arising from an authoritative source or procedure rather than solely from the merits of the particular action prescribed.",
+    "adv-research-01"
+  ],
+  [
+    "Ring of Gyges",
+    "Plato's imagined case of invisibility and impunity, used by Glaucon to challenge Socrates to show why justice is valuable in itself.",
+    "adv-ancient-01",
+    [
+      "intro-06"
+    ]
+  ],
+  [
+    "Phenomenology",
+    "Investigation of experience as it is given, including structures through which objects are presented.",
+    "adv-phenomenology-01",
+    [
+      "intro-07"
+    ]
+  ],
+  [
+    "Epoché",
+    "Husserl's methodological suspension of the ordinary positing of the world's existence in order to investigate how it is given in experience.",
+    "adv-phenomenology-01"
+  ],
+  [
+    "Omnipotence",
+    "Unlimited or maximal power, commonly understood as power to bring about all genuinely possible states of affairs consistent with the relevant account.",
+    "adv-religion-01"
+  ],
+  [
+    "Theodicy",
+    "An account intended to justify God's permission of evil; distinct from a defense that seeks only to establish compatibility.",
+    "adv-religion-01"
+  ],
+  [
+    "Artworld",
+    "The historically and socially situated practices, theories and institutions within which objects may be understood and classified as art.",
+    "adv-aesthetics-01"
+  ],
+  [
+    "Cluster theory",
+    "An account that characterizes a category through a group of features without requiring every instance to have each feature.",
+    "adv-aesthetics-01"
+  ],
+  [
+    "Indoctrination",
+    "Formation of belief in a way that improperly insulates commitments from critical examination or undermines intellectual autonomy.",
+    "adv-education-01"
+  ],
+  [
+    "Testimonial injustice",
+    "In Miranda Fricker's account, a credibility deficit imposed on a speaker because of identity prejudice.",
+    "adv-socialep-01"
+  ],
+  [
+    "Hermeneutical injustice",
+    "Structural disadvantage in the shared interpretive resources through which people understand and communicate their experiences.",
+    "adv-socialep-01"
+  ],
+  [
+    "Original position",
+    "Rawls's hypothetical device for representing fair conditions of choice of principles for society's basic structure.",
+    "adv-politics-01"
+  ],
+  [
+    "Veil of ignorance",
+    "The informational restriction excluding knowledge of one's particular social position, talents and conception of the good in Rawls's original position.",
+    "adv-politics-01",
+    [],
+    [
+      "veil"
+    ]
+  ],
+  [
+    "Cogito",
+    "Descartes' insight that the thinker cannot doubt their own existence while thinking; often expressed as 'I think, therefore I am.'",
+    "adv-earlymodern-01"
+  ],
+  [
+    "Interpretive hypothesis",
+    "A proposed explanation of the meaning or argumentative role of a text, assessable against textual evidence and competing readings.",
+    "adv-research-02",
+    [],
+    [
+      "hypothesis"
+    ]
+  ],
+  [
+    "Structuralism",
+    "In philosophy of mathematics, the view that mathematical objects are understood through their positions in structures rather than through an independent intrinsic nature.",
+    "adv-math-01",
+    [],
+    [
+      "structuralist"
+    ]
+  ],
+  [
+    "Inclusive care",
+    "A Mohist ideal of extending morally relevant concern beyond one's own family or state; its implications for equal treatment are debated.",
+    "adv-chinese-01"
+  ],
+  [
+    "Likelihood ratio",
+    "In Bayesian inference, the ratio of the probability of evidence under one hypothesis to its probability under a rival hypothesis.",
+    "adv-logic-06"
+  ],
+  [
+    "Conditional independence",
+    "Independence of two events given a specified condition or hypothesis; it licenses certain factorizations of conditional probabilities.",
+    "adv-logic-06"
+  ],
+  [
+    "Rigid designator",
+    "An expression designating the same object in every possible world in which that object exists, under a standard characterization.",
+    "adv-language-02"
+  ],
+  [
+    "Semantic externalism",
+    "The view that aspects of linguistic or mental content depend on factors in the physical or social environment.",
+    "adv-language-02"
+  ],
+  [
+    "Analogical reasoning",
+    "Reasoning from relevant similarities between cases, requiring an account of why those similarities support the conclusion.",
+    "adv-law-02"
+  ],
+  [
+    "Precedent",
+    "An earlier decision whose rationale or authority may constrain later decisions in relevantly similar cases.",
+    "adv-law-02"
+  ],
+  [
+    "Utilitarianism",
+    "A consequentialist family of moral theories emphasizing aggregate utility or well-being in evaluating actions or rules.",
+    "adv-normative-02"
+  ],
+  [
+    "Virtue ethics",
+    "Ethical theories giving explanatory priority to virtues, character, practical wisdom and living well.",
+    "adv-normative-02"
+  ],
+  [
+    "Maxim",
+    "In Kantian ethics, a subjective principle of action, often specified by circumstances, proposed action and end.",
+    "adv-normative-02"
+  ],
+  [
+    "Presentism",
+    "The metaphysical view that only present things exist in the relevant unrestricted sense.",
+    "adv-metaphysics-02"
+  ],
+  [
+    "Eternalism",
+    "The metaphysical view that past, present and future entities or events exist, not merely those at the present time.",
+    "adv-metaphysics-02"
+  ],
+  [
+    "Temporal parts",
+    "Parts of an object that occupy particular temporal portions of its existence, central to perdurantist accounts of persistence.",
+    "adv-metaphysics-02"
+  ],
+  [
+    "Calibration",
+    "For a probabilistic score, agreement between predicted probabilities and observed outcome frequencies in the specified population and conditions.",
+    "adv-ai-02",
+    [],
+    [
+      "calibrated"
+    ]
+  ],
+  [
+    "Proxy",
+    "A measurable indicator used in place of a target that is harder to observe directly; suitability requires independent justification.",
+    "adv-ai-02"
+  ],
+  [
+    "Essence",
+    "What a thing is, as distinguished in some metaphysical accounts from whether or that it exists.",
+    "adv-medieval-01"
+  ],
+  [
+    "Necessary through another",
+    "In Ibn Sīnā's metaphysics, the status of an existent that is possible in itself but whose existence is necessitated by its cause.",
+    "adv-medieval-01"
+  ],
+  [
+    "Pervasion",
+    "In Nyāya inference, the appropriate invariant relation connecting an inferential sign to the property inferred.",
+    "adv-indian-01"
+  ],
+  [
+    "Moral standing",
+    "The status in virtue of which a being's interests or claims merit moral consideration in their own right.",
+    "adv-african-01",
+    [
+      "adv-bioethics-02"
+    ]
+  ],
+  [
+    "Tableau",
+    "A branching proof or model-search procedure decomposing formulas according to rules preserving satisfiability.",
+    "adv-logic-07"
+  ],
+  [
+    "Preferred indifferents",
+    "In Stoic ethics, things such as health normally worth selecting but not good in the strict sense in which virtue is good.",
+    "adv-ancient-02"
+  ],
+  [
+    "Function argument",
+    "Aristotle's argument connecting human good with excellent performance of the characteristic human activity involving reason.",
+    "adv-ancient-02"
+  ],
+  [
+    "Confidentiality",
+    "An obligation to protect entrusted information from unauthorized disclosure, subject to justified limits or exceptions.",
+    "adv-bioethics-02"
+  ],
+  [
+    "Benefit maximization",
+    "A distributive approach prioritizing the greatest total benefit under a specified measure; distinct from priority to those worst off.",
+    "adv-bioethics-02"
+  ]
+];
+  const sharedLookup = {
+  "Safety": [
+    "intro-09"
+  ],
+  "Conceptual analysis": [
+    "adv-method-02"
+  ],
+  "Counterexample": [
+    "adv-method-02"
+  ],
+  "Intentionality": [
+    "adv-phenomenology-01",
+    "adv-ai-01"
+  ],
+  "Personal identity": [
+    "adv-comparative-01"
+  ],
+  "Eudaimonia": [
+    "adv-ancient-02"
+  ],
+  "Countermodel": [
+    "adv-logic-07"
+  ],
+  "Grounding": [
+    "intro-12"
+  ],
+  "Disjunction": [
+    "adv-logic-07"
+  ],
+  "Rebutting defeater": [
+    "intro-09",
+    "adv-socialep-01"
+  ],
+  "Undercutting defeater": [
+    "intro-09",
+    "adv-socialep-01"
+  ]
+};
+  const lookupTerms = [...terms.map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || [])])]]), ...supplementalTerms];
+  function termsForChapter(chapter) {
+    return lookupTerms.filter(t => t[2] === chapter.id || (t[3] || []).includes(chapter.id));
+  }
+  function lookupHits(chapter, prose, sectionSeen, anchors = []) {
+    const hits = anchors.map(hit => ({...hit, anchored:true}));
+    for (const hit of hits) sectionSeen.add(hit.term[0]);
+    const word = c => Boolean(c && /[\p{L}\p{N}_]/u.test(c));
+    const lower = prose.toLowerCase();
+    const candidates = termsForChapter(chapter).slice().sort((a,b) => Math.max(a[0].length,...(a[4]||[]).map(x=>x.length))-Math.max(b[0].length,...(b[4]||[]).map(x=>x.length))).reverse();
+    for (const term of candidates) {
+      if (sectionSeen.has(term[0]) || ["End","Means"].includes(term[0])) continue;
+      for (const phrase of [term[0], ...(term[4] || [])].sort((a,b) => b.length-a.length)) {
+        const needle = phrase.toLowerCase();
+        let start = 0;
+        while (start < prose.length) {
+          const index = lower.indexOf(needle, start);
+          if (index < 0) break;
+          const end = index + phrase.length;
+          start = end;
+          if (word(prose[index-1]) || word(prose[end])) continue;
+          if (hits.some(h => index < h.index+h.text.length && end > h.index)) continue;
+          hits.push({index,text:prose.slice(index,end),term,anchored:false});
+          sectionSeen.add(term[0]);
+          break;
+        }
+        if (sectionSeen.has(term[0])) break;
+      }
+    }
+    return hits.sort((a,b) => a.index-b.index);
+  }
+  window.PHILOSOPHY_TEXTBOOK = { terms, introductions, lookupTerms, termsForChapter, lookupHits };
 })();
