@@ -139,3 +139,63 @@ main strong { font-weight:700; }
 @media (max-width:480px){.ix{padding:.8rem;margin:1.4rem 0}.ix-table th,.ix-table td{padding:.3rem}.ix-stack{height:22rem}}
 @media print{.ix{break-inside:avoid;background:none}.ix-live{display:none!important}.ix-text > *{display:block}.ix-text > summary{display:none}}
 .ix-caption{font-weight:600;margin:.6rem 0 .2rem}
+
+/* Section reader: one reading section on small screens; continuous mode remains available. */
+#readerprefs{display:none}
+.chapter-opening{padding:1.6rem 0 1.1rem;background:none;text-align:center;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.chapter-opening .chapter-number{font:italic 1.05em/1.4 Georgia,serif;color:var(--muted);margin:.6em 0}
+.chapter-opening .chapter-title{margin:.2em auto .4em;max-width:22em;text-wrap:balance}
+.chapter-opening .chapter-part,.chapter-opening .chapter-time{font:.83rem/1.5 system-ui,sans-serif;color:var(--muted);margin:.4em 0}
+.chapter-opening:after{content:"";display:block;width:3rem;margin:1.2rem auto 0;border-top:2px solid var(--accent)}
+.section-controls{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;font:.85rem/1.5 system-ui,sans-serif}
+.section-controls a,.section-turn a{min-height:44px;display:inline-flex;align-items:center;margin:0;padding:.3rem .1rem}
+.section-controls button{margin:0}
+.chapter-tools{font-size:.88rem}
+.chapter-section-list{font-size:.91rem}
+.chapter-section-list nav{display:grid;gap:0}
+.chapter-section-list .chapter-section-link{display:grid;grid-template-columns:1.6rem minmax(0,1fr) auto;align-items:center;gap:.45rem;margin:0;padding:.65rem .1rem;min-height:44px;border-bottom:1px solid var(--line);text-decoration:none}
+.chapter-section-link small,.section-index{color:var(--muted)}
+.chapter-section-link[aria-current=location]{font-weight:700}
+.section-meta{display:flex;justify-content:space-between;gap:.5rem;font:600 .72rem/1.5 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-top:1.5rem}
+.reader-section h2{margin:.5em 0 .9em;text-wrap:balance}
+.reader-section>p{scroll-margin-top:100px}
+.reader-section .reader-extras:empty{display:none}
+.reader-section figure{max-width:100%;overflow-x:auto}
+.section-turn{gap:.65rem;align-items:center}
+.section-count{color:var(--muted);font-variant-numeric:tabular-nums}
+.section-progress{display:block;width:100%;height:.3rem;accent-color:var(--accent)}
+.section-reader .reader-section{min-height:35vh}
+.reader-endmatter{scroll-margin-top:100px}
+@media screen{
+  .chapter-page .is-inactive{display:none}
+  .section-reader:not(.reader-overview) .chapter-section-list{margin:.65rem 0}
+  .section-reader:not(.reader-overview) .chapter-section-list:not([open]){display:none}
+  .reader-overview .chapter-section-list{padding:.8rem 0;border:0}
+  .reader-overview .chapter-section-list summary{margin-bottom:.55rem}
+}
+@media(max-width:850px){
+  #readerprefs{display:inline-block}
+  .toolbar .reader-tools{display:none;flex-basis:100%}
+  .toolbar .reader-tools.preferences-open{display:flex}
+  .toolbar button{min-height:44px}
+  .toolbar-inner{flex-wrap:wrap}
+  .wordmark{font-size:clamp(.95rem,3.8vw,1.2rem);min-width:0}
+  .layout:has(.chapter-page){padding:0}
+  main.chapter-page{border:0;border-radius:0;max-width:44rem;padding:1.15rem clamp(1.05rem,5vw,2.1rem) 2rem;line-height:1.75}
+  .chapter-page .reader-breadcrumbs{font-size:.75rem}
+  .chapter-opening{padding:1.1rem 0 .9rem}
+  .chapter-opening .chapter-title{font-size:clamp(1.65rem,7vw,2.4rem)}
+  .chapter-opening .chapter-part{display:none}
+  .chapter-page .reader-section h2{font-size:1.3em;scroll-margin-top:85px}
+  .reader-section>p,.reader-endmatter{scroll-margin-top:85px}
+  .section-turn{position:sticky;bottom:0;background:var(--paper);padding:.4rem 0 calc(.4rem + env(safe-area-inset-bottom,0px));margin-bottom:0;z-index:3}
+  .section-turn a{font-size:.85rem}
+  .section-turn .section-progress{margin:0}
+  .chapter-page .chapter-tools{margin:.55rem 0;padding:.4rem .6rem}
+}
+@media print{
+  .chapter-opening{padding:0;background:none}
+  .chapter-opening .chapter-time,.section-controls,.chapter-tools,.chapter-section-list,.section-meta{display:none!important}
+  .chapter-page .reader-section,.chapter-page .reader-endmatter{display:block!important;min-height:0}
+  .section-turn{display:none!important}
+}
