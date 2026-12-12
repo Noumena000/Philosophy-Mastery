@@ -202,3 +202,21 @@ main strong { font-weight:700; }
 }
 
 @media print{.reader-extras{border:0;padding:0}.reader-extras>summary{display:none}}
+
+/* In-text dictionary: inline controls retain prose typography and spacing. */
+main button.textbook-term{display:inline;appearance:none;-webkit-appearance:none;min-height:0;min-width:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:inherit;font:inherit;line-height:inherit;text-align:inherit;text-decoration:underline dotted var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em;vertical-align:baseline;cursor:pointer;white-space:normal}
+main button.textbook-term:hover{text-decoration-style:solid;color:var(--accent)}
+main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.definition-dialog{box-sizing:border-box;width:min(34rem,calc(100% - 2rem));max-width:100%;max-height:calc(100dvh - 2rem);padding:0;margin:auto;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);box-shadow:0 12px 40px #0003}
+.definition-dialog::backdrop{background:rgba(16,25,28,.32)}
+.definition-inner{padding:1.25rem 1.4rem}
+.definition-top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.definition-eyebrow{font:600 .68rem/1.5 system-ui,sans-serif;letter-spacing:.11em;color:var(--muted);margin:0}
+.definition-top button{font:600 .85rem/1.4 system-ui,sans-serif;min-height:44px}
+.definition-dialog h2{font:700 1.5rem/1.25 var(--reading-font);margin:.65rem 0 .65rem}
+#definition-body{font:var(--reading-size)/1.65 var(--reading-font);margin:.5rem 0 1rem}
+.definition-footer{font:.78rem/1.45 system-ui,sans-serif;color:var(--muted);margin:0;padding-top:.7rem;border-top:1px solid var(--line)}
+.chapter-dictionary dl{margin:.65rem 0}
+.chapter-dictionary dt{font-weight:700}
+@media(max-width:850px){.definition-dialog{width:min(100%,36rem);max-height:70dvh;margin:auto auto max(.5rem,env(safe-area-inset-bottom));border-radius:16px 16px 10px 10px}.definition-inner{padding:1rem 1.25rem calc(1rem + env(safe-area-inset-bottom))}}
+@media print{.definition-dialog{display:none!important}main button.textbook-term{display:inline!important;color:inherit!important;text-decoration:none!important;background:none!important;border:0!important;padding:0!important;font:inherit!important;min-height:0!important;margin:0!important}.chapter-dictionary{border:0!important;padding:0!important}.chapter-dictionary>summary{display:none!important}}
