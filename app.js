@@ -1111,8 +1111,11 @@
   const toggle = document.getElementById("navtoggle");
   const sidebar = document.getElementById("sidebar");
   const toolbar = document.querySelector(".toolbar");
+  const readingColumn = document.querySelector(".reading-column");
+  const footer = document.querySelector("footer");
   const mobileContents = window.matchMedia("(max-width: 850px)");
   let lockedReadingY = null;
+  let contentsReturnFocus = toggle;
   function positionContents() {
     const viewport = window.visualViewport;
     const bottom = Math.ceil(Math.max(0, toolbar.getBoundingClientRect().bottom) + 8);
@@ -1128,6 +1131,11 @@
     document.body.style.setProperty("--contents-scroll-top", -lockedReadingY + "px");
     document.body.style.setProperty("--contents-toolbar-height", toolbar.getBoundingClientRect().height + "px");
     document.documentElement.classList.add("contents-lock");
+    // Keep keyboard and assistive-technology focus inside the open mobile panel.
+    // `inert` is supported by current Safari, Chromium and Firefox and is a
+    // safer background lock than relying on pointer-events alone.
+    readingColumn.inert = true;
+    if (footer) footer.inert = true;
   }
   function unlockContentsBackground() {
     if (lockedReadingY === null) return;
@@ -1137,13 +1145,15 @@
     document.body.style.removeProperty("--contents-scroll-top");
     document.body.style.removeProperty("--contents-toolbar-height");
     window.scrollTo(0, y);
+    readingColumn.inert = false;
+    if (footer) footer.inert = false;
   }
   function closeContents(restoreFocus = false) {
     const wasOpen = sidebar.classList.contains("contents-open");
     sidebar.classList.remove("contents-open");
     toggle.setAttribute("aria-expanded", "false");
     unlockContentsBackground();
-    if (wasOpen && restoreFocus && mobileContents.matches) toggle.focus({ preventScroll: true });
+    if (wasOpen && restoreFocus && mobileContents.matches) contentsReturnFocus.focus({ preventScroll: true });
   }
   window.addEventListener("resize", positionContents, { passive: true });
   window.addEventListener("scroll", () => {
@@ -1237,6 +1247,7 @@
     }
     readerTools.classList.remove("reader-tools-open");
     settingsToggle.setAttribute("aria-expanded", "false");
+    contentsReturnFocus = document.activeElement instanceof HTMLElement ? document.activeElement : toggle;
     lockContentsBackground();
     sidebar.classList.add("contents-open");
     positionContents();
@@ -1249,6 +1260,21 @@
     if (event.key === "Escape" && sidebar.classList.contains("contents-open")) {
       event.preventDefault();
       closeContents(true);
+      return;
+    }
+    if (event.key === "Tab" && sidebar.classList.contains("contents-open")) {
+      const focusable = [...sidebar.querySelectorAll("a[href], summary, button, input, select, textarea, [tabindex]:not([tabindex='-1'])")]
+        .filter(node => !node.disabled && node.offsetParent !== null);
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable.at(-1);
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     }
   });
   document.addEventListener("pointerdown", event => {
