@@ -20,6 +20,9 @@ with server() as base, sync_playwright() as pw:
     expect(page.locator('.reader-section:visible')).to_have_count(1)
     page.locator('#section-2-p-2').evaluate("(p) => p.scrollIntoView({block:'start'})")
     page.wait_for_function("JSON.parse(localStorage.getItem('philosophy-mastery:v1')).readingPositions['intro-09']?.section === 1")
+    page.reload()
+    expect(page.locator('#section-2')).to_be_visible()
+    assert '/section-2/p-' in page.url
     page.goto(base + '#library')
     page.get_by_role('link', name='Continue Knowledge and Justification').click()
     expect(page.locator('#section-2')).to_be_visible()
