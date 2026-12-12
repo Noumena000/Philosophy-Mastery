@@ -1183,7 +1183,146 @@
     "critical-10"
   ]
 };
-  const lookupTerms = [...terms, ...supplementalTerms, ...criticalThinkingTerms].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
+  const appliedLogicTerms = [
+  [
+    "Atomic sentence",
+    "A sentence treated as having no internal truth-functional structure for the analysis.",
+    "critical-13"
+  ],
+  [
+    "Symbolization key",
+    "A fixed assignment of meanings to the symbols used in a formal translation.",
+    "critical-13"
+  ],
+  [
+    "Negation",
+    "A connective that reverses the truth value of a proposition.",
+    "critical-13",
+    [
+      "critical-15"
+    ]
+  ],
+  [
+    "Conjunction",
+    "A compound proposition true exactly when both conjuncts are true.",
+    "critical-13"
+  ],
+  [
+    "Inclusive disjunction",
+    "A disjunction true when at least one of its disjuncts is true, including when both are true.",
+    "critical-13"
+  ],
+  [
+    "Exclusive disjunction",
+    "A disjunction true when exactly one disjunct is true.",
+    "critical-13"
+  ],
+  [
+    "Material conditional",
+    "A truth-functional connective false exactly when its antecedent is true and its consequent false.",
+    "critical-13",
+    [
+      "critical-14"
+    ]
+  ],
+  [
+    "Biconditional",
+    "A connective true exactly when its two operands have the same truth value.",
+    "critical-13",
+    [
+      "critical-14"
+    ]
+  ],
+  [
+    "Contrapositive",
+    "For P → Q, the classically equivalent conditional ¬Q → ¬P.",
+    "critical-14"
+  ],
+  [
+    "Converse",
+    "For P → Q, the reversed conditional Q → P, not generally equivalent to the original.",
+    "critical-14"
+  ],
+  [
+    "Inverse",
+    "For P → Q, the conditional ¬P → ¬Q, not generally equivalent to the original.",
+    "critical-14"
+  ],
+  [
+    "Universal quantifier",
+    "A quantifier asserting that a formula holds for every member of its domain.",
+    "critical-15"
+  ],
+  [
+    "Existential quantifier",
+    "A quantifier asserting that a formula holds for at least one member of its domain.",
+    "critical-15"
+  ],
+  [
+    "Necessary assumption",
+    "An unstated commitment required by the intended support of an argument.",
+    "critical-15"
+  ],
+  [
+    "Sufficient assumption",
+    "An added premise that, together with the stated premises, entails the conclusion.",
+    "critical-15"
+  ],
+  [
+    "Bridge premise",
+    "A premise connecting existing grounds to an intended conclusion.",
+    "critical-15"
+  ],
+  [
+    "Negation test",
+    "Considering the denial of a proposed assumption to assess whether a particular line of support depends on it.",
+    "critical-15"
+  ]
+];
+  const appliedLogicShared = {
+  "Necessary condition": [
+    "critical-14"
+  ],
+  "Sufficient condition": [
+    "critical-14"
+  ],
+  "Conditional": [
+    "critical-13",
+    "critical-14"
+  ],
+  "Antecedent": [
+    "critical-13",
+    "critical-14"
+  ],
+  "Consequent": [
+    "critical-13",
+    "critical-14"
+  ],
+  "Modus ponens": [
+    "critical-14"
+  ],
+  "Modus tollens": [
+    "critical-14"
+  ],
+  "Affirming the consequent": [
+    "critical-14"
+  ],
+  "Denying the antecedent": [
+    "critical-14"
+  ],
+  "Countermodel": [
+    "critical-13",
+    "critical-14",
+    "critical-15"
+  ],
+  "Quantifier scope": [
+    "critical-15"
+  ],
+  "Implicature": [
+    "critical-15"
+  ]
+};
+  const lookupTerms = [...terms, ...supplementalTerms, ...criticalThinkingTerms, ...appliedLogicTerms].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || []), ...(appliedLogicShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
   function termsForChapter(chapter) {
     return lookupTerms.filter(t => t[2] === chapter.id || (t[3] || []).includes(chapter.id));
   }
