@@ -250,5 +250,40 @@ window.PHILOSOPHY_VOLUMES = [
         ]
       }
     ]
+  },
+  {
+    "id": "critical-thinking",
+    "title": "Critical Thinking and Rational Inquiry",
+    "subtitle": "The Art of Critical Thinking: reasoning well in an uncertain world.",
+    "development": true,
+    "parts": [
+      {
+        "title": "The foundations of good reasoning",
+        "chapters": [
+          "critical-01",
+          "critical-02",
+          "critical-03",
+          "critical-04"
+        ]
+      },
+      {
+        "title": "Errors, evidence and uncertainty",
+        "chapters": [
+          "critical-05",
+          "critical-06",
+          "critical-07",
+          "critical-08"
+        ]
+      },
+      {
+        "title": "Language, disagreement and practical judgment",
+        "chapters": [
+          "critical-09",
+          "critical-10",
+          "critical-11",
+          "critical-12"
+        ]
+      }
+    ]
   }
 ];
