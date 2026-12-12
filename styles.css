@@ -180,15 +180,18 @@ main strong { font-weight:700; }
   .toolbar .wordmark{min-width:0}
   .layout{padding:0}
   .chapter-page{border:0;border-radius:0;padding:1.1rem clamp(1rem,5vw,2rem);min-height:calc(100dvh - 60px)}
-  /* Keep the dock in document flow so the footer remains fully reachable. */
+  /* Keep the dock non-sticky on mobile to prevent Safari overlap. */
   .chapter-page[data-reader-view=sections]{padding-bottom:0;min-height:0}
+  body:has(.chapter-page) .layout{min-height:0}
+  body:has(.chapter-page) footer{padding:1rem clamp(1rem,5vw,2rem) calc(1rem + env(safe-area-inset-bottom,0px));}
+  html{scroll-padding-top:76px}
   .chapter-page .reader-opening{padding:.75rem 0 1rem;margin-bottom:.75rem}
   .chapter-page[data-reader-view=sections] .reader-opening .chapter-title{font-size:clamp(1.55rem,6vw,2.1rem)}
   .reader-section>h2,.reader-section>p[id]{scroll-margin-top:78px}
   .reader-controls{gap:.4rem;margin:.7rem 0}
   .reader-controls>details{flex-basis:100%}
   .reader-controls summary{min-height:32px;display:list-item;padding:.25rem 0}
-  .reader-dock{position:sticky;z-index:9;bottom:0;margin:1.25rem calc(-1 * clamp(1rem,5vw,2rem)) 0;background:var(--reader-paper);padding:.25rem 1rem;box-shadow:0 -4px 12px #0001}
+  .reader-dock{position:static;margin:1.25rem calc(-1 * clamp(1rem,5vw,2rem)) 0;background:var(--reader-paper);padding:.25rem 1rem;box-shadow:0 -4px 12px #0001}
   .reader-dock progress{appearance:none;-webkit-appearance:none;border:0;border-radius:4px;overflow:hidden;background:var(--reader-rule);color:var(--accent)}
   .reader-dock progress::-webkit-progress-bar{background:var(--reader-rule)}
   .reader-dock progress::-webkit-progress-value{background:var(--accent);border-radius:4px}
