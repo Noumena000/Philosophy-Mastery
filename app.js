@@ -434,8 +434,10 @@
     cover.className = "chapter-opening";
     el("p", "VOLUME " + book.numeral + " · PART " + roman[part.number - 1], cover).className = "eyebrow";
     el("p", "Chapter " + (chapterIndex + 1), cover).className = "chapter-number";
-    const title = heading(chapter.title, cover);
+    const title = heading("", cover);
     title.className = "chapter-title";
+    el("span", chapterInfo.get(chapter.id).number + " · ", title).className = "reader-legacy-number";
+    title.append(document.createTextNode(chapter.title));
     // Preserve existing part label for the full reading edition.
     el("p", part.title, cover).className = "chapter-part";
     const total = chapter.sections.reduce((sum, [, prose]) => sum + sectionMinutes(prose), 0);
@@ -1147,6 +1149,9 @@
   compactReader.addEventListener("change", () => {
     if (state.readerMode || !byId.has(location.hash.slice(1).split("/")[0])) return;
     captureReadingPosition();
+    const [id, route] = location.hash.slice(1).split("/");
+    const chapter = byId.get(id);
+    if (!route && state.readingPositions[chapter.id]) history.replaceState(null, "", resumeRoute(chapter));
     finishReaderNavigation(render(), false);
   });
   window.addEventListener("storage", event => {
