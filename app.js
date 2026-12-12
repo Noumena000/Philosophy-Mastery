@@ -14,6 +14,8 @@
       ...part, number: index + 1, chapters: part.chapters.map(id => byId.get(id))
     }))
   }));
+  // Keep the published volume numbers stable while recommending the new introductory path.
+  const readingOrder = [...books.slice(0, 1), ...books.filter(b => b.id === "critical-thinking"), ...books.slice(1).filter(b => b.id !== "critical-thinking")];
   const chapterInfo = new Map();
   for (const book of books) for (const part of book.parts) {
     part.chapters.forEach((chapter, i) => chapterInfo.set(chapter.id,
@@ -665,6 +667,7 @@
     el("p", "VOLUME " + book.numeral, main).className = "eyebrow";
     heading(book.title).className = "book-title";
     el("p", book.subtitle, main).className = "book-subtitle";
+    if (book.development) el("p", "Initial development edition: twelve readable chapters with optional practice. Recommended after Foundations; deeper expansion and independent scholarly review are pending.", main).className = "muted";
     const chapters = allChapters(book);
     const resume = chapters.find(c => c.id === state.lastChapter) || chapters.find(c => !state.done[c.id]) || chapters[0];
     const actions = el("div", "", main);
@@ -700,20 +703,20 @@
     link("Download volumes", "#editions", actions);
     const shelf = el("div", "", main);
     shelf.className = "book-shelf";
-    for (const book of books) {
+    for (const book of readingOrder) {
       const card = el("section", "", shelf);
       card.className = "volume-card";
       el("p", "VOLUME " + book.numeral, card).className = "eyebrow";
       link(book.title, "#book-" + book.id, heading("", card, "h2"));
       el("p", book.subtitle, card);
-      el("p", allChapters(book).length + " chapters", card).className = "muted";
+      el("p", allChapters(book).length + " chapters" + (book.development ? " · Initial development edition · Recommended after Foundations" : ""), card).className = "muted";
     }
   }
 
   function editions() {
     heading("Download volumes");
     el("p", "Development edition " + release, main).className = "muted";
-    el("p", "The PDF and EPUB 3 files contain the readings, figures and practice with explanations. HTML downloads are generated from the current reader.", main);
+    el("p", "Published PDF and EPUB 3 files contain readings, figures and practice with explanations. HTML downloads are generated from the current reader. Volumes still in development may have HTML only.", main);
     for (const book of books) {
       const section = el("section", "", main);
       heading(book.title, section, "h2");
@@ -723,6 +726,10 @@
   }
 
   function editionLinks(book, parent) {
+    if (book.development) {
+      el("p", "Current standalone HTML is available. Packaged PDF and EPUB editions are not yet published.", parent).className = "muted";
+      return;
+    }
     const group = el("div", "", parent);
     group.className = "book-actions";
     for (const [format, suffix] of [["PDF", "pdf"], ["EPUB 3", "epub"]]) {
@@ -733,7 +740,8 @@
   }
 
   const pathways = [
-    ["comprehensive", "Comprehensive philosophical study", ["intro-03"], books.flatMap(allChapters).filter(c => !c.id.startsWith("intro-")).map(c => c.id)],
+    ["comprehensive", "Comprehensive philosophical study", ["intro-03"], readingOrder.flatMap(allChapters).filter(c => !c.id.startsWith("intro-")).map(c => c.id)],
+    ["critical-thinking", "Critical thinking and rational inquiry", ["intro-02", "intro-04"], allChapters(books.find(b => b.id === "critical-thinking")).map(c => c.id)],
     ["logic", "Formal logic and analytical reasoning", ["intro-04"], ["adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04", "adv-logic-05", "adv-logic-06", "adv-logic-07"]],
     ["ethics", "Advanced ethics and metaethics", ["adv-method-03"], ["adv-metaethics-01", "adv-normative-02", "adv-normative-01", "adv-bioethics-01", "adv-bioethics-02", "adv-politics-01"]],
     ["language", "Language and interpretation", ["adv-method-01"], ["adv-language-02", "adv-language-01", "adv-kant-02", "adv-law-02"]],
@@ -1114,7 +1122,7 @@
     link("All volumes", "#library", nav);
     const [current] = location.hash.slice(1).split("/");
     const active = byId.get(current);
-    for (const book of books) {
+    for (const book of readingOrder) {
       const group = details("Vol. " + book.numeral + " · " + book.title, nav);
       group.open = current === "book-" + book.id || allChapters(book).includes(active);
       link("Volume contents", "#book-" + book.id, group);
