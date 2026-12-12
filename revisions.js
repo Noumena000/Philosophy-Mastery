@@ -2416,6 +2416,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Related reading: Argument reconstruction and interpretive charity",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-method-01"
+      ],
+      [
+        "Applied logic workshop: ordinary-language translation",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-13"
+      ],
+      [
+        "Applied logic workshop: necessary and sufficient conditions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-14"
+      ],
+      [
+        "Applied logic workshop: quantifiers and assumptions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-15"
       ]
     ],
     "summary": [
@@ -2975,6 +2987,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Related reading: Probability, Bayesian confirmation and dependent evidence",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-logic-06"
+      ],
+      [
+        "Applied logic workshop: ordinary-language translation",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-13"
+      ],
+      [
+        "Applied logic workshop: necessary and sufficient conditions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-14"
+      ],
+      [
+        "Applied logic workshop: quantifiers and assumptions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-15"
       ]
     ],
     "summary": [
@@ -5723,6 +5747,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Related reading: Reference, descriptions and semantic externalism",
         "https://noumena000.github.io/Philosophy-Mastery/#adv-language-02"
+      ],
+      [
+        "Applied logic workshop: ordinary-language translation",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-13"
+      ],
+      [
+        "Applied logic workshop: necessary and sufficient conditions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-14"
+      ],
+      [
+        "Applied logic workshop: quantifiers and assumptions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-15"
       ]
     ],
     "summary": [
@@ -7854,6 +7890,806 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "cross": true
       }
     ],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
+  },
+  {
+    "id": "critical-13",
+    "title": "Translating Ordinary Language into Formal Logic",
+    "objectives": [
+      "Construct a symbolization key and translate compound statements",
+      "Distinguish scope, inclusive and exclusive disjunction, and material implication",
+      "Use truth conditions to test competing translations"
+    ],
+    "sections": [
+      [
+        "Why translate an argument?",
+        [
+          "Suppose a university claims that an assessment is fair only if it is accessible. Another person claims that an accessible assessment is fair. These sentences use nearly the same vocabulary, yet they make different commitments. The first leaves room for an accessible but unfair assessment; the second does not. Logical translation makes this difference visible before we decide whether either claim is true.",
+          "Propositional logic treats a complete claim as an atomic sentence for a particular analysis. A symbolization key assigns a letter to each claim: F = the assessment is fair; A = the assessment is accessible. We can then represent the first claim as F → A and the second as A → F. Letters must retain the same meaning throughout the argument. They do not stand for individual words or objects.",
+          "Formalization is an interpretation, not a mechanical substitution exercise. Ask what the speaker has asserted, what would make it false, and whether the symbols preserve that commitment. If an interpretation depends on context, state the assumption rather than hiding it in the notation."
+        ]
+      ],
+      [
+        "Negation, conjunction and disjunction",
+        [
+          "Negation, ¬P, says that P is false. Conjunction, P ∧ Q, says that both P and Q are true. Inclusive disjunction, P ∨ Q, says that at least one is true, allowing both. Exclusive disjunction adds a restriction against both: (P ∨ Q) ∧ ¬(P ∧ Q). Ordinary 'or' is sometimes inclusive and sometimes exclusive; context determines which interpretation is defensible.",
+          "Let R mean that a proposal is reliable and T mean that it is transparent. 'The proposal is neither reliable nor transparent' becomes ¬R ∧ ¬T, equivalently ¬(R ∨ T). 'The proposal is not both reliable and transparent' becomes ¬(R ∧ T), equivalently ¬R ∨ ¬T. A reliable but opaque proposal satisfies the second statement but not the first. The difference matters when a philosopher denies a conjunction rather than denying every component.",
+          "Parentheses determine scope. P ∧ (Q ∨ R) requires P in every permitted case. (P ∧ Q) ∨ R permits R alone. Imagine P is false, Q is true and R is true: the first formula is false and the second true. A single such assignment demonstrates that the formulas are not equivalent."
+        ]
+      ],
+      [
+        "Conditional statements and their truth conditions",
+        [
+          "A material conditional P → Q is false exactly when P is true and Q is false. P is the antecedent and Q the consequent. If P is false, the material conditional is true regardless of Q; if both are true it is also true. This is a deliberately limited model of ordinary conditional statements. It does not by itself express causation, relevance, explanation or a counterfactual dependence.",
+          "Consider 'If the experiment is reproducible and the measurement is calibrated, then the finding is credible.' Let R, C and F represent those three claims. The translation is (R ∧ C) → F. Neither R → F nor C → F follows from this conditional alone. The requirement concerns their combination.",
+          "A biconditional P ↔ Q asserts both P → Q and Q → P. It is true when the two claims have the same truth value. 'A person is eligible if and only if the person satisfies the stated criteria' may be represented as E ↔ C, assuming the criteria are taken together and the rule is intended to be exhaustive."
+        ]
+      ],
+      [
+        "A worked philosophical reconstruction",
+        [
+          "Consider this hypothetical argument: If a belief amounts to knowledge, then it is true. The belief is not true. Therefore it does not amount to knowledge. With K for knowledge and T for truth, the argument is K → T; ¬T; therefore ¬K. A countermodel would have to make K true while T is false, contradicting the conditional premise. The pattern is valid.",
+          "Now reverse the first premise: if a belief is true, then it is knowledge. This is T → K. It does not follow from the first claim, and it faces familiar philosophical objections: a lucky guess can be true without being knowledge. Logical analysis does not settle epistemology, but it isolates which thesis needs defending.",
+          "Try translating an unfamiliar sentence by writing a key, locating the main connective, grouping embedded claims, and testing at least one case that should make the sentence false. Reverse the process: read the formula back into English. If the result says something stronger or weaker than the original, revise it. For ambiguous natural language, preserve multiple plausible translations until context resolves the issue."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+      "url": "https://forallx.openlogicproject.org/html/"
+    },
+    "readingAnalysis": "Read the introductory treatment of truth-functional connectives in the open textbook. Compare its formal definitions with the limitations of translating ordinary-language conditionals.",
+    "references": [
+      [
+        "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+        "https://forallx.openlogicproject.org/html/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next: Necessary and Sufficient Conditions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-14"
+      ],
+      [
+        "Review: Deductive and Inductive Reasoning",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-04"
+      ],
+      [
+        "Optional parallel study: Law School Mastery, Logical Translation",
+        "https://noumena000.github.io/Law-School-Mastery/#ch5"
+      ]
+    ],
+    "summary": [
+      "A symbolization key fixes the meanings of atomic sentences.",
+      "Negation and grouping affect truth conditions; inclusive and exclusive disjunction are distinct.",
+      "Material implication is false exactly in the true-antecedent, false-consequent case. A good translation preserves the intended commitments."
+    ],
+    "checks": [
+      {
+        "id": "critical-13-v1-q1",
+        "section": 0,
+        "concept": "Symbolization key",
+        "question": "What should a propositional letter represent in a translation?",
+        "answer": 1,
+        "options": [
+          "A word occurring in the sentence.",
+          "A fixed truth-evaluable claim.",
+          "A term naming an individual.",
+          "A connective governing two claims."
+        ],
+        "feedback": [
+          "A word need not express a proposition.",
+          "Correct: the letter abbreviates a complete claim.",
+          "An individual is not a proposition.",
+          "Connectives combine or modify propositions."
+        ],
+        "hint": "Ask what can be true or false.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v1-q2",
+        "section": 1,
+        "concept": "Negation",
+        "question": "Which formula means neither P nor Q?",
+        "answer": 2,
+        "options": [
+          "¬(P ∧ Q)",
+          "¬P ∨ Q",
+          "¬P ∧ ¬Q",
+          "¬P ∨ ¬Q"
+        ],
+        "feedback": [
+          "This permits one to be true.",
+          "This does not deny Q.",
+          "Correct: both claims are denied.",
+          "This denies at least one, not necessarily both."
+        ],
+        "hint": "Both claims must be false.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v1-q3",
+        "section": 1,
+        "concept": "Disjunction",
+        "question": "Which formula expresses exactly one of P and Q?",
+        "answer": 0,
+        "options": [
+          "(P ∨ Q) ∧ ¬(P ∧ Q)",
+          "(P ∧ Q) ∨ ¬(P ∧ Q)",
+          "(P ∨ Q) ∧ (P ∧ Q)",
+          "(P ∨ Q) ∨ ¬(P ∧ Q)"
+        ],
+        "feedback": [
+          "Correct: at least one and not both.",
+          "This is a tautology.",
+          "This requires both.",
+          "This is a tautology."
+        ],
+        "hint": "Combine at least one with not both.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v1-q4",
+        "section": 1,
+        "concept": "Scope",
+        "question": "When P is false and Q and R are true, which formula is true?",
+        "answer": 3,
+        "options": [
+          "P ∧ (Q ∨ R)",
+          "P ∧ Q ∧ R",
+          "¬(Q ∨ R)",
+          "(P ∧ Q) ∨ R"
+        ],
+        "feedback": [
+          "P is required.",
+          "P is false.",
+          "Q and R are true.",
+          "Correct: R suffices for the disjunction."
+        ],
+        "hint": "Evaluate the innermost grouping first.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v1-q5",
+        "section": 2,
+        "concept": "Joint antecedent",
+        "question": "If consent is informed and voluntary, it meets two specified requirements. Which is the translation (I, V, M)?",
+        "answer": 2,
+        "options": [
+          "I → (V ∧ M)",
+          "(I ∨ V) → M",
+          "(I ∧ V) → M",
+          "M → (I ∧ V)"
+        ],
+        "feedback": [
+          "This says I alone entails V and M.",
+          "This permits either condition alone.",
+          "Correct: the conjunction is the antecedent.",
+          "This reverses the conditional."
+        ],
+        "hint": "Identify what the if-clause contains.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v1-q6",
+        "section": 2,
+        "concept": "Material conditional",
+        "question": "When is P → Q false?",
+        "answer": 0,
+        "options": [
+          "P true, Q false.",
+          "P false, Q true.",
+          "P true, Q true.",
+          "P false, Q false."
+        ],
+        "feedback": [
+          "Correct: the promised consequent fails.",
+          "A false antecedent does not falsify it.",
+          "Both being true satisfies it.",
+          "A false antecedent does not falsify it."
+        ],
+        "hint": "Look for the case the rule excludes.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v1-q7",
+        "section": 3,
+        "concept": "Biconditional",
+        "question": "Which is equivalent to P ↔ Q?",
+        "answer": 3,
+        "options": [
+          "(P → Q) ∨ (Q → P)",
+          "(P → Q) ∧ ¬(Q → P)",
+          "¬(P → Q) ∧ (Q → P)",
+          "(P → Q) ∧ (Q → P)"
+        ],
+        "feedback": [
+          "One direction does not require the other.",
+          "This denies one direction.",
+          "This denies one direction.",
+          "Correct: both directions hold."
+        ],
+        "hint": "The expression says if and only if.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-13-v1-q8",
+        "section": 3,
+        "concept": "Limits of formalization",
+        "question": "A translation of 'if' as → preserves a stated truth condition. What remains to be examined?",
+        "answer": 1,
+        "options": [
+          "Whether the arrow has an antecedent.",
+          "Whether the context also asserts causation.",
+          "Whether the formula contains symbols.",
+          "Whether the conditional has a consequent."
+        ],
+        "feedback": [
+          "That is part of the notation already.",
+          "Correct: causal commitments are not captured automatically.",
+          "Symbol use is not the substantive issue.",
+          "That is already specified."
+        ],
+        "hint": "Distinguish truth conditions from explanation.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
+  },
+  {
+    "id": "critical-14",
+    "title": "Necessary and Sufficient Conditions",
+    "objectives": [
+      "Distinguish necessary, sufficient and jointly sufficient conditions",
+      "Translate only if, unless, requires, and if and only if",
+      "Apply contraposition and distinguish converse and inverse errors",
+      "Use conditions to evaluate philosophical definitions"
+    ],
+    "sections": [
+      [
+        "What must be true, and what guarantees it?",
+        [
+          "Suppose someone proposes that an action is morally right if it maximizes overall well-being. Someone else proposes that an action is morally right only if it maximizes overall well-being. These are different ethical theses. The first says that maximizing well-being guarantees rightness. The second says that rightness requires maximizing well-being. Neither thesis alone is a complete definition.",
+          "For any conditional P → Q, P is a sufficient condition for Q, and Q is a necessary condition for P, relative to that conditional. Being a square is sufficient for being a rectangle; being a rectangle is necessary for being a square. A rectangle with unequal adjacent sides shows why the reverse does not follow. Necessity and sufficiency are relations between specified conditions, not intrinsic properties of an isolated claim.",
+          "Use two questions when the language is difficult. Could P be true while Q is false? If the rule excludes that case, P → Q is a candidate translation. Could Q be true while P is false? If the rule permits that case, do not add the converse."
+        ]
+      ],
+      [
+        "Translating the language of requirements",
+        [
+          "'P if Q' means Q → P. 'P only if Q' means P → Q. 'P requires Q' means P → Q. 'Q is enough for P' means Q → P. 'P if and only if Q' means P ↔ Q. These translations apply to the intended ordinary readings of the phrases; ambiguous rules may require clarification.",
+          "Consider the rule 'A paper is accepted only if it passes peer review.' Let A mean acceptance and R mean passing review. A → R. Passing review is necessary for acceptance, but the rule does not establish that it is sufficient. The journal might also require originality or compliance with formatting rules. If the rule instead says that passing review guarantees acceptance, its direction changes to R → A.",
+          "'P unless Q' is commonly translated in classical propositional logic as ¬Q → P, equivalent to P ∨ Q. 'The seminar will proceed unless the building closes' becomes ¬C → S. It leaves open whether the seminar could proceed remotely even if the building closes. Only if the context rules that out should we add C → ¬S."
+        ]
+      ],
+      [
+        "Contraposition, inference and common errors",
+        [
+          "Classically, P → Q is equivalent to its contrapositive ¬Q → ¬P. If acceptance requires review, failure to pass review rules out acceptance under the stipulated rule. This is not the converse Q → P or the inverse ¬P → ¬Q. Both converse and inverse may be false when the original conditional is true.",
+          "Modus ponens moves from P → Q and P to Q. Modus tollens moves from P → Q and ¬Q to ¬P. Affirming the consequent moves from P → Q and Q to P; denying the antecedent moves from P → Q and ¬P to ¬Q. The latter two are invalid in classical logic. Set P false and Q true: the original rule holds but the mistaken conclusion fails.",
+          "Chains require matching directions. If every accepted paper is reviewed and every reviewed paper is recorded, then acceptance implies a record. If two independent conditions are each required for acceptance, A → R and A → O yield A → (R ∧ O). They do not yield (R ∧ O) → A. Conversely, if the conjunction is sufficient, it need not follow that either member alone suffices."
+        ]
+      ],
+      [
+        "Conditions as philosophical tests",
+        [
+          "A conceptual analysis often proposes necessary and sufficient conditions. Consider the proposal that knowledge is true belief. Necessity asks whether there can be knowledge without true belief. Sufficiency asks whether there can be true belief without knowledge. A lucky guess challenges the second direction without showing that knowledge can be false.",
+          "To refute a proposed necessary condition for a concept, construct a case of the concept without the condition. To refute a proposed sufficient condition, construct a case meeting the condition but not the concept. This method helps philosophers diagnose counterexamples precisely instead of merely announcing disagreement.",
+          "Conditions may be constitutive, causal, evidential or procedural. A passport may be evidence of citizenship without constituting citizenship; a rule may require a document to exercise a right without making the document a necessary condition for possessing the right. Always specify which relation is asserted. Logical validity cannot repair a mistaken interpretation of what the rule concerns."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+      "url": "https://forallx.openlogicproject.org/html/"
+    },
+    "readingAnalysis": "Review conditionals and valid inference patterns in the open logic textbook. Then compare a philosophical definition with the two conditionals it would require.",
+    "references": [
+      [
+        "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+        "https://forallx.openlogicproject.org/html/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next: Quantifiers, Assumptions and Argument Evaluation",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-15"
+      ],
+      [
+        "Previous: Translating Ordinary Language",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-13"
+      ],
+      [
+        "Optional parallel study: Law School Mastery, Necessary and Sufficient Conditions",
+        "https://noumena000.github.io/Law-School-Mastery/#ch7"
+      ]
+    ],
+    "summary": [
+      "For P → Q, P is sufficient for Q and Q is necessary for P.",
+      "Only if marks a requirement; if marks a sufficient antecedent. Unless does not ordinarily exclude both disjuncts.",
+      "The contrapositive is equivalent in classical logic; the converse and inverse are not generally equivalent.",
+      "Counterexamples to necessity and sufficiency test opposite directions of a proposed definition."
+    ],
+    "checks": [
+      {
+        "id": "critical-14-v1-q1",
+        "section": 0,
+        "concept": "Necessary condition",
+        "question": "Certification requires training. What is training relative to certification?",
+        "answer": 2,
+        "options": [
+          "Sufficient but not necessary.",
+          "Both necessary and sufficient.",
+          "Necessary; sufficiency is unstated.",
+          "Neither necessary nor sufficient."
+        ],
+        "feedback": [
+          "The rule specifies a requirement.",
+          "The reverse direction is not given.",
+          "Correct: certification implies training.",
+          "A requirement is stated."
+        ],
+        "hint": "Start with certification.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v1-q2",
+        "section": 0,
+        "concept": "Sufficiency",
+        "question": "All squares are rectangles. Which inference is warranted?",
+        "answer": 0,
+        "options": [
+          "Square implies rectangle.",
+          "Rectangle implies square.",
+          "Not square implies not rectangle.",
+          "Square and rectangle are equivalent."
+        ],
+        "feedback": [
+          "Correct: the class inclusion gives this direction.",
+          "A nonsquare rectangle is possible.",
+          "A nonsquare rectangle is possible.",
+          "The reverse is unsupported."
+        ],
+        "hint": "Identify the broader class.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v1-q3",
+        "section": 1,
+        "concept": "Only if",
+        "question": "A policy is legitimate only if it respects rights. Which formula is correct (L, R)?",
+        "answer": 3,
+        "options": [
+          "R → L",
+          "¬R → L",
+          "L ↔ R",
+          "L → R"
+        ],
+        "feedback": [
+          "This reverses the requirement.",
+          "This says lack of respect guarantees legitimacy.",
+          "This adds the reverse direction.",
+          "Correct: legitimacy requires respect."
+        ],
+        "hint": "Only if introduces the consequent.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v1-q4",
+        "section": 1,
+        "concept": "Unless",
+        "question": "The event proceeds unless the hall closes. Which is warranted (P, C)?",
+        "answer": 1,
+        "options": [
+          "C → ¬P",
+          "¬C → P",
+          "P → ¬C",
+          "P ↔ ¬C"
+        ],
+        "feedback": [
+          "Remote proceedings might be possible.",
+          "Correct: no closure guarantees proceeding.",
+          "This adds a requirement.",
+          "This adds an unsupported direction."
+        ],
+        "hint": "Negate the unless-clause.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v1-q5",
+        "section": 2,
+        "concept": "Contraposition",
+        "question": "Which is equivalent to A → B?",
+        "answer": 0,
+        "options": [
+          "¬B → ¬A",
+          "B → A",
+          "¬A → ¬B",
+          "¬B → A"
+        ],
+        "feedback": [
+          "Correct: reverse and negate both.",
+          "This is the converse.",
+          "This is the inverse.",
+          "This is not equivalent."
+        ],
+        "hint": "Find the direction that excludes the same counterexample.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v1-q6",
+        "section": 2,
+        "concept": "Joint requirements",
+        "question": "E → T and E → S. What follows?",
+        "answer": 2,
+        "options": [
+          "T → E",
+          "S → E",
+          "E → (T ∧ S)",
+          "(T ∧ S) → E"
+        ],
+        "feedback": [
+          "T is only established as necessary.",
+          "S is only established as necessary.",
+          "Correct: both conditions are required.",
+          "Their joint sufficiency is unstated."
+        ],
+        "hint": "Combine the two consequences.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v1-q7",
+        "section": 3,
+        "concept": "Counterexample to sufficiency",
+        "question": "A theory claims that every true belief is knowledge. Which case challenges it?",
+        "answer": 1,
+        "options": [
+          "Knowledge that is true.",
+          "A true belief that is not knowledge.",
+          "A false belief that is not knowledge.",
+          "A belief whose truth is undetermined."
+        ],
+        "feedback": [
+          "This is consistent with the theory.",
+          "Correct: the condition holds but the concept fails.",
+          "The antecedent is false.",
+          "The relevant truth value is not established."
+        ],
+        "hint": "Find true belief without knowledge.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-14-v1-q8",
+        "section": 3,
+        "concept": "Counterexample to necessity",
+        "question": "A definition claims that moral responsibility requires alternative possibilities. Which case would refute the requirement if established?",
+        "answer": 3,
+        "options": [
+          "A responsible person with alternatives.",
+          "An irresponsible person with alternatives.",
+          "An irresponsible person without alternatives.",
+          "A responsible person without alternatives."
+        ],
+        "feedback": [
+          "This supports no counterexample.",
+          "The claim does not say alternatives suffice.",
+          "The claim permits this case.",
+          "Correct: responsibility occurs without the stated requirement."
+        ],
+        "hint": "Find the concept without its alleged necessary condition.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
+  },
+  {
+    "id": "critical-15",
+    "title": "Quantifiers, Assumptions and Argument Evaluation",
+    "objectives": [
+      "Translate universal, existential and negative quantified claims",
+      "Distinguish a required assumption from a sufficient bridge premise",
+      "Use countermodels, the negation test and evidence to evaluate arguments"
+    ],
+    "sections": [
+      [
+        "All, some, none and not all",
+        [
+          "Philosophical arguments frequently move between claims about individuals and claims about entire classes. 'All witnesses are reliable' differs from 'some witnesses are reliable', and 'not all witnesses are reliable' differs from 'no witnesses are reliable'. These distinctions determine which objections can succeed.",
+          "Let W(x) mean x is a witness and R(x) mean x is reliable. In first-order logic, all witnesses are reliable becomes ∀x(W(x) → R(x)). Some witnesses are reliable becomes ∃x(W(x) ∧ R(x)). No witnesses are reliable becomes ∀x(W(x) → ¬R(x)). Not all witnesses are reliable becomes ∃x(W(x) ∧ ¬R(x)), which asserts a counterexample to the universal statement.",
+          "Classical universal claims do not by themselves establish that members of the relevant class exist. 'All unicorns have horns' is true in a model containing no unicorns. Existential claims do require a witness. In ordinary conversation, 'some' may suggest 'not all'; that suggestion is not part of the formal existential quantifier. This difference between asserted content and implicature is important for careful argument evaluation."
+        ]
+      ],
+      [
+        "Testing generalizations and quantifier scope",
+        [
+          "Suppose every researcher has consulted some source. This does not entail that there is a source that every researcher has consulted. The first reading allows different sources for different researchers. The second requires a common source. In notation, ∀x∃y C(x,y) and ∃y∀x C(x,y) differ in quantifier order, assuming the variables range over researchers and sources respectively.",
+          "Negating a universal claim changes it to an existential counterexample; negating an existential claim changes it to a universal denial. The negation of 'all policies are fair' is 'at least one policy is not fair', not 'no policy is fair'. A single established counterexample is sufficient to refute a universal generalization, whereas examples that fit a generalization do not deductively prove it.",
+          "Consider the claim that everyone who holds a certain moral belief acts accordingly. Finding someone who acts accordingly without holding the belief does not refute this claim. Finding someone who holds the belief but does not act accordingly does. The counterexample must target the direction actually asserted."
+        ]
+      ],
+      [
+        "Necessary assumptions and sufficient bridges",
+        [
+          "Consider a student who argues that a textbook is trustworthy because an expert recommends it. The reasoning depends on more than the bare fact of recommendation. If the expert has no relevant competence and no other reliable basis for the recommendation, the appeal loses its intended evidential force. A necessary assumption is a commitment on which that particular support depends. Negating it tests the argument, not whether the conclusion happens to be true.",
+          "A sufficient assumption is an additional premise that, together with the stated premises, makes the conclusion follow. Suppose every responsibly conducted study is transparent, and the conclusion is that this study is transparent. The bridge 'this study was responsibly conducted' is sufficient with the stated rule. The conclusion could still be true for other reasons if that bridge were false.",
+          "Do not confuse an assumption necessary for an intended argument with a necessary condition for the conclusion itself. Nor should a useful premise be called sufficient merely because it increases the probability of the conclusion. For deductive sufficiency, seek a proof or try to construct a countermodel with the added premise true and the conclusion false."
+        ]
+      ],
+      [
+        "Strengthening, weakening and evaluating arguments",
+        [
+          "An author argues that a new teaching method improves reasoning because students receiving it perform better on a test. Evidence that the groups were comparable at the beginning and received the same test strengthens the inference by addressing alternative explanations. Evidence that one group started with substantially more experience weakens the inference by introducing a plausible rival explanation. Neither type of evidence automatically proves or disproves the conclusion.",
+          "For deductive arguments, ask whether the premises entail the conclusion and whether the premises are acceptable. For inductive arguments, ask how strongly they support the conclusion relative to the background evidence. A useful objection targets the inferential gap rather than attacking an unrelated claim or the person presenting it.",
+          "A practical sequence is to identify the conclusion, reconstruct the premises, translate crucial terms or conditionals, distinguish what is asserted from what is assumed, and test the connection. When the reasoning is deductive, try a countermodel. When it is evidential, compare competing explanations and ask what further observations would change your judgment. The point is not to win an argument but to determine what the available reasons warrant."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+      "url": "https://forallx.openlogicproject.org/html/"
+    },
+    "readingAnalysis": "Compare the open textbook's quantifier translations with the preceding philosophical examples. For every universal claim, identify what would count as a counterexample.",
+    "references": [
+      [
+        "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+        "https://forallx.openlogicproject.org/html/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Previous: Necessary and Sufficient Conditions",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-14"
+      ],
+      [
+        "Review: The Anatomy of an Argument",
+        "https://noumena000.github.io/Philosophy-Mastery/#critical-03"
+      ],
+      [
+        "Optional parallel study: Law School Mastery, Quantifiers",
+        "https://noumena000.github.io/Law-School-Mastery/#ch10"
+      ],
+      [
+        "Optional parallel study: Necessary Assumptions",
+        "https://noumena000.github.io/Law-School-Mastery/#ch22"
+      ],
+      [
+        "Optional parallel study: Sufficient Assumptions",
+        "https://noumena000.github.io/Law-School-Mastery/#ch23"
+      ]
+    ],
+    "summary": [
+      "All A are B uses a universal conditional; some A are B uses an existential conjunction.",
+      "Not all is not the same as none; quantifier order can change a claim.",
+      "The negation test concerns a line of support, while a sufficient bridge establishes a deductive conclusion with the other premises.",
+      "Strengthening and weakening evidence changes support, not necessarily truth."
+    ],
+    "checks": [
+      {
+        "id": "critical-15-v1-q1",
+        "section": 0,
+        "concept": "Universal translation",
+        "question": "All philosophers ask questions. Which formula is correct (P, Q)?",
+        "answer": 1,
+        "options": [
+          "∃x(P(x) ∧ Q(x))",
+          "∀x(P(x) → Q(x))",
+          "∀x(Q(x) → P(x))",
+          "∀x(P(x) ∧ Q(x))"
+        ],
+        "feedback": [
+          "This says at least one.",
+          "Correct: philosopher implies questioner.",
+          "This reverses the inclusion.",
+          "This says everything is both."
+        ],
+        "hint": "Restrict the universal claim to philosophers.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v1-q2",
+        "section": 0,
+        "concept": "Existential translation",
+        "question": "Some arguments are sound. Which formula is correct (A, S)?",
+        "answer": 3,
+        "options": [
+          "∀x(A(x) → S(x))",
+          "∃x(A(x) → S(x))",
+          "∀x(A(x) ∧ S(x))",
+          "∃x(A(x) ∧ S(x))"
+        ],
+        "feedback": [
+          "This says all arguments are sound.",
+          "A false antecedent could satisfy it.",
+          "This says everything is both.",
+          "Correct: there exists a sound argument."
+        ],
+        "hint": "The witness must satisfy both predicates.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v1-q3",
+        "section": 1,
+        "concept": "Quantifier negation",
+        "question": "What is the logical denial of 'all reports are accurate'?",
+        "answer": 0,
+        "options": [
+          "At least one report is inaccurate.",
+          "No reports are accurate.",
+          "At least one report is accurate.",
+          "All reports are inaccurate."
+        ],
+        "feedback": [
+          "Correct: a single counterexample denies the universal.",
+          "This is stronger than the denial.",
+          "This may coexist with the original.",
+          "This is stronger than the denial."
+        ],
+        "hint": "Negate all with at least one.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v1-q4",
+        "section": 1,
+        "concept": "Quantifier scope",
+        "question": "Every student read a book. What cannot be inferred solely from this?",
+        "answer": 2,
+        "options": [
+          "Each student read at least one book.",
+          "No student read zero books.",
+          "One book was read by every student.",
+          "Different students might read different books."
+        ],
+        "feedback": [
+          "This restates the claim.",
+          "This follows from the claim.",
+          "Correct: a common book is not guaranteed.",
+          "This is compatible with the claim."
+        ],
+        "hint": "Distinguish individual choices from a shared object.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v1-q5",
+        "section": 2,
+        "concept": "Sufficient assumption",
+        "question": "All transparent studies are auditable. This study is auditable. Which added premise suffices to derive that conclusion from the universal rule?",
+        "answer": 3,
+        "options": [
+          "Some auditable studies are transparent.",
+          "The study uses a widely discussed method.",
+          "All auditable studies are transparent.",
+          "This study is transparent."
+        ],
+        "feedback": [
+          "This need not concern this study.",
+          "Public discussion does not imply transparency.",
+          "This reverses the stated rule.",
+          "Correct: the antecedent is established."
+        ],
+        "hint": "Treat the auditable claim as the conclusion to be derived.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v1-q6",
+        "section": 2,
+        "concept": "Necessary assumption",
+        "question": "An argument depends on a required assumption. What does its denial establish?",
+        "answer": 1,
+        "options": [
+          "The conclusion is necessarily false.",
+          "That line of support is undermined.",
+          "All other premises are necessarily false.",
+          "The conclusion is necessarily meaningless."
+        ],
+        "feedback": [
+          "The conclusion might be true independently.",
+          "Correct: the specific reasoning loses required support.",
+          "Other premises can remain true.",
+          "The meaning is unaffected."
+        ],
+        "hint": "Distinguish truth from justification.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v1-q7",
+        "section": 3,
+        "concept": "Weakening evidence",
+        "question": "A test group scores higher after a course. Which finding most directly weakens the claim that the course caused the difference?",
+        "answer": 2,
+        "options": [
+          "Both groups took the same assessment.",
+          "Both groups studied for similar durations.",
+          "The test group had higher baseline scores.",
+          "The test group reported similar satisfaction."
+        ],
+        "feedback": [
+          "This improves comparability.",
+          "This reduces one alternative explanation.",
+          "Correct: a preexisting difference provides a rival explanation.",
+          "Satisfaction does not directly explain the score difference."
+        ],
+        "hint": "Look for an alternative account of the difference.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-15-v1-q8",
+        "section": 3,
+        "concept": "Countermodel",
+        "question": "To refute a deductive argument with an added bridge premise, what is required?",
+        "answer": 0,
+        "options": [
+          "All premises true and conclusion false.",
+          "All premises false and conclusion true.",
+          "One premise false and conclusion false.",
+          "All premises true and conclusion true."
+        ],
+        "feedback": [
+          "Correct: include the added bridge among the premises.",
+          "This does not violate validity.",
+          "Validity only requires preservation of truth from all premises.",
+          "This is compatible with validity."
+        ],
+        "hint": "Validity excludes one specific pattern.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
     "visuals": [],
     "textbookNotes": [],
     "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
