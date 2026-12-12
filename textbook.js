@@ -849,6 +849,237 @@
     [
       "reversible"
     ]
+  ],
+  [
+    "Intellectual virtue",
+    "A disposition that helps a person inquire well, such as intellectual courage, humility or perseverance.",
+    "critical-01",
+    [],
+    [
+      "intellectual virtues"
+    ]
+  ],
+  [
+    "Intellectual courage",
+    "Willingness to confront significant intellectual difficulties or unwelcome evidence for good reasons.",
+    "critical-01"
+  ],
+  [
+    "Intellectual charity",
+    "An effort to understand another person's reasoning in a fair and defensible form without misrepresenting it.",
+    "critical-01"
+  ],
+  [
+    "Foundationalism",
+    "A family of views according to which some justified beliefs do not depend for their justification on inference from further beliefs.",
+    "critical-02",
+    [],
+    [
+      "foundationalists"
+    ]
+  ],
+  [
+    "Coherentism",
+    "A family of views emphasizing relations of coherence among beliefs as a basis of epistemic justification.",
+    "critical-02",
+    [],
+    [
+      "coherentists"
+    ]
+  ],
+  [
+    "Reliabilism",
+    "A family of theories that connects justification or knowledge with reliable, truth-conducive belief-forming processes.",
+    "critical-02",
+    [],
+    [
+      "reliabilist"
+    ]
+  ],
+  [
+    "Burden of proof",
+    "A responsibility to supply adequate grounds for a claim in a particular context of inquiry.",
+    "critical-02"
+  ],
+  [
+    "Intermediate conclusion",
+    "A claim supported by earlier premises that in turn serves as a premise for a further conclusion.",
+    "critical-03"
+  ],
+  [
+    "Internal criticism",
+    "Evaluation that challenges a position using commitments or standards accepted within that position.",
+    "critical-03"
+  ],
+  [
+    "External criticism",
+    "Evaluation that challenges a position using premises or standards it need not already accept.",
+    "critical-03"
+  ],
+  [
+    "Denying the antecedent",
+    "The invalid inference from if P then Q and not P to not Q.",
+    "critical-04"
+  ],
+  [
+    "Genetic fallacy",
+    "Inappropriately evaluating a claim from its origin when that origin does not warrant the evaluation.",
+    "critical-05"
+  ],
+  [
+    "Slippery slope",
+    "Reasoning that a step will lead to further consequences; defective when the relevant links are inadequately supported.",
+    "critical-05"
+  ],
+  [
+    "Hasty generalization",
+    "A generalization whose scope or confidence exceeds what the sample or observations warrant.",
+    "critical-05"
+  ],
+  [
+    "Fallacy of composition",
+    "An unwarranted inference from properties of parts to a corresponding property of the whole.",
+    "critical-05"
+  ],
+  [
+    "Fallacy of division",
+    "An unwarranted inference from a property of a whole to a corresponding property of its parts.",
+    "critical-05"
+  ],
+  [
+    "Appeal to ignorance",
+    "Treating failure to establish a proposition as sufficient evidence for its contrary without an appropriate evidential basis.",
+    "critical-05"
+  ],
+  [
+    "Fallacy fallacy",
+    "Treating a defect in an argument for a claim as proof that the claim itself is false.",
+    "critical-05"
+  ],
+  [
+    "Representativeness heuristic",
+    "Judging probability partly by how closely a case resembles a familiar class or prototype.",
+    "critical-06"
+  ],
+  [
+    "Reverse causation",
+    "A situation where the proposed outcome influences the proposed cause, rather than only the other way around.",
+    "critical-07"
+  ],
+  [
+    "Selection bias",
+    "Distortion arising when the process determining which cases are observed or included makes the comparison unrepresentative or otherwise misleading.",
+    "critical-07"
+  ],
+  [
+    "Internal validity",
+    "The credibility of a study's inference about the relationship or causal effect within the study's setting.",
+    "critical-07"
+  ],
+  [
+    "External validity",
+    "The extent to which a study's findings can appropriately be generalized or applied to other relevant settings or populations.",
+    "critical-07"
+  ],
+  [
+    "Gambler's fallacy",
+    "Mistakenly expecting independent random outcomes to compensate for earlier imbalances in a sequence.",
+    "critical-08"
+  ],
+  [
+    "False-positive rate",
+    "The proportion of truly negative cases incorrectly classified as positive by a test.",
+    "critical-08"
+  ],
+  [
+    "Bayesian updating",
+    "Revising probabilities or odds in light of evidence according to its likelihood under the relevant hypotheses.",
+    "critical-08"
+  ],
+  [
+    "Statistical significance",
+    "A result meeting a specified statistical testing criterion under a model and null hypothesis; not by itself a measure of practical importance.",
+    "critical-08"
+  ],
+  [
+    "P-value",
+    "Under the null hypothesis and test assumptions, the probability of a test statistic at least as extreme as the observed value.",
+    "critical-08"
+  ],
+  [
+    "Presupposition",
+    "A proposition treated as background or taken for granted in an utterance, rather than directly asserted.",
+    "critical-09"
+  ],
+  [
+    "Loaded question",
+    "A question that treats a disputed or unestablished proposition as already accepted.",
+    "critical-09"
+  ],
+  [
+    "Vagueness",
+    "Indeterminacy or borderline cases in the application of an expression.",
+    "critical-09"
+  ],
+  [
+    "Sorites paradox",
+    "A paradox in which apparently harmless successive changes to a vague predicate lead to an unacceptable conclusion.",
+    "critical-09"
+  ],
+  [
+    "Operational definition",
+    "A specification of how a concept will be identified or measured in a particular investigation.",
+    "critical-09"
+  ],
+  [
+    "Stipulative definition",
+    "An assignment of meaning to an expression for a specified discussion or purpose.",
+    "critical-09",
+    [],
+    [
+      "stipulative"
+    ]
+  ],
+  [
+    "Lateral reading",
+    "Evaluating a source by consulting independent information about it and its claims beyond the source itself.",
+    "critical-10"
+  ],
+  [
+    "Primary source",
+    "An original record, text or report of observations relevant to a particular inquiry.",
+    "critical-10",
+    [],
+    [
+      "primary sources"
+    ]
+  ],
+  [
+    "Secondary source",
+    "A work that interprets, discusses or synthesizes primary materials.",
+    "critical-10",
+    [],
+    [
+      "secondary sources"
+    ]
+  ],
+  [
+    "Steadfastness",
+    "In the epistemology of disagreement, the position that retaining one's confidence can sometimes be warranted despite a peer's dissent.",
+    "critical-11",
+    [],
+    [
+      "steadfast approaches"
+    ]
+  ],
+  [
+    "Practical wisdom",
+    "The capacity to deliberate and judge well about action in concrete circumstances; associated with Aristotle's concept of phronesis.",
+    "critical-12",
+    [],
+    [
+      "phronesis"
+    ]
   ]
 ];
   const criticalThinkingShared = {
@@ -913,6 +1144,43 @@
   ],
   "Reflective equilibrium": [
     "critical-12"
+  ],
+  "Elenchus": [
+    "critical-01"
+  ],
+  "Propositional justification": [
+    "critical-02"
+  ],
+  "Doxastic justification": [
+    "critical-02"
+  ],
+  "Necessary condition": [
+    "critical-04"
+  ],
+  "Sufficient condition": [
+    "critical-04"
+  ],
+  "Modus ponens": [
+    "critical-04"
+  ],
+  "Modus tollens": [
+    "critical-04"
+  ],
+  "Affirming the consequent": [
+    "critical-04",
+    "critical-05"
+  ],
+  "Analogical reasoning": [
+    "critical-04"
+  ],
+  "Likelihood ratio": [
+    "critical-08"
+  ],
+  "Conceptual analysis": [
+    "critical-09"
+  ],
+  "Testimonial injustice": [
+    "critical-10"
   ]
 };
   const lookupTerms = [...terms, ...supplementalTerms, ...criticalThinkingTerms].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
