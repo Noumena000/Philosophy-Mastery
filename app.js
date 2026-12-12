@@ -1110,10 +1110,26 @@
 
   const toggle = document.getElementById("navtoggle");
   const sidebar = document.getElementById("sidebar");
-  function closeContents() {
+  const toolbar = document.querySelector(".toolbar");
+  const mobileContents = window.matchMedia("(max-width: 850px)");
+  function positionContents() {
+    // Match the visible sticky toolbar, including wrapped text and mobile browser chrome.
+    const bottom = Math.max(0, toolbar.getBoundingClientRect().bottom);
+    sidebar.style.setProperty("--contents-top", Math.ceil(bottom + 8) + "px");
+  }
+  function closeContents(restoreFocus = false) {
+    const wasOpen = sidebar.classList.contains("contents-open");
     sidebar.classList.remove("contents-open");
     toggle.setAttribute("aria-expanded", "false");
+    if (wasOpen && restoreFocus && mobileContents.matches) toggle.focus({ preventScroll: true });
   }
+  window.addEventListener("resize", positionContents, { passive: true });
+  window.addEventListener("scroll", () => {
+    if (sidebar.classList.contains("contents-open")) positionContents();
+  }, { passive: true });
+  if ("ResizeObserver" in window) new ResizeObserver(positionContents).observe(toolbar);
+  if (window.visualViewport) window.visualViewport.addEventListener("resize", positionContents, { passive: true });
+  mobileContents.addEventListener("change", () => closeContents());
 
   function refresh() {
     document.getElementById("progress").textContent = lessons.filter(c => state.done[c.id]).length +
@@ -1167,6 +1183,7 @@
   const settingsToggle = document.getElementById("reader-settings-toggle");
   const readerTools = document.querySelector(".reader-tools");
   settingsToggle.addEventListener("click", () => {
+    closeContents();
     const open = readerTools.classList.toggle("reader-tools-open");
     settingsToggle.setAttribute("aria-expanded", String(open));
   });
@@ -1189,8 +1206,35 @@
   preference("readingfont", () => { state.readingFont = state.readingFont === "sans" ? "serif" : "sans"; });
   preference("theme", () => { state.theme = state.theme === "dark" ? "light" : "dark"; });
   toggle.addEventListener("click", () => {
-    const open = sidebar.classList.toggle("contents-open");
-    toggle.setAttribute("aria-expanded", String(open));
+    if (sidebar.classList.contains("contents-open")) {
+      closeContents(true);
+      return;
+    }
+    readerTools.classList.remove("reader-tools-open");
+    settingsToggle.setAttribute("aria-expanded", "false");
+    positionContents();
+    sidebar.classList.add("contents-open");
+    toggle.setAttribute("aria-expanded", "true");
+    // Focus without moving the underlying page. The panel scrolls independently.
+    const first = sidebar.querySelector("a[href], summary");
+    if (first) first.focus({ preventScroll: true });
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && sidebar.classList.contains("contents-open")) {
+      event.preventDefault();
+      closeContents(true);
+    }
+  });
+  document.addEventListener("pointerdown", event => {
+    if (sidebar.classList.contains("contents-open") &&
+        !sidebar.contains(event.target) && !toggle.contains(event.target)) closeContents();
+  });
+  sidebar.addEventListener("click", event => {
+    const link = event.target.closest("a[href]");
+    if (link && sidebar.classList.contains("contents-open")) {
+      // Also close when selecting the already active route (no hashchange fires).
+      closeContents(link.getAttribute("href") === location.hash);
+    }
   });
   document.querySelector(".skip").addEventListener("click", event => {
     event.preventDefault();
