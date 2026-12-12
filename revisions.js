@@ -1811,7 +1811,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Someone believes that a bridge is safe because crossing it would make a journey much shorter. Another believes that it is safe because an inspection has found its structure sound. Both beliefs may turn out to be true. But the convenience of crossing a bridge is not evidence that the bridge will bear one's weight. It is a reason for wanting the bridge to be safe.",
           "An epistemic reason is a consideration that counts in favor of believing a proposition to be true. A practical reason counts in favor of performing an action. These can be related without being identical. If the bridge is safe, that fact can be a reason to cross it; wishing to cross it is not a reason to believe it is safe.",
-          "The distinction helps explain why sincerity is insufficient for justification. W. K. Clifford opens The Ethics of Belief with a shipowner who suppresses doubts about the condition of a vessel. Clifford asks us to consider whether the owner's responsibility for the belief would change if the voyage happened to end safely. The example challenges the tendency to evaluate intellectual conduct solely by its outcome."
+          "The distinction helps explain why sincerity is insufficient for justification. W. K. Clifford opens The Ethics of Belief with a shipowner who suppresses doubts about the condition of a vessel. Clifford asks us to consider whether the owner's responsibility for the belief would change if the voyage happened to end safely. The example challenges the tendency to evaluate intellectual conduct solely by its outcome.",
+          "The bridge example reveals a distinction between the psychological state of being convinced and the normative question of whether conviction is warranted. A belief is true if things are as the belief represents them to be. Justification concerns the grounds for holding it. We may possess one without the other: a person who guesses the correct answer has a true belief, but a lucky guess does not supply the same warrant as a calculation. Conversely, someone who consults a reliable timetable may reasonably expect a train that has just been canceled without notice. The expectation can be justified even though false.",
+          "Clifford's shipowner is an especially useful case because the owner's responsibility does not depend on the outcome of the voyage. In the opening of The Ethics of Belief, the owner quiets his doubts rather than examining the ship adequately. The thought experiment invites us to distinguish an outcome from the quality of the inquiry that preceded it. A safe arrival would not retroactively improve the grounds on which he acted. The lesson is not that responsible inquiry guarantees success; it is that success does not establish responsible inquiry.",
+          "There is a further distinction between having evidence available and believing on the basis of it. Imagine that an investigator possesses a reliable inspection report but believes the bridge safe solely because its designer is a friend. The investigator may have evidence that could justify the belief without actually reasoning from that evidence. Philosophers distinguish propositional justification from doxastic justification to capture this difference. The former concerns whether one has adequate grounds for believing a proposition; the latter concerns whether the belief is held in an appropriate relation to those grounds."
         ]
       ],
       [
@@ -1819,7 +1822,17 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose a person claims that a missing letter was delivered to the wrong address. A delivery photograph showing an unfamiliar entrance provides some evidence for the claim. A neighbor's report that a letter bearing the correct name arrived nearby may provide further support. The evidence matters because these observations are more readily explained if the claim is true than if it is false.",
           "Evidence can also support several competing explanations. An unfamiliar photograph could be an incorrectly attached photograph of a different delivery. The report might concern another letter. We should distinguish the question of whether an observation supports a hypothesis from the question of whether it establishes the hypothesis sufficiently for the conclusion we wish to draw.",
-          "The mere absence of evidence may or may not count against a claim. If a thorough search of an expected location fails to reveal a large object, the failure matters. If nobody has searched the location, the absence of a report tells us much less. What makes missing evidence significant is a reason to expect the evidence would have appeared had the hypothesis been true."
+          "The mere absence of evidence may or may not count against a claim. If a thorough search of an expected location fails to reveal a large object, the failure matters. If nobody has searched the location, the absence of a report tells us much less. What makes missing evidence significant is a reason to expect the evidence would have appeared had the hypothesis been true.",
+          "Evidence need not be conclusive in order to matter. A wet pavement supports the hypothesis that it rained, but may also be explained by a sprinkler. If the pavement is wet on every street in the neighborhood, the rain hypothesis gains relative support. If the sky is clear, that does not necessarily rule out earlier rain. Inquiry becomes more informative as we identify observations that discriminate among alternatives rather than accumulating facts that are equally compatible with all of them.",
+          "Philosophers disagree about the structure of justification. Foundationalists hold that some justified beliefs do not receive their justification by inference from further beliefs; coherentists emphasize relations among beliefs in a system. Reliabilist accounts emphasize the truth-conduciveness of belief-forming processes. These are families of views, not mutually exclusive answers to every question. A coherent story may be fictional, an observation may be misinterpreted, and a reliable process may fail in a particular case. The disagreements remind us that providing a reason and explaining why it is a good reason are distinct philosophical tasks."
+        ]
+      ],
+      [
+        "Truth, justification and the responsibility to inquire",
+        [
+          "A person claims that a manuscript was written by a famous author. What must be established before others should accept the attribution? The burden of proof is not a permanent property of a person or a political position. It depends on what is being asserted, what evidence is already shared, and the standards appropriate to the inquiry. A challenger who asserts a rival authorship also acquires a responsibility to support that claim. One need not prove a rival attribution merely to show that the original evidence is inadequate.",
+          "William James, in The Will to Believe, considers circumstances in which an option may be living, forced and momentous while the evidence cannot decide it in advance. His argument is not a license to believe whatever is comforting. The contrast with Clifford raises a difficult question: are there circumstances in which withholding belief has consequences of its own? Consider whether trust can help make a friendship possible, where evidence of the friend's future conduct is necessarily incomplete. We should distinguish the practical decision to enter the relationship from certainty about the friend's reliability.",
+          "The significance of a decision can affect the level of assurance we seek before acting. A faint indication of a structural defect might justify inspecting a bridge but not declaring it unsafe. This does not mean that the probability of the defect changes with the cost of the inspection. It means that the threshold for a particular action can differ from the threshold for accepting a proposition. The distinction between epistemic and practical reasons helps prevent caution from turning into an unsupported accusation."
         ]
       ],
       [
@@ -1827,6 +1840,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine learning that the delivery photograph was drawn from a malfunctioning archive. This need not show that the letter went to the correct address. It instead undermines the connection between the photograph and the claim. An undercutting defeater attacks the support supplied by a reason. A rebutting defeater supplies evidence against the proposition itself.",
           "This distinction is important because changing one's mind does not always involve accepting the opposite conclusion. Sometimes the rational response is to suspend judgment while investigating further. If a witness proves unreliable, we may lose our reason to accept the witness's report without gaining a reason to believe the report false.",
+          "Return to the delivery example. Suppose the courier provides a new photograph with a timestamp that matches another delivery. The original photograph is now suspect, but we have not established where the letter actually went. An independent record showing that the recipient signed for it would be different: it would supply evidence directly against the claim of misdelivery. These two forms of correction explain why rational revision may involve suspension rather than reversal.",
+          "Consider a second complication. A witness initially appears reliable, but later evidence undermines the allegation that the witness had a poor view. The defeater may itself be defeated. Rational inquiry can therefore involve several layers of revision. We should not keep subtracting confidence simply because objections have been voiced; we must examine whether the objections are themselves well supported. The goal is neither to defend a favored conclusion indefinitely nor to change beliefs whenever challenged. It is to make the extent of our commitment answerable to the quality of the evidence.",
           "The degree of justification appropriate to a conclusion can also depend on how much the conclusion claims. Evidence that one letter was misplaced does not establish that the delivery service is generally unreliable. The stronger generalization requires broader support. The task of critical thinking is partly to match the scope of our conclusions to the scope of our reasons. In the next chapter we examine how those reasons are organized into arguments."
         ]
       ]
@@ -1908,7 +1923,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-02-v3-q3",
-        "section": 2,
+        "section": 3,
         "concept": "Defeaters",
         "question": "A photograph supporting a delivery claim is found to be mislabeled. What kind of defeater is this?",
         "options": [
@@ -1931,7 +1946,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-02-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Scope",
         "question": "One verified delivery error most directly supports which conclusion?",
         "options": [
@@ -1949,6 +1964,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Do not generalize further than the observation warrants.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-02-v4-q5",
+        "section": 0,
+        "concept": "Truth and justification",
+        "question": "A commuter consults a reliable schedule, unaware that a train has just been canceled. Which judgment is warranted?",
+        "options": [
+          "The belief is true if the schedule is reliable.",
+          "The cancellation makes consulting schedules irrational.",
+          "A false belief can never have reasonable grounds.",
+          "The belief may be justified but false."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Justification and truth are distinct; reasonable evidence can mislead.",
+          "Not quite. Justification and truth are distinct; reasonable evidence can mislead.",
+          "Not quite. Justification and truth are distinct; reasonable evidence can mislead.",
+          "Justification and truth are distinct; reasonable evidence can mislead."
+        ],
+        "hint": "Focus on truth and justification and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v4-q6",
+        "section": 0,
+        "concept": "Doxastic justification",
+        "question": "A researcher owns good evidence but believes a claim solely because a friend endorses it. What is missing?",
+        "options": [
+          "Any evidence in the researcher's possession.",
+          "An appropriate basis for the belief.",
+          "A proposition capable of being true or false.",
+          "An explanation of the friend's endorsement."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Having grounds and actually basing a belief on them are different.",
+          "Having grounds and actually basing a belief on them are different.",
+          "Not quite. Having grounds and actually basing a belief on them are different.",
+          "Not quite. Having grounds and actually basing a belief on them are different."
+        ],
+        "hint": "Focus on doxastic justification and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v4-q7",
+        "section": 1,
+        "concept": "Discriminating evidence",
+        "question": "Two hypotheses predict the same observation. Which additional evidence would help choose between them?",
+        "options": [
+          "Another observation equally expected under either hypothesis.",
+          "An outcome predicted mainly by one hypothesis.",
+          "A more eloquent description of both hypotheses.",
+          "A survey of which hypothesis is more familiar."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Differential predictions help distinguish rival hypotheses.",
+          "Differential predictions help distinguish rival hypotheses.",
+          "Not quite. Differential predictions help distinguish rival hypotheses.",
+          "Not quite. Differential predictions help distinguish rival hypotheses."
+        ],
+        "hint": "Focus on discriminating evidence and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v4-q8",
+        "section": 1,
+        "concept": "Coherence",
+        "question": "A consistent fictional account explains every event in a novel. What does this illustrate?",
+        "options": [
+          "Coherence makes justification impossible.",
+          "Fictional claims cannot form a coherent system.",
+          "Consistent explanations always describe actual events.",
+          "Coherence alone need not establish truth."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Internal consistency is not sufficient for correspondence with reality.",
+          "Not quite. Internal consistency is not sufficient for correspondence with reality.",
+          "Not quite. Internal consistency is not sufficient for correspondence with reality.",
+          "Internal consistency is not sufficient for correspondence with reality."
+        ],
+        "hint": "Focus on coherence and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v4-q9",
+        "section": 2,
+        "concept": "Burden of proof",
+        "question": "A historian doubts an attribution because the document lacks provenance. What must the historian establish to challenge it?",
+        "options": [
+          "That the existing grounds are inadequate.",
+          "The identity of a different author beyond doubt.",
+          "That every other attribution has been ruled out.",
+          "That the original claimant deliberately misled readers."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A challenge to warrant need not prove a competing attribution.",
+          "Not quite. A challenge to warrant need not prove a competing attribution.",
+          "Not quite. A challenge to warrant need not prove a competing attribution.",
+          "Not quite. A challenge to warrant need not prove a competing attribution."
+        ],
+        "hint": "Focus on burden of proof and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v4-q10",
+        "section": 2,
+        "concept": "Belief and action",
+        "question": "A small chance of a leak warrants inspecting a pipe. What follows about the leak?",
+        "options": [
+          "The leak is more likely because inspection is inexpensive.",
+          "The decision to inspect establishes that a leak exists.",
+          "Inspection need not imply it is probable.",
+          "A low probability can never justify preventive action."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. The action threshold depends on stakes as well as likelihood.",
+          "Not quite. The action threshold depends on stakes as well as likelihood.",
+          "The action threshold depends on stakes as well as likelihood.",
+          "Not quite. The action threshold depends on stakes as well as likelihood."
+        ],
+        "hint": "Focus on belief and action and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-02-v4-q11",
+        "section": 3,
+        "concept": "Undercutting",
+        "question": "A photograph offered as evidence is found to be attached to the wrong file. What has changed?",
+        "options": [
+          "The opposite of the original claim has been proved.",
+          "The photographer has necessarily acted dishonestly.",
+          "Its evidential connection has been undermined.",
+          "All independent evidence for the claim is now invalid."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. The defect attacks the support rather than directly establishing falsity.",
+          "Not quite. The defect attacks the support rather than directly establishing falsity.",
+          "The defect attacks the support rather than directly establishing falsity.",
+          "Not quite. The defect attacks the support rather than directly establishing falsity."
+        ],
+        "hint": "Focus on undercutting and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-02-v4-q12",
+        "section": 3,
+        "concept": "Defeating a defeater",
+        "question": "A witness is dismissed for poor visibility, but a recording establishes an unobstructed view. What is the recording's role?",
+        "options": [
+          "It undermines the objection to the testimony.",
+          "It proves every detail in the witness's account.",
+          "It eliminates the need to examine any rival evidence.",
+          "It shows that testimony is always more reliable than recordings."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Evidence can remove a specific defeater without making the original claim infallible.",
+          "Not quite. Evidence can remove a specific defeater without making the original claim infallible.",
+          "Not quite. Evidence can remove a specific defeater without making the original claim infallible.",
+          "Not quite. Evidence can remove a specific defeater without making the original claim infallible."
+        ],
+        "hint": "Focus on defeating a defeater and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -2141,7 +2340,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-03",
@@ -2156,7 +2355,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine reading the statement that public libraries should remain open in the evening. It may be a reasonable proposal, but by itself it is an assertion rather than an argument. If the writer adds that evening access allows people who work during the day to use resources they could not otherwise access, we begin to see a reason for the proposal.",
           "An argument is a set of claims offered in support of a conclusion. The claims doing the supporting are premises. An argument need not be hostile or elaborate. A quiet conversation about what to do on a rainy afternoon can contain several arguments. Nor does an argument become good merely because it contains premises and a conclusion. The premises may be untrue, irrelevant or insufficient.",
-          "There is an important difference between giving reasons to believe that an event occurred and explaining why it occurred. A witness's report may be a reason to believe a window broke. The collision of a branch with the glass may explain why it broke. The same facts may play both roles in different contexts, so the distinction concerns the purpose of the reasoning."
+          "There is an important difference between giving reasons to believe that an event occurred and explaining why it occurred. A witness's report may be a reason to believe a window broke. The collision of a branch with the glass may explain why it broke. The same facts may play both roles in different contexts, so the distinction concerns the purpose of the reasoning.",
+          "Ordinary language rarely presents reasoning in the form found in a logic textbook. Conclusions may occur at the beginning, in the middle or at the end of a paragraph. Words such as therefore and because can help, but they are not infallible guides: because may introduce an explanation rather than evidence for a claim. The first question is what the author wants the reader to accept. Only then can we identify the considerations offered in support.",
+          "Suppose a council member says that the town should repair its footpaths before constructing a new monument. Several paths are inaccessible to residents with limited mobility, she adds, and the monument has no pressing public function. These claims are not merely a list of facts. They are directed toward a conclusion about priorities. A reconstruction would put the proposed priority last and identify the access problem and the nonurgent character of the monument as reasons. It would also ask whether there is an implicit principle about using scarce public funds to address serious barriers before optional improvements.",
+          "We should distinguish the conclusion from the topic. Public spending is the topic of the preceding discussion; the conclusion is a particular claim about the order in which projects should be undertaken. A response that lists benefits of public spending generally may miss the point entirely. Accurate identification of the conclusion is a philosophical skill because it determines which objections are relevant."
         ]
       ],
       [
@@ -2164,7 +2366,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Return to the library proposal. The premise about evening access does not deductively establish that libraries should stay open. It leaves out a normative assumption connecting access to an obligation. Perhaps public institutions should provide equitable access when they can do so at reasonable cost. This is a more informative principle than the unexplained movement from a factual observation to a policy.",
           "An enthymeme is an argument with a component left implicit in ordinary presentation. Aristotle's treatment of rhetorical argument provides a historical point of departure, though modern uses of the term often emphasize unstated premises. Making an assumption explicit does not establish its truth. It makes the claim available for examination.",
-          "Several different assumptions could support a proposed conclusion. One person may value equal opportunity; another may emphasize aggregate benefits. If we insert whichever assumption we happen to endorse, we risk turning another person's argument into our own. Interpretive charity requires a plausible, fair reconstruction constrained by the text and the circumstances."
+          "Several different assumptions could support a proposed conclusion. One person may value equal opportunity; another may emphasize aggregate benefits. If we insert whichever assumption we happen to endorse, we risk turning another person's argument into our own. Interpretive charity requires a plausible, fair reconstruction constrained by the text and the circumstances.",
+          "An unstated premise can reveal why a seemingly persuasive argument is incomplete. Consider the claim that a product is popular, therefore it is well designed. A hidden assumption might be that popularity reliably tracks quality in the relevant market. Once that assumption is visible, we can ask whether advertising, price or lack of alternatives might also explain sales. The criticism concerns an inferential connection, not necessarily the truth of the stated premise.",
+          "However, making an argument deductively valid by inserting a sufficiently strong conditional does not automatically make it a good argument. We could add the premise that if the product is popular, it must be well designed. That would make the conclusion follow, but the new premise simply concentrates the original difficulty in one sentence. A useful reconstruction makes the grounds of the inference clearer rather than shielding them from criticism.",
+          "Normative arguments require particular care. The fact that a policy saves money does not by itself establish that it ought to be adopted. A further premise is required about the significance of saving money in the circumstances, including possible competing obligations. We need not resolve every debate about the relation between facts and values to notice that an evaluative conclusion often depends on evaluative commitments. Naming the commitment allows disagreement about it to become explicit."
+        ]
+      ],
+      [
+        "Reconstructing an argument charitably",
+        [
+          "Interpretive charity is sometimes described as reconstructing the strongest version of an argument. There is a danger in the formulation. If a reader silently replaces a weak argument with a sophisticated argument the author would reject, the result is no longer an interpretation of the original reasoning. Charity is constrained by fidelity. We should distinguish what the author says, what the context reasonably suggests and what we ourselves might add to improve the case.",
+          "Imagine someone argues against a new assessment because it is difficult for students with limited internet access. A critic replies that rigorous assessments are necessary. The reply attacks a position the speaker may not hold: the objection concerns unequal access, not rigor as such. A charitable reconstruction might state that assessments should measure the intended competence rather than irrelevant differences in access. We can then ask whether the proposed assessment actually creates that problem. The exchange becomes more informative because the disagreement is located accurately.",
+          "A useful distinction is between criticizing an argument internally and externally. An internal criticism reveals a tension among commitments the author accepts. An external criticism challenges the premises or standards from a standpoint the author need not share. Neither is automatically superior. If two people disagree about the value of equality itself, showing that one person's proposal fails to promote equality will matter only if that value plays a role in the reasoning under examination."
         ]
       ],
       [
@@ -2172,6 +2385,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose the librarian presents two reasons for evening hours: people who work during the day need access, and the building is already staffed for unrelated purposes. These reasons might work together, since the low additional cost strengthens the case for making services available. Alternatively, the writer might present two independent grounds for a more modest conclusion. Understanding the structure requires asking what each reason is supposed to establish.",
           "A linked argument uses premises together in support of a conclusion. In a convergent argument, distinct lines of reasoning provide independent support. The distinction matters when we criticize an argument. Refuting one of two independent reasons does not establish that the conclusion is false, and it may not remove the other reason.",
+          "Arguments also occur in chains. The council might reason that inaccessible paths prevent residents from reaching important services; this establishes an intermediate conclusion about barriers to access; that intermediate conclusion then supports the final claim about spending priorities. An intermediate conclusion is both the result of earlier reasoning and a premise in later reasoning. A criticism of the first inference can weaken the whole chain even if the second inference is otherwise reasonable.",
+          "A practical reconstruction can be done without drawing a complicated diagram. Write the conclusion in one sentence, identify the supporting claims, and mark which claims must work together. Then ask three questions: are the premises acceptable, are they relevant, and is their combined support sufficient for the conclusion? This familiar distinction is not a mechanical test for truth. It is a way of locating the work still to be done. If a premise is inaccurate, factual investigation is needed; if the inference is weak, the structure needs attention; if a value premise is disputed, philosophical argument may be required.",
           "The purpose of reconstruction is not to force every conversation into a rigid formal structure. It is to reveal what must be defended. When a conclusion appears persuasive, we can ask which propositions provide support, whether they require additional assumptions, and what would remain if one assumption turned out to be mistaken. The next chapter considers the different kinds of support arguments can provide."
         ]
       ]
@@ -2253,7 +2468,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-03-v3-q3",
-        "section": 2,
+        "section": 3,
         "concept": "Independent support",
         "question": "Two independent arguments support a proposal. One is refuted. What follows?",
         "options": [
@@ -2294,6 +2509,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Distinguish a better argument from an accurate reconstruction.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-03-v4-q5",
+        "section": 0,
+        "concept": "Conclusion and topic",
+        "question": "A paragraph discusses public transport and argues that buses should run later. What is its main conclusion?",
+        "options": [
+          "Public transport is the paragraph's subject.",
+          "Buses should run later.",
+          "Transport involves publicly funded services.",
+          "Some readers already use buses in the evening."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. A conclusion is the claim being supported, not merely the topic.",
+          "A conclusion is the claim being supported, not merely the topic.",
+          "Not quite. A conclusion is the claim being supported, not merely the topic.",
+          "Not quite. A conclusion is the claim being supported, not merely the topic."
+        ],
+        "hint": "Focus on conclusion and topic and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v4-q6",
+        "section": 0,
+        "concept": "Argument versus explanation",
+        "question": "Everyone accepts that a door jammed. Which statement explains the event?",
+        "options": [
+          "A witness confirms that the door jammed.",
+          "Humidity caused the wood to swell.",
+          "The repair request reports the jam.",
+          "Two observers agree about the time it jammed."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. An explanation gives an account of why an accepted event occurred.",
+          "An explanation gives an account of why an accepted event occurred.",
+          "Not quite. An explanation gives an account of why an accepted event occurred.",
+          "Not quite. An explanation gives an account of why an accepted event occurred."
+        ],
+        "hint": "Focus on argument versus explanation and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v4-q7",
+        "section": 1,
+        "concept": "Implicit premise",
+        "question": "A shop is crowded, so its products must be excellent. Which assumption bridges the inference?",
+        "options": [
+          "Customers can enter the shop during business hours.",
+          "The shop sells products to members of the public.",
+          "Some excellent products are sold in quiet shops.",
+          "Crowds reliably indicate product quality."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. The missing assumption connects popularity with quality.",
+          "Not quite. The missing assumption connects popularity with quality.",
+          "Not quite. The missing assumption connects popularity with quality.",
+          "The missing assumption connects popularity with quality."
+        ],
+        "hint": "Focus on implicit premise and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v4-q8",
+        "section": 1,
+        "concept": "Normative premise",
+        "question": "A policy reduces costs, so the institution ought to adopt it. Which issue remains?",
+        "options": [
+          "Whether savings justify adoption in context.",
+          "Whether the author has expressed a conclusion.",
+          "Whether institutions can calculate their spending.",
+          "Whether the argument contains any descriptive claim."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The factual saving requires an evaluative bridge to the recommendation.",
+          "Not quite. The factual saving requires an evaluative bridge to the recommendation.",
+          "Not quite. The factual saving requires an evaluative bridge to the recommendation.",
+          "Not quite. The factual saving requires an evaluative bridge to the recommendation."
+        ],
+        "hint": "Focus on normative premise and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v4-q9",
+        "section": 2,
+        "concept": "Charity",
+        "question": "A critic strengthens an author's argument using a premise the author explicitly rejects. What is the concern?",
+        "options": [
+          "The argument has become too easy to criticize.",
+          "The critic must accept every original premise.",
+          "The reconstruction has lost fidelity.",
+          "Charity forbids identifying any unstated assumptions."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Interpretation should remain constrained by the author's commitments.",
+          "Not quite. Interpretation should remain constrained by the author's commitments.",
+          "Interpretation should remain constrained by the author's commitments.",
+          "Not quite. Interpretation should remain constrained by the author's commitments."
+        ],
+        "hint": "Focus on charity and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v4-q10",
+        "section": 2,
+        "concept": "Internal criticism",
+        "question": "Which objection is internal to a position that promises equal access?",
+        "options": [
+          "The critic values profit more than access.",
+          "The policy has an unpopular supporter.",
+          "Its own policy excludes comparable applicants.",
+          "Another institution has a different mission statement."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. The objection uses the position's own commitment.",
+          "Not quite. The objection uses the position's own commitment.",
+          "The objection uses the position's own commitment.",
+          "Not quite. The objection uses the position's own commitment."
+        ],
+        "hint": "Focus on internal criticism and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-03-v4-q11",
+        "section": 3,
+        "concept": "Linked reasons",
+        "question": "An argument requires both that a route is accessible and that it is affordable. How do these premises function?",
+        "options": [
+          "They supply linked support.",
+          "They are independent sufficient arguments for the conclusion.",
+          "They are competing conclusions about unrelated matters.",
+          "They form a causal explanation rather than an argument."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The premises work together rather than supplying separate sufficient support.",
+          "Not quite. The premises work together rather than supplying separate sufficient support.",
+          "Not quite. The premises work together rather than supplying separate sufficient support.",
+          "Not quite. The premises work together rather than supplying separate sufficient support."
+        ],
+        "hint": "Focus on linked reasons and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-03-v4-q12",
+        "section": 3,
+        "concept": "Intermediate conclusion",
+        "question": "A report establishes that a path is inaccessible, then uses that result to argue for repairs. What role does inaccessibility play?",
+        "options": [
+          "An unrelated background fact with no inferential role.",
+          "A final recommendation about how to allocate money.",
+          "A definition that establishes the truth of all other premises.",
+          "Conclusion and premise."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. It is supported by earlier evidence and supports a later claim.",
+          "Not quite. It is supported by earlier evidence and supports a later claim.",
+          "Not quite. It is supported by earlier evidence and supports a later claim.",
+          "It is supported by earlier evidence and supports a later claim."
+        ],
+        "hint": "Focus on intermediate conclusion and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -2486,7 +2885,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-04",
@@ -2501,7 +2900,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Some arguments make a remarkable promise. If their premises are true, their conclusions cannot be false. Consider the claim that every member of an archive committee has access to a catalogue, together with the claim that Maya is a member. It follows that Maya has access. We do not need to discover anything else about Maya to establish the connection.",
           "Deductive validity concerns that connection rather than the actual truth of the premises. An argument is valid when there is no possible situation in which its premises are all true and its conclusion false. A sound argument is a valid argument with true premises. An argument can be valid while relying upon false assumptions, and a conclusion can be true even when the argument offered for it is invalid.",
-          "Aristotle's investigations of deduction in the Prior Analytics helped make this distinction central to philosophy. In contemporary reasoning we can test it with a countermodel: a situation in which the premises hold while the conclusion fails. Such a situation exposes invalidity, even if the argument's actual conclusion happens to be true."
+          "Aristotle's investigations of deduction in the Prior Analytics helped make this distinction central to philosophy. In contemporary reasoning we can test it with a countermodel: a situation in which the premises hold while the conclusion fails. Such a situation exposes invalidity, even if the argument's actual conclusion happens to be true.",
+          "Validity can be surprising because the test is deliberately indifferent to whether the premises are actually true. Consider the argument that all planets are made of ice, Earth is a planet, therefore Earth is made of ice. The first premise is false, and so is the conclusion, yet the argument is valid. Now consider the claim that all planets orbit stars, Earth orbits a star, therefore Earth is a planet. The conclusion is true, but the stated grounds do not exclude an object that orbits a star without being a planet. Truth and validity must be evaluated separately.",
+          "Conditional reasoning provides a particularly useful illustration. If the library is open, its entrance lights are on. The library is open; therefore the lights are on. This pattern is modus ponens. If the conditional is accepted and the lights are not on, it follows that the library is not open: modus tollens. Both are valid patterns. But seeing the lights on does not establish that the library is open; perhaps maintenance is underway. That mistake is affirming the consequent. Nor does the library's being closed establish that its lights are off: denying the antecedent is invalid for the same reason. The counterexample does the work of criticism without requiring us to memorize a label.",
+          "A condition can be necessary without being sufficient. Being registered may be necessary to enter an examination but insufficient if identification is also required. A condition is sufficient when its satisfaction guarantees the specified outcome. Everyday language frequently obscures the distinction, especially in policy statements. Asking which direction the implication runs can prevent a plausible but invalid inference."
         ]
       ],
       [
@@ -2509,7 +2911,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Most decisions about the world cannot be justified through deduction from established general truths. Suppose every bus you have taken along a particular route has arrived within ten minutes of its announced time. You might reasonably expect the next bus to do the same, although the past observations do not make a late arrival impossible.",
           "Induction extends our judgments beyond the cases observed. Its strength depends partly on the quality, number and representativeness of those observations. Ten journeys on the same quiet morning may provide less useful evidence about an entire route than observations across many different conditions.",
-          "Hume's Enquiry asks what justifies the movement from past experience to expectations about unobserved events. Reasoning from the premise that past regularities will continue raises a question about our grounds for accepting that premise. The problem of induction is not simply the observation that forecasts sometimes fail. It concerns the philosophical justification of the pattern of inference itself. It remains possible to regard inductive reasoning as indispensable and rational without having solved that deeper problem."
+          "Hume's Enquiry asks what justifies the movement from past experience to expectations about unobserved events. Reasoning from the premise that past regularities will continue raises a question about our grounds for accepting that premise. The problem of induction is not simply the observation that forecasts sometimes fail. It concerns the philosophical justification of the pattern of inference itself. It remains possible to regard inductive reasoning as indispensable and rational without having solved that deeper problem.",
+          "An inductive generalization extends from a sample to a broader population. If we ask ten people in the university library whether it should remain open later, a unanimous answer tells us something about those people. It may tell us much less about the whole university. People currently using the library may be more likely to value extended hours than people who never visit it. A large sample gathered in the same biased way does not automatically solve the problem.",
+          "We can also reason by analogy. Two cases share certain features, and we infer that they are alike in a further respect. A city considers extending a service because a neighboring city successfully did so. The analogy depends on relevant similarities: demand, funding, staffing and the definition of success. Mere geographic proximity may matter less than these features. A relevant disanalogy need not destroy the analogy altogether; it may limit the conclusion we can responsibly draw.",
+          "Hume's problem of induction is more fundamental than the question of choosing a representative sample. An appeal to the past success of induction appears to use the very form of inference whose justification is in question. This does not establish that we should cease making predictions. It shows why the philosophical defense of our ordinary expectations is not straightforward. One can accept the practical indispensability of inductive reasoning while recognizing the limits of a proposed justification for it."
+        ]
+      ],
+      [
+        "Conditional reasoning and countermodels",
+        [
+          "It is useful to distinguish the prediction a hypothesis makes from the inference that the hypothesis is true. Suppose a hypothesis about a defective switch predicts that a lamp will fail. The lamp does fail. We have observed something the hypothesis predicts, but other defects could predict the same observation. To conclude that the hypothesis must be true would be to affirm the consequent. Scientific reasoning can nevertheless treat the observation as evidence if it is more expected under that hypothesis than under plausible rivals.",
+          "Now suppose the hypothesis entails that the lamp will work when the switch is replaced, provided the bulb and power supply are functioning. The replacement does not restore the light. The failed prediction challenges the conjunction of the hypothesis and the auxiliary assumptions. It does not logically tell us which member of that conjunction is false. This is one reason the evaluation of theories involves both logic and substantive investigation.",
+          "A countermodel is not necessarily a likely situation. To establish deductive invalidity, it is enough to describe a logically possible case in which the premises are true and the conclusion false. To criticize an inductive inference, by contrast, pointing out a remote possibility is often insufficient. We need to ask whether the possibility has enough evidential weight to weaken the claimed degree of support. The distinction guards against using standards of certainty in contexts where reasonable probability is the appropriate aim."
         ]
       ],
       [
@@ -2517,6 +2930,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine discovering that a previously functioning lamp has stopped working. The bulb may have burned out; the electrical supply may have failed; the switch may be defective. If other lamps in the room remain lit, a general power failure becomes less attractive. If a replacement bulb restores the light, the burnt-out bulb gains support as an explanation.",
           "Abduction, often understood as inference to the best explanation, compares explanations in light of their fit with evidence, scope, simplicity and other considerations. A successful explanation may still be wrong. The best member of a poorly chosen set of alternatives may be inferior to a possibility nobody considered.",
+          "Abductive reasoning is more demanding than choosing the first explanation that fits. A good explanation may account for several observations with few additional assumptions, make successful novel predictions, and cohere with independently established knowledge. These considerations can conflict. A simple explanation may omit an important mechanism; a more elaborate explanation may be justified if it accounts for otherwise puzzling evidence. Simplicity is a defeasible consideration, not an absolute requirement.",
+          "Imagine discovering a puddle beneath a refrigerator. A leaking water line, condensation and a spilled drink could all explain it. Inspecting the connection, observing when the water appears and checking whether the appliance has a water line can discriminate among the alternatives. We use deduction to work out what each explanation predicts, induction to judge how much repeated observations support it, and abduction to compare the resulting accounts. The chapter's three forms of reasoning thus describe complementary roles within an inquiry rather than three isolated procedures.",
           "Deduction, induction and abduction are not rival names for the same intellectual activity. Deduction can establish consequences of a hypothesis, induction can support expectations, and abduction can help select a hypothesis to investigate. In practice the three often cooperate. A scientist may infer a prediction deductively from a proposed explanation, compare it with observations, and then revise the relative support of competing hypotheses. In the following chapter we examine what happens when such patterns of reasoning are used poorly."
         ]
       ]
@@ -2633,7 +3048,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-04-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Abduction",
         "question": "Replacing a bulb restores a lamp's operation. What does this establish?",
         "options": [
@@ -2651,6 +3066,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Think about which hypothesis best accounts for the observation.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-04-v4-q5",
+        "section": 0,
+        "concept": "Validity",
+        "question": "All birds are mammals; robins are birds; therefore robins are mammals. How should the inference be classified?",
+        "options": [
+          "Invalid because its first premise is false.",
+          "Valid but unsound.",
+          "Sound because the conclusion follows deductively.",
+          "Inductive because it concerns empirical organisms."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Validity concerns consequence; soundness additionally requires true premises.",
+          "Validity concerns consequence; soundness additionally requires true premises.",
+          "Not quite. Validity concerns consequence; soundness additionally requires true premises.",
+          "Not quite. Validity concerns consequence; soundness additionally requires true premises."
+        ],
+        "hint": "Focus on validity and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v4-q6",
+        "section": 0,
+        "concept": "Modus tollens",
+        "question": "If a device has power, its indicator is lit. The indicator is not lit. Assuming the conditional, what follows?",
+        "options": [
+          "The indicator is defective regardless of the conditional.",
+          "The device has power but is not functioning correctly.",
+          "Nothing about power follows from the unlit indicator.",
+          "The device has no power."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. A true conditional and denial of its consequent entail denial of its antecedent.",
+          "Not quite. A true conditional and denial of its consequent entail denial of its antecedent.",
+          "Not quite. A true conditional and denial of its consequent entail denial of its antecedent.",
+          "A true conditional and denial of its consequent entail denial of its antecedent."
+        ],
+        "hint": "Focus on modus tollens and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v4-q7",
+        "section": 1,
+        "concept": "Sampling",
+        "question": "A university surveys only library visitors about extending library hours. What threatens the generalization?",
+        "options": [
+          "Selection of a nonrepresentative sample.",
+          "A lack of any observations about library use.",
+          "A contradiction between the answers and the question.",
+          "An invalid deductive inference from universal premises."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The sample may systematically differ from the wider population.",
+          "Not quite. The sample may systematically differ from the wider population.",
+          "Not quite. The sample may systematically differ from the wider population.",
+          "Not quite. The sample may systematically differ from the wider population."
+        ],
+        "hint": "Focus on sampling and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v4-q8",
+        "section": 1,
+        "concept": "Analogy",
+        "question": "A policy worked in a city with ample funding. What most weakens the analogy to a city with limited resources?",
+        "options": [
+          "Both places are administered by local government.",
+          "The policy is discussed using similar terminology.",
+          "Funding affects implementation.",
+          "Residents in both places are aware of the proposal."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. A disanalogy matters when it bears on the predicted outcome.",
+          "Not quite. A disanalogy matters when it bears on the predicted outcome.",
+          "A disanalogy matters when it bears on the predicted outcome.",
+          "Not quite. A disanalogy matters when it bears on the predicted outcome."
+        ],
+        "hint": "Focus on analogy and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v4-q9",
+        "section": 2,
+        "concept": "Affirming the consequent",
+        "question": "If a pipe leaks, the floor gets wet. The floor is wet. What is the logical difficulty in concluding that the pipe leaks?",
+        "options": [
+          "The conclusion contradicts the stated conditional.",
+          "A wet floor is never evidence of a leak.",
+          "Other causes could wet the floor.",
+          "Conditional reasoning cannot support a factual judgment."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. The consequent may be true even when the antecedent is false.",
+          "Not quite. The consequent may be true even when the antecedent is false.",
+          "The consequent may be true even when the antecedent is false.",
+          "Not quite. The consequent may be true even when the antecedent is false."
+        ],
+        "hint": "Focus on affirming the consequent and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v4-q10",
+        "section": 2,
+        "concept": "Auxiliary assumptions",
+        "question": "A prediction follows from a theory together with a measurement assumption. The prediction fails. What follows deductively?",
+        "options": [
+          "At least one assumption is false.",
+          "The theory alone must be abandoned immediately.",
+          "The measurement assumption must be the sole error.",
+          "Every observation supporting the theory is now false."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The conjunction is challenged, but the failing component is not identified.",
+          "Not quite. The conjunction is challenged, but the failing component is not identified.",
+          "Not quite. The conjunction is challenged, but the failing component is not identified.",
+          "Not quite. The conjunction is challenged, but the failing component is not identified."
+        ],
+        "hint": "Focus on auxiliary assumptions and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-04-v4-q11",
+        "section": 3,
+        "concept": "Abduction",
+        "question": "Three explanations fit an observation. What is the most useful next step?",
+        "options": [
+          "Choose the explanation that was proposed first.",
+          "Accept all three as equally established.",
+          "Reject each because none is deductively certain.",
+          "Seek evidence that separates their predictions."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Discriminating evidence improves comparison of explanatory rivals.",
+          "Not quite. Discriminating evidence improves comparison of explanatory rivals.",
+          "Not quite. Discriminating evidence improves comparison of explanatory rivals.",
+          "Discriminating evidence improves comparison of explanatory rivals."
+        ],
+        "hint": "Focus on abduction and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-04-v4-q12",
+        "section": 3,
+        "concept": "Standards of inference",
+        "question": "A critic describes a possible but extremely unlikely exception to a strong statistical generalization. What follows?",
+        "options": [
+          "The generalization is deductively valid after all.",
+          "Inductive support may still remain strong.",
+          "The exception proves the sample was fabricated.",
+          "Every inference involving uncertainty is thereby defeated."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. A mere possible exception establishes lack of entailment, not necessarily weak inductive support.",
+          "A mere possible exception establishes lack of entailment, not necessarily weak inductive support.",
+          "Not quite. A mere possible exception establishes lack of entailment, not necessarily weak inductive support.",
+          "Not quite. A mere possible exception establishes lack of entailment, not necessarily weak inductive support."
+        ],
+        "hint": "Focus on standards of inference and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -2843,7 +3442,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-05",
