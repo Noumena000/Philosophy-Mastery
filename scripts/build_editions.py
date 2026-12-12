@@ -40,7 +40,7 @@ def browser_executable():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output_dir", type=Path)
-    parser.add_argument("ids", nargs="*", help="Volume/chapter IDs. Defaults to the seven volumes.")
+    parser.add_argument("ids", nargs="*", help="Volume/chapter IDs. Defaults to all volumes in the curriculum.")
     args = parser.parse_args()
     pandoc = shutil.which("pandoc")
     if not pandoc:
