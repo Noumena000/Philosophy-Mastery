@@ -5645,7 +5645,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine asking a colleague whether a candidate is well qualified for a position. The colleague replies that the candidate is always punctual. The statement may be true, yet it communicates something beyond its literal content. In context we may infer that the colleague has little else favorable to say.",
           "H. P. Grice's account of conversational implicature helps explain this phenomenon. Speakers ordinarily rely on shared expectations about relevance and informativeness. A listener can draw inferences from the fact that a speaker chose one statement rather than another. Such an inference can be reasonable without being logically entailed by the words spoken.",
-          "The distinction matters in critical inquiry because our reaction to a statement may concern an implication rather than an assertion. We should ask what the speaker actually committed to, which further message was reasonably conveyed, and whether the context supports that interpretation. These questions are different, especially when an apparent accusation is later denied on the ground that it was never literally stated."
+          "The distinction matters in critical inquiry because our reaction to a statement may concern an implication rather than an assertion. We should ask what the speaker actually committed to, which further message was reasonably conveyed, and whether the context supports that interpretation. These questions are different, especially when an apparent accusation is later denied on the ground that it was never literally stated.",
+          "The distinction between what is said and what is conveyed becomes especially important when we interpret a disputed statement. Suppose a report says that an instructor has completed some of the required training. Readers may infer that the instructor has not completed all of it. Yet the ordinary use of some does not logically exclude all. The inference depends on an expectation that the author would have mentioned completion if it were relevant and known. Further information can cancel the implication: the instructor completed some of the training in September, and in fact completed all of it by October.",
+          "Grice's account of conversation helps explain why communication can be efficient without making every relevant claim explicit. Speakers generally expect listeners to infer connections and recognize context. But implicatures are defeasible. A listener should distinguish an interpretation that the context reasonably supports from one that merely fits the listener's suspicions. A speaker's denial of a literal accusation may not settle whether an accusation was conveyed; equally, the listener's feeling of having been accused does not establish that the speaker intended such a message.",
+          "A presupposition is a further feature worth distinguishing from an assertion. A question asking when a committee stopped ignoring a problem treats the earlier neglect as already established. The appropriate response may be to challenge the assumption rather than supply the requested date. This is the difficulty with a loaded question. It presents a disputed proposition as background that the respondent seems to accept merely by answering. In philosophical dialogue, bringing such assumptions into view can be more productive than arguing over the answers."
         ]
       ],
       [
@@ -5653,7 +5656,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose two descriptions of a hypothetical procedure say that 90 of 100 participants succeed and that 10 of 100 do not succeed. Assuming the same definition of success and a complete set of outcomes, the descriptions convey equivalent numerical information. Yet emphasizing success and emphasizing failure may direct attention toward different aspects of the decision.",
           "Framing refers to presenting a matter in a way that makes certain features salient. Some framing is unavoidable. A responsible presentation of risk may need to make both favorable and unfavorable outcomes visible, especially when one description would systematically obscure a relevant consideration.",
-          "Ambiguity is different. A word or expression may have more than one meaning. If an argument relies on moving between meanings without justification, it equivocates. The term freedom might refer to absence of coercion in one premise and to possession of the resources needed to act in another. Both are philosophically interesting conceptions, but an argument cannot simply slide between them as if they were identical."
+          "Ambiguity is different. A word or expression may have more than one meaning. If an argument relies on moving between meanings without justification, it equivocates. The term freedom might refer to absence of coercion in one premise and to possession of the resources needed to act in another. Both are philosophically interesting conceptions, but an argument cannot simply slide between them as if they were identical.",
+          "Consider the difference between ambiguity and vagueness. A word is ambiguous when it has distinguishable meanings; it is vague when there are borderline cases of its application. A person can be clearly tall or clearly not tall, while the boundary between the two descriptions remains uncertain. This is not necessarily a failure of ordinary language. Many useful concepts do not require exact boundaries for every purpose.",
+          "The sorites paradox illustrates the difficulty. Removing one grain from a large heap of sand does not appear to turn it into a nonheap. If we apply that judgment repeatedly, we seem forced to conclude that a single grain is a heap. Philosophers disagree about how to resolve the problem. Some theories posit sharp but unknowable boundaries, while others revise how we understand truth or the application of vague predicates. For critical thinking, the example reveals why apparently reasonable judgments about individual cases may generate an unexpected consequence when combined.",
+          "An operational definition specifies how a concept will be identified or measured for a particular investigation. A researcher might measure academic achievement using examination scores. The measure can be useful without exhausting the meaning of achievement. If a reader interprets a finding about scores as a finding about every dimension of education, the conclusion has changed its scope. The distinction between a concept and its operational measure is central to evaluating institutional claims."
+        ]
+      ],
+      [
+        "The philosophical work of defining our terms",
+        [
+          "Conceptual analysis examines the meaning, application and relationships of our concepts. In Plato's Euthyphro, the discussion of piety repeatedly returns to the question of what makes a proposed definition adequate. Giving an example of a pious action does not yet explain what all pious actions have in common. A list of instances may guide inquiry, but a philosophical account ordinarily seeks a more general understanding.",
+          "Consider the concept of knowledge. The proposal that knowledge is simply true belief faces the problem of lucky guesses. The proposal that knowledge is justified true belief faces the further challenge associated with Gettier cases, in which a person appears to have justified true belief but reaches the truth through an epistemically significant coincidence. A counterexample reveals pressure on a definition. It does not automatically establish a replacement.",
+          "Definitions can be descriptive, aiming to explain established usage, or stipulative, assigning a meaning for a particular discussion. A stipulation can make a technical conversation more precise, but it does not by itself settle a substantive philosophical dispute. Defining fairness as whatever maximizes total benefit would not establish that this is the morally correct conception of fairness. The definition may simply build one contested view into the terminology."
         ]
       ],
       [
@@ -5661,6 +5675,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Aristotle's Rhetoric recognizes that persuasion can depend upon reasoning, the character conveyed by a speaker and the emotional orientation of an audience. It would be a mistake to treat every emotional appeal as a logical fallacy. The suffering of a person may be directly relevant to a moral decision. A vivid account can make an overlooked feature of a situation intelligible.",
           "An emotional appeal becomes problematic when the response it elicits is treated as sufficient evidence for a claim it does not support. Anger at an outcome is not by itself proof that a particular person caused it. Compassion for an individual is a reason to take that individual's interests seriously, but may not establish that every proposed response is effective or just.",
+          "Aristotle's distinction among logos, ethos and pathos offers a way to examine persuasion without assuming that good argument must be devoid of emotion or character. The reliability of a speaker can be relevant when we depend on testimony. Emotional understanding can help us recognize harms that a numerical description leaves obscure. The danger is not persuasion as such but the substitution of these considerations for the particular evidence a conclusion requires.",
+          "A euphemism can obscure consequences by replacing a direct description with a more comfortable one. Conversely, an inflammatory expression can encourage condemnation before a relevant distinction is understood. Neither the mildness nor the severity of a description establishes its accuracy. A useful discipline is to restate a claim in less evaluatively charged language and then ask what the available reasons actually support. This need not eliminate moral judgment; it can make the grounds of that judgment clearer.",
+          "The ability to read charitably and precisely is therefore also an ethical responsibility. We should not attribute a stronger claim to another person simply because it is easier to refute. Nor should we conceal the practical implication of our own words behind a narrow literal reading. Philosophical clarity is a shared achievement, requiring attention both to the content of an argument and to the conditions under which it is communicated.",
           "Clear philosophical writing therefore does not require eliminating all persuasive language. It requires making the relation between the language and the reasons visible. We may choose a memorable example because it illuminates a principle, while remaining prepared to consider whether the principle also applies to less vivid cases. The next chapter extends this discipline to the evaluation of testimony and expertise."
         ]
       ]
@@ -5769,7 +5786,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-09-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Rhetoric",
         "question": "A description of suffering is used in a moral argument. When is it relevant?",
         "options": [
@@ -5787,6 +5804,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Consider whether the emotion directs attention to a relevant fact.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-09-v4-q5",
+        "section": 0,
+        "concept": "Implicature",
+        "question": "A report says that a student completed some assignments. What does the wording alone establish about completing all of them?",
+        "options": [
+          "It does not logically exclude completion of all.",
+          "It entails that exactly one assignment remains unfinished.",
+          "It establishes that the student failed the overall course.",
+          "It proves that the writer intended to criticize the student."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A conversational implication is distinguishable from a logical entailment.",
+          "Not quite. A conversational implication is distinguishable from a logical entailment.",
+          "Not quite. A conversational implication is distinguishable from a logical entailment.",
+          "Not quite. A conversational implication is distinguishable from a logical entailment."
+        ],
+        "hint": "Focus on implicature and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v4-q6",
+        "section": 0,
+        "concept": "Presupposition",
+        "question": "A question asks when a supervisor stopped concealing errors. What should a respondent examine first?",
+        "options": [
+          "Whether the supervisor can supply a precise date.",
+          "Whether the person asking prefers an oral response.",
+          "Whether the supervisor has held the position for long.",
+          "Whether concealment has been established."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. The question treats an unestablished allegation as background.",
+          "Not quite. The question treats an unestablished allegation as background.",
+          "Not quite. The question treats an unestablished allegation as background.",
+          "The question treats an unestablished allegation as background."
+        ],
+        "hint": "Focus on presupposition and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v4-q7",
+        "section": 1,
+        "concept": "Vagueness",
+        "question": "A term has clear examples and borderline cases but no obvious cutoff. What is the central feature?",
+        "options": [
+          "Equivocation between unrelated dictionary meanings.",
+          "Vagueness.",
+          "Deductive inconsistency in every use of the term.",
+          "An empirical correlation between competing classifications."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Borderline application is characteristic of vagueness.",
+          "Borderline application is characteristic of vagueness.",
+          "Not quite. Borderline application is characteristic of vagueness.",
+          "Not quite. Borderline application is characteristic of vagueness."
+        ],
+        "hint": "Focus on vagueness and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v4-q8",
+        "section": 1,
+        "concept": "Operationalization",
+        "question": "A study measures learning with one short recall test. Which conclusion needs further support?",
+        "options": [
+          "Students received scores on the recall test.",
+          "The test measures learning in all relevant respects.",
+          "The study operationalized achievement using recall.",
+          "The researchers selected a particular measure."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. A measure may represent only part of the underlying concept.",
+          "A measure may represent only part of the underlying concept.",
+          "Not quite. A measure may represent only part of the underlying concept.",
+          "Not quite. A measure may represent only part of the underlying concept."
+        ],
+        "hint": "Focus on operationalization and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v4-q9",
+        "section": 2,
+        "concept": "Conceptual analysis",
+        "question": "A person correctly guesses a fact. Why is this a challenge to defining knowledge as true belief?",
+        "options": [
+          "The person necessarily holds a contradictory belief.",
+          "Every true belief must be supported by deductive proof.",
+          "The example proves that knowledge cannot be defined.",
+          "Truth may occur without knowledge."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. A lucky true belief is a plausible counterexample to the proposed definition.",
+          "Not quite. A lucky true belief is a plausible counterexample to the proposed definition.",
+          "Not quite. A lucky true belief is a plausible counterexample to the proposed definition.",
+          "A lucky true belief is a plausible counterexample to the proposed definition."
+        ],
+        "hint": "Focus on conceptual analysis and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v4-q10",
+        "section": 2,
+        "concept": "Stipulation",
+        "question": "An author defines justice as maximizing total benefit. What does the definition alone establish?",
+        "options": [
+          "How the author proposes to use the term.",
+          "That maximizing benefit is morally obligatory.",
+          "That competing conceptions of justice are self-contradictory.",
+          "That all ordinary uses of justice have identical meanings."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A stipulated usage does not establish a contested normative principle.",
+          "Not quite. A stipulated usage does not establish a contested normative principle.",
+          "Not quite. A stipulated usage does not establish a contested normative principle.",
+          "Not quite. A stipulated usage does not establish a contested normative principle."
+        ],
+        "hint": "Focus on stipulation and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-09-v4-q11",
+        "section": 3,
+        "concept": "Emotional appeal",
+        "question": "A vivid description reveals suffering that a policy assessment omitted. When is the appeal relevant?",
+        "options": [
+          "Only when the audience experiences no emotional response.",
+          "Whenever a narrative is more memorable than statistical data.",
+          "When suffering bears on the decision.",
+          "When the narrative establishes every claim about the policy's effects."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Emotion can direct attention to morally relevant evidence without replacing inference.",
+          "Not quite. Emotion can direct attention to morally relevant evidence without replacing inference.",
+          "Emotion can direct attention to morally relevant evidence without replacing inference.",
+          "Not quite. Emotion can direct attention to morally relevant evidence without replacing inference."
+        ],
+        "hint": "Focus on emotional appeal and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-09-v4-q12",
+        "section": 3,
+        "concept": "Framing",
+        "question": "A report calls a reduction in services an efficiency improvement. What is the most useful critical response?",
+        "options": [
+          "Reject the report solely because it uses favorable language.",
+          "Accept the description because efficiency is desirable.",
+          "Identify the actual changes and evaluate them.",
+          "Conclude that the service reduction must be economically harmful."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. A frame should be checked against the substantive facts and values.",
+          "Not quite. A frame should be checked against the substantive facts and values.",
+          "A frame should be checked against the substantive facts and values.",
+          "Not quite. A frame should be checked against the substantive facts and values."
+        ],
+        "hint": "Focus on framing and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -5979,7 +6180,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-10",
@@ -5994,7 +6195,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "A traveler asks a resident where the railway station is. The resident has made the journey many times and explains the route accurately. The traveler need not investigate the entire town independently before acquiring knowledge through the resident's testimony.",
           "Testimony is a central source of knowledge. The philosophical question is not simply whether we should trust people, but what makes reliance on a report justified. A speaker may possess firsthand access, specialized competence or reliable records. The recipient may have reasons to trust the speaker and may lack reasons to doubt this particular report.",
-          "Expertise is domain-specific. An accomplished astronomer may deserve special trust concerning stellar evolution while having no particular authority concerning a disputed legal rule. Conversely, a person without academic qualifications may be the best witness to an event they observed. Credentials, access and the claim's subject matter should be examined together."
+          "Expertise is domain-specific. An accomplished astronomer may deserve special trust concerning stellar evolution while having no particular authority concerning a disputed legal rule. Conversely, a person without academic qualifications may be the best witness to an event they observed. Credentials, access and the claim's subject matter should be examined together.",
+          "A surprising amount of ordinary knowledge is acquired through testimony. Philosophers disagree about whether testimony is justified only when the recipient has independent reasons to regard the speaker as reliable, or whether accepting testimony is sometimes a basic entitlement in the absence of defeaters. Reductionist approaches emphasize the evidence that supports trust; nonreductionist approaches resist requiring a separate inductive argument for every ordinary exchange. The disagreement matters because complete verification of every report would make social knowledge nearly impossible, while indiscriminate acceptance would expose us to serious error.",
+          "The traveler asking for directions can reasonably accept an ordinary answer without conducting an extensive background investigation. But a surprising claim about a historical event may demand more substantial corroboration. The standards should be sensitive to both the nature of the claim and the quality of the source. When consequences are significant, the practical cost of checking may also matter. Intellectual autonomy consists partly in judging when reliance is appropriate rather than regarding every act of trust as surrender.",
+          "Hume's discussion of testimony in section X of the Enquiry draws attention to the relation between reports and experience. A report should be assessed alongside the plausibility of the reported event and the circumstances under which the testimony was produced. One need not accept every conclusion of Hume's discussion of miracles to recognize the wider lesson: the mere existence of a report does not determine the strength of the evidence it provides."
         ]
       ],
       [
@@ -6002,7 +6206,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose three articles report the same surprising result. At first this appears to provide three sources of confirmation. On closer inspection, all three refer to one earlier article that itself quotes an anonymous claim. The apparent agreement is not equivalent to three independent investigations.",
           "Source independence matters because shared errors can produce agreement. A consensus formed through independent investigations, different methods and scrutiny of competing explanations has a different evidential significance from repetition of the same assertion. We should not infer, however, that agreement is worthless whenever sources share some information. A source may independently evaluate a shared dataset or check a claim by a different method.",
-          "Misinformation is inaccurate or misleading information; disinformation ordinarily involves deliberate deception. The distinction concerns the intent behind the transmission, not simply whether the content is false. Establishing that an assertion is mistaken does not necessarily establish that its author intended to mislead."
+          "Misinformation is inaccurate or misleading information; disinformation ordinarily involves deliberate deception. The distinction concerns the intent behind the transmission, not simply whether the content is false. Establishing that an assertion is mistaken does not necessarily establish that its author intended to mislead.",
+          "Expert consensus is not simply a vote among people with prestigious qualifications. The significance of agreement depends on the domain, the methods of inquiry and the extent to which relevant objections have been considered. A scientific consensus can be strong even when individual researchers disagree about details. Conversely, several experts can agree because they depend upon the same untested assumption. We should neither count every contrary statement as equally authoritative nor treat consensus as an infallible substitute for evidence.",
+          "Distinguish a primary source, such as a study reporting original observations, from a secondary source interpreting or synthesizing those observations. Primary sources are not inherently more reliable for every purpose. A systematic synthesis may provide a better basis for a broad conclusion than one individual study. But when checking whether a report accurately represents a particular finding, returning to the original publication can reveal qualifications that disappeared in later accounts.",
+          "Imagine a headline announcing that a new instructional method doubles student success. The original study may define success as completing a particular short exercise. It may concern a small group of volunteers rather than all students. A reader who checks only whether the article quotes a real study has not yet checked whether its conclusion faithfully represents that study. Provenance and inferential scope are different dimensions of source evaluation."
+        ]
+      ],
+      [
+        "Tracing a claim to its source",
+        [
+          "A useful technique for evaluating unfamiliar sources is lateral reading. Rather than remaining on a website and relying exclusively on its own claims about its reliability, consult independent accounts of who operates it, what its methods are and how its claims have been evaluated. The purpose is to investigate the source's relation to the wider information environment. A polished presentation and an impressive list of credentials can be reproduced without establishing credibility.",
+          "The same technique applies to a striking photograph or short video. Establishing that the material is authentic is distinct from establishing that its caption is accurate. A genuine photograph can be taken from an unrelated event or cropped to obscure relevant context. A clip may accurately depict part of a discussion while leaving out qualifications that change its significance. Checking the date, original context and completeness of the material can be as important as determining whether it has been digitally altered.",
+          "When evaluating a research claim, identify the exact proposition first. Locate the underlying source, inspect the relevant passage and determine whether the cited evidence warrants that proposition. Then examine independent evidence or criticism. This sequence is not necessary for every trivial assertion, but it is especially valuable when a claim will influence a decision, a publication or another person's reputation. It prevents the existence of a citation from being mistaken for the adequacy of a citation."
         ]
       ],
       [
@@ -6010,6 +6225,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine receiving a fluent explanation that includes several scholarly references. The prose is convincing, and the references appear precise. But a citation can have the form of a legitimate scholarly reference while referring to a publication that does not exist. Even a genuine publication may not support the claim attached to it.",
           "The relevant inquiry concerns provenance: where the claim came from, what evidence it rests upon and whether the source actually supports the proposition at issue. Checking a reference includes locating the work and examining its relation to the specific claim. A second generated answer repeating the same reference may supply little independent evidence.",
+          "Generated text introduces a particularly clear version of the distinction between fluency and warrant. A language model can produce a plausible explanation even when its citations are inaccurate. Its output may help identify questions, organize material or suggest possible sources, but the appearance of an answer does not establish that the underlying information has been checked. A responsible reader should distinguish a generated suggestion from independently verified evidence.",
+          "This standard also applies to the present textbook. A development draft can be useful while containing claims or references that require further review. A disclosure of AI assistance is not proof of unreliability, just as a disclosure of human authorship is not proof of reliability. What matters is the editorial process, the accessibility of the evidence and the ability to identify and correct errors. Critical thinking requires applying the same standards to resources we appreciate as to resources we distrust.",
+          "Fricker's account of testimonial injustice adds a moral dimension to source evaluation. Credibility can be unfairly reduced by prejudice against a speaker's social identity. Correcting such injustice does not require accepting every claim without scrutiny. It requires distinguishing relevant evidence about a speaker's access or reliability from assumptions that unfairly discount the person's capacity to know. The challenge is to cultivate warranted trust rather than either credulity or indiscriminate suspicion.",
           "A person's ability to recognize reliable testimony should also be distinguished from their willingness to hear it. Miranda Fricker's discussion of epistemic injustice raises the concern that prejudice can lead people to assign unfairly low credibility to speakers. Sound evaluation requires attention both to grounds for trust and to whether the standards are applied consistently. In the next chapter we consider what rational inquiry requires when apparently reasonable people disagree."
         ]
       ]
@@ -6118,7 +6336,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-10-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Citations",
         "question": "A generated explanation cites an apparently scholarly article. What is the strongest next check?",
         "options": [
@@ -6136,6 +6354,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Distinguish citation format from genuine support.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-10-v4-q5",
+        "section": 0,
+        "concept": "Testimonial justification",
+        "question": "Which consideration distinguishes ordinary justified trust from indiscriminate acceptance?",
+        "options": [
+          "The requirement to reproduce all expert investigations.",
+          "A policy of accepting testimony from familiar people alone.",
+          "The absence of any dependence on other people's knowledge.",
+          "Sensitivity to relevant defeaters."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Justified reliance remains responsive to evidence that could undermine it.",
+          "Not quite. Justified reliance remains responsive to evidence that could undermine it.",
+          "Not quite. Justified reliance remains responsive to evidence that could undermine it.",
+          "Justified reliance remains responsive to evidence that could undermine it."
+        ],
+        "hint": "Focus on testimonial justification and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v4-q6",
+        "section": 0,
+        "concept": "Scope of trust",
+        "question": "A specialist reports on a subject outside their field. What is most relevant?",
+        "options": [
+          "The total number of qualifications they possess.",
+          "Their grounds in that domain.",
+          "Their professional success in an unrelated specialty.",
+          "Whether their presentation sounds technically sophisticated."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Expertise is specific to the question being evaluated.",
+          "Expertise is specific to the question being evaluated.",
+          "Not quite. Expertise is specific to the question being evaluated.",
+          "Not quite. Expertise is specific to the question being evaluated."
+        ],
+        "hint": "Focus on scope of trust and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v4-q7",
+        "section": 1,
+        "concept": "Primary and secondary evidence",
+        "question": "A reader wants to know whether a news report accurately describes one study's results. What should be checked?",
+        "options": [
+          "The number of websites repeating the headline.",
+          "The original study's findings.",
+          "The popularity of the newspaper's science section.",
+          "The professional background of unrelated commentators."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. The original finding permits comparison with the later interpretation.",
+          "The original finding permits comparison with the later interpretation.",
+          "Not quite. The original finding permits comparison with the later interpretation.",
+          "Not quite. The original finding permits comparison with the later interpretation."
+        ],
+        "hint": "Focus on primary and secondary evidence and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v4-q8",
+        "section": 1,
+        "concept": "Consensus",
+        "question": "Several reports agree because all reproduce one untested assertion. What limitation follows?",
+        "options": [
+          "The original assertion must be demonstrably false.",
+          "Every report was produced with deliberate deceptive intent.",
+          "Agreement cannot ever supply evidential support.",
+          "Corroboration is not independent."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Dependence means repetition does not provide several independent observations.",
+          "Not quite. Dependence means repetition does not provide several independent observations.",
+          "Not quite. Dependence means repetition does not provide several independent observations.",
+          "Dependence means repetition does not provide several independent observations."
+        ],
+        "hint": "Focus on consensus and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v4-q9",
+        "section": 2,
+        "concept": "Lateral reading",
+        "question": "An unfamiliar organization makes a surprising claim. Which step exemplifies lateral reading?",
+        "options": [
+          "Check independent accounts of the organization.",
+          "Read its promotional descriptions repeatedly and in detail.",
+          "Rank the claim according to the website's visual design.",
+          "Accept the claim if the website contains numerous internal links."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Independent investigation helps evaluate the source's wider credibility.",
+          "Not quite. Independent investigation helps evaluate the source's wider credibility.",
+          "Not quite. Independent investigation helps evaluate the source's wider credibility.",
+          "Not quite. Independent investigation helps evaluate the source's wider credibility."
+        ],
+        "hint": "Focus on lateral reading and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v4-q10",
+        "section": 2,
+        "concept": "Context",
+        "question": "A real video is captioned as footage of a recent incident. Which issue remains open?",
+        "options": [
+          "Whether a genuine video contains visual information.",
+          "Whether viewers can recognize that the video is authentic.",
+          "Whether the caption identifies the correct event.",
+          "Whether recording devices can produce images of real events."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Authenticity of the material does not establish accuracy of its context.",
+          "Not quite. Authenticity of the material does not establish accuracy of its context.",
+          "Authenticity of the material does not establish accuracy of its context.",
+          "Not quite. Authenticity of the material does not establish accuracy of its context."
+        ],
+        "hint": "Focus on context and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-10-v4-q11",
+        "section": 3,
+        "concept": "Generated citations",
+        "question": "An AI answer cites a real article, but its summary goes beyond the article's findings. What is the defect?",
+        "options": [
+          "The article ceases to be authentic because AI cited it.",
+          "The existence of a citation proves the answer is reliable.",
+          "The citation does not support the claim.",
+          "All claims generated by language models are necessarily false."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Source existence and claim-level support are distinct.",
+          "Not quite. Source existence and claim-level support are distinct.",
+          "Source existence and claim-level support are distinct.",
+          "Not quite. Source existence and claim-level support are distinct."
+        ],
+        "hint": "Focus on generated citations and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-10-v4-q12",
+        "section": 3,
+        "concept": "Testimonial injustice",
+        "question": "A witness is discounted because of a stereotype unrelated to their opportunity to observe. What is the concern?",
+        "options": [
+          "An unfair credibility deficit.",
+          "A necessary application of reasonable source verification.",
+          "An inability to distinguish eyewitness reports from arguments.",
+          "A demonstration that the witness's report is entirely accurate."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Prejudicial credibility assessment can be unjust without settling the report's truth.",
+          "Not quite. Prejudicial credibility assessment can be unjust without settling the report's truth.",
+          "Not quite. Prejudicial credibility assessment can be unjust without settling the report's truth.",
+          "Not quite. Prejudicial credibility assessment can be unjust without settling the report's truth."
+        ],
+        "hint": "Focus on testimonial injustice and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -6328,7 +6730,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-11",
@@ -6343,7 +6745,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Suppose you and a colleague independently calculate the same bill and arrive at different totals. You have good reason to regard each other as competent, and neither of you initially detects a mistake. Learning of the disagreement changes the situation. You still possess your original calculation, but you now have reason to question whether you have evaluated it correctly.",
           "Philosophers sometimes distinguish first-order evidence, which bears directly on a proposition, from higher-order evidence, which bears on our handling of that evidence. The colleague's disagreement may be higher-order evidence that your calculation deserves another look, even before you know which step went wrong.",
-          "The force of this consideration depends on the circumstances. If the colleague has used a different bill, the apparent disagreement may concern a different question. If one person has clear evidence that the other lacks, equal confidence need not be appropriate. The mere fact that two people disagree tells us very little without understanding their access to evidence and relevant abilities."
+          "The force of this consideration depends on the circumstances. If the colleague has used a different bill, the apparent disagreement may concern a different question. If one person has clear evidence that the other lacks, equal confidence need not be appropriate. The mere fact that two people disagree tells us very little without understanding their access to evidence and relevant abilities.",
+          "The idea of higher-order evidence becomes clearer if we distinguish the evidence a person possesses from evidence about the quality of their response to it. Suppose two accountants inspect the same records independently and arrive at different totals. Each has evidence about the total, but each also learns that someone comparably competent reached a contrary result. That fact provides a reason to consider the possibility of a mistake in the original calculation. It need not reveal which result is correct.",
+          "The example depends on the independence of their assessments. If the second accountant merely repeats the first person's calculation with a typographical change, the disagreement has a different significance. If one accountant has access to a missing receipt, their evidential situations are unequal. Peerhood concerns the particular question and the relevant conditions, rather than a general judgment of the worth or intelligence of the people involved.",
+          "Disagreement can itself be misleading evidence when the circumstances explaining it are poorly understood. Imagine that an experienced navigator disagrees with a visitor about a local route. The visitor has reason to attend to that judgment, although the two are not peers on the issue. Conversely, a person's authority in one field does not confer authority on every disputed proposition. Identifying the relative epistemic positions of participants precedes the question of how far disagreement should affect confidence."
         ]
       ],
       [
@@ -6351,7 +6756,18 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "An epistemic peer is someone who is comparably well positioned with respect to the particular question, given relevant evidence and competence. Philosophers disagree about how far peer disagreement should lead us to reduce confidence. Conciliationist views emphasize the rational importance of another competent person's contrary judgment. More steadfast views allow that one's original reasons can sometimes justify retaining confidence despite disagreement.",
           "Neither approach licenses treating every opposing opinion as equally credible. Nor does the rational value of compromise follow from the fact that there are two sides. If one person concludes that a mathematical sum is ten and another concludes that it is twenty, averaging their conclusions produces no independent reason for believing it is fifteen.",
-          "The productive response is to understand what each person takes the evidence to establish, where their assessments diverge and whether there is an independent way to resolve the disagreement. We may discover a genuine uncertainty, a difference in starting assumptions or a mistake that neither person initially recognized."
+          "The productive response is to understand what each person takes the evidence to establish, where their assessments diverge and whether there is an independent way to resolve the disagreement. We may discover a genuine uncertainty, a difference in starting assumptions or a mistake that neither person initially recognized.",
+          "Conciliationists argue that recognition of an epistemic peer's disagreement can require a significant adjustment of confidence. Some equal-weight approaches emphasize the symmetry of the situation: without independent grounds for favoring one's own reasoning, why should one's judgment carry more weight merely because it is one's own? The difficulty is to explain how much revision is appropriate when disagreements concern complex bodies of evidence rather than a single calculation.",
+          "Steadfast approaches emphasize that the original reasons may themselves justify retaining a judgment. A person should not automatically abandon a carefully demonstrated conclusion whenever another capable thinker dissents. The challenge for such views is to distinguish legitimate reliance on one's reasoning from a self-serving assumption of superiority. Both families of views confront the tension between giving appropriate weight to first-order evidence and recognizing the fallibility of one's assessment of it.",
+          "Neither approach implies that truth is whatever people agree upon. An arithmetic sum does not become a matter of preference because competent people disagree. Nor does an ethical disagreement establish that no moral judgment can be justified. The presence of disagreement creates a further epistemological question about how we should respond; it does not by itself resolve the first-order question."
+        ]
+      ],
+      [
+        "Disagreement about facts, standards and values",
+        [
+          "Many persistent disagreements become clearer when we separate their components. Consider two people debating whether a town should close a public facility. They may disagree about the amount of money the closure would save, about whether alternative facilities are accessible, or about whether saving money justifies reducing access. The first is largely a factual issue, the second may involve empirical and causal considerations, and the third involves normative commitments. Evidence that resolves one component may leave the others unsettled.",
+          "Conceptual disagreement is another possibility. Two people may use the word freedom differently, one emphasizing absence of interference and the other emphasizing effective opportunities to act. Clarifying their meanings does not necessarily eliminate the disagreement. They may still differ over which conception ought to guide policy. But it prevents the conversation from moving between meanings without noticing the change.",
+          "Sometimes participants disagree about standards of evidence themselves. One person accepts an observational study as sufficient for a modest causal claim; another demands a controlled experiment. Their disagreement may concern what risks of error are acceptable in the circumstances. Rather than treating every evidential threshold as arbitrary, we can ask why a particular standard is appropriate given the claim, available methods and consequences of error. This makes the disagreement more precise without pretending that one procedure can settle every inquiry."
         ]
       ],
       [
@@ -6359,6 +6775,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "In chapter II of On Liberty, John Stuart Mill argues that freedom of discussion matters not only because suppressed opinions may be true, but because even a true opinion may be held without adequate understanding of its grounds. Encountering a serious objection can deepen our understanding of a belief we ultimately retain.",
           "This is a demanding conception of intellectual humility. It asks us to distinguish acknowledging a possible defect from conceding that a conclusion is false. A person can defend a claim vigorously while remaining open to a well-supported objection. Indeed, the willingness to make one's reasons explicit is part of what distinguishes a defensible conviction from a merely inherited one.",
+          "Mill's defense of discussion is particularly demanding when the opposing argument is unfamiliar or uncomfortable. To understand an objection is not to endorse it. A person may reconstruct an argument accurately, acknowledge its strongest consideration and ultimately reject its conclusion. Indeed, a response is more informative when it can explain why an attractive consideration does not carry the weight its defender assigns to it.",
+          "Intellectual charity should not require us to overlook harmful conduct or devote unlimited attention to insincere objections. A discussion can cease to be worthwhile when participants refuse to acknowledge established evidence or continually change the issue. Ending that discussion does not establish that one's own conclusion is true. It can be a reasonable allocation of limited attention. The epistemic value of openness does not require a perpetual obligation to debate.",
+          "A more useful ideal is accountable conviction. We should be able to explain why we hold a judgment, identify its limits and describe what would justify revising it. Where another person's objection reveals an actual weakness, revision is an intellectual achievement rather than a defeat. Where an objection fails, understanding its failure can deepen the grounds of a belief we retain. This is the philosophical value of disagreement that Mill's discussion helps illuminate.",
           "There are practical limits. Not every conversation is conducted in good faith, and no person can investigate every alternative. The question is how to allocate attention in a way proportionate to the significance of the issue and the evidential strength of the objection. The value of disagreement is not that every disagreement must continue indefinitely. It is that other minds can reveal limits in our understanding that we could not easily discover alone."
         ]
       ]
@@ -6467,7 +6886,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-11-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Mill",
         "question": "Why might confronting objections matter even if one's belief is true?",
         "options": [
@@ -6485,6 +6904,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Distinguish holding a true opinion from understanding its reasons.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-11-v4-q5",
+        "section": 0,
+        "concept": "Higher-order evidence",
+        "question": "Two competent readers independently interpret a calculation differently. What does the disagreement immediately support?",
+        "options": [
+          "Averaging their answers to obtain the correct result.",
+          "Rechecking their reasoning.",
+          "Concluding that both calculations contain the same error.",
+          "Rejecting the records as incapable of supporting any conclusion."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Disagreement is evidence about possible error in evaluation.",
+          "Disagreement is evidence about possible error in evaluation.",
+          "Not quite. Disagreement is evidence about possible error in evaluation.",
+          "Not quite. Disagreement is evidence about possible error in evaluation."
+        ],
+        "hint": "Focus on higher-order evidence and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v4-q6",
+        "section": 0,
+        "concept": "Peerhood",
+        "question": "Two experts disagree, but one has a decisive record unavailable to the other. What is weakened?",
+        "options": [
+          "The possibility that either person has relevant competence.",
+          "The assumption of evidential symmetry.",
+          "The claim that the record contains information about the issue.",
+          "The requirement that both people explain their conclusions."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Unequal access can undermine the assumption that the participants are peers on this question.",
+          "Unequal access can undermine the assumption that the participants are peers on this question.",
+          "Not quite. Unequal access can undermine the assumption that the participants are peers on this question.",
+          "Not quite. Unequal access can undermine the assumption that the participants are peers on this question."
+        ],
+        "hint": "Focus on peerhood and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v4-q7",
+        "section": 1,
+        "concept": "Conciliationism",
+        "question": "Which concern motivates an equal-weight approach to peer disagreement?",
+        "options": [
+          "Treating every opinion as equally credible in all subjects.",
+          "Replacing evidence with the numerical majority's judgment.",
+          "Assuming that every disagreement has a correct midpoint.",
+          "Avoiding arbitrary preference for one's own judgment."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Recognized symmetry can give reason to adjust confidence.",
+          "Not quite. Recognized symmetry can give reason to adjust confidence.",
+          "Not quite. Recognized symmetry can give reason to adjust confidence.",
+          "Recognized symmetry can give reason to adjust confidence."
+        ],
+        "hint": "Focus on conciliationism and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v4-q8",
+        "section": 1,
+        "concept": "Steadfastness",
+        "question": "What challenge does a steadfast view face?",
+        "options": [
+          "Distinguishing warranted confidence from favoritism.",
+          "Proving that disagreement never supplies higher-order evidence.",
+          "Showing that independent evidence cannot support any judgment.",
+          "Demonstrating that equally competent people cannot disagree."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Retaining confidence requires a defensible account of why one's grounds remain adequate.",
+          "Not quite. Retaining confidence requires a defensible account of why one's grounds remain adequate.",
+          "Not quite. Retaining confidence requires a defensible account of why one's grounds remain adequate.",
+          "Not quite. Retaining confidence requires a defensible account of why one's grounds remain adequate."
+        ],
+        "hint": "Focus on steadfastness and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v4-q9",
+        "section": 2,
+        "concept": "Normative disagreement",
+        "question": "Two officials agree a closure saves money but disagree over whether it is justified. What remains disputed?",
+        "options": [
+          "The amount of money saved, which both officials accept.",
+          "The existence of the facility mentioned in the proposal.",
+          "The value of savings relative to competing concerns.",
+          "The arithmetic method used to calculate the savings."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Agreement on facts does not settle competing normative priorities.",
+          "Not quite. Agreement on facts does not settle competing normative priorities.",
+          "Agreement on facts does not settle competing normative priorities.",
+          "Not quite. Agreement on facts does not settle competing normative priorities."
+        ],
+        "hint": "Focus on normative disagreement and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v4-q10",
+        "section": 2,
+        "concept": "Conceptual disagreement",
+        "question": "Two participants clarify that they use freedom in different senses. What may remain?",
+        "options": [
+          "A demonstration that one participant never understood language.",
+          "A requirement to abandon every earlier claim about freedom.",
+          "A dispute about which conception should guide policy.",
+          "An assurance that their practical recommendations now coincide."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Semantic clarification can reveal rather than eliminate substantive disagreement.",
+          "Not quite. Semantic clarification can reveal rather than eliminate substantive disagreement.",
+          "Semantic clarification can reveal rather than eliminate substantive disagreement.",
+          "Not quite. Semantic clarification can reveal rather than eliminate substantive disagreement."
+        ],
+        "hint": "Focus on conceptual disagreement and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-11-v4-q11",
+        "section": 3,
+        "concept": "Mill and discussion",
+        "question": "A serious objection is understood and successfully answered. How can this benefit a true belief?",
+        "options": [
+          "It deepens understanding of its grounds.",
+          "It makes the belief true for the first time.",
+          "It shows that no future objection can be relevant.",
+          "It establishes that the objector lacked intellectual competence."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Understanding why an objection fails can improve one's grasp of a belief.",
+          "Not quite. Understanding why an objection fails can improve one's grasp of a belief.",
+          "Not quite. Understanding why an objection fails can improve one's grasp of a belief.",
+          "Not quite. Understanding why an objection fails can improve one's grasp of a belief."
+        ],
+        "hint": "Focus on mill and discussion and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-11-v4-q12",
+        "section": 3,
+        "concept": "Limits of dialogue",
+        "question": "A discussion repeatedly shifts away from the original question. What does ending it establish?",
+        "options": [
+          "That one's own position is thereby proved correct.",
+          "That the other participant has no worthwhile beliefs.",
+          "That future evidence cannot warrant revisiting the question.",
+          "Nothing decisive about the disputed claim."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Ending an unproductive exchange is distinct from resolving its proposition.",
+          "Not quite. Ending an unproductive exchange is distinct from resolving its proposition.",
+          "Not quite. Ending an unproductive exchange is distinct from resolving its proposition.",
+          "Ending an unproductive exchange is distinct from resolving its proposition."
+        ],
+        "hint": "Focus on limits of dialogue and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -6677,7 +7280,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-12",
@@ -6692,7 +7295,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         [
           "Imagine that a city is considering a new policy intended to improve access to public services. A report predicts substantial benefits. Another report raises concerns about unintended burdens. Residents disagree about which consequences matter most. The decision involves several kinds of question at once.",
           "There is a descriptive question about what the current conditions are. There is a causal question about what the proposed change would do. There is an epistemological question about the quality of the evidence. And there is a normative question about which benefits and burdens should matter in the decision. A persuasive argument that answers one of these questions may leave the others untouched.",
-          "This is why philosophical reasoning is valuable outside the classroom. We often encounter disagreements in which people appear to be arguing about a single proposition while actually addressing different questions. Identifying the question precisely can change the quality of the conversation before anyone changes their conclusion."
+          "This is why philosophical reasoning is valuable outside the classroom. We often encounter disagreements in which people appear to be arguing about a single proposition while actually addressing different questions. Identifying the question precisely can change the quality of the conversation before anyone changes their conclusion.",
+          "Philosophical reasoning becomes particularly valuable when a decision contains several questions that cannot be answered by a single kind of expertise. Suppose a city considers whether to introduce a new transport service. Engineers may estimate technical feasibility, economists may estimate costs, and residents may describe needs that existing measures overlook. None of these contributions alone establishes what the city ought to do. The decision requires an account of which considerations matter and how they should be weighed.",
+          "A practical judgment should distinguish ends from means. Improving access is an end; introducing a particular service is a proposed means. If the proposal is criticized, it does not follow that the critic opposes improved access. Alternative methods may serve the same purpose more effectively or more fairly. This distinction can prevent a disagreement about implementation from becoming an unnecessary disagreement about values.",
+          "We should also distinguish a forecast from a decision rule. A forecast may estimate how many residents would use a service. A decision rule determines whether that projected use justifies the cost, given the availability of alternatives and competing obligations. Two people can accept the same forecast while reasonably disputing the decision rule. Identifying the normative premise makes the dispute available for philosophical examination rather than concealing it behind competing numerical claims."
         ]
       ],
       [
@@ -6701,7 +7307,19 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "Consider a hypothetical public library evaluating an automated tool that predicts which patrons might benefit from additional assistance. One argument in favor of the tool appeals to accurate predictions. A critic points out that the predictions may systematically miss people whose difficulties are poorly represented in the available records.",
           "The first task is evidential. We would want to know what the prediction measures, how accuracy was evaluated, whether the test population resembles the intended users and which errors occur. The next task is causal: does introducing the tool actually improve access, or does it merely change who receives attention? An accurate prediction of an existing pattern is not necessarily an intervention that improves that pattern.",
           "Finally there is an ethical question. Even if the system increases total benefit, it may distribute errors in ways that raise concerns about fairness or dignity. A claim that accuracy alone settles the decision would require a normative premise establishing that nothing else matters. Someone who rejects that premise need not deny the accuracy data.",
-          "A defensible decision might be to conduct a limited, reversible trial under clear safeguards and evaluate whether access improves without imposing unjust burdens. This is one possible response to the stipulated uncertainty, not a recommendation for every real institution. The suitability of such a trial depends on the seriousness of possible harms, the availability of alternatives and the ability to detect and correct errors."
+          "A defensible decision might be to conduct a limited, reversible trial under clear safeguards and evaluate whether access improves without imposing unjust burdens. This is one possible response to the stipulated uncertainty, not a recommendation for every real institution. The suitability of such a trial depends on the seriousness of possible harms, the availability of alternatives and the ability to detect and correct errors.",
+          "Return to the hypothetical library's automated assistance tool. Suppose its designers report that it correctly identifies 90 percent of patrons who were previously recorded as needing help. Before treating this as evidence that the tool will improve access, we must ask how the earlier need was identified. Patrons who never obtained assistance may be absent from the records. The target variable might therefore represent recorded requests rather than actual unmet need. This is an issue of measurement, not necessarily a defect in the mathematical prediction.",
+          "Consider also two possible errors. The system might offer extra help to someone who does not need it, or fail to offer help to someone who does. The significance of these errors depends on the proposed intervention. A polite optional offer of assistance has different consequences from a decision that denies someone access to a service. An aggregate accuracy figure cannot establish the ethical acceptability of either design without an account of the errors and their effects.",
+          "A defensible evaluation would compare the proposed tool with realistic alternatives, including a change in staffing or a simpler voluntary assistance procedure. It would also ask whether affected patrons can decline unwanted assistance or correct mistaken records. The point is not to assume that automation is good or bad. It is to reconstruct the causal and normative arguments for using it and identify which claims still require evidence. A carefully designed trial may provide information, but a trial is itself an intervention whose risks and safeguards require justification."
+        ]
+      ],
+      [
+        "A second case: evidence, responsibility and public judgment",
+        [
+          "Imagine an educational institution announces that a new assessment system detects unauthorized assistance with 95 percent accuracy. A report cites this figure as grounds for automatically penalizing students identified by the system. There are several separate inferences here. The first concerns what the reported accuracy measures. Was the system tested on representative submissions? Does the figure refer to overall classification accuracy, sensitivity, or the probability that a flagged submission actually involved unauthorized assistance?",
+          "The second inference concerns the individual case. Even if the system performs well on a relevant population, it can misclassify particular submissions. The base rate of unauthorized assistance, the false-positive rate and independent evidence about the particular work all matter. A prediction should not be transformed into a finding of misconduct simply because the prediction is expressed numerically. This is a practical application of the distinction between conditional probabilities developed in Chapter 8.",
+          "The third inference is normative. What standard should be required before imposing a serious penalty? The relevant considerations may include fairness, consistency, opportunities to respond and the cost of erroneous accusations. A lower threshold might be appropriate for initiating a confidential review than for reaching a final adverse determination. This difference need not express contradictory beliefs about the probability of misconduct. It reflects the different consequences and purposes of the two decisions.",
+          "A critic of automatic penalties need not deny the potential usefulness of the assessment tool. Equally, a defender of using the tool need not endorse every possible use of its outputs. The strongest discussion identifies the precise decision, the evidence bearing on it and the standards appropriate to the stakes. The example is hypothetical, not a judgment about a particular institution or system."
         ]
       ],
       [
@@ -6710,6 +7328,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "The pattern of reasoning we have developed through this volume is not a formula that can guarantee a correct answer. It is a collection of connected intellectual practices. We distinguish a belief from its grounds, reconstruct reasons into arguments, identify the strength of the inference, evaluate the sources and ask whether the conclusion survives relevant objections.",
           "Sometimes we must act before we can settle the factual questions. The decision to take a precaution does not establish that the feared outcome is probable. The decision to proceed does not establish that no risk exists. Rational action can be proportionate to the evidence and the stakes without requiring a final resolution of every uncertainty.",
           "Rawls' discussion of reflective equilibrium supplies a further philosophical connection. We may revise general principles in light of considered judgments, and revise judgments in light of better principles and relevant background theories. The relationship between the general and the particular is part of the inquiry rather than a mechanical application of rules.",
+          "Rawls's reflective equilibrium describes a movement among considered judgments, principles and, in a wider conception, relevant background theories. Consider our judgments that institutions should treat comparable cases similarly and that serious penalties require adequate evidence. A proposed general principle may initially seem attractive but yield an unacceptable result in a difficult case. We might revise the principle, reconsider the case judgment, or discover that an overlooked factual distinction reconciles them. Neither the particular judgment nor the general principle is automatically immune from revision.",
+          "Reflective equilibrium is not merely the pursuit of consistency. An internally coherent set of commitments can still rest on false assumptions or unfairly narrow experience. Wide reflective equilibrium encourages attention to competing accounts and relevant background knowledge. Its aspiration is a more defensible relationship among judgments and principles, not a guarantee that every inquiry converges on a unique conclusion.",
+          "Practical wisdom adds another dimension. Aristotle's Nicomachean Ethics treats phronesis as concerned with reasoning well about action in particular circumstances. A rule can orient judgment without anticipating every relevant feature of a situation. This does not make judgment arbitrary. It makes the ability to recognize ethically salient circumstances part of rational action. At times the responsible choice is to proceed provisionally, at other times to seek more information, and at still others to reject an option because its risks cannot be adequately justified.",
+          "The enduring lesson of the examined life is not that every ordinary decision demands a philosophical treatise. It is that familiar beliefs and practices should remain open to examination when important questions arise. The critical thinker understands the difference between a reason and a rationalization, an argument and an assertion, a prediction and a causal explanation, and confidence and certainty. Those distinctions are valuable because they enable us to live with convictions that can survive criticism without becoming immune to it.",
           "The value of critical thinking is ultimately not confined to recognizing defective arguments. It is the ability to develop judgments for which we can offer reasons, understand the limits of those reasons and recognize what would warrant changing our minds. This returns us to the Socratic concern for the examined life. Philosophy begins in the discovery that familiar things deserve examination. Critical thinking is one way of sustaining that examination in the world we inhabit."
         ]
       ]
@@ -6818,7 +7440,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       },
       {
         "id": "critical-12-v3-q4",
-        "section": 2,
+        "section": 3,
         "concept": "Action under uncertainty",
         "question": "A limited reversible trial is chosen because evidence is promising but incomplete. What does the choice establish?",
         "options": [
@@ -6836,6 +7458,190 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         ],
         "hint": "Separate the justification of an action from knowledge of its outcome.",
         "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-12-v4-q5",
+        "section": 0,
+        "concept": "Ends and means",
+        "question": "A critic rejects one transport proposal but endorses improved access. What distinction matters?",
+        "options": [
+          "A prediction versus an observed numerical count.",
+          "An end versus a proposed means.",
+          "A valid inference versus a deductive countermodel.",
+          "A disagreement about wording versus a factual contradiction."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Rejecting one means does not establish opposition to its goal.",
+          "Rejecting one means does not establish opposition to its goal.",
+          "Not quite. Rejecting one means does not establish opposition to its goal.",
+          "Not quite. Rejecting one means does not establish opposition to its goal."
+        ],
+        "hint": "Focus on ends and means and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v4-q6",
+        "section": 0,
+        "concept": "Decision rules",
+        "question": "Two officials accept identical usage forecasts but favor different policies. What could explain this?",
+        "options": [
+          "An unavoidable disagreement over the numerical forecast.",
+          "A mathematical inconsistency in accepting the same prediction.",
+          "A requirement that both officials value every consequence identically.",
+          "Different judgments about competing priorities."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. A forecast does not determine how consequences ought to be weighed.",
+          "Not quite. A forecast does not determine how consequences ought to be weighed.",
+          "Not quite. A forecast does not determine how consequences ought to be weighed.",
+          "A forecast does not determine how consequences ought to be weighed."
+        ],
+        "hint": "Focus on decision rules and the precise claim being evaluated.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v4-q7",
+        "section": 1,
+        "concept": "Measurement",
+        "question": "A model predicts recorded requests for help. Why may this differ from predicting unmet need?",
+        "options": [
+          "Some needs may never enter the records.",
+          "Recorded requests cannot be represented using numerical data.",
+          "Every person who needs assistance necessarily requests it.",
+          "A model cannot be assessed against an observable target."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The recorded measure may omit important cases of the underlying concept.",
+          "Not quite. The recorded measure may omit important cases of the underlying concept.",
+          "Not quite. The recorded measure may omit important cases of the underlying concept.",
+          "Not quite. The recorded measure may omit important cases of the underlying concept."
+        ],
+        "hint": "Focus on measurement and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v4-q8",
+        "section": 1,
+        "concept": "Error costs",
+        "question": "Two systems have equal accuracy, but one wrongly denies service more often. What follows?",
+        "options": [
+          "Their rates of every kind of error must be identical.",
+          "The second system necessarily has worse overall accuracy.",
+          "Their practical consequences may differ.",
+          "Ethical evaluation is fully determined by the common accuracy figure."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. Aggregate performance can conceal differently distributed harms.",
+          "Not quite. Aggregate performance can conceal differently distributed harms.",
+          "Aggregate performance can conceal differently distributed harms.",
+          "Not quite. Aggregate performance can conceal differently distributed harms."
+        ],
+        "hint": "Focus on error costs and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v4-q9",
+        "section": 2,
+        "concept": "Classification",
+        "question": "A detector flags an assignment. What would strengthen an individual misconduct finding?",
+        "options": [
+          "A repetition of the same flag by an identical process.",
+          "The mere existence of a published aggregate accuracy figure.",
+          "Independent evidence about the particular submission.",
+          "A general statement that unauthorized assistance can occur."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Not quite. An individual inference requires appropriate evidence beyond a bare prediction.",
+          "Not quite. An individual inference requires appropriate evidence beyond a bare prediction.",
+          "An individual inference requires appropriate evidence beyond a bare prediction.",
+          "Not quite. An individual inference requires appropriate evidence beyond a bare prediction."
+        ],
+        "hint": "Focus on classification and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v4-q10",
+        "section": 2,
+        "concept": "Decision thresholds",
+        "question": "Why might evidence justify a review but not a serious penalty?",
+        "options": [
+          "The decisions have different stakes and purposes.",
+          "The underlying probability must change whenever a decision changes.",
+          "Reviewing a case establishes that the suspected conduct occurred.",
+          "A penalty is warranted whenever any uncertainty remains about conduct."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Different actions can appropriately require different levels of assurance.",
+          "Not quite. Different actions can appropriately require different levels of assurance.",
+          "Not quite. Different actions can appropriately require different levels of assurance.",
+          "Not quite. Different actions can appropriately require different levels of assurance."
+        ],
+        "hint": "Focus on decision thresholds and the precise claim being evaluated.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-12-v4-q11",
+        "section": 3,
+        "concept": "Reflective equilibrium",
+        "question": "A general principle conflicts with a considered judgment about a case. What response fits reflective equilibrium?",
+        "options": [
+          "Preserve the principle regardless of all competing evidence.",
+          "Treat each particular judgment as immune from criticism.",
+          "Discard every general principle in favor of spontaneous intuition.",
+          "Examine and potentially revise either commitment."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Not quite. Reflection moves between principles, judgments and relevant background considerations.",
+          "Not quite. Reflection moves between principles, judgments and relevant background considerations.",
+          "Not quite. Reflection moves between principles, judgments and relevant background considerations.",
+          "Reflection moves between principles, judgments and relevant background considerations."
+        ],
+        "hint": "Focus on reflective equilibrium and the precise claim being evaluated.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-12-v4-q12",
+        "section": 3,
+        "concept": "Practical wisdom",
+        "question": "An otherwise useful rule produces a troubling result in an unusual case. What should a responsible reasoner do?",
+        "options": [
+          "Ignore the rule's purpose because the case is unusual.",
+          "Examine the ethically relevant circumstances.",
+          "Apply the rule without considering any possible justification.",
+          "Assume every exception is morally preferable to consistent application."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Not quite. Practical judgment considers the purpose of rules and salient particulars.",
+          "Practical judgment considers the purpose of rules and salient particulars.",
+          "Not quite. Practical judgment considers the purpose of rules and salient particulars.",
+          "Not quite. Practical judgment considers the purpose of rules and salient particulars."
+        ],
+        "hint": "Focus on practical wisdom and the precise claim being evaluated.",
+        "difficulty": "advanced",
         "cumulative": true,
         "cross": true
       }
@@ -7028,7 +7834,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     ],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Initial textbook draft; expansion and independent review pending."
+    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
   }
 ]);
 window.PHILOSOPHY_PRE_CRITICAL = Object.fromEntries(window.PHILOSOPHY_NEW_CHAPTERS.filter(c => c.id.startsWith('critical-')).map(c => [c.id, { checks: c.retiredChecks }]));
