@@ -16,9 +16,10 @@ with server() as base, sync_playwright() as pw:
     for cid in CHAPTERS:
         owned, listed, notes = page.evaluate("""(id) => {
           const t = window.PHILOSOPHY_TEXTBOOK.terms;
+          const lookup = window.PHILOSOPHY_TEXTBOOK.lookupTerms;
           const c = window.PHILOSOPHY_REVISIONS[id];
           return [t.filter(x => x[2] === id).length,
-                  t.filter(x => x[2] === id || (x[3] || []).includes(id)).length,
+                  lookup.filter(x => x[2] === id || (x[3] || []).includes(id)).length,
                   c.textbookNotes.length];
         }""", cid)
         for width in (1280, 390):
