@@ -20,7 +20,14 @@ with server() as base, sync_playwright() as pw:
             expect(page.locator('main .textbook-note')).to_have_count(3)
             expect(page.locator('#section-1 + p strong')).to_have_count(0)
             expect(page.get_by_role('heading', name='Chapter definitions', exact=True)).to_be_visible()
-            expect(page.locator('main button.textbook-term')).to_have_count(0)
+            assert page.locator('main button.textbook-term').count() >= 22
+            term = page.locator('main button.textbook-term:visible').first
+            term.click()
+            expect(page.get_by_role('dialog')).to_be_visible()
+            expect(page.locator('#definition-body')).not_to_be_empty()
+            page.keyboard.press('Escape')
+            expect(page.get_by_role('dialog')).not_to_be_visible()
+            expect(term).to_be_focused()
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
             for note in page.locator('main .textbook-note details').all():
                 note.locator('summary').click()
