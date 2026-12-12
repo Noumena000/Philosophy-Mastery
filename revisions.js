@@ -1973,10 +1973,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Truth and justification",
         "question": "A commuter consults a reliable schedule, unaware that a train has just been canceled. Which judgment is warranted?",
         "options": [
-          "The belief is true if the schedule is reliable.",
-          "The cancellation makes consulting schedules irrational.",
-          "A false belief can never have reasonable grounds.",
-          "The belief may be justified but false."
+          "The expectation was true but unjustified.",
+          "The cancellation made the earlier evidence irrelevant.",
+          "The schedule's reliability guarantees the expectation.",
+          "The expectation was justified but false."
         ],
         "answer": 3,
         "feedback": [
@@ -1996,10 +1996,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Doxastic justification",
         "question": "A researcher owns good evidence but believes a claim solely because a friend endorses it. What is missing?",
         "options": [
-          "Any evidence in the researcher's possession.",
-          "An appropriate basis for the belief.",
-          "A proposition capable of being true or false.",
-          "An explanation of the friend's endorsement."
+          "A source of potentially relevant evidence.",
+          "An appropriate evidential basis for the belief.",
+          "A true proposition to serve as the conclusion.",
+          "A practical motive for consulting the friend."
         ],
         "answer": 1,
         "feedback": [
@@ -2019,10 +2019,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Discriminating evidence",
         "question": "Two hypotheses predict the same observation. Which additional evidence would help choose between them?",
         "options": [
-          "Another observation equally expected under either hypothesis.",
-          "An outcome predicted mainly by one hypothesis.",
-          "A more eloquent description of both hypotheses.",
-          "A survey of which hypothesis is more familiar."
+          "Evidence equally expected under either hypothesis.",
+          "Evidence predicted more strongly by one hypothesis.",
+          "Evidence that establishes an unrelated proposition.",
+          "Evidence consistent with both hypotheses' predictions."
         ],
         "answer": 1,
         "feedback": [
@@ -2042,10 +2042,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Coherence",
         "question": "A consistent fictional account explains every event in a novel. What does this illustrate?",
         "options": [
-          "Coherence makes justification impossible.",
-          "Fictional claims cannot form a coherent system.",
-          "Consistent explanations always describe actual events.",
-          "Coherence alone need not establish truth."
+          "An internally coherent account must be factual.",
+          "A fictional account cannot have internal coherence.",
+          "An account becomes true when it explains its events.",
+          "A coherent account need not describe reality."
         ],
         "answer": 3,
         "feedback": [
@@ -2065,10 +2065,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Burden of proof",
         "question": "A historian doubts an attribution because the document lacks provenance. What must the historian establish to challenge it?",
         "options": [
-          "That the existing grounds are inadequate.",
-          "The identity of a different author beyond doubt.",
-          "That every other attribution has been ruled out.",
-          "That the original claimant deliberately misled readers."
+          "That the existing evidence fails to warrant attribution.",
+          "That a particular alternative author wrote the text.",
+          "That the historian's preferred account is certainly true.",
+          "That the original claimant knew the attribution was false."
         ],
         "answer": 0,
         "feedback": [
@@ -2088,10 +2088,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Belief and action",
         "question": "A small chance of a leak warrants inspecting a pipe. What follows about the leak?",
         "options": [
-          "The leak is more likely because inspection is inexpensive.",
-          "The decision to inspect establishes that a leak exists.",
-          "Inspection need not imply it is probable.",
-          "A low probability can never justify preventive action."
+          "Inspection makes the leak more probable.",
+          "Inspection warrants belief that a leak exists.",
+          "Inspection may be justified despite a low probability.",
+          "Inspection requires a conclusive diagnosis first."
         ],
         "answer": 2,
         "feedback": [
@@ -2111,10 +2111,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Undercutting",
         "question": "A photograph offered as evidence is found to be attached to the wrong file. What has changed?",
         "options": [
-          "The opposite of the original claim has been proved.",
-          "The photographer has necessarily acted dishonestly.",
-          "Its evidential connection has been undermined.",
-          "All independent evidence for the claim is now invalid."
+          "The photograph establishes the claim is false.",
+          "The attachment error proves deliberate deception.",
+          "The photograph no longer supports the claim as before.",
+          "The attachment error defeats every other source."
         ],
         "answer": 2,
         "feedback": [
@@ -2134,10 +2134,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Defeating a defeater",
         "question": "A witness is dismissed for poor visibility, but a recording establishes an unobstructed view. What is the recording's role?",
         "options": [
-          "It undermines the objection to the testimony.",
-          "It proves every detail in the witness's account.",
-          "It eliminates the need to examine any rival evidence.",
-          "It shows that testimony is always more reliable than recordings."
+          "It defeats a specific objection to the witness's reliability.",
+          "It establishes the truth of every reported detail.",
+          "It establishes that the original criticism was dishonest.",
+          "It proves recordings always outrank testimony."
         ],
         "answer": 0,
         "feedback": [
@@ -2518,10 +2518,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Conclusion and topic",
         "question": "A paragraph discusses public transport and argues that buses should run later. What is its main conclusion?",
         "options": [
-          "Public transport is the paragraph's subject.",
-          "Buses should run later.",
-          "Transport involves publicly funded services.",
-          "Some readers already use buses in the evening."
+          "The town already provides a public bus service.",
+          "The town ought to extend its bus operating hours.",
+          "Evening travel is one topic under discussion.",
+          "Public transport requires financial support."
         ],
         "answer": 1,
         "feedback": [
@@ -2541,10 +2541,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Argument versus explanation",
         "question": "Everyone accepts that a door jammed. Which statement explains the event?",
         "options": [
-          "A witness confirms that the door jammed.",
-          "Humidity caused the wood to swell.",
-          "The repair request reports the jam.",
-          "Two observers agree about the time it jammed."
+          "An observer reported that the door jammed.",
+          "Humidity caused the wooden door to swell.",
+          "A repair request confirms the door jammed.",
+          "Two residents identified the jammed door."
         ],
         "answer": 1,
         "feedback": [
@@ -2564,10 +2564,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Implicit premise",
         "question": "A shop is crowded, so its products must be excellent. Which assumption bridges the inference?",
         "options": [
-          "Customers can enter the shop during business hours.",
-          "The shop sells products to members of the public.",
-          "Some excellent products are sold in quiet shops.",
-          "Crowds reliably indicate product quality."
+          "Crowds indicate that the shop is currently open.",
+          "The shop offers goods at an affordable price.",
+          "Some customers prefer to shop during busy hours.",
+          "Crowd size reliably indicates the quality of products."
         ],
         "answer": 3,
         "feedback": [
@@ -2587,10 +2587,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Normative premise",
         "question": "A policy reduces costs, so the institution ought to adopt it. Which issue remains?",
         "options": [
-          "Whether savings justify adoption in context.",
-          "Whether the author has expressed a conclusion.",
-          "Whether institutions can calculate their spending.",
-          "Whether the argument contains any descriptive claim."
+          "Whether the savings justify adoption given other obligations.",
+          "Whether the policy has an identifiable financial effect.",
+          "Whether the institution has proposed a change.",
+          "Whether the conclusion concerns a future action."
         ],
         "answer": 0,
         "feedback": [
@@ -2610,10 +2610,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Charity",
         "question": "A critic strengthens an author's argument using a premise the author explicitly rejects. What is the concern?",
         "options": [
-          "The argument has become too easy to criticize.",
-          "The critic must accept every original premise.",
-          "The reconstruction has lost fidelity.",
-          "Charity forbids identifying any unstated assumptions."
+          "The reconstruction is logically invalid by definition.",
+          "Charity prevents any reconstruction of hidden premises.",
+          "The reconstruction misrepresents the author's commitments.",
+          "The original argument must have no possible defense."
         ],
         "answer": 2,
         "feedback": [
@@ -2633,10 +2633,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Internal criticism",
         "question": "Which objection is internal to a position that promises equal access?",
         "options": [
-          "The critic values profit more than access.",
-          "The policy has an unpopular supporter.",
-          "Its own policy excludes comparable applicants.",
-          "Another institution has a different mission statement."
+          "The policy fails to maximize the critic's preferred revenue.",
+          "The author is unpopular with some local residents.",
+          "The proposed policy denies equal access to comparable applicants.",
+          "A nearby institution pursues a different goal."
         ],
         "answer": 2,
         "feedback": [
@@ -2656,10 +2656,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Linked reasons",
         "question": "An argument requires both that a route is accessible and that it is affordable. How do these premises function?",
         "options": [
-          "They supply linked support.",
-          "They are independent sufficient arguments for the conclusion.",
-          "They are competing conclusions about unrelated matters.",
-          "They form a causal explanation rather than an argument."
+          "They work together to provide support for the conclusion.",
+          "They independently establish the conclusion on their own.",
+          "They are two competing conclusions about the route.",
+          "They explain why the route was originally constructed."
         ],
         "answer": 0,
         "feedback": [
@@ -2679,10 +2679,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Intermediate conclusion",
         "question": "A report establishes that a path is inaccessible, then uses that result to argue for repairs. What role does inaccessibility play?",
         "options": [
-          "An unrelated background fact with no inferential role.",
-          "A final recommendation about how to allocate money.",
-          "A definition that establishes the truth of all other premises.",
-          "Conclusion and premise."
+          "It is an independent premise with no prior supporting evidence.",
+          "It is the final practical recommendation in the argument.",
+          "It is a background definition rather than a supported claim.",
+          "It is a conclusion in one inference and a premise in another."
         ],
         "answer": 3,
         "feedback": [
@@ -3075,10 +3075,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Validity",
         "question": "All birds are mammals; robins are birds; therefore robins are mammals. How should the inference be classified?",
         "options": [
-          "Invalid because its first premise is false.",
-          "Valid but unsound.",
-          "Sound because the conclusion follows deductively.",
-          "Inductive because it concerns empirical organisms."
+          "The inference is invalid and the argument is unsound.",
+          "The inference is valid, but the argument is unsound.",
+          "The inference is valid and the argument is sound.",
+          "The inference is inductively strong rather than deductive."
         ],
         "answer": 1,
         "feedback": [
@@ -3098,10 +3098,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Modus tollens",
         "question": "If a device has power, its indicator is lit. The indicator is not lit. Assuming the conditional, what follows?",
         "options": [
-          "The indicator is defective regardless of the conditional.",
-          "The device has power but is not functioning correctly.",
-          "Nothing about power follows from the unlit indicator.",
-          "The device has no power."
+          "The device has power despite the unlit indicator.",
+          "The indicator's failure independently proves a defect.",
+          "The conditional gives no grounds for judging power.",
+          "The device does not have power, given the conditional."
         ],
         "answer": 3,
         "feedback": [
@@ -3121,10 +3121,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Sampling",
         "question": "A university surveys only library visitors about extending library hours. What threatens the generalization?",
         "options": [
-          "Selection of a nonrepresentative sample.",
-          "A lack of any observations about library use.",
-          "A contradiction between the answers and the question.",
-          "An invalid deductive inference from universal premises."
+          "The sample may not represent the university population.",
+          "The survey contains observations rather than deductions.",
+          "The result cannot have any relevance to library users.",
+          "The survey's conclusion contradicts all of its premises."
         ],
         "answer": 0,
         "feedback": [
@@ -3144,10 +3144,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Analogy",
         "question": "A policy worked in a city with ample funding. What most weakens the analogy to a city with limited resources?",
         "options": [
-          "Both places are administered by local government.",
-          "The policy is discussed using similar terminology.",
-          "Funding affects implementation.",
-          "Residents in both places are aware of the proposal."
+          "Both cities have a similar administrative structure.",
+          "Both cities have heard about the original policy.",
+          "Funding differences may affect the policy's implementation.",
+          "The policy has the same name in both locations."
         ],
         "answer": 2,
         "feedback": [
@@ -3167,10 +3167,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Affirming the consequent",
         "question": "If a pipe leaks, the floor gets wet. The floor is wet. What is the logical difficulty in concluding that the pipe leaks?",
         "options": [
-          "The conclusion contradicts the stated conditional.",
-          "A wet floor is never evidence of a leak.",
-          "Other causes could wet the floor.",
-          "Conditional reasoning cannot support a factual judgment."
+          "The conclusion directly contradicts the conditional.",
+          "A wet floor rules out the possibility of a leak.",
+          "The floor could be wet without the pipe leaking.",
+          "The conditional asserts that only leaking pipes wet floors."
         ],
         "answer": 2,
         "feedback": [
@@ -3190,10 +3190,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Auxiliary assumptions",
         "question": "A prediction follows from a theory together with a measurement assumption. The prediction fails. What follows deductively?",
         "options": [
-          "At least one assumption is false.",
-          "The theory alone must be abandoned immediately.",
-          "The measurement assumption must be the sole error.",
-          "Every observation supporting the theory is now false."
+          "At least one member of the conjunction must be false.",
+          "The theory itself must be false regardless of the assumption.",
+          "The measurement assumption alone must be false.",
+          "The failed prediction establishes that both claims are false."
         ],
         "answer": 0,
         "feedback": [
@@ -3213,10 +3213,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Abduction",
         "question": "Three explanations fit an observation. What is the most useful next step?",
         "options": [
-          "Choose the explanation that was proposed first.",
-          "Accept all three as equally established.",
-          "Reject each because none is deductively certain.",
-          "Seek evidence that separates their predictions."
+          "Prefer the explanation that was initially proposed.",
+          "Combine all three explanations into one hypothesis.",
+          "Reject the explanations because they lack certainty.",
+          "Investigate observations that distinguish their predictions."
         ],
         "answer": 3,
         "feedback": [
@@ -3236,10 +3236,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Standards of inference",
         "question": "A critic describes a possible but extremely unlikely exception to a strong statistical generalization. What follows?",
         "options": [
-          "The generalization is deductively valid after all.",
-          "Inductive support may still remain strong.",
-          "The exception proves the sample was fabricated.",
-          "Every inference involving uncertainty is thereby defeated."
+          "The inference must be deductively invalid and inductively weak.",
+          "The inference may remain strong despite the possible exception.",
+          "The exception establishes that the data are unrepresentative.",
+          "The statistical generalization becomes deductively valid."
         ],
         "answer": 1,
         "feedback": [
@@ -3620,10 +3620,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Genetic reasoning",
         "question": "A proof appears in a book containing many factual errors. What best determines the proof's validity?",
         "options": [
-          "The publisher's record of factual accuracy.",
-          "The reputation of the book's other contributors.",
-          "The frequency of mistakes elsewhere in the book.",
-          "Its inferential structure."
+          "Whether the author's other factual claims are accurate.",
+          "Whether the book is published by a reputable institution.",
+          "Whether its conclusions agree with the author's prior work.",
+          "Whether the proof's premises logically entail its conclusion."
         ],
         "answer": 3,
         "feedback": [
@@ -3643,10 +3643,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Appeal to consequences",
         "question": "A community needs a factory to remain open; a speaker concludes it will remain open. What is missing?",
         "options": [
-          "Evidence about whether it will close.",
-          "A description of why jobs matter to residents.",
-          "A more emphatic statement of the economic stakes.",
-          "Agreement that the community values employment."
+          "Evidence about the actual prospects of factory closure.",
+          "A reason that residents value their current employment.",
+          "A description of the practical costs of losing jobs.",
+          "A judgment that protecting employment is desirable."
         ],
         "answer": 0,
         "feedback": [
@@ -3666,10 +3666,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Slippery slope",
         "question": "A policy is opposed because it might trigger three further changes. What would strengthen the objection?",
         "options": [
-          "A vivid account of the last and worst outcome.",
-          "The number of critics who dislike the initial policy.",
-          "Evidence for the proposed causal links.",
-          "A restatement of the initial proposal in stronger terms."
+          "Evidence that the final change would have bad consequences.",
+          "Evidence that the initial policy is unpopular with critics.",
+          "Evidence that each change would make the next more likely.",
+          "Evidence that opponents regard the policy as a precedent."
         ],
         "answer": 2,
         "feedback": [
@@ -3689,10 +3689,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "False dilemma",
         "question": "A school must either use every AI tool or forbid all of them. Which response exposes the problem?",
         "options": [
-          "Both unrestricted use and prohibition have disadvantages.",
-          "Schools disagree over the history of educational technology.",
-          "Different uses can be regulated separately.",
-          "The decision may be difficult for administrators to explain."
+          "Both unrestricted use and total prohibition have disadvantages.",
+          "The decision may attract criticism whichever option is chosen.",
+          "The school could permit some uses while restricting others.",
+          "Schools have previously disagreed about educational technology."
         ],
         "answer": 2,
         "feedback": [
@@ -3712,10 +3712,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Composition",
         "question": "Every member of a team is talented; therefore the team works well together. What must be established?",
         "options": [
-          "How individual abilities combine.",
-          "Whether each individual has some identifiable talent.",
-          "Whether other teams have members with similar skills.",
-          "Whether talent is generally a desirable characteristic."
+          "Whether individual talents contribute to effective coordination.",
+          "Whether each individual has some identifiable personal talent.",
+          "Whether the members are more talented than other individuals.",
+          "Whether personal talent is generally a desirable quality."
         ],
         "answer": 0,
         "feedback": [
@@ -3735,10 +3735,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Appeal to ignorance",
         "question": "A document has not been authenticated. What follows from that fact alone?",
         "options": [
-          "The document is probably a deliberate forgery.",
-          "The document must be treated as unquestionably authentic.",
-          "The competing attribution has been demonstrated to be true.",
-          "Authenticity remains unestablished."
+          "The evidence establishes that the document is a forgery.",
+          "The document must be presumed authentic beyond challenge.",
+          "The absence of authentication proves an alternative attribution.",
+          "The evidence has not established the document's authenticity."
         ],
         "answer": 3,
         "feedback": [
@@ -3758,10 +3758,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Fallacy fallacy",
         "question": "A weak argument supports a proposal. What does identifying the weakness establish?",
         "options": [
-          "The proposal cannot have any defensible grounds.",
-          "That argument is inadequate.",
-          "The opposite proposal is therefore the correct one.",
-          "Every person supporting the proposal is reasoning poorly."
+          "The conclusion has therefore been established as false.",
+          "The particular argument fails to establish its conclusion.",
+          "Every argument for that conclusion is similarly defective.",
+          "The opposite proposal has thereby received adequate support."
         ],
         "answer": 1,
         "feedback": [
@@ -3781,10 +3781,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Repairing reasoning",
         "question": "A service is declared unreliable after two late deliveries. Which revision improves the argument?",
         "options": [
-          "Add a description of how irritating late deliveries are.",
-          "Limit the claim or broaden the sample.",
-          "Describe the two cases using more confident language.",
-          "List additional complaints about unrelated companies."
+          "Explain the inconvenience caused by the two late deliveries.",
+          "Qualify the conclusion or examine a representative sample.",
+          "State the generalization more explicitly and confidently.",
+          "Compare the two deliveries with unrelated customer complaints."
         ],
         "answer": 1,
         "feedback": [
@@ -4165,10 +4165,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Selective evaluation",
         "question": "A reviewer demands stronger evidence for a rival theory than for a favored one. What is the central concern?",
         "options": [
-          "Asymmetric evidential standards.",
-          "A lack of interest in the favored theory.",
-          "An absence of any competing explanations.",
-          "A preference for using published research."
+          "The reviewer applies unequal standards without justification.",
+          "The reviewer compares the merits of competing theories.",
+          "The reviewer acknowledges that there are alternative explanations.",
+          "The reviewer considers the source of the published evidence."
         ],
         "answer": 0,
         "feedback": [
@@ -4188,10 +4188,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Identity and warrant",
         "question": "A claim is accepted within a close-knit community. What does that fact establish by itself?",
         "options": [
-          "That its members have no independent judgment.",
-          "That the claim has survived impartial scrutiny.",
-          "Neither its truth nor its falsity.",
-          "That community membership makes the claim reliable."
+          "Community acceptance guarantees that a claim has been tested.",
+          "Community acceptance establishes that the claim is false.",
+          "Community acceptance alone settles neither truth nor falsity.",
+          "Community acceptance eliminates individual responsibility."
         ],
         "answer": 2,
         "feedback": [
@@ -4211,10 +4211,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Representativeness",
         "question": "A description resembles an occupational stereotype. What else matters to an occupational probability?",
         "options": [
-          "The vividness of the description to the reader.",
-          "The familiarity of the occupational stereotype.",
-          "Relevant base rates.",
-          "The extent to which the person likes the occupation."
+          "The vividness of the description to an individual reader.",
+          "The popularity of the stereotype in public discussion.",
+          "The relative prevalence of the relevant occupations.",
+          "The degree of confidence expressed by the description's author."
         ],
         "answer": 2,
         "feedback": [
@@ -4234,10 +4234,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Anchoring",
         "question": "A buyer's estimate is shaped by an unrelated expensive listing. What would improve the estimate?",
         "options": [
-          "Comparable independent prices.",
-          "Repeated exposure to the original asking price.",
-          "A more elaborate explanation of the seller's preferences.",
-          "The buyer's initial emotional reaction to the listing."
+          "Independent prices for bicycles of comparable condition and age.",
+          "The seller's initial estimate repeated several times.",
+          "The buyer's reaction to the unrelated expensive bicycle.",
+          "The highest advertised price in the broader bicycle market."
         ],
         "answer": 0,
         "feedback": [
@@ -4257,10 +4257,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Advance criteria",
         "question": "Researchers specify success measures before looking at outcomes. Which problem does this address?",
         "options": [
-          "All errors arising from inaccurate instruments.",
-          "Every difference between the research sample and population.",
-          "Uncertainty about whether the participants followed instructions.",
-          "Selective redefinition of success."
+          "Making inaccurate measurements of the selected outcomes.",
+          "Generalizing a result to an unrepresentative population.",
+          "Misreporting whether participants completed the intervention.",
+          "Changing the success criterion to fit the observed results."
         ],
         "answer": 3,
         "feedback": [
@@ -4280,10 +4280,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Collective inquiry",
         "question": "Reviewers share the same training and agree about a result. What could still threaten their judgment?",
         "options": [
-          "The existence of a written report for each reviewer.",
-          "A shared methodological blind spot.",
-          "Agreement reached after discussing their judgments.",
-          "The use of common terminology within their discipline."
+          "Common terminology prevents meaningful peer evaluation.",
+          "A common methodological assumption may be mistaken.",
+          "Agreement itself establishes that their methods differ.",
+          "Shared training rules out any relevant disagreement."
         ],
         "answer": 1,
         "feedback": [
@@ -4303,10 +4303,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Bias and inference",
         "question": "A researcher hopes a theory is true but publishes strong reproducible evidence for it. How should the evidence be assessed?",
         "options": [
-          "Reject it because the researcher has a personal preference.",
-          "Examine its method and support.",
-          "Accept it because motivation increases the value of evidence.",
-          "Treat the motivation as proof of deliberate fabrication."
+          "Reject the evidence because the researcher has a preference.",
+          "Evaluate the evidence's method, strength and reproducibility.",
+          "Accept the claim because the researcher was strongly motivated.",
+          "Treat the researcher's hope as evidence of fabrication."
         ],
         "answer": 1,
         "feedback": [
@@ -4326,10 +4326,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Symmetric scrutiny",
         "question": "Would accepting opposite results using the same method expose a problem in one's evaluation?",
         "options": [
-          "It proves the competing hypothesis is the correct one.",
-          "It requires assigning equal probability to every hypothesis.",
-          "It eliminates the relevance of prior evidence to the inquiry.",
-          "It can reveal inconsistent standards."
+          "It establishes the opposite conclusion as true.",
+          "It eliminates legitimate differences in prior evidence.",
+          "It requires equal confidence in all competing hypotheses.",
+          "It may expose a difference in evidential standards."
         ],
         "answer": 3,
         "feedback": [
@@ -4714,10 +4714,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Reverse causation",
         "question": "Students receiving more tutoring initially have lower grades. Which explanation reverses the proposed effect of tutoring on grades?",
         "options": [
-          "Tutoring changes the content of examinations.",
-          "The study uses grades as a measure of performance.",
-          "Low grades prompt tutoring.",
-          "The tutoring program has limited available appointments."
+          "Tutoring reduces students' time for independent work.",
+          "Tutors select material that differs from examination content.",
+          "Students seek tutoring because their grades are low.",
+          "Tutoring has a greater effect on grades in some courses."
         ],
         "answer": 2,
         "feedback": [
@@ -4737,10 +4737,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Selection",
         "question": "Admission depends on either high grades or strong recommendations. Why might these variables appear negatively associated among admitted students?",
         "options": [
-          "Recommendations necessarily reduce a student's grades.",
-          "High grades always lead to weaker recommendations.",
-          "Selection alters the comparison group.",
-          "The two variables cannot be associated outside the selected group."
+          "Recommendations directly reduce applicants' prior grades.",
+          "High grades cause applicants to receive weak recommendations.",
+          "Admission conditions create an association within the sample.",
+          "Grades and recommendations must be associated in every population."
         ],
         "answer": 2,
         "feedback": [
@@ -4760,10 +4760,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Counterfactual comparison",
         "question": "To estimate the effect of attending a class on one student, which outcome is unavailable directly?",
         "options": [
-          "That student's outcome without attendance.",
-          "The student's measured outcome after attending the class.",
-          "The attendance records of other students in the program.",
-          "The instructional materials used during the student's attendance."
+          "The student's outcome had they not attended the class.",
+          "The student's recorded outcome after attending the class.",
+          "The average outcome of comparable students in another class.",
+          "The student's performance in an earlier instructional period."
         ],
         "answer": 0,
         "feedback": [
@@ -4783,10 +4783,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Method of difference",
         "question": "Two otherwise comparable conditions differ in one proposed causal factor. What is the main advantage?",
         "options": [
-          "The observed difference establishes a universal causal law.",
-          "All possible hidden differences are excluded by definition.",
-          "The comparison proves the factor is necessary in every setting.",
-          "The comparison helps isolate that factor."
+          "It establishes that the factor has the same effect everywhere.",
+          "It proves that the factor is necessary for the outcome.",
+          "It eliminates every possibility of unmeasured differences.",
+          "It can help isolate the effect of the differing factor."
         ],
         "answer": 3,
         "feedback": [
@@ -4806,10 +4806,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Prediction and intervention",
         "question": "Umbrella use predicts rain. Which inference is unwarranted?",
         "options": [
-          "Umbrella use may contain information about weather.",
-          "Removing umbrellas would reduce rain.",
-          "Rain can explain why people carry umbrellas.",
-          "Prediction need not reveal the direction of influence."
+          "Umbrella use can provide evidence of rainy weather.",
+          "Removing umbrellas would reduce the occurrence of rain.",
+          "Rain may influence whether people carry umbrellas.",
+          "A predictor need not cause the event it predicts."
         ],
         "answer": 1,
         "feedback": [
@@ -4829,10 +4829,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Interaction",
         "question": "Dryness harms plants primarily during hot weather. What does this suggest?",
         "options": [
-          "Dryness cannot play any genuine causal role.",
-          "The effect depends on background conditions.",
-          "Temperature must be the sole cause of wilting.",
-          "The relation between heat and water is purely coincidental."
+          "Dryness is unrelated to wilting in every environment.",
+          "The effect of dryness depends on the surrounding temperature.",
+          "Temperature must be the sole cause of the plants' condition.",
+          "The observed pattern rules out multiple contributing causes."
         ],
         "answer": 1,
         "feedback": [
@@ -4852,10 +4852,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Before-after comparison",
         "question": "Scores rise after a new resource is introduced. What makes a comparison group useful?",
         "options": [
-          "It ensures that all test scores are measured without error.",
-          "It removes the need to examine whether the tests changed.",
-          "It establishes that every student benefited equally.",
-          "It helps assess changes that would otherwise occur."
+          "It guarantees that the scores were accurately measured.",
+          "It establishes the causal effect on each individual student.",
+          "It eliminates the need to examine changes in examination difficulty.",
+          "It can help estimate how scores would have changed otherwise."
         ],
         "answer": 3,
         "feedback": [
@@ -4875,10 +4875,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "External validity",
         "question": "An intervention works in a small supervised study. What remains uncertain about a different institution?",
         "options": [
-          "Whether the effect transfers.",
-          "Whether the original study had any participants.",
-          "Whether the intervention could produce the observed scores.",
-          "Whether a causal question can ever be investigated experimentally."
+          "Whether the effect generalizes to the new institution.",
+          "Whether the original study produced any measured results.",
+          "Whether the intervention was implemented in the original setting.",
+          "Whether the researchers calculated the original comparison."
         ],
         "answer": 0,
         "feedback": [
@@ -5263,10 +5263,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Independence",
         "question": "A fair coin lands tails five times in independent tosses. What is the chance of heads next?",
         "options": [
-          "Greater than one half because heads is overdue.",
-          "Less than one half because the previous tosses favor tails.",
-          "One half.",
-          "Unknown unless an equal number of heads has occurred already."
+          "More than one half, because heads is overdue.",
+          "Less than one half, because tails is on a streak.",
+          "One half, because the next toss is independent.",
+          "Unknown until heads and tails balance in the sequence."
         ],
         "answer": 2,
         "feedback": [
@@ -5286,10 +5286,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Conditional models",
         "question": "Two cards are drawn without replacement. Why can independence not be assumed?",
         "options": [
-          "The first draw changes the deck.",
-          "Both cards belong to the same original deck.",
-          "The number of possible ranks remains finite.",
-          "The two draws occur at different moments in time."
+          "The first draw alters the distribution of remaining cards.",
+          "Both draws are made from cards with the same original ranks.",
+          "The deck has a limited number of different suits.",
+          "The second card is selected later than the first card."
         ],
         "answer": 0,
         "feedback": [
@@ -5309,10 +5309,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Base rates",
         "question": "100 of 1,000 documents contain errors; 90 true and 90 false flags occur. What fraction of flags contain errors?",
         "options": [
-          "90/100.",
-          "90/900.",
-          "180/1,000.",
-          "90/180."
+          "90 out of 100.",
+          "90 out of 900.",
+          "180 out of 1,000.",
+          "90 out of 180."
         ],
         "answer": 3,
         "feedback": [
@@ -5332,10 +5332,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Bayesian updating",
         "question": "A finding is equally likely whether a hypothesis is true or false. What does this finding alone do to the prior odds?",
         "options": [
-          "Doubles the odds in favor of the hypothesis.",
-          "Leaves them unchanged.",
-          "Makes both hypotheses equally probable regardless of priors.",
-          "Reverses the prior ordering of the competing hypotheses."
+          "The evidence doubles the prior odds in favor.",
+          "The evidence leaves the prior odds unchanged.",
+          "The evidence makes the hypotheses equally probable.",
+          "The evidence reverses the prior ordering of probabilities."
         ],
         "answer": 1,
         "feedback": [
@@ -5355,10 +5355,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Relative versus absolute change",
         "question": "Incidents rise from two to four in comparable periods. Which description is correct?",
         "options": [
-          "An increase of four, or 50%.",
-          "An increase of two, or 100%.",
-          "An increase of two, or 50%.",
-          "An increase of four, or 200%."
+          "An absolute increase of four; a relative increase of 50%.",
+          "An absolute increase of two; a relative increase of 100%.",
+          "An absolute increase of two; a relative increase of 50%.",
+          "An absolute increase of four; a relative increase of 200%."
         ],
         "answer": 1,
         "feedback": [
@@ -5424,10 +5424,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Decision robustness",
         "question": "A preferred option changes when an uncertain probability estimate shifts slightly. What does this indicate?",
         "options": [
-          "That all probability models are mathematically inconsistent.",
-          "That the original option has been proved morally unacceptable.",
-          "Sensitivity to the estimate.",
-          "That gathering more information cannot improve the decision."
+          "The probability model is internally inconsistent.",
+          "The original option is necessarily morally unacceptable.",
+          "The decision is sensitive to that uncertain estimate.",
+          "Additional evidence cannot affect the preferred option."
         ],
         "answer": 2,
         "feedback": [
@@ -5813,10 +5813,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Implicature",
         "question": "A report says that a student completed some assignments. What does the wording alone establish about completing all of them?",
         "options": [
-          "It does not logically exclude completion of all.",
-          "It entails that exactly one assignment remains unfinished.",
-          "It establishes that the student failed the overall course.",
-          "It proves that the writer intended to criticize the student."
+          "The statement is compatible with completing every assignment.",
+          "The statement entails that at least one assignment remains.",
+          "The statement establishes that the student's performance was poor.",
+          "The statement entails that most assignments were completed."
         ],
         "answer": 0,
         "feedback": [
@@ -5836,10 +5836,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Presupposition",
         "question": "A question asks when a supervisor stopped concealing errors. What should a respondent examine first?",
         "options": [
-          "Whether the supervisor can supply a precise date.",
-          "Whether the person asking prefers an oral response.",
-          "Whether the supervisor has held the position for long.",
-          "Whether concealment has been established."
+          "Whether the supervisor remembers the date accurately.",
+          "Whether the question concerns a recent or distant event.",
+          "Whether the supervisor intends to respond in writing.",
+          "Whether the alleged concealment actually occurred."
         ],
         "answer": 3,
         "feedback": [
@@ -5859,10 +5859,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Vagueness",
         "question": "A term has clear examples and borderline cases but no obvious cutoff. What is the central feature?",
         "options": [
-          "Equivocation between unrelated dictionary meanings.",
-          "Vagueness.",
-          "Deductive inconsistency in every use of the term.",
-          "An empirical correlation between competing classifications."
+          "Ambiguity between two unrelated meanings.",
+          "Vagueness in the boundaries of its application.",
+          "Equivocation within a particular argument.",
+          "Contradiction between the term's clear examples."
         ],
         "answer": 1,
         "feedback": [
@@ -5882,10 +5882,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Operationalization",
         "question": "A study measures learning with one short recall test. Which conclusion needs further support?",
         "options": [
-          "Students received scores on the recall test.",
-          "The test measures learning in all relevant respects.",
-          "The study operationalized achievement using recall.",
-          "The researchers selected a particular measure."
+          "That the examination generated recorded test scores.",
+          "That recall captures every relevant dimension of learning.",
+          "That the study used recall as a measure of achievement.",
+          "That a particular operational definition was selected."
         ],
         "answer": 1,
         "feedback": [
@@ -5905,10 +5905,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Conceptual analysis",
         "question": "A person correctly guesses a fact. Why is this a challenge to defining knowledge as true belief?",
         "options": [
-          "The person necessarily holds a contradictory belief.",
-          "Every true belief must be supported by deductive proof.",
-          "The example proves that knowledge cannot be defined.",
-          "Truth may occur without knowledge."
+          "A true belief always requires a deductive proof to support it.",
+          "The person must have inferred the belief from a false premise.",
+          "The example shows that knowledge cannot be analyzed at all.",
+          "A person may have a true belief without possessing knowledge."
         ],
         "answer": 3,
         "feedback": [
@@ -5928,10 +5928,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Stipulation",
         "question": "An author defines justice as maximizing total benefit. What does the definition alone establish?",
         "options": [
-          "How the author proposes to use the term.",
-          "That maximizing benefit is morally obligatory.",
-          "That competing conceptions of justice are self-contradictory.",
-          "That all ordinary uses of justice have identical meanings."
+          "The meaning assigned to justice within the author's discussion.",
+          "The moral superiority of maximizing total benefit over alternatives.",
+          "The inconsistency of all competing conceptions of justice.",
+          "The ordinary meaning of justice in every practical context."
         ],
         "answer": 0,
         "feedback": [
@@ -5951,10 +5951,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Emotional appeal",
         "question": "A vivid description reveals suffering that a policy assessment omitted. When is the appeal relevant?",
         "options": [
-          "Only when the audience experiences no emotional response.",
-          "Whenever a narrative is more memorable than statistical data.",
-          "When suffering bears on the decision.",
-          "When the narrative establishes every claim about the policy's effects."
+          "When the narrative generates the strongest emotional reaction.",
+          "When the account is more memorable than other evidence.",
+          "When the described suffering is a relevant consideration.",
+          "When the description settles every question about the policy."
         ],
         "answer": 2,
         "feedback": [
@@ -5974,10 +5974,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Framing",
         "question": "A report calls a reduction in services an efficiency improvement. What is the most useful critical response?",
         "options": [
-          "Reject the report solely because it uses favorable language.",
-          "Accept the description because efficiency is desirable.",
-          "Identify the actual changes and evaluate them.",
-          "Conclude that the service reduction must be economically harmful."
+          "Reject the report because it contains favorable language.",
+          "Accept the report because efficiency is a desirable goal.",
+          "Identify the actual service changes and assess their effects.",
+          "Infer that the changes reduce the institution's operating costs."
         ],
         "answer": 2,
         "feedback": [
@@ -6363,10 +6363,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Testimonial justification",
         "question": "Which consideration distinguishes ordinary justified trust from indiscriminate acceptance?",
         "options": [
-          "The requirement to reproduce all expert investigations.",
-          "A policy of accepting testimony from familiar people alone.",
-          "The absence of any dependence on other people's knowledge.",
-          "Sensitivity to relevant defeaters."
+          "Trust requires reproducing the speaker's entire investigation.",
+          "Trust extends only to people the recipient knows personally.",
+          "Trust excludes dependence on the judgments of other people.",
+          "Trust is responsive to evidence that could defeat it."
         ],
         "answer": 3,
         "feedback": [
@@ -6386,10 +6386,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Scope of trust",
         "question": "A specialist reports on a subject outside their field. What is most relevant?",
         "options": [
-          "The total number of qualifications they possess.",
-          "Their grounds in that domain.",
-          "Their professional success in an unrelated specialty.",
-          "Whether their presentation sounds technically sophisticated."
+          "The overall number of qualifications the speaker has obtained.",
+          "The speaker's relevant grounds and competence in that field.",
+          "The speaker's level of confidence in the asserted proposition.",
+          "The success of the speaker's work in an unrelated profession."
         ],
         "answer": 1,
         "feedback": [
@@ -6409,10 +6409,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Primary and secondary evidence",
         "question": "A reader wants to know whether a news report accurately describes one study's results. What should be checked?",
         "options": [
-          "The number of websites repeating the headline.",
-          "The original study's findings.",
-          "The popularity of the newspaper's science section.",
-          "The professional background of unrelated commentators."
+          "The number of websites that repeated the news report.",
+          "The original study's findings and the reported interpretation.",
+          "The news organization's record of covering scientific topics.",
+          "The professional reputation of people sharing the headline."
         ],
         "answer": 1,
         "feedback": [
@@ -6432,10 +6432,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Consensus",
         "question": "Several reports agree because all reproduce one untested assertion. What limitation follows?",
         "options": [
-          "The original assertion must be demonstrably false.",
-          "Every report was produced with deliberate deceptive intent.",
-          "Agreement cannot ever supply evidential support.",
-          "Corroboration is not independent."
+          "The shared assertion has been established as false.",
+          "The reporters must have intended to deceive their readers.",
+          "The repeated claim has no possible evidential value.",
+          "The reports do not supply independent corroboration."
         ],
         "answer": 3,
         "feedback": [
@@ -6455,10 +6455,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Lateral reading",
         "question": "An unfamiliar organization makes a surprising claim. Which step exemplifies lateral reading?",
         "options": [
-          "Check independent accounts of the organization.",
-          "Read its promotional descriptions repeatedly and in detail.",
-          "Rank the claim according to the website's visual design.",
-          "Accept the claim if the website contains numerous internal links."
+          "Consult independent accounts of the organization's methods.",
+          "Read the organization's own descriptions more thoroughly.",
+          "Evaluate the visual quality of the organization's website.",
+          "Count the references to other pages on the same website."
         ],
         "answer": 0,
         "feedback": [
@@ -6478,10 +6478,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Context",
         "question": "A real video is captioned as footage of a recent incident. Which issue remains open?",
         "options": [
-          "Whether a genuine video contains visual information.",
-          "Whether viewers can recognize that the video is authentic.",
-          "Whether the caption identifies the correct event.",
-          "Whether recording devices can produce images of real events."
+          "Whether the genuine recording contains visual information.",
+          "Whether the recording was originally created using a camera.",
+          "Whether the caption accurately identifies the event depicted.",
+          "Whether the video can be viewed using ordinary software."
         ],
         "answer": 2,
         "feedback": [
@@ -6501,10 +6501,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Generated citations",
         "question": "An AI answer cites a real article, but its summary goes beyond the article's findings. What is the defect?",
         "options": [
-          "The article ceases to be authentic because AI cited it.",
-          "The existence of a citation proves the answer is reliable.",
-          "The citation does not support the claim.",
-          "All claims generated by language models are necessarily false."
+          "The article's authenticity is undermined by the AI's use of it.",
+          "The existence of a reference establishes adequate support.",
+          "The article fails to support the particular claim attributed to it.",
+          "The error establishes that all generated claims are false."
         ],
         "answer": 2,
         "feedback": [
@@ -6524,10 +6524,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Testimonial injustice",
         "question": "A witness is discounted because of a stereotype unrelated to their opportunity to observe. What is the concern?",
         "options": [
-          "An unfair credibility deficit.",
-          "A necessary application of reasonable source verification.",
-          "An inability to distinguish eyewitness reports from arguments.",
-          "A demonstration that the witness's report is entirely accurate."
+          "The witness has received an unjustified credibility deficit.",
+          "The witness's report has been established as accurate.",
+          "The stereotype provides an appropriate source of evidence.",
+          "The witness has been shown to lack firsthand access."
         ],
         "answer": 0,
         "feedback": [
@@ -6913,10 +6913,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Higher-order evidence",
         "question": "Two competent readers independently interpret a calculation differently. What does the disagreement immediately support?",
         "options": [
-          "Averaging their answers to obtain the correct result.",
-          "Rechecking their reasoning.",
-          "Concluding that both calculations contain the same error.",
-          "Rejecting the records as incapable of supporting any conclusion."
+          "It establishes that both original totals are incorrect.",
+          "It gives each reason to reexamine their original calculation.",
+          "It provides grounds for averaging the two disputed results.",
+          "It shows that the records cannot support a correct answer."
         ],
         "answer": 1,
         "feedback": [
@@ -6936,10 +6936,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Peerhood",
         "question": "Two experts disagree, but one has a decisive record unavailable to the other. What is weakened?",
         "options": [
-          "The possibility that either person has relevant competence.",
-          "The assumption of evidential symmetry.",
-          "The claim that the record contains information about the issue.",
-          "The requirement that both people explain their conclusions."
+          "The possibility that both have professional competence.",
+          "The assumption that both possess comparable relevant evidence.",
+          "The claim that one of them possesses an additional record.",
+          "The requirement that both provide grounds for their judgments."
         ],
         "answer": 1,
         "feedback": [
@@ -6959,10 +6959,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Conciliationism",
         "question": "Which concern motivates an equal-weight approach to peer disagreement?",
         "options": [
-          "Treating every opinion as equally credible in all subjects.",
-          "Replacing evidence with the numerical majority's judgment.",
-          "Assuming that every disagreement has a correct midpoint.",
-          "Avoiding arbitrary preference for one's own judgment."
+          "Giving equal credibility to every opinion on every question.",
+          "Replacing individual reasoning with a numerical majority vote.",
+          "Assuming that the correct result lies between disputed answers.",
+          "Avoiding an arbitrary preference for one's own assessment."
         ],
         "answer": 3,
         "feedback": [
@@ -6982,10 +6982,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Steadfastness",
         "question": "What challenge does a steadfast view face?",
         "options": [
-          "Distinguishing warranted confidence from favoritism.",
-          "Proving that disagreement never supplies higher-order evidence.",
-          "Showing that independent evidence cannot support any judgment.",
-          "Demonstrating that equally competent people cannot disagree."
+          "Explaining when retained confidence is evidentially warranted.",
+          "Showing that peer disagreement never has any evidential force.",
+          "Demonstrating that competent people always agree on conclusions.",
+          "Proving that original reasons cannot justify a person's judgment."
         ],
         "answer": 0,
         "feedback": [
@@ -7005,10 +7005,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Normative disagreement",
         "question": "Two officials agree a closure saves money but disagree over whether it is justified. What remains disputed?",
         "options": [
-          "The amount of money saved, which both officials accept.",
-          "The existence of the facility mentioned in the proposal.",
-          "The value of savings relative to competing concerns.",
-          "The arithmetic method used to calculate the savings."
+          "The numerical amount of money the closure is projected to save.",
+          "The existence of the particular facility being considered.",
+          "The normative weight of savings relative to competing concerns.",
+          "The accuracy of the arithmetic underlying the agreed estimate."
         ],
         "answer": 2,
         "feedback": [
@@ -7028,10 +7028,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Conceptual disagreement",
         "question": "Two participants clarify that they use freedom in different senses. What may remain?",
         "options": [
-          "A demonstration that one participant never understood language.",
-          "A requirement to abandon every earlier claim about freedom.",
-          "A dispute about which conception should guide policy.",
-          "An assurance that their practical recommendations now coincide."
+          "Whether the participants can give definitions of their terms.",
+          "Whether the term freedom has different meanings in discussion.",
+          "Which conception of freedom should guide their shared policy.",
+          "Whether the initial misunderstanding has been identified."
         ],
         "answer": 2,
         "feedback": [
@@ -7051,10 +7051,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Mill and discussion",
         "question": "A serious objection is understood and successfully answered. How can this benefit a true belief?",
         "options": [
-          "It deepens understanding of its grounds.",
-          "It makes the belief true for the first time.",
-          "It shows that no future objection can be relevant.",
-          "It establishes that the objector lacked intellectual competence."
+          "It can improve one's understanding of the belief's grounds.",
+          "It establishes the truth of the belief for the first time.",
+          "It proves that no subsequent objection can be relevant.",
+          "It demonstrates that the person raising the objection lacks competence."
         ],
         "answer": 0,
         "feedback": [
@@ -7074,10 +7074,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Limits of dialogue",
         "question": "A discussion repeatedly shifts away from the original question. What does ending it establish?",
         "options": [
-          "That one's own position is thereby proved correct.",
-          "That the other participant has no worthwhile beliefs.",
-          "That future evidence cannot warrant revisiting the question.",
-          "Nothing decisive about the disputed claim."
+          "Ending the discussion establishes that one's conclusion is correct.",
+          "Ending the discussion rules out further relevant evidence.",
+          "Ending the discussion proves the opponent has no defensible grounds.",
+          "Ending the discussion does not settle the truth of the claim."
         ],
         "answer": 3,
         "feedback": [
@@ -7467,10 +7467,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Ends and means",
         "question": "A critic rejects one transport proposal but endorses improved access. What distinction matters?",
         "options": [
-          "A prediction versus an observed numerical count.",
-          "An end versus a proposed means.",
-          "A valid inference versus a deductive countermodel.",
-          "A disagreement about wording versus a factual contradiction."
+          "An observed outcome versus a forecast of future demand.",
+          "The intended goal versus the particular way of achieving it.",
+          "The relevant empirical measure versus its population average.",
+          "A descriptive proposition versus a logical counterexample."
         ],
         "answer": 1,
         "feedback": [
@@ -7490,10 +7490,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Decision rules",
         "question": "Two officials accept identical usage forecasts but favor different policies. What could explain this?",
         "options": [
-          "An unavoidable disagreement over the numerical forecast.",
-          "A mathematical inconsistency in accepting the same prediction.",
-          "A requirement that both officials value every consequence identically.",
-          "Different judgments about competing priorities."
+          "Different empirical forecasts of future ridership and demand.",
+          "Different numerical estimates of the service's projected usage.",
+          "Different interpretations of which forecast was actually provided.",
+          "Different normative judgments about how to weigh the consequences."
         ],
         "answer": 3,
         "feedback": [
@@ -7513,10 +7513,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Measurement",
         "question": "A model predicts recorded requests for help. Why may this differ from predicting unmet need?",
         "options": [
-          "Some needs may never enter the records.",
-          "Recorded requests cannot be represented using numerical data.",
-          "Every person who needs assistance necessarily requests it.",
-          "A model cannot be assessed against an observable target."
+          "Unmet needs may exist without ever being recorded as requests.",
+          "Recorded requests cannot be represented in a measurable variable.",
+          "The prediction establishes which patrons definitely need assistance.",
+          "The model's target is identical to every relevant form of need."
         ],
         "answer": 0,
         "feedback": [
@@ -7536,10 +7536,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Error costs",
         "question": "Two systems have equal accuracy, but one wrongly denies service more often. What follows?",
         "options": [
-          "Their rates of every kind of error must be identical.",
-          "The second system necessarily has worse overall accuracy.",
-          "Their practical consequences may differ.",
-          "Ethical evaluation is fully determined by the common accuracy figure."
+          "Equal accuracy entails equal rates of each type of classification error.",
+          "The system that denies service must have lower aggregate accuracy.",
+          "The distribution and consequences of errors may differ substantially.",
+          "The shared accuracy figure establishes equivalent ethical acceptability."
         ],
         "answer": 2,
         "feedback": [
@@ -7559,10 +7559,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Classification",
         "question": "A detector flags an assignment. What would strengthen an individual misconduct finding?",
         "options": [
-          "A repetition of the same flag by an identical process.",
-          "The mere existence of a published aggregate accuracy figure.",
-          "Independent evidence about the particular submission.",
-          "A general statement that unauthorized assistance can occur."
+          "Repeated flags generated from the same assessment process.",
+          "A published overall accuracy figure for the detection system.",
+          "Independent evidence that bears on the specific submission.",
+          "General evidence that unauthorized assistance occurs in institutions."
         ],
         "answer": 2,
         "feedback": [
@@ -7582,10 +7582,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Decision thresholds",
         "question": "Why might evidence justify a review but not a serious penalty?",
         "options": [
-          "The decisions have different stakes and purposes.",
-          "The underlying probability must change whenever a decision changes.",
-          "Reviewing a case establishes that the suspected conduct occurred.",
-          "A penalty is warranted whenever any uncertainty remains about conduct."
+          "The different purposes and consequences warrant different thresholds.",
+          "The estimated probability necessarily changes when the decision changes.",
+          "Initiating a review establishes the suspected behavior occurred.",
+          "A serious penalty is justified whenever the evidence is uncertain."
         ],
         "answer": 0,
         "feedback": [
@@ -7605,10 +7605,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Reflective equilibrium",
         "question": "A general principle conflicts with a considered judgment about a case. What response fits reflective equilibrium?",
         "options": [
-          "Preserve the principle regardless of all competing evidence.",
-          "Treat each particular judgment as immune from criticism.",
-          "Discard every general principle in favor of spontaneous intuition.",
-          "Examine and potentially revise either commitment."
+          "Preserve the general principle regardless of the troubling example.",
+          "Treat the particular judgment as exempt from any further scrutiny.",
+          "Abandon general principles in favor of all spontaneous judgments.",
+          "Reconsider either the principle or the judgment in light of reasons."
         ],
         "answer": 3,
         "feedback": [
@@ -7628,10 +7628,10 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "concept": "Practical wisdom",
         "question": "An otherwise useful rule produces a troubling result in an unusual case. What should a responsible reasoner do?",
         "options": [
-          "Ignore the rule's purpose because the case is unusual.",
-          "Examine the ethically relevant circumstances.",
-          "Apply the rule without considering any possible justification.",
-          "Assume every exception is morally preferable to consistent application."
+          "Abandon the rule because the case differs from familiar examples.",
+          "Examine the circumstances and the reasons that justify the rule.",
+          "Apply the rule without considering its purpose or consequences.",
+          "Assume that any exception is better than consistent treatment."
         ],
         "answer": 1,
         "feedback": [
