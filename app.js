@@ -986,7 +986,7 @@
     const primary = el("ul", "", main);
     for (const c of lessons.filter(c => c.primaryReading)) {
       const item = el("li", c.primaryReading.citation + " ", primary);
-      link("Chapter reading guide", readingRoute(c), item);
+      link("Chapter reading guide", readingRoute(c) + "/review", item);
     }
     heading("Reference works", main, "h2");
     const refs = new Map();
@@ -1136,6 +1136,7 @@
     requestAnimationFrame(() => { restoringPosition = false; rememberPosition(); });
   }
   window.addEventListener("hashchange", () => {
+    rememberPosition();
     closeContents();
     readerTools.classList.remove("reader-tools-open");
     settingsToggle.setAttribute("aria-expanded", "false");
@@ -1154,6 +1155,24 @@
   });
   applyPreferences();
   refresh();
+  // On an actual reload, retain the last paragraph of the same reading section.
+  // Fresh shared links still honor their explicit section/paragraph targets.
+  const [initialId, ...initialParts] = location.hash.slice(1).split("/");
+  const initialChapter = byId.get(initialId);
+  if (initialChapter && window.performance?.getEntriesByType?.("navigation")?.[0]?.type === "reload") {
+    const route = readerRoute(initialChapter, initialParts);
+    const saved = state.readingPositions[initialId];
+    const isReading = route.mode === "sections" || route.mode === "continuous";
+    if (isReading && saved && (route.mode === "continuous" || saved.section === route.section)) {
+      const restored = resumeRoute(initialChapter);
+      if (restored !== readingRoute(initialChapter)) {
+        const parts = restored.slice(1).split("/").slice(1);
+        if (route.mode === "continuous" && parts[0] !== "continuous") parts.unshift("continuous");
+        if (route.mode === "sections" && parts[0] === "continuous") parts.shift();
+        history.replaceState(null, "", readingRoute(initialChapter) + "/" + parts.join("/"));
+      }
+    }
+  }
   showReadingRoute();
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("./offline.js").catch(() => {});
