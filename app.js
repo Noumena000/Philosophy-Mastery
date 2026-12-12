@@ -478,6 +478,7 @@
     button("Print / Save PDF", actions, () => window.print());
     const jump = details("Chapter contents", main);
     jump.className = "chapter-section-list";
+    jump.tabIndex = -1;
     jump.open = overview;
     const toc = el("nav", "", jump);
     toc.setAttribute("aria-label", "Chapter sections");
@@ -1166,6 +1167,14 @@
   });
   applyPreferences();
   refresh();
+  // Refreshing a section should resume its paragraph, while an explicit shared link starts at its heading.
+  const [initialId, initialRoute] = location.hash.slice(1).split("/");
+  const initialChapter = byId.get(initialId);
+  const initialPosition = state.readingPositions[initialId];
+  if (initialChapter && window.performance?.getEntriesByType?.("navigation")?.[0]?.type === "reload" &&
+      initialPosition && (!initialRoute || initialRoute === "section-" + (initialPosition.section + 1))) {
+    history.replaceState(null, "", resumeRoute(initialChapter));
+  }
   finishReaderNavigation(render(), false);
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("./offline.js").catch(() => {});
