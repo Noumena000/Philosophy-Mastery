@@ -8577,19 +8577,19 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "id": "critical-15-v1-q4",
         "section": 1,
         "concept": "Quantifier scope",
-        "question": "Every student read a book. What cannot be inferred solely from this?",
+        "question": "Every student read a book. Which claim is not guaranteed by this statement?",
         "answer": 2,
         "options": [
           "Each student read at least one book.",
           "No student read zero books.",
           "One book was read by every student.",
-          "Different students might read different books."
+          "Any student who exists read a book."
         ],
         "feedback": [
           "This restates the claim.",
           "This follows from the claim.",
           "Correct: a common book is not guaranteed.",
-          "This is compatible with the claim."
+          "This follows by applying the universal statement."
         ],
         "hint": "Distinguish individual choices from a shared object.",
         "difficulty": "intermediate",
@@ -8600,7 +8600,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "id": "critical-15-v1-q5",
         "section": 2,
         "concept": "Sufficient assumption",
-        "question": "All transparent studies are auditable. This study is auditable. Which added premise suffices to derive that conclusion from the universal rule?",
+        "question": "All transparent studies are auditable. Which added premise suffices to derive the conclusion that this study is auditable?",
         "answer": 3,
         "options": [
           "Some auditable studies are transparent.",
@@ -8614,7 +8614,7 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "This reverses the stated rule.",
           "Correct: the antecedent is established."
         ],
-        "hint": "Treat the auditable claim as the conclusion to be derived.",
+        "hint": "Establish the antecedent of the rule for this study.",
         "difficulty": "intermediate",
         "cumulative": false,
         "cross": false
