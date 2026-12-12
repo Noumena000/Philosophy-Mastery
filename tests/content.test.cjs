@@ -12,9 +12,10 @@ const chapters = [...baseline, ...window.PHILOSOPHY_NEW_CHAPTERS].map(c => ({
 const books = window.PHILOSOPHY_VOLUMES;
 const { merge, restore, schedule, evidence } = window.PHILOSOPHY_STUDY;
 
-test("seven volumes each contain stable, unique chapter IDs", () => {
-  assert.equal(books.length, 7);
-  assert.equal(books.at(-1).title, "Philosophical Research and Scholarship");
+test("eight volumes each contain stable, unique chapter IDs", () => {
+  assert.equal(books.length, 8);
+  assert.equal(books[6].title, "Philosophical Research and Scholarship");
+  assert.equal(books.at(-1).id, "critical-thinking");
   assert.equal(baseline.length, 39);
   const ids = books.flatMap(b => b.parts.flatMap(p => p.chapters));
   assert.deepEqual(ids.toSorted(), chapters.map(c => c.id).toSorted());
@@ -245,3 +246,18 @@ test("links to other chapters are navigation, never bibliography", () => {
   }
 });
 
+
+test("critical thinking is an additional development volume with twelve coherent chapter routes", () => {
+  const critical = books.find(b => b.id === "critical-thinking");
+  assert.equal(critical.development, true);
+  const ids = critical.parts.flatMap(p => p.chapters);
+  assert.deepEqual(ids, Array.from({length: 12}, (_, i) => "critical-" + String(i + 1).padStart(2, "0")));
+  const selected = ids.map(id => chapters.find(c => c.id === id));
+  assert.equal(selected.reduce((n, c) => n + c.checks.length, 0), 48);
+  for (const [i, c] of selected.entries()) {
+    assert.ok(c.primaryReading.citation && c.primaryReading.url && c.readingAnalysis);
+    assert.ok(c.summary.length && c.developmentStatus);
+    assert.ok(c.checks.some(q => q.cumulative));
+    if (i < selected.length - 1) assert.ok(c.navigation.some(([label, url]) => label.startsWith("Next chapter:") && url.endsWith("#" + ids[i + 1])));
+  }
+});
