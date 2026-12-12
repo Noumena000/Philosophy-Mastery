@@ -64,6 +64,8 @@ def operate(page, fig, kind):
 with server() as base, sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=browser_executable())
     page = browser.new_page(service_workers='block')
+    # These regression tests exercise the legacy continuous reader, including off-screen components.
+    page.add_init_script("localStorage.setItem('philosophy-mastery:v1', JSON.stringify({...JSON.parse(localStorage.getItem('philosophy-mastery:v1') || '{}'), readerMode:'continuous'}))")
     errors = []
     page.on('pageerror', lambda e: errors.append(str(e)))
     page.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
