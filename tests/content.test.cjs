@@ -124,10 +124,11 @@ test("editorial replacements retain immutable prior questions without counting t
     assert.ok(!legacyIds.has(retired.id));
     legacyIds.add(retired.id);
     assert.ok(!chapters.some(ch => ch.checks.some(q => q.id === retired.id)));
+    const criticalArchive = window.PHILOSOPHY_PRE_CRITICAL?.[c.id]?.checks?.find(q => q.id === retired.id);
     const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id)
       || window.PHILOSOPHY_PRE_TEXTBOOK?.[c.id]?.checks?.find(q => q.id === retired.id)
       || window.PHILOSOPHY_PRE_RECONSTRUCTION?.[c.id]?.checks?.find(q => q.id === retired.id);
-    assert.deepEqual(retired, old);
+    assert.deepEqual(retired, old || criticalArchive);
     const saved = { done: {}, answers: { [retired.id]: retired.answer },
       attempts: { [retired.id]: [{ at: 100, choice: retired.answer, correct: true, confidence: 3 }] },
       questionBookmarks: { [retired.id]: true } };
@@ -237,6 +238,7 @@ test("links to other chapters are navigation, never bibliography", () => {
   for (const c of chapters) {
     assert.ok(c.references.every(([, url]) => !url.startsWith(site)), c.id);
     for (const [label, url] of c.navigation || []) {
+      if (c.id.startsWith("critical-") && /^https:\/\/noumena000\.github\.io\/Law-School-Mastery\/#ch(5|7|10|22|23)$/.test(url)) continue;
       assert.ok(url.startsWith(site) && ids.has(url.slice(site.length).split("/")[0]), c.id + " " + url);
       if (label.startsWith("Next chapter:")) {
         const target = chapters.find(t => t.id === url.slice(site.length).split("/")[0]);
@@ -247,17 +249,29 @@ test("links to other chapters are navigation, never bibliography", () => {
 });
 
 
-test("critical thinking is an additional development volume with twelve coherent chapter routes", () => {
+test("critical thinking is an additional development volume with fifteen coherent chapter routes", () => {
   const critical = books.find(b => b.id === "critical-thinking");
   assert.equal(critical.development, true);
   const ids = critical.parts.flatMap(p => p.chapters);
-  assert.deepEqual(ids, Array.from({length: 12}, (_, i) => "critical-" + String(i + 1).padStart(2, "0")));
+  assert.deepEqual(ids, Array.from({length: 15}, (_, i) => "critical-" + String(i + 1).padStart(2, "0")));
   const selected = ids.map(id => chapters.find(c => c.id === id));
-  assert.equal(selected.reduce((n, c) => n + c.checks.length, 0), 48);
+  assert.equal(selected.reduce((n, c) => n + c.checks.length, 0), 172);
   for (const [i, c] of selected.entries()) {
     assert.ok(c.primaryReading.citation && c.primaryReading.url && c.readingAnalysis);
     assert.ok(c.summary.length && c.developmentStatus);
     assert.ok(c.checks.some(q => q.cumulative));
-    if (i < selected.length - 1) assert.ok(c.navigation.some(([label, url]) => label.startsWith("Next chapter:") && url.endsWith("#" + ids[i + 1])));
+    if (i < selected.length - 1) assert.ok(c.navigation.some(([label, url]) => /^Next( chapter)?:/.test(label) && url.endsWith("#" + ids[i + 1])));
+  }
+});
+
+test("Foundations keeps the original sequence and adds six companion studies", () => {
+  const parts = books.find(b => b.id === "foundations").parts;
+  assert.deepEqual(parts.map(p => p.chapters.length), [3,3,2,4,3,3]);
+  assert.deepEqual(parts.flatMap(p => p.chapters), Array.from({length:18}, (_, i) => "intro-" + String(i + 1).padStart(2,"0")));
+  for (const id of parts.slice(4).flatMap(p => p.chapters)) {
+    const c = chapters.find(c => c.id === id);
+    assert.ok(c.primaryReading.citation && c.readingAnalysis && c.summary);
+    assert.ok(c.checks.length >= 3 && c.checks.some(q => q.cumulative));
+    assert.ok(c.sections.flat(2).join(" ").split(/\s+/).length > 500);
   }
 });

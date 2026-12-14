@@ -36,6 +36,14 @@ window.PHILOSOPHY_VOLUMES = [
           "intro-11",
           "intro-12"
         ]
+      },
+      {
+        "title": "Reading, defining and disagreeing",
+        "chapters": ["intro-13", "intro-14", "intro-15"]
+      },
+      {
+        "title": "Truth, traditions and independent inquiry",
+        "chapters": ["intro-16", "intro-17", "intro-18"]
       }
     ]
   },

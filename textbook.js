@@ -1322,7 +1322,14 @@
     "critical-15"
   ]
 };
-  const lookupTerms = [...terms, ...supplementalTerms, ...criticalThinkingTerms, ...appliedLogicTerms].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || []), ...(appliedLogicShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
+  const inquiryTerms = [
+    ["Stipulate","To assign a meaning or rule for a specified purpose.","intro-14"],
+    ["Deflationist","Someone who thinks the role of truth can be explained without a substantial underlying property.","intro-16"],
+    ["Remonstrating","Expressing a reasoned objection to someone’s conduct.","intro-17"],
+    ["Normative question","A question about what ought to be done or what standard should govern a judgment.","intro-18"]
+  ];
+  const inquiryShared = {"Interpretive charity": ["intro-13"], "Higher-order evidence": ["intro-15"]};
+  const lookupTerms = [...terms, ...inquiryTerms, ...supplementalTerms, ...criticalThinkingTerms, ...appliedLogicTerms].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(inquiryShared[t[0]] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || []), ...(appliedLogicShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
   function termsForChapter(chapter) {
     return lookupTerms.filter(t => t[2] === chapter.id || (t[3] || []).includes(chapter.id));
   }

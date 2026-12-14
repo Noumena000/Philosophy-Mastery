@@ -319,6 +319,9 @@
   }
 
   const connections = {
+    "intro-01": ["intro-13", "intro-17"], "intro-03": ["intro-13", "intro-14"],
+    "intro-05": ["intro-14", "intro-15"], "intro-09": ["intro-16"],
+    "intro-10": ["intro-15"], "intro-12": ["intro-18"],
     "adv-method-01": ["intro-04", "adv-language-01", "adv-research-02"],
     "adv-logic-01": ["intro-04", "adv-logic-02", "adv-logic-05"],
     "adv-logic-02": ["adv-logic-01", "adv-logic-03", "adv-logic-05"],
@@ -561,6 +564,10 @@
     overview.className = "reader-overview reader-pane" + (mode === "contents" ? "" : " reader-inactive");
     const resume = link(state.readingPositions[chapter.id] ? "Resume reading" : "Begin reading", resumeRoute(chapter) === root ? readingRoute(chapter, 0) : resumeRoute(chapter), overview);
     resume.className = "primary-link";
+    if (connections[chapter.id] && chapter.id.startsWith("intro-")) {
+      const guides = el("ul", "", details("Optional companion chapters", overview));
+      for (const id of connections[chapter.id]) link(byId.get(id).title, "#" + id, el("li", "", guides));
+    }
     heading("In this chapter", overview, "h2");
     const list = el("ol", "", overview);
     list.className = "reader-section-list";
@@ -733,6 +740,7 @@
     const group = el("div", "", parent);
     group.className = "book-actions";
     for (const [format, suffix] of [["PDF", "pdf"], ["EPUB 3", "epub"]]) {
+      if (book.id === "foundations" && suffix === "pdf") format += " (earlier edition, 12 chapters)";
       const anchor = link("Download " + format, "./downloads/" + book.id + "." + suffix, group);
       anchor.download = book.id + "." + suffix;
       anchor.setAttribute("aria-label", "Download " + format + " · " + book.title);
