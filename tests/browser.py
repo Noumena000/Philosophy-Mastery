@@ -44,7 +44,7 @@ def run(base, browser):
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     expect(page.get_by_role("link", name="Continue Arguments, Reasons and Justification")).to_be_visible()
     manifest = page.evaluate("window.PHILOSOPHY_VOLUMES")
-    assert len(manifest) == 7
+    assert [v['id'] for v in manifest] == ['foundations', 'critical-thinking', 'reasoning', 'history', 'knowledge', 'value', 'special', 'research']
     routes = set()
     for volume in manifest:
         go(page, base, "book-" + volume["id"], volume["title"])
