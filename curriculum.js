@@ -3,7 +3,7 @@ window.PHILOSOPHY_VOLUMES = [
   {
     "id": "foundations",
     "title": "Foundations of Philosophical Inquiry",
-    "subtitle": "An optional refresher in philosophical concepts and reasoning.",
+    "subtitle": "Begin with the questions, concepts and practices of philosophical inquiry.",
     "parts": [
       {
         "title": "Foundational concepts",
@@ -22,7 +22,52 @@ window.PHILOSOPHY_VOLUMES = [
           "intro-12"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "core"
+  },
+  {
+    "id": "critical-thinking",
+    "title": "Critical Thinking and Rational Inquiry",
+    "subtitle": "The Art of Critical Thinking: reasoning well in an uncertain world.",
+    "development": true,
+    "parts": [
+      {
+        "title": "The foundations of good reasoning",
+        "chapters": [
+          "critical-01",
+          "critical-02",
+          "critical-03",
+          "critical-04"
+        ]
+      },
+      {
+        "title": "Errors, evidence and uncertainty",
+        "chapters": [
+          "critical-05",
+          "critical-06",
+          "critical-07",
+          "critical-08"
+        ]
+      },
+      {
+        "title": "Language, disagreement and practical judgment",
+        "chapters": [
+          "critical-09",
+          "critical-10",
+          "critical-11",
+          "critical-12"
+        ]
+      },
+      {
+        "title": "Applied logic and argument analysis",
+        "chapters": [
+          "critical-13",
+          "critical-14",
+          "critical-15"
+        ]
+      }
+    ],
+    "curriculumTier": "core"
   },
   {
     "id": "reasoning",
@@ -49,7 +94,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-logic-07"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "core"
   },
   {
     "id": "history",
@@ -112,7 +158,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-african-01"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "knowledge",
@@ -151,7 +198,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-language-02"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "value",
@@ -190,8 +238,18 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-bioethics-01",
           "adv-bioethics-02"
         ]
+      },
+      {
+        "title": "AI ethics and responsible technology",
+        "chapters": [
+          "adv-aiethics-01",
+          "adv-aiethics-02",
+          "adv-aiethics-03",
+          "adv-aiethics-04"
+        ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "special",
@@ -235,7 +293,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-math-01"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "research",
@@ -249,49 +308,7 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-research-02"
         ]
       }
-    ]
-  },
-  {
-    "id": "critical-thinking",
-    "title": "Critical Thinking and Rational Inquiry",
-    "subtitle": "The Art of Critical Thinking: reasoning well in an uncertain world.",
-    "development": true,
-    "parts": [
-      {
-        "title": "The foundations of good reasoning",
-        "chapters": [
-          "critical-01",
-          "critical-02",
-          "critical-03",
-          "critical-04"
-        ]
-      },
-      {
-        "title": "Errors, evidence and uncertainty",
-        "chapters": [
-          "critical-05",
-          "critical-06",
-          "critical-07",
-          "critical-08"
-        ]
-      },
-      {
-        "title": "Language, disagreement and practical judgment",
-        "chapters": [
-          "critical-09",
-          "critical-10",
-          "critical-11",
-          "critical-12"
-        ]
-      },
-      {
-        "title": "Applied logic and argument analysis",
-        "chapters": [
-          "critical-13",
-          "critical-14",
-          "critical-15"
-        ]
-      }
-    ]
+    ],
+    "curriculumTier": "further"
   }
 ];

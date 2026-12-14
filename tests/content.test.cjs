@@ -14,8 +14,7 @@ const { merge, restore, schedule, evidence } = window.PHILOSOPHY_STUDY;
 
 test("eight volumes each contain stable, unique chapter IDs", () => {
   assert.equal(books.length, 8);
-  assert.equal(books[6].title, "Philosophical Research and Scholarship");
-  assert.equal(books.at(-1).id, "critical-thinking");
+  assert.deepEqual(books.map(b => b.id), ["foundations", "critical-thinking", "reasoning", "history", "knowledge", "value", "special", "research"]);
   assert.equal(baseline.length, 39);
   const ids = books.flatMap(b => b.parts.flatMap(p => p.chapters));
   assert.deepEqual(ids.toSorted(), chapters.map(c => c.id).toSorted());
@@ -28,6 +27,15 @@ test("eight volumes each contain stable, unique chapter IDs", () => {
       assert.deepEqual(current.options.slice(0, 3), original.options.slice(0, 3));
     }
   }
+});
+
+test("the three-volume core curriculum contains 37 distinct chapters", () => {
+  const core = books.filter(b => b.curriculumTier === "core");
+  assert.deepEqual(core.map(b => b.id), ["foundations", "critical-thinking", "reasoning"]);
+  const ids = core.flatMap(b => b.parts.flatMap(p => p.chapters));
+  assert.equal(ids.length, 37);
+  assert.equal(new Set(ids).size, 37);
+  assert.equal(books.filter(b => b.curriculumTier === "further").length, 5);
 });
 
 test("every question has a valid key, section, hint and four or five explained choices", () => {
@@ -260,4 +268,15 @@ test("critical thinking is an additional development volume with twelve coherent
     assert.ok(c.checks.some(q => q.cumulative));
     if (i < selected.length - 1) assert.ok(c.navigation.some(([label, url]) => label.startsWith("Next chapter:") && url.endsWith("#" + ids[i + 1])));
   }
+});
+
+test("AI ethics is a dedicated applied ethics part, separate from philosophy of AI", () => {
+  const part = books.find(b => b.id === "value").parts.find(p => p.title === "AI ethics and responsible technology");
+  assert.deepEqual(part.chapters, ["adv-aiethics-01","adv-aiethics-02","adv-aiethics-03","adv-aiethics-04"]);
+  for (const id of part.chapters) {
+    const chapter = chapters.find(c => c.id === id);
+    assert.equal(chapter.checks.length, 8);
+    assert.ok(chapter.summary.length && chapter.primaryReading.url);
+  }
+  assert.deepEqual(books.find(b => b.id === "special").parts.find(p => p.title === "Philosophy of AI").chapters, ["adv-ai-01", "adv-ai-02"]);
 });
