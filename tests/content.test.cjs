@@ -29,6 +29,15 @@ test("eight volumes each contain stable, unique chapter IDs", () => {
   }
 });
 
+test("the three-volume core curriculum contains 37 distinct chapters", () => {
+  const core = books.filter(b => b.curriculumTier === "core");
+  assert.deepEqual(core.map(b => b.id), ["foundations", "critical-thinking", "reasoning"]);
+  const ids = core.flatMap(b => b.parts.flatMap(p => p.chapters));
+  assert.equal(ids.length, 37);
+  assert.equal(new Set(ids).size, 37);
+  assert.equal(books.filter(b => b.curriculumTier === "further").length, 5);
+});
+
 test("every question has a valid key, section, hint and four or five explained choices", () => {
   const ids = new Set();
   for (const c of chapters) {
