@@ -18,6 +18,8 @@ Knowledge should be freely accessible. Intellectual rigor should not be a luxury
 
 The [Core Curriculum](https://noumena000.github.io/Philosophy-Mastery/#core) consists of Volumes I–III: Foundations of Philosophical Inquiry (12 chapters), Critical Thinking and Rational Inquiry (15 chapters), and Philosophical Method and Formal Logic (10 chapters). The 37-chapter sequence develops philosophical literacy, critical reasoning and formal methods. Readers may begin at any level; further-study volumes IV–VIII remain freely accessible. Core reading progress records exposure, not mastery or an accredited credential. The core pathway also offers cumulative untimed practice.
 
+Volume VI now includes an AI ethics and responsible technology part with four chapters on ethical foundations, algorithmic justice, autonomy and privacy, and responsibility and governance. Volume VII retains the existing philosophy of AI chapters. An AI ethics and governance study pathway connects both parts.
+
 ## Reading and practice
 
 On phones, chapters open one reading section at a time, with previous/next navigation, estimated reading times, and a separate chapter review page. Use **Chapter contents** for the section list or **Reading & study tools** to switch to continuous reading. Desktop defaults to the full chapter. The library's Continue link resumes at the last recorded paragraph on this browser. Reading position and preferences are included in progress backups; they do not count as assessment or mastery.
