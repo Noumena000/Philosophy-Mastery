@@ -3,7 +3,7 @@ window.PHILOSOPHY_VOLUMES = [
   {
     "id": "foundations",
     "title": "Foundations of Philosophical Inquiry",
-    "subtitle": "An optional refresher in philosophical concepts and reasoning.",
+    "subtitle": "Begin with the questions, concepts and practices of philosophical inquiry.",
     "parts": [
       {
         "title": "Foundational concepts",
@@ -22,7 +22,8 @@ window.PHILOSOPHY_VOLUMES = [
           "intro-12"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "core"
   },
   {
     "id": "critical-thinking",
@@ -65,7 +66,8 @@ window.PHILOSOPHY_VOLUMES = [
           "critical-15"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "core"
   },
   {
     "id": "reasoning",
@@ -92,7 +94,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-logic-07"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "core"
   },
   {
     "id": "history",
@@ -155,7 +158,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-african-01"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "knowledge",
@@ -194,7 +198,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-language-02"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "value",
@@ -234,7 +239,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-bioethics-02"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "special",
@@ -278,7 +284,8 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-math-01"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   },
   {
     "id": "research",
@@ -292,6 +299,7 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-research-02"
         ]
       }
-    ]
+    ],
+    "curriculumTier": "further"
   }
 ];
