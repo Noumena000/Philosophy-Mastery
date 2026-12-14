@@ -137,3 +137,9 @@ Gaps:
 |---|---:|---:|---|---|---|---|
 | [adv-research-01](https://noumena000.github.io/Philosophy-Mastery/#adv-research-01) · From philosophical question to defensible thesis | 645 | 5 | Yes | Yes | Prior expansion | Split literature review, originality, reconstruction, interpretation and peer review into deeper lessons. |
 | [adv-research-02](https://noumena000.github.io/Philosophy-Mastery/#adv-research-02) · Peer review, interpretation and methodological limits | 500 | 3 | Yes | Yes | Initial unit | Compare real published replies, interdisciplinary methods and contrasting peer-review expectations. |
+
+## December 14 · Foundations companion chapters
+
+Parts V and VI append intro-13 through intro-18 without renumbering. Six short first drafts (3,714 words including section headings) introduce close reading, definition, disagreement, truth, comparison of the Analects and Euthyphro, and a scholarship decision. Nineteen new untimed questions include option feedback. Intro-09 through intro-12 have paired core and extension notes. These drafts still need longer banks, source verification and independent scholarly review. The comparison is a single case study, not a global survey.
+
+All 77 Node tests passed, including updated coverage of the existing Critical Thinking archive, external links and 15-chapter sequence. Restored forward navigation from critical-12. Local Firefox and WebKit checks at 390 × 844 covered continuous reading in intro-09 through intro-18, horizontal overflow, page errors and standalone HTML generation. Rebuilt the Foundations EPUB and checked the six titles and download hashes. The packaged PDF remains the earlier edition pending Chromium availability. No production, hardware or screen-reader verification.
