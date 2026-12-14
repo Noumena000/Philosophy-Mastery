@@ -238,6 +238,15 @@ window.PHILOSOPHY_VOLUMES = [
           "adv-bioethics-01",
           "adv-bioethics-02"
         ]
+      },
+      {
+        "title": "AI ethics and responsible technology",
+        "chapters": [
+          "adv-aiethics-01",
+          "adv-aiethics-02",
+          "adv-aiethics-03",
+          "adv-aiethics-04"
+        ]
       }
     ],
     "curriculumTier": "further"
