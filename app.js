@@ -415,6 +415,22 @@
   // fails validation is skipped and reported rather than half-rendered.
   const componentData = window.PHILOSOPHY_INTERACTIVES || {};
   function components(chapter, index, parent, mode) {
+    if (chapter.id === "intro-08" && index === 3) {
+      const figure = el("figure", "", parent);
+      figure.style.margin = "1em 0";
+      // Fixed original line drawing. No external images or learner input.
+      figure.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="100%" role="img" aria-label="Cutaway from left to right. Prisoners face shadows on the left wall. Behind them a vessel rises above a screen between them and a fire. A steep path climbs to trees and sunlight.">
+        <rect width="720" height="320" fill="#faefd1"/><circle cx="642" cy="54" r="33" fill="#ce8c29"/>
+        <path d="M370 250L530 85 585 115 720 80V320H0V0H500L440 87 318 119 180 88 100 130 63 173V275H355Z" fill="#182c44"/>
+        <path d="M60 174L398 192 62 273Z" fill="#e5b254" opacity=".6"/>
+        <path d="M75 181h42l-10 11c30 38 6 53 1 58H83c-9-9-21-29 1-58Z" fill="#756041"/>
+        <g stroke="#182c44" stroke-width="8" fill="none"><path d="M175 220v24h-28v30m66-54v24h-19v30M281 278v-58h48v58M304 220v-14"/><path transform="translate(0 29)" d="M286 151h36l-9 9q16 17-9 23-24-6-9-23Z" fill="#924339"/>
+        <path d="M580 132V71m0 19l-19-21m19 36l21-25"/><path d="M345 276l180-159" stroke="#b88949"/></g>
+        <g fill="#182c44"><circle cx="170" cy="209" r="12"/><circle cx="208" cy="209" r="12"/><ellipse cx="578" cy="69" rx="32" ry="18"/></g>
+        <path d="M371 218q-24-16 4-41l3 15 16-38q32 47 2 64Z" fill="#b44d21"/>
+        <g fill="#faefd1" font-family="Georgia,serif" font-size="25"><text x="62" y="304">1 · Wall</text><text x="244" y="304">2 · Turn</text><text x="493" y="211">3 · Ascent</text><text x="480" y="263">← 4 · Return</text></g></svg>`;
+      el("figcaption","Read from left to right. The prisoners look left. The fire behind the raised vessel casts its shadow toward the wall. Follow the climb to daylight, then reverse direction to consider the return. This schematic compresses distances.",figure);
+    }
     const ix = window.PHILOSOPHY_IX;
     if (!ix) return;
     for (const spec of componentData[chapter.id] || []) {
@@ -708,11 +724,57 @@
     link("Study pathways", "#pathways", actions);
     link("Practice and review", "#practice", actions);
     link("Download volumes", "#editions", actions);
+    const vista = link("", "#intro-08", main);
+    const art = el("img","",vista);
+    art.src="./awakening.webp";
+    art.alt="Explore Plato’s Cave. A reader looks out of shadow across a valley toward the sun.";
+    art.className="vista";
+    const route = el("nav","",main);
+    route.setAttribute("aria-label","Recommended reading sequence");
+    route.className="study-route";
+    for (const [i,book] of readingOrder.slice(0,3).entries())
+      link((i+1)+" · "+book.title,"#book-"+book.id,route);
+    link("Search chapters","#search",actions);
+    link("Dictionary","#glossary",actions);
+    link("Explore the Cave","#intro-08/continuous",actions);
+    const labs = details("Learning laboratories · arguments, cases and timelines",main);
+    for (const c of lessons) for (const spec of componentData[c.id] || []) {
+      link(spec.title,readingRoute(c,spec.section),el("p","",labs));
+    }
+    const directory = details("Philosophers and primary readings",main);
+    const sourcesByAuthor = new Map();
+    for (const c of lessons) {
+      const r=c.primaryReading;
+      if (!r?.url?.startsWith("https:")) continue;
+      const group = r.citation.split(",")[0];
+      if (!sourcesByAuthor.has(group)) sourcesByAuthor.set(group,[]);
+      sourcesByAuthor.get(group).push(c);
+    }
+    for (const [name,items] of [...sourcesByAuthor].sort(([a],[b])=>a.localeCompare(b))) {
+      const group=details(name,directory);
+      for (const c of items) {
+        const p=el("p","",group);
+        link(c.primaryReading.citation,c.primaryReading.url,p);
+        el("span"," · ",p);
+        link("Commentary in "+c.title,"#"+c.id+"/review",p);
+      }
+    }
+    const standards=details("Editorial standards and reuse",main);
+    el("p","Benjamin Moss · Noumena Open Education Initiative. AI-assisted drafts await independent scholarly review. Check the linked edition before quoting a translation. The artwork above is an imagined scene of inquiry.",standards);
+    link("Original textbook content · CC BY 4.0","https://creativecommons.org/licenses/by/4.0/",standards);
+    link(" · Editorial standards","https://github.com/Noumena000/Philosophy-Mastery/blob/main/PEDAGOGICAL_STANDARDS.md",standards);
     const shelf = el("div", "", main);
     shelf.className = "book-shelf";
     for (const book of readingOrder) {
       const card = el("section", "", shelf);
       card.className = "volume-card";
+      const cover=link("", "#book-"+book.id,card);
+      cover.className="folio";
+      cover.setAttribute("aria-label","Open "+book.title);
+      el("span","PHILOSOPHY  ·  "+book.numeral,cover);
+      el("strong",book.title,cover);
+      const seal=el("span",["☉","∴","Ω","◇","§","∞","¶","∵"][books.indexOf(book)],cover);
+      seal.setAttribute("aria-hidden","true");
       el("p", "VOLUME " + book.numeral, card).className = "eyebrow";
       link(book.title, "#book-" + book.id, heading("", card, "h2"));
       el("p", book.subtitle, card);

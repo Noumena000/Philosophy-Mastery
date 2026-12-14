@@ -4325,3 +4325,12 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
     window.PHILOSOPHY_NEW_CHAPTERS.find(c => c.id === id));
   last.navigation.unshift(["Next chapter: " + next.title, "https://noumena000.github.io/Philosophy-Mastery/#critical-13"]);
 })();
+
+// Short recaps are shared by the section reader and standalone editions.
+[
+  "The Cave asks what must change for someone to recognize an appearance as an appearance. The Sun explains a dependence of knowing on the Good. The Line distinguishes ways the mind works, including reasoning from hypotheses and examining them. The return raises a separate question about what the educated owe their city.",
+  "A true belief can succeed by accident even when the believer has good reasons. Gettier cases force an account of knowledge to explain why the belief is right. Safety tests nearby possibilities of error, while accounts of competence ask whether success is attributable to the knower’s ability.",
+  "A skeptical argument can use an ordinary claim about knowledge, a principle transmitting knowledge through competent deduction and a possibility we seem unable to exclude. Identify which commitment a reply abandons. Allowing knowledge without certainty still leaves the problem of explaining which alternatives matter.",
+  "Separate the origin of a concept from the justification of a judgment and from whether its content could have been otherwise. Learning a term through experience does not decide how later claims involving it are warranted. The debate about innate capacities also differs from the question of innate beliefs.",
+  "A theory’s commitments concern what must exist for it to be true. Its justification concerns why we should accept it. Its explanations concern what depends on what. Two theories can agree on the objects we encounter and still disagree about what makes them the objects they are."
+].forEach((summary,i)=>{window.PHILOSOPHY_REVISIONS['intro-'+String(8+i).padStart(2,'0')].summary=[summary];});
