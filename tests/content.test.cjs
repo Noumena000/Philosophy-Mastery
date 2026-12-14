@@ -14,8 +14,7 @@ const { merge, restore, schedule, evidence } = window.PHILOSOPHY_STUDY;
 
 test("eight volumes each contain stable, unique chapter IDs", () => {
   assert.equal(books.length, 8);
-  assert.equal(books[6].title, "Philosophical Research and Scholarship");
-  assert.equal(books.at(-1).id, "critical-thinking");
+  assert.deepEqual(books.map(b => b.id), ["foundations", "critical-thinking", "reasoning", "history", "knowledge", "value", "special", "research"]);
   assert.equal(baseline.length, 39);
   const ids = books.flatMap(b => b.parts.flatMap(p => p.chapters));
   assert.deepEqual(ids.toSorted(), chapters.map(c => c.id).toSorted());
