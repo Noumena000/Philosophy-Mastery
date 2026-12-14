@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "edition": "2026-12-14.1",
+  "base": "https://noumena000.github.io/Philosophy-Mastery/#",
+  "volumes": [
+    {
+      "id": "foundations",
+      "title": "Foundations of Philosophical Inquiry",
+      "chapters": [
+        {
+          "id": "intro-01",
+          "title": "What Is Philosophy?"
+        },
+        {
+          "id": "intro-02",
+          "title": "Philosophical Inquiry and the Examined Life"
+        },
+        {
+          "id": "intro-03",
+          "title": "Philosophical Questions and Methods"
+        },
+        {
+          "id": "intro-04",
+          "title": "Arguments, Reasons and Justification"
+        },
+        {
+          "id": "intro-05",
+          "title": "The Socratic Method"
+        },
+        {
+          "id": "intro-06",
+          "title": "Philosophical Thought Experiments"
+        },
+        {
+          "id": "intro-07",
+          "title": "Appearance and Reality"
+        },
+        {
+          "id": "intro-08",
+          "title": "Plato's Allegory of the Cave"
+        },
+        {
+          "id": "intro-09",
+          "title": "The Nature of Knowledge"
+        },
+        {
+          "id": "intro-10",
+          "title": "Skepticism and Certainty"
+        },
+        {
+          "id": "intro-11",
+          "title": "Rationalism and Empiricism"
+        },
+        {
+          "id": "intro-12",
+          "title": "The Nature of Reality"
+        },
+        {
+          "id": "intro-13",
+          "title": "How to Read Philosophy"
+        },
+        {
+          "id": "intro-14",
+          "title": "Definitions and Conceptual Analysis"
+        },
+        {
+          "id": "intro-15",
+          "title": "Philosophical Disagreement and Intellectual Humility"
+        },
+        {
+          "id": "intro-16",
+          "title": "Truth, Belief and Opinion"
+        },
+        {
+          "id": "intro-17",
+          "title": "Philosophical Traditions Across Cultures"
+        },
+        {
+          "id": "intro-18",
+          "title": "Becoming an Independent Philosopher"
+        }
+      ]
+    },
+    {
+      "id": "reasoning",
+      "title": "Philosophical Method and Formal Logic",
+      "chapters": [
+        {
+          "id": "adv-method-01",
+          "title": "Argument reconstruction and interpretive charity"
+        },
+        {
+          "id": "adv-method-02",
+          "title": "Conceptual analysis and counterexamples"
+        },
+        {
+          "id": "adv-method-03",
+          "title": "Reflective equilibrium and theory choice"
+        },
+        {
+          "id": "adv-logic-01",
+          "title": "Semantic consequence and countermodels"
+        },
+        {
+          "id": "adv-logic-02",
+          "title": "Natural deduction and conditional proof"
+        },
+        {
+          "id": "adv-logic-03",
+          "title": "Quantifier scope and first-order models"
+        },
+        {
+          "id": "adv-logic-04",
+          "title": "Modal logic: necessity, possibility and accessibility"
+        },
+        {
+          "id": "adv-logic-05",
+          "title": "Nonclassical consequence and reasoning with inconsistency"
+        },
+        {
+          "id": "adv-logic-06",
+          "title": "Probability, Bayesian confirmation and dependent evidence"
+        },
+        {
+          "id": "adv-logic-07",
+          "title": "Semantic tableaux and the model behind an open branch"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History and Traditions of Philosophy",
+      "chapters": [
+        {
+          "id": "adv-ancient-01",
+          "title": "Plato: justice, psychic order and the city"
+        },
+        {
+          "id": "adv-ancient-02",
+          "title": "Aristotle, Stoicism and Epicurean value"
+        },
+        {
+          "id": "adv-earlymodern-01",
+          "title": "Descartes: methodic doubt, the cogito and certainty"
+        },
+        {
+          "id": "adv-kant-01",
+          "title": "Transcendental idealism and empirical realism"
+        },
+        {
+          "id": "adv-kant-02",
+          "title": "Hegel on consciousness and immanent critique"
+        },
+        {
+          "id": "adv-phenomenology-01",
+          "title": "Husserl: intentionality, epoché and constitution"
+        },
+        {
+          "id": "adv-comparative-01",
+          "title": "No-self, personal identity and moral responsibility"
+        },
+        {
+          "id": "adv-chinese-01",
+          "title": "Mohist inclusive care and Confucian criticism"
+        },
+        {
+          "id": "adv-medieval-01",
+          "title": "Medieval arguments about existence and dependence"
+        },
+        {
+          "id": "adv-indian-01",
+          "title": "Nyāya inference and the regulation of testimony"
+        },
+        {
+          "id": "adv-african-01",
+          "title": "Personhood, community and moral standing"
+        }
+      ]
+    },
+    {
+      "id": "knowledge",
+      "title": "Knowledge, Reality and Mind",
+      "chapters": [
+        {
+          "id": "adv-epistemology-01",
+          "title": "Knowledge, epistemic luck and safety"
+        },
+        {
+          "id": "adv-socialep-01",
+          "title": "Testimony, expertise and epistemic injustice"
+        },
+        {
+          "id": "adv-metaphysics-01",
+          "title": "Grounding, dependence and explanation"
+        },
+        {
+          "id": "adv-metaphysics-02",
+          "title": "Persistence, time and causal dependence"
+        },
+        {
+          "id": "adv-mind-01",
+          "title": "Physicalism and the knowledge argument"
+        },
+        {
+          "id": "adv-language-01",
+          "title": "Meaning, implicature and contextual constraint"
+        },
+        {
+          "id": "adv-language-02",
+          "title": "Reference, descriptions and semantic externalism"
+        }
+      ]
+    },
+    {
+      "id": "value",
+      "title": "Ethics, Law and Political Philosophy",
+      "chapters": [
+        {
+          "id": "adv-metaethics-01",
+          "title": "Moral realism, error theory and expressivism"
+        },
+        {
+          "id": "adv-normative-01",
+          "title": "Contractualism, aggregation and individual complaints"
+        },
+        {
+          "id": "adv-normative-02",
+          "title": "Consequences, duties and virtue in practical judgment"
+        },
+        {
+          "id": "adv-law-01",
+          "title": "Legal validity, obligation and interpretation"
+        },
+        {
+          "id": "adv-law-02",
+          "title": "Precedent, analogy and competing accounts of interpretation"
+        },
+        {
+          "id": "adv-politics-01",
+          "title": "Rawls: the original position and justice as fairness"
+        },
+        {
+          "id": "adv-bioethics-01",
+          "title": "Informed consent, comprehension and clinical authority"
+        },
+        {
+          "id": "adv-bioethics-02",
+          "title": "Healthcare justice, confidentiality and disability inclusion"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "title": "Special Topics in Philosophy",
+      "chapters": [
+        {
+          "id": "adv-science-01",
+          "title": "Scientific realism and underdetermination"
+        },
+        {
+          "id": "adv-religion-01",
+          "title": "The logical and evidential problems of evil"
+        },
+        {
+          "id": "adv-aesthetics-01",
+          "title": "Art, aesthetic value and institutional theories"
+        },
+        {
+          "id": "adv-education-01",
+          "title": "Education, indoctrination and epistemic autonomy"
+        },
+        {
+          "id": "adv-ai-01",
+          "title": "Machine understanding and epistemic responsibility"
+        },
+        {
+          "id": "adv-ai-02",
+          "title": "AI governance, measurement and accountable delegation"
+        },
+        {
+          "id": "adv-math-01",
+          "title": "Mathematical truth and the problem of access"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Philosophical Research and Scholarship",
+      "chapters": [
+        {
+          "id": "adv-research-01",
+          "title": "From philosophical question to defensible thesis"
+        },
+        {
+          "id": "adv-research-02",
+          "title": "Peer review, interpretation and methodological limits"
+        }
+      ]
+    },
+    {
+      "id": "critical-thinking",
+      "title": "Critical Thinking and Rational Inquiry",
+      "chapters": [
+        {
+          "id": "critical-01",
+          "title": "What Does It Mean to Think Critically?"
+        },
+        {
+          "id": "critical-02",
+          "title": "Beliefs, Evidence and Reasons"
+        },
+        {
+          "id": "critical-03",
+          "title": "The Anatomy of an Argument"
+        },
+        {
+          "id": "critical-04",
+          "title": "Deductive and Inductive Reasoning"
+        },
+        {
+          "id": "critical-05",
+          "title": "Fallacies and Misleading Arguments"
+        },
+        {
+          "id": "critical-06",
+          "title": "Cognitive Biases and Intellectual Limitations"
+        },
+        {
+          "id": "critical-07",
+          "title": "Causation and Correlation"
+        },
+        {
+          "id": "critical-08",
+          "title": "Probability, Risk and Uncertainty"
+        },
+        {
+          "id": "critical-09",
+          "title": "Language, Rhetoric and Persuasion"
+        },
+        {
+          "id": "critical-10",
+          "title": "Expertise, Testimony and Misinformation"
+        },
+        {
+          "id": "critical-11",
+          "title": "Disagreement and Intellectual Humility"
+        },
+        {
+          "id": "critical-12",
+          "title": "Critical Thinking in Everyday Life"
+        },
+        {
+          "id": "critical-13",
+          "title": "Translating Ordinary Language into Formal Logic"
+        },
+        {
+          "id": "critical-14",
+          "title": "Necessary and Sufficient Conditions"
+        },
+        {
+          "id": "critical-15",
+          "title": "Quantifiers, Assumptions and Argument Evaluation"
+        }
+      ]
+    }
+  ]
+}
