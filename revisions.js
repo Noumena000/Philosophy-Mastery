@@ -8696,3 +8696,1088 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
   }
 ]);
 window.PHILOSOPHY_PRE_CRITICAL = Object.fromEntries(window.PHILOSOPHY_NEW_CHAPTERS.filter(c => c.id.startsWith('critical-')).map(c => [c.id, { checks: c.retiredChecks }]));
+
+// Applied AI ethics: dedicated Volume VI part.
+window.PHILOSOPHY_NEW_CHAPTERS.push(...[
+  {
+    "id": "adv-aiethics-01",
+    "title": "Ethical foundations of artificial intelligence",
+    "objectives": [
+      "Distinguish ethical evaluation from technical performance",
+      "Apply consequentialist, deontological, virtue-ethical and contractualist reasoning to AI",
+      "Reconstruct and assess normative arguments about deployment"
+    ],
+    "sections": [
+      [
+        "The ethical question",
+        [
+          "Imagine a university introducing an AI system that recommends which students should receive additional academic support. Its predictions are more accurate than the previous procedure, but students cannot discover why they have been classified as at risk. Administrators may celebrate improved performance; students may reasonably worry about how the classification affects their opportunities. Neither reaction alone settles the ethical question. We must ask which outcomes matter, what obligations the university has, and which arrangements affected people could reasonably accept.",
+          "An AI system is a sociotechnical arrangement: its effects depend on the technology, the people who design and use it, the data it receives, and the institution that grants it authority. Ethical evaluation therefore concerns more than whether an output is accurate. An accurate prediction may be used for an unjust purpose, while a useful purpose may be pursued through a poorly validated system. Distinguish the objective, the means, the distribution of effects and the accountability structure."
+        ]
+      ],
+      [
+        "Competing moral theories",
+        [
+          "A consequentialist evaluates deployment by its expected effects on well-being, including benefits, errors, opportunity costs and harms to different people. In the university example, earlier support might improve retention. But a false classification might stigmatize a student or direct resources away from someone else. The comparison must include plausible alternatives, such as a less intrusive support program, rather than treating deployment and doing nothing as the only choices.",
+          "A deontological approach asks what duties and rights constrain the pursuit of those benefits. Even substantial gains may not justify deceptive communication or treating individuals merely as instruments for institutional goals. A Kantian concern with respect for persons directs attention toward whether students can understand and respond to decisions affecting them. Rights and duties may conflict, so a defender must explain the scope and weight of the relevant obligations.",
+          "Virtue ethics considers the character of human agents and institutions. An educator who delegates all difficult judgments to a model might weaken practical wisdom and habits of attentiveness. An educator who uses a tool to uncover overlooked possibilities, while examining its limitations, might instead exercise intellectual humility and care. The same technology can support different practices. Contractualism asks whether the rules governing those practices can be justified to each affected person; a benefit to many does not automatically answer a serious complaint from someone who bears a disproportionate burden."
+        ]
+      ],
+      [
+        "Worked philosophical argument",
+        [
+          "Consider this argument: the system increases the number of students receiving timely assistance; therefore the university ought to deploy it. The premise describes a benefit, but the conclusion is normative. A possible sufficient bridge is that any system increasing timely assistance ought to be deployed. That bridge is implausibly broad: a system could improve assistance while violating confidentiality or imposing avoidable disadvantages. A more defensible principle would explicitly consider harms, rights and alternative procedures. A critical reader should evaluate that principle rather than merely celebrating the factual premise.",
+          "The dispute need not divide people who favor AI from people who oppose AI. Two proponents might agree about the benefits while disagreeing about whether disclosure is mandatory. Two critics might disagree about whether a particular risk is remediable. A well-reconstructed debate identifies precisely which empirical claim or moral principle is at issue."
+        ]
+      ],
+      [
+        "Judgment under uncertainty",
+        [
+          "Suppose a pilot study suggests modest improvement, but the consequences for a small group of students remain uncertain. A proportional response might restrict the pilot to voluntary assistance, evaluate errors for different groups, provide a human appeal and set a clear stopping rule. These safeguards are not justified simply because they sound responsible. Their rationale is to reduce uncertain harms while preserving an opportunity to learn whether the claimed benefits materialize.",
+          "Ethical pluralism does not mean that every judgment is equally defensible. It means that a decision may require more than one kind of reason. Identify competing values, determine which empirical evidence would matter, and specify who can challenge a decision. A conclusion should remain revisable when its factual basis changes. The practical task is not to label AI good or bad but to justify particular uses under particular conditions."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+    },
+    "readingAnalysis": "Read the recommendation's values and principles. Identify two principles that could conflict in the university example, and compare how different moral theories would resolve that conflict.",
+    "references": [
+      [
+        "Ethics of Artificial Intelligence and Robotics — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/ethics-ai/"
+      ],
+      [
+        "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)",
+        "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+      ],
+      [
+        "NIST, AI Risk Management Framework 1.0 (2023), Core",
+        "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Next chapter: Algorithmic bias, fairness and justice",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-aiethics-02"
+      ],
+      [
+        "Related: Machine understanding",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-01"
+      ],
+      [
+        "Related: AI governance",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-02"
+      ]
+    ],
+    "summary": [
+      "Technical performance does not by itself establish moral permissibility.",
+      "Consequentialism, duties, virtues and justifiability illuminate different features of AI deployment.",
+      "Normative conclusions need defended normative premises; uncertainty calls for proportionate safeguards."
+    ],
+    "checks": [
+      {
+        "id": "adv-aiethics-01-q1",
+        "section": 0,
+        "concept": "Ethical evaluation",
+        "question": "An AI recommendation is accurate. What follows about its moral permissibility?",
+        "options": [
+          "Accuracy establishes permissibility.",
+          "Its use still requires moral evaluation.",
+          "Its use is necessarily impermissible.",
+          "Accuracy is irrelevant to any ethical assessment."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Accuracy does not settle rights or purposes.",
+          "Performance is one consideration among others.",
+          "Accuracy does not establish wrongdoing either.",
+          "Accuracy can matter to welfare and reliability."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-01-q2",
+        "section": 1,
+        "concept": "Consequentialism",
+        "question": "Which consideration most directly concerns consequentialist evaluation?",
+        "options": [
+          "Whether a rule is written in advance.",
+          "Whether a developer intended to follow a duty.",
+          "Whether a decision is classified as automated.",
+          "How alternative procedures affect overall well-being."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Advance notice may matter through its effects, but is not itself the central criterion.",
+          "Intentions may affect outcomes but are not the direct criterion.",
+          "The automated label alone tells us little about consequences.",
+          "Consequentialism evaluates outcomes, including alternative courses of action."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-01-q3",
+        "section": 1,
+        "concept": "Duties",
+        "question": "An efficient system obtains sensitive data through deception. Which objection focuses on a duty rather than aggregate benefits?",
+        "options": [
+          "Deception fails to respect informed choice.",
+          "The tool takes longer to run.",
+          "The system improves aggregate accuracy.",
+          "The cost of storage has increased."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This concerns respect for persons even if the consequences are favorable.",
+          "This is a performance consideration.",
+          "This describes a benefit.",
+          "This concerns resource costs."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-01-q4",
+        "section": 1,
+        "concept": "Virtue ethics",
+        "question": "Which question best reflects virtue ethics in education?",
+        "options": [
+          "Does the algorithm have a higher accuracy score?",
+          "Does the policy reduce the price of software?",
+          "Does reliance on the tool cultivate attentive judgment?",
+          "Does the institution own the training data?"
+        ],
+        "answer": 2,
+        "feedback": [
+          "This is a performance question.",
+          "This concerns cost.",
+          "Virtue ethics examines habits and practical wisdom.",
+          "This concerns ownership and governance."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-01-q5",
+        "section": 2,
+        "concept": "Sufficient assumption",
+        "question": "A tool reduces waiting time; therefore it ought to be adopted. Which added premise would make the inference valid, although it requires defense?",
+        "options": [
+          "Some tools reduce waiting time.",
+          "Every tool that reduces waiting time ought to be adopted.",
+          "Every adopted tool reduces waiting time.",
+          "Waiting time is one important measure."
+        ],
+        "answer": 1,
+        "feedback": [
+          "This adds no normative link.",
+          "This bridges the stated benefit and the conclusion.",
+          "This reverses the conditional.",
+          "Importance alone does not establish an obligation."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-01-q6",
+        "section": 2,
+        "concept": "Counterexample",
+        "question": "Which case challenges the principle that every accurate classification system ought to be deployed?",
+        "options": [
+          "An inaccurate system is rejected.",
+          "An accurate system is accepted.",
+          "An inaccurate system is used for testing.",
+          "An accurate system imposes unjustified privacy harms and ought not be used."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The proposed sufficient condition is absent.",
+          "This fits the principle.",
+          "The condition is absent.",
+          "Accuracy holds while the proposed normative consequence fails."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-01-q7",
+        "section": 3,
+        "concept": "Uncertainty",
+        "question": "A pilot has uncertain benefits and potential severe errors. Which response best supports revisable ethical judgment?",
+        "options": [
+          "Set limits, monitor errors and establish stopping criteria.",
+          "Treat initial accuracy as proof of safety.",
+          "Ignore errors until the study ends.",
+          "Reject every alternative without comparison."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This supports learning while limiting foreseeable harms.",
+          "Accuracy alone cannot prove safety.",
+          "Monitoring is especially important during a pilot.",
+          "Ethical comparison requires examining alternatives."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "adv-aiethics-01-q8",
+        "section": 3,
+        "concept": "Contractualism",
+        "question": "Which question most directly tests justifiability to affected individuals?",
+        "options": [
+          "How many users are registered?",
+          "Which model is fastest?",
+          "Can the rule be defended to those who bear its burdens?",
+          "Which vendor offers the lowest price?"
+        ],
+        "answer": 2,
+        "feedback": [
+          "Registration is not a justification.",
+          "Speed is a technical feature.",
+          "Contractualist reasoning attends to individual complaints.",
+          "Price alone does not answer affected people's objections."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial expanded textbook draft; independent scholarly review and learner testing pending."
+  },
+  {
+    "id": "adv-aiethics-02",
+    "title": "Algorithmic bias, fairness and justice",
+    "objectives": [
+      "Distinguish measurement error, unequal outcomes and unjust discrimination",
+      "Compare fairness criteria and their limitations",
+      "Evaluate institutional remedies using theories of justice"
+    ],
+    "sections": [
+      [
+        "A prediction is not a moral verdict",
+        [
+          "A hiring system predicts whether applicants will remain with an employer for two years. The organization treats predicted retention as a measure of merit. But retention may reflect workplace conditions, caregiving responsibilities, or unequal opportunities rather than competence. A model can predict its chosen label well while the label itself measures the wrong thing. This is a problem of construct validity: does a measure adequately represent the concept it is used to assess?",
+          "Historical records are not neutral simply because they are numerical. If previous hiring practices excluded capable people, training on those choices may reproduce their patterns. Removing a sensitive attribute does not necessarily remove information correlated with it. Postal codes or employment gaps can function as proxies. Whether using a proxy is justified depends on its purpose, reliability, available alternatives and consequences; correlation alone is neither a complete explanation nor a moral defense."
+        ]
+      ],
+      [
+        "Competing meanings of fairness",
+        [
+          "Suppose two groups each contain 100 qualified applicants. A screening model advances 80 from the first group and 60 from the second. Its true-positive rates are 80% and 60%. This is evidence of unequal performance with respect to the stated qualification label. It does not by itself reveal the cause, nor does it establish that the label is a fair measure of qualification. A responsible analysis examines sampling, measurement, relevant uncertainty and the actual opportunities denied by errors.",
+          "Demographic parity compares selection rates across groups; equal opportunity in a common technical sense compares true-positive rates; calibration concerns whether predicted probabilities correspond to observed frequencies. These criteria address different concerns. Under certain conditions, especially with differing base rates and imperfect prediction, some statistical criteria cannot be achieved together. Which criterion is appropriate is not purely a mathematical question: it depends on what the institution owes people and which mistakes are most harmful.",
+          "A false rejection may deny a qualified candidate a livelihood; a false acceptance may impose other costs. For medical screening, the corresponding errors can have quite different consequences. A single fairness score may conceal which people bear each kind of error. Always explain the relevant population, outcome, decision threshold and uncertainty rather than declaring a system fair on the basis of an aggregate statistic."
+        ]
+      ],
+      [
+        "Justice beyond equal metrics",
+        [
+          "Rawlsian reasoning asks how basic institutions distribute opportunities and whether arrangements can be defended from a fair standpoint. Applied to hiring, this directs attention beyond identical model thresholds to the background conditions that shape the candidates' chances. A procedural rule may be uniform while its practical effects entrench inequalities. Conversely, a group difference may have several explanations, and statistical disparity is a reason for inquiry rather than a verdict without further evidence.",
+          "A rights-based approach emphasizes protections against unjust discrimination and opportunities to challenge inaccurate records. A capabilities-oriented analysis asks what real opportunities people have, not simply whether a nominal procedure treats everyone the same. These approaches can support overlapping safeguards while differing about the ultimate justification. A philosopher should distinguish the empirical evidence from the moral premise connecting a disparity with a claim of injustice."
+        ]
+      ],
+      [
+        "Worked institutional response",
+        [
+          "Suppose an employer learns that qualified applicants with employment gaps are rejected unusually often. Before altering thresholds, it investigates whether the label and features actually measure job-relevant ability. It compares error rates, reviews examples with domain experts and affected people, and tests a less restrictive screening procedure. An alternative may involve removing an irrelevant feature, revising the target, changing the decision process or declining to automate the task.",
+          "The burden of justification should rise with the stakes of a decision. An institution that cannot give adequate reasons for a consequential exclusion has a strong reason to suspend or restrict that use while examining alternatives. Appeals and corrective procedures matter because no statistical audit can guarantee every individual decision is just. Fairness is an ongoing institutional responsibility, not a certificate issued once."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "Ethics of Artificial Intelligence and Robotics — Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ethics-ai/"
+    },
+    "readingAnalysis": "Read the discussion of bias and discrimination. Identify the difference between unjust social conditions and an error in a predictive model. Apply the distinction to the hiring case.",
+    "references": [
+      [
+        "Ethics of Artificial Intelligence and Robotics — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/ethics-ai/"
+      ],
+      [
+        "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)",
+        "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+      ],
+      [
+        "NIST, AI Risk Management Framework 1.0 (2023), Core",
+        "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Previous chapter: Ethical foundations of artificial intelligence",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-aiethics-01"
+      ],
+      [
+        "Next chapter: Autonomy, privacy and generative AI",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-aiethics-03"
+      ],
+      [
+        "Related: Machine understanding",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-01"
+      ],
+      [
+        "Related: AI governance",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-02"
+      ]
+    ],
+    "summary": [
+      "Prediction accuracy depends on the chosen target and does not establish its moral relevance.",
+      "Selection rates, true-positive rates and calibration measure different properties.",
+      "Justice requires attention to opportunities, rights, error burdens and institutional remedies."
+    ],
+    "checks": [
+      {
+        "id": "adv-aiethics-02-q1",
+        "section": 0,
+        "concept": "Construct validity",
+        "question": "A model predicts employee retention accurately, but retention is treated as competence. What is the central concern?",
+        "options": [
+          "The sample must be too large.",
+          "The model must be uncalibrated.",
+          "The measured target may not represent merit.",
+          "Retention cannot be predicted statistically."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Sample size does not establish target relevance.",
+          "Calibration is a separate question.",
+          "The target may be a poor measure of the intended concept.",
+          "The scenario grants predictive accuracy."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-02-q2",
+        "section": 0,
+        "concept": "Proxies",
+        "question": "Removing group membership from training data guarantees fairness. Which fact most directly weakens this claim?",
+        "options": [
+          "The training file has a new name.",
+          "Other features can encode correlated information.",
+          "The model produces numeric scores.",
+          "The system is stored on a server."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A name does not affect the inference.",
+          "Correlated proxies can preserve group-related patterns.",
+          "Numeric outputs do not establish or refute fairness.",
+          "Storage location is not the relevant issue."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-02-q3",
+        "section": 1,
+        "concept": "True-positive rates",
+        "question": "Of 100 qualified applicants in each group, 80 from A and 60 from B advance. What is established?",
+        "options": [
+          "A has a higher true-positive rate.",
+          "Both groups have equal selection rates overall.",
+          "B has a higher true-positive rate.",
+          "All rejected applicants were unqualified."
+        ],
+        "answer": 0,
+        "feedback": [
+          "80% exceeds 60% among qualified applicants.",
+          "Overall selection rates also require unqualified applicant counts.",
+          "The observed rate is lower for B.",
+          "The rejected qualified applicants are counterexamples."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-02-q4",
+        "section": 1,
+        "concept": "Fairness criteria",
+        "question": "Which metric compares the proportion selected in each group?",
+        "options": [
+          "Calibration.",
+          "Overall accuracy.",
+          "True-negative rate.",
+          "Demographic parity."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Calibration compares probabilities with observed frequencies.",
+          "Accuracy combines correct classifications.",
+          "True-negative rate concerns actual negatives.",
+          "Demographic parity compares group selection rates."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-02-q5",
+        "section": 2,
+        "concept": "Normative bridge",
+        "question": "A model has unequal error rates; therefore the policy is unjust. What requires further defense?",
+        "options": [
+          "Whether the model generates outputs.",
+          "Whether the system is a computer program.",
+          "Whether this disparity constitutes an unjust burden.",
+          "Whether some decisions have consequences."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Outputs are already presupposed.",
+          "The form of implementation is not the moral bridge.",
+          "The empirical disparity needs a normative interpretation and context.",
+          "This generic claim does not establish injustice."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-02-q6",
+        "section": 2,
+        "concept": "Justice",
+        "question": "Which question best reflects a concern with substantive opportunity?",
+        "options": [
+          "Is the source code printed in the same font?",
+          "Do applicants have meaningful chances despite unequal background conditions?",
+          "Is every application stored in the same format?",
+          "Does every screen have the same colors?"
+        ],
+        "answer": 1,
+        "feedback": [
+          "Formatting is not an opportunity criterion.",
+          "Formal uniformity need not ensure real opportunity.",
+          "Storage format is not the central issue.",
+          "Visual consistency does not settle justice."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-02-q7",
+        "section": 3,
+        "concept": "Evidence",
+        "question": "Which evidence most strengthens the concern that employment gaps are an inappropriate hiring feature?",
+        "options": [
+          "Gaps predict rejection but not performance in comparable jobs.",
+          "The software has a new interface.",
+          "The model runs quickly on older hardware.",
+          "Hiring managers prefer shorter reports."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This indicates the feature may exclude people without measuring relevant ability.",
+          "Interface design does not establish relevance.",
+          "Speed is not evidence of job relevance.",
+          "Report preferences do not address construct validity."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "adv-aiethics-02-q8",
+        "section": 3,
+        "concept": "Remedies",
+        "question": "Why should a consequential hiring system provide appeals in addition to aggregate audits?",
+        "options": [
+          "Audits always prove individual decisions correct.",
+          "Appeals eliminate the need for validation.",
+          "Individual errors never appear in large datasets.",
+          "Aggregate performance can conceal particular unjust decisions."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Aggregate metrics do not guarantee each result.",
+          "Both safeguards are useful.",
+          "Individual errors can occur at any scale.",
+          "Appeals offer a mechanism for individual correction."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial expanded textbook draft; independent scholarly review and learner testing pending."
+  },
+  {
+    "id": "adv-aiethics-03",
+    "title": "Autonomy, privacy and generative AI",
+    "objectives": [
+      "Analyze AI-mediated choice through autonomy and nonmanipulation",
+      "Distinguish consent, privacy and contextual appropriateness",
+      "Evaluate generative AI use in education and knowledge practices"
+    ],
+    "sections": [
+      [
+        "Assistance and influence",
+        [
+          "A digital assistant suggests which news stories to read, which products to buy and which commitments to prioritize. Its recommendations may help a person pursue goals they already endorse. But a system optimized for engagement or purchases may instead exploit vulnerabilities or steer decisions toward the provider's interests. The ethical question is not whether influence occurs: teachers, friends and institutions influence us constantly. It is whether the influence respects the person's capacity to understand, evaluate and revise their own choices.",
+          "Autonomy does not require independence from every tool. A person can exercise agency through accessible communication technology or an assistant that makes complex information understandable. What matters is whether the tool supports reflective choice or substitutes another party's undisclosed objective for the user's own. Options to reject recommendations, correct errors and adjust objectives can matter more than an abstract claim that the system is personalized."
+        ]
+      ],
+      [
+        "Privacy and meaningful consent",
+        [
+          "A school asks students to submit personal reflections through an AI service. Students click an acceptance box, yet participation is required to pass the course. Formal agreement does not necessarily establish meaningful consent when refusal carries a serious penalty or when the use of information is opaque. Ask what students understand, what alternatives exist, and whether the institution has a separate justification for collecting the information.",
+          "Privacy is not simply secrecy. Information disclosed in one relationship for one purpose may be inappropriate to reuse for another. A student's disclosure to a teacher for support does not automatically authorize training a commercial model or predicting unrelated characteristics. A context-sensitive approach considers the people involved, the purpose of the exchange and the conditions of transmission.",
+          "Data minimization asks whether the purpose can be achieved with less information. If a tutor can explain a concept without receiving a student's identity or medical history, collecting those details introduces unnecessary risk. Minimization is not an absolute prohibition on useful data; it is a demand to justify collection, retention and reuse relative to the purpose."
+        ]
+      ],
+      [
+        "Generative AI and intellectual responsibility",
+        [
+          "A student asks an assistant to suggest objections to an essay, checks the objections against primary readings and revises the argument. Another submits an unverified generated essay as an account of their own reasoning. Both use similar technology, but the educational practices differ. If the assignment assesses the student's ability to reason, undisclosed substitution can defeat the purpose of the assessment; if it assesses critical evaluation of AI outputs, generation may be integral to the task. The appropriate boundary depends on learning objectives and communicated expectations.",
+          "Fluent generated text is not proof of factual reliability. A citation that looks scholarly can refer to a nonexistent work, and two systems repeating a claim may depend on the same underlying source. Intellectual responsibility requires verification appropriate to the stakes. An educator should also distinguish suspicion from proof: an automated authorship score is evidence with limitations, not a self-justifying verdict. Students deserve a meaningful opportunity to respond to consequential allegations."
+        ]
+      ],
+      [
+        "A case of competing obligations",
+        [
+          "Imagine a college that proposes automated authorship screening for every essay. Its aims are to protect academic integrity and ensure fair grading. Potential benefits must be weighed against false accusations, privacy concerns, chilling effects and the possibility that students writing in unfamiliar styles are disproportionately flagged. A more defensible procedure may combine clear assignment rules, opportunities to explain reasoning, appropriate evidence and human review; no single indicator should automatically determine sanctions.",
+          "This case illustrates a broader principle: the institution must justify both its end and the means it selects. A worthwhile goal does not make every surveillance technique permissible. Nor does a privacy concern establish that all AI-assisted assessment is wrong. Philosophical analysis identifies the relevant conditions, compares alternatives and asks whether the procedure respects people as participants in inquiry rather than merely objects of classification."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+    },
+    "readingAnalysis": "Examine the recommendation's discussion of privacy, human oversight and education. Distinguish protective measures from paternalistic interventions in the college case.",
+    "references": [
+      [
+        "Ethics of Artificial Intelligence and Robotics — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/ethics-ai/"
+      ],
+      [
+        "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)",
+        "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+      ],
+      [
+        "NIST, AI Risk Management Framework 1.0 (2023), Core",
+        "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Previous chapter: Algorithmic bias, fairness and justice",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-aiethics-02"
+      ],
+      [
+        "Next chapter: Responsibility, governance and the ethics of automation",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-aiethics-04"
+      ],
+      [
+        "Related: Machine understanding",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-01"
+      ],
+      [
+        "Related: AI governance",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-02"
+      ]
+    ],
+    "summary": [
+      "AI assistance can support autonomy or undermine it through manipulation.",
+      "Consent requires attention to understanding, voluntariness and purpose; data collection should be justified.",
+      "Educational AI use should be evaluated relative to learning goals, evidence and fair procedures."
+    ],
+    "checks": [
+      {
+        "id": "adv-aiethics-03-q1",
+        "section": 0,
+        "concept": "Autonomy",
+        "question": "Which feature most directly supports reflective agency in an AI assistant?",
+        "options": [
+          "A user can inspect, reject and revise recommendations.",
+          "Recommendations cannot be changed.",
+          "The provider hides its optimization goal.",
+          "The tool discourages comparison with alternatives."
+        ],
+        "answer": 0,
+        "feedback": [
+          "This allows users to evaluate and redirect assistance.",
+          "This reduces control.",
+          "Hidden goals can undermine meaningful choice.",
+          "Comparison supports reflective deliberation."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-03-q2",
+        "section": 0,
+        "concept": "Manipulation",
+        "question": "Which case most clearly raises a concern about undisclosed manipulation?",
+        "options": [
+          "A reader asks for a summary of an article.",
+          "A tutor explains an unfamiliar term.",
+          "A system exploits a user's vulnerability to pursue a hidden sales goal.",
+          "A user compares recommendations from several sources."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Requested assistance need not be manipulative.",
+          "Explanation can support understanding.",
+          "Exploitation and concealed objectives undermine reflective choice.",
+          "Comparison can strengthen agency."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-03-q3",
+        "section": 1,
+        "concept": "Consent",
+        "question": "Students must accept an AI service's terms or fail a required course. Which concern is most directly raised?",
+        "options": [
+          "The service may use multiple servers.",
+          "Refusal carries a substantial penalty.",
+          "The interface contains a consent button.",
+          "The students can read the course title."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Infrastructure alone does not settle voluntariness.",
+          "The penalty may compromise meaningful choice.",
+          "A button alone does not establish valid consent.",
+          "Knowing a title does not establish informed consent."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-03-q4",
+        "section": 1,
+        "concept": "Contextual privacy",
+        "question": "A student discloses a family problem to a teacher for support. Which conclusion is warranted?",
+        "options": [
+          "The disclosure authorizes all later reuse.",
+          "No one may ever process the information.",
+          "The student has relinquished every privacy interest.",
+          "Other uses need their own justification."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Permission is not unlimited.",
+          "Appropriate processing may be justified.",
+          "Disclosure in one context is not blanket authorization.",
+          "Purpose and relationships matter to appropriate reuse."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-03-q5",
+        "section": 2,
+        "concept": "Academic integrity",
+        "question": "Which distinction is most relevant to evaluating AI assistance on an assignment?",
+        "options": [
+          "Whether use supports or substitutes for the assessed learning skill.",
+          "Whether generated text has long sentences.",
+          "Whether the tool has a popular name.",
+          "Whether the student uses a laptop."
+        ],
+        "answer": 0,
+        "feedback": [
+          "The assignment's educational purpose determines the relevant boundary.",
+          "Length does not establish learning.",
+          "Brand popularity is irrelevant.",
+          "Device choice alone does not settle integrity."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-03-q6",
+        "section": 2,
+        "concept": "Epistemic responsibility",
+        "question": "Two AI systems repeat the same unverified citation. Why might this be weak corroboration?",
+        "options": [
+          "Agreement is logically impossible.",
+          "Every repeated assertion is false.",
+          "The systems may depend on a common source.",
+          "The citation is too short to evaluate."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Agreement is possible.",
+          "Repetition does not establish falsity.",
+          "Dependence limits independent evidential support.",
+          "Length alone does not determine reliability."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-03-q7",
+        "section": 3,
+        "concept": "Procedural fairness",
+        "question": "A detector flags an essay, but the detector has known false positives. What should the institution infer from the score alone?",
+        "options": [
+          "The student has proved innocence.",
+          "The flag is evidence requiring further evaluation.",
+          "The score establishes misconduct.",
+          "No automated evidence can ever be informative."
+        ],
+        "answer": 1,
+        "feedback": [
+          "The flag does not establish innocence either.",
+          "An uncertain indicator is not a conclusive finding.",
+          "False positives undermine certainty.",
+          "Limited evidence may still be informative."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "adv-aiethics-03-q8",
+        "section": 3,
+        "concept": "Necessary conditions",
+        "question": "A policy says sanctions are justified only if students receive a meaningful chance to respond. Which case violates the rule?",
+        "options": [
+          "No sanction after a hearing.",
+          "A justified sanction after a hearing.",
+          "No sanction without a hearing.",
+          "A justified sanction without a chance to respond."
+        ],
+        "answer": 3,
+        "feedback": [
+          "The antecedent is absent.",
+          "The necessary condition holds.",
+          "The antecedent is absent.",
+          "The proposed necessary condition is absent despite justified sanction."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial expanded textbook draft; independent scholarly review and learner testing pending."
+  },
+  {
+    "id": "adv-aiethics-04",
+    "title": "Responsibility, governance and the ethics of automation",
+    "objectives": [
+      "Distinguish causal contribution, moral responsibility and institutional accountability",
+      "Analyze labor, environmental and public-interest impacts",
+      "Design and evaluate a proportionate governance response"
+    ],
+    "sections": [
+      [
+        "Responsibility without a single culprit",
+        [
+          "A hospital deploys an AI tool to prioritize administrative review of cases. A patient is delayed because of a misleading recommendation. A vendor designed the model, hospital managers selected it, staff relied on it and a policy specified the review process. Each actor may have contributed differently. Causal contribution is not identical to moral responsibility: responsibility also depends on duties, knowledge, control, foreseeability and the alternatives available to the actor.",
+          "The problem of many hands arises when a collective arrangement produces harm even though no individual controls the entire outcome. Diffuse contribution does not imply that nobody is accountable. Institutions can assign clear duties for validation, monitoring, escalation and correction before deployment. An affected person should not have to reconstruct the entire technical supply chain merely to seek a remedy."
+        ]
+      ],
+      [
+        "Human oversight and public power",
+        [
+          "Human oversight is meaningful only if the reviewer has adequate information, time, competence and authority to alter a recommendation. A nominal signature at the end of an automated process may merely transfer blame without providing real control. Conversely, a human decision maker who ignores reliable evidence may introduce additional errors. The purpose of oversight is justified and effective judgment, not the ceremonial presence of a person.",
+          "Public institutions have distinctive obligations because their decisions can constrain rights and distribute public resources. A system that recommends eligibility for benefits may be useful, but a denial that cannot be explained or challenged threatens procedural legitimacy. Transparency does not always require publishing personal data or proprietary code. It may require reasons understandable to affected people, independent auditing, clear ownership of decisions and a path to correction."
+        ]
+      ],
+      [
+        "Labor, environment and the distribution of benefits",
+        [
+          "Automation can remove repetitive tasks, increase accessibility and create new opportunities. It can also shift costs onto workers, intensify monitoring or change the bargaining power of employees. A consequential assessment should include both gains and losses; a theory of justice asks who receives the benefits and who bears the transition costs. Whether an innovation increases productivity is a different question from whether its distribution is fair.",
+          "Environmental evaluation likewise requires a comparison. Training, inference, hardware production and disposal may consume energy, water and materials; AI can also support tasks that reduce resource use. Ethical analysis should avoid inferring the net impact from a single impressive estimate. Compare the specific application with realistic alternatives, attend to local conditions and uncertainty, and ask whether a less resource-intensive design could meet the same legitimate objective.",
+          "Future risks may warrant precautions when possible harms are severe, even if probabilities are uncertain. But precaution is not equivalent to banning every activity with uncertain consequences. Consider reversibility, the quality of evidence, alternative risks and the ability to monitor or halt a deployment. Different ethical theories may place different weights on near-term harms, future generations and individual rights."
+        ]
+      ],
+      [
+        "Governance as practical moral reasoning",
+        [
+          "Consider an agency adopting an AI tool to assist with public-service decisions. Before deployment, it identifies the purpose, affected parties, plausible failure modes and less intrusive alternatives. It assigns an accountable owner, tests performance on relevant cases, defines review and appeal procedures, and establishes conditions for suspension. After deployment, it monitors outcomes and revises its policy as evidence changes. This process turns ethical commitments into inspectable institutional practices.",
+          "The NIST AI Risk Management Framework organizes risk management around governing, mapping, measuring and managing risk. UNESCO's ethics recommendation provides a broader normative lens, including human rights, social impacts and oversight. A framework can help structure deliberation but cannot by itself determine which distribution of risk is just. Compliance with a checklist does not establish moral permissibility, and a voluntary framework is not automatically a legal obligation.",
+          "The philosophical task is to justify the decision procedure itself. Which harms deserve priority? Who has standing to contest a decision? Which safeguards must be in place before proceeding? What evidence would require reversal? A well-governed system is not one that never encounters uncertainty, but one whose decision makers remain answerable to justified criticism and correction."
+        ]
+      ]
+    ],
+    "primaryReading": {
+      "citation": "NIST, AI Risk Management Framework 1.0 (2023), Core",
+      "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+    },
+    "readingAnalysis": "Compare the four risk-management functions with the normative principles in UNESCO's recommendation. Explain why a risk-management process needs independent moral justification.",
+    "references": [
+      [
+        "Ethics of Artificial Intelligence and Robotics — Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/ethics-ai/"
+      ],
+      [
+        "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)",
+        "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+      ],
+      [
+        "NIST, AI Risk Management Framework 1.0 (2023), Core",
+        "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+      ]
+    ],
+    "navigation": [
+      [
+        "Previous chapter: Autonomy, privacy and generative AI",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-aiethics-03"
+      ],
+      [
+        "Related: Machine understanding",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-01"
+      ],
+      [
+        "Related: AI governance",
+        "https://noumena000.github.io/Philosophy-Mastery/#adv-ai-02"
+      ]
+    ],
+    "summary": [
+      "Responsibility depends on duties, control and knowledge, not merely causal contribution.",
+      "Meaningful oversight requires authority and competence; public power demands contestability.",
+      "Labor and environmental consequences must be compared and distributed justly; governance translates principles into accountable practices."
+    ],
+    "checks": [
+      {
+        "id": "adv-aiethics-04-q1",
+        "section": 0,
+        "concept": "Many hands",
+        "question": "Several organizations contribute to an automated decision that causes harm. What follows?",
+        "options": [
+          "Every contributor has identical responsibility.",
+          "No one can be accountable.",
+          "Responsibility must be assessed through roles and duties.",
+          "Only the software can bear responsibility."
+        ],
+        "answer": 2,
+        "feedback": [
+          "Different roles can carry different duties.",
+          "Diffuse contribution does not erase accountability.",
+          "Knowledge, authority and duties guide attribution.",
+          "Human and institutional responsibility remains possible."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-04-q2",
+        "section": 0,
+        "concept": "Responsibility",
+        "question": "Which factor most directly bears on a reviewer's responsibility for failing to correct a recommendation?",
+        "options": [
+          "Whether the tool has a memorable name.",
+          "Whether the reviewer had knowledge and authority to intervene.",
+          "Whether the office used new furniture.",
+          "Whether the report was printed in color."
+        ],
+        "answer": 1,
+        "feedback": [
+          "Branding does not establish control.",
+          "Knowledge and control bear directly on responsibility.",
+          "Furniture is irrelevant to the decision.",
+          "Report color does not establish authority."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-04-q3",
+        "section": 1,
+        "concept": "Oversight",
+        "question": "Which arrangement best supports meaningful human oversight?",
+        "options": [
+          "A trained reviewer has time and authority to override the output.",
+          "A signature is required but the output cannot be changed.",
+          "The reviewer is denied the evidence behind the recommendation.",
+          "The system automatically rejects all appeals."
+        ],
+        "answer": 0,
+        "feedback": [
+          "Competence, information and authority enable real review.",
+          "A signature without control is nominal oversight.",
+          "Lack of evidence impairs judgment.",
+          "Appeal exclusion undermines correction."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-04-q4",
+        "section": 1,
+        "concept": "Public legitimacy",
+        "question": "Which safeguard most directly supports contestability?",
+        "options": [
+          "A faster processing server.",
+          "A shorter procurement form.",
+          "A larger vendor logo.",
+          "An accessible procedure for challenging and correcting decisions."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Speed does not create an appeal process.",
+          "Procurement brevity is not contestability.",
+          "Branding does not support challenge.",
+          "Affected people can seek reasons and correction."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-04-q5",
+        "section": 2,
+        "concept": "Distributive justice",
+        "question": "A tool increases productivity while displaced workers bear all transition costs. What question remains?",
+        "options": [
+          "Whether productivity can be measured at all.",
+          "Whether a tool can change workflow.",
+          "Whether the benefits and burdens are distributed fairly.",
+          "Whether the organization has employees."
+        ],
+        "answer": 2,
+        "feedback": [
+          "The premise grants increased productivity.",
+          "The scenario already describes change.",
+          "Aggregate gains do not settle distributive fairness.",
+          "Employment is not the unresolved normative issue."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-04-q6",
+        "section": 2,
+        "concept": "Environmental reasoning",
+        "question": "What evidence best supports a claim that one AI use has a lower environmental cost than its alternative?",
+        "options": [
+          "A vendor calls it sustainable.",
+          "A comparable lifecycle assessment of both procedures.",
+          "The model was released recently.",
+          "Users like its interface."
+        ],
+        "answer": 1,
+        "feedback": [
+          "A label is not comparative evidence.",
+          "A common scope allows a relevant comparison.",
+          "Recency alone does not establish impact.",
+          "Preference is not evidence of resource use."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": false
+      },
+      {
+        "id": "adv-aiethics-04-q7",
+        "section": 3,
+        "concept": "Governance",
+        "question": "An organization follows a voluntary risk framework. What follows about moral permissibility?",
+        "options": [
+          "It still needs a substantive ethical justification.",
+          "Every decision is automatically lawful.",
+          "Every residual risk is acceptable.",
+          "Affected people no longer need remedies."
+        ],
+        "answer": 0,
+        "feedback": [
+          "A process helps evaluation but does not settle the moral question.",
+          "A voluntary framework is not a legal guarantee.",
+          "Residual risks require justification.",
+          "Remedies remain important."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "adv-aiethics-04-q8",
+        "section": 3,
+        "concept": "Precaution",
+        "question": "Which policy best reflects proportionate precaution under significant uncertainty?",
+        "options": [
+          "Deploy without monitoring.",
+          "Assume unmeasured risks are zero.",
+          "Prohibit every use regardless of alternatives.",
+          "Limit exposure and set evidence-based suspension criteria."
+        ],
+        "answer": 3,
+        "feedback": [
+          "Monitoring is needed to detect harm.",
+          "Absence of measurement is not absence of risk.",
+          "Precaution should compare alternatives and costs.",
+          "Limits and stopping conditions support revisable decisions."
+        ],
+        "hint": "Distinguish the empirical claim, the ethical principle and the inference connecting them.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      }
+    ],
+    "retiredChecks": [],
+    "visuals": [],
+    "textbookNotes": [],
+    "developmentStatus": "Initial expanded textbook draft; independent scholarly review and learner testing pending."
+  }
+]);
