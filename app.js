@@ -797,7 +797,7 @@
     ["language", "Language and interpretation", ["adv-method-01"], ["adv-language-02", "adv-language-01", "adv-kant-02", "adv-law-02"]],
     ["knowledge", "Epistemology and metaphysics", ["intro-09", "intro-12"], ["adv-epistemology-01", "adv-socialep-01", "adv-indian-01", "adv-logic-06", "adv-metaphysics-01", "adv-metaphysics-02"]],
     ["law", "Law and legal reasoning", ["adv-method-01"], ["adv-law-01", "adv-law-02", "adv-language-02", "adv-politics-01"]],
-    ["governance", "AI ethics and governance", ["adv-socialep-01"], ["adv-ai-01", "adv-ai-02", "adv-bioethics-01", "adv-african-01"]],
+    ["governance", "AI ethics and governance", ["adv-normative-01", "adv-socialep-01"], ["adv-aiethics-01", "adv-aiethics-02", "adv-aiethics-03", "adv-aiethics-04", "adv-ai-01", "adv-ai-02"]],
     ["mind", "Mind and artificial intelligence", ["intro-07"], ["adv-mind-01", "adv-phenomenology-01", "adv-language-02", "adv-ai-01"]],
     ["history", "History of philosophy", ["intro-05"], ["adv-ancient-01", "adv-ancient-02", "adv-chinese-01", "adv-indian-01", "adv-medieval-01", "adv-earlymodern-01", "adv-kant-01", "adv-kant-02", "adv-phenomenology-01"]],
     ["comparative", "Comparative philosophical traditions", ["adv-method-01"], ["adv-chinese-01", "adv-indian-01", "adv-comparative-01", "adv-medieval-01", "adv-african-01"]],
