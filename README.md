@@ -1,6 +1,6 @@
 # Philosophy Mastery
 
-[Open Philosophy Mastery](https://noumena000.github.io/Philosophy-Mastery/). [Critical Thinking and Rational Inquiry](https://noumena000.github.io/Philosophy-Mastery/#book-critical-thinking) is Volume II, directly after Foundations. Volume numbers follow the curriculum manifest; chapter and volume IDs remain stable. This development edition is an eight-volume textbook library for advanced independent study, with optional foundational refreshers and untimed multiple-choice practice.
+[Open Philosophy Mastery](https://noumena000.github.io/Philosophy-Mastery/). [Critical Thinking and Rational Inquiry](https://noumena000.github.io/Philosophy-Mastery/#book-critical-thinking) is Volume II, directly after Foundations. Volume numbers follow the curriculum manifest; chapter and volume IDs remain stable. This development edition is an eight-volume textbook library for advanced independent study, with a recommended three-volume core curriculum and untimed multiple-choice practice.
 
 - [Version 1.0 coverage and completion audit](COMPLETION.md)
 - [Curriculum manifest](curriculum.js) defines the published chapter order and stable IDs.
@@ -13,6 +13,10 @@
 ## Noumena Open Education Initiative
 
 Knowledge should be freely accessible. Intellectual rigor should not be a luxury. Philosophy Mastery is being developed as an original open textbook series: connected philosophical prose, clearly introduced terminology, primary readings and substantive untimed practice. The current Chapter 1 benchmark bolds terms at their first substantive introduction and collects their definitions in a chapter section at the end, alongside a summary and optional philosopher/concept/debate notes. The searchable master glossary will grow during sequential chapter review; the full-library transformation is still in progress.
+
+## Core Curriculum and further study
+
+The [Core Curriculum](https://noumena000.github.io/Philosophy-Mastery/#core) consists of Volumes I–III: Foundations of Philosophical Inquiry (12 chapters), Critical Thinking and Rational Inquiry (15 chapters), and Philosophical Method and Formal Logic (10 chapters). The 37-chapter sequence develops philosophical literacy, critical reasoning and formal methods. Readers may begin at any level; further-study volumes IV–VIII remain freely accessible. Core reading progress records exposure, not mastery or an accredited credential. The core pathway also offers cumulative untimed practice.
 
 ## Reading and practice
 
