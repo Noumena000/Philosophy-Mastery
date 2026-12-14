@@ -14,8 +14,8 @@
       ...part, number: index + 1, chapters: part.chapters.map(id => byId.get(id))
     }))
   }));
-  // Keep the published volume numbers stable while recommending the new introductory path.
-  const readingOrder = [...books.slice(0, 1), ...books.filter(b => b.id === "critical-thinking"), ...books.slice(1).filter(b => b.id !== "critical-thinking")];
+  // The curriculum manifest defines both the published numerals and reading order.
+  const readingOrder = books;
   const chapterInfo = new Map();
   for (const book of books) for (const part of book.parts) {
     part.chapters.forEach((chapter, i) => chapterInfo.set(chapter.id,
@@ -667,7 +667,7 @@
     el("p", "VOLUME " + book.numeral, main).className = "eyebrow";
     heading(book.title).className = "book-title";
     el("p", book.subtitle, main).className = "book-subtitle";
-    if (book.development) el("p", "Initial development edition: twelve readable chapters with optional practice. Recommended after Foundations; deeper expansion and independent scholarly review are pending.", main).className = "muted";
+    if (book.development) el("p", "Initial development edition: " + allChapters(book).length + " readable chapters with optional practice. Recommended after Foundations; deeper expansion and independent scholarly review are pending.", main).className = "muted";
     const chapters = allChapters(book);
     const resume = chapters.find(c => c.id === state.lastChapter) || chapters.find(c => !state.done[c.id]) || chapters[0];
     const actions = el("div", "", main);
@@ -716,7 +716,7 @@
   function editions() {
     heading("Download volumes");
     el("p", "Development edition " + release, main).className = "muted";
-    el("p", "Published PDF and EPUB 3 files contain readings, figures and practice with explanations. HTML downloads are generated from the current reader. Volumes still in development may have HTML only.", main);
+    el("p", "Published PDF and EPUB 3 files contain readings, figures and practice with explanations. HTML downloads are generated from the current reader. Volumes still in development may have HTML only. Previously packaged PDF and EPUB files may show the former volume numbering; current HTML follows the revised sequence.", main);
     for (const book of books) {
       const section = el("section", "", main);
       heading(book.title, section, "h2");
