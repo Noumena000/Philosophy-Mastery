@@ -269,3 +269,14 @@ test("critical thinking is an additional development volume with twelve coherent
     if (i < selected.length - 1) assert.ok(c.navigation.some(([label, url]) => label.startsWith("Next chapter:") && url.endsWith("#" + ids[i + 1])));
   }
 });
+
+test("AI ethics is a dedicated applied ethics part, separate from philosophy of AI", () => {
+  const part = books.find(b => b.id === "value").parts.find(p => p.title === "AI ethics and responsible technology");
+  assert.deepEqual(part.chapters, ["adv-aiethics-01","adv-aiethics-02","adv-aiethics-03","adv-aiethics-04"]);
+  for (const id of part.chapters) {
+    const chapter = chapters.find(c => c.id === id);
+    assert.equal(chapter.checks.length, 8);
+    assert.ok(chapter.summary.length && chapter.primaryReading.url);
+  }
+  assert.deepEqual(books.find(b => b.id === "special").parts.find(p => p.title === "Philosophy of AI").chapters, ["adv-ai-01", "adv-ai-02"]);
+});
