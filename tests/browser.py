@@ -43,6 +43,12 @@ def run(base, browser):
     go(page, base, "library", "Philosophy Mastery")
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     expect(page.get_by_role("link", name="Continue Arguments, Reasons and Justification")).to_be_visible()
+    go(page, base, "core", "Core Curriculum")
+    expect(page.get_by_role("heading", name="Core Curriculum", exact=True)).to_be_visible()
+    expect(page.get_by_text("core chapters marked read", exact=False)).to_be_visible()
+    expect(page.get_by_role("link", name="Practice core reasoning")).to_be_visible()
+    go(page, base, "library", "Philosophy Mastery")
+    expect(page.get_by_role("heading", name="Further Study", exact=True)).to_be_visible()
     manifest = page.evaluate("window.PHILOSOPHY_VOLUMES")
     assert [v['id'] for v in manifest] == ['foundations', 'critical-thinking', 'reasoning', 'history', 'knowledge', 'value', 'special', 'research']
     routes = set()
