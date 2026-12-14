@@ -29,6 +29,9 @@
   const questionLookup = new Map(bank.map(q => [q.id, q]));
   const selected = chapters => chapters.flatMap(c => c.checks.map(q => questionLookup.get(q.id)));
   const allChapters = book => book.parts.flatMap(p => p.chapters);
+  const coreBooks = books.filter(book => book.curriculumTier === "core");
+  const furtherBooks = books.filter(book => book.curriculumTier === "further");
+  const coreChapters = coreBooks.flatMap(allChapters);
   const defaults = { done: {}, notes: {}, answers: {}, bookmarks: {}, cards: {}, map: {},
     readingNotes: {}, confidence: {}, attempts: {}, questionBookmarks: {}, readingPositions: {}, theme: "light" };
   const state = study.merge(defaults, {});
@@ -664,7 +667,7 @@
   }
 
   function volume(book) {
-    el("p", "VOLUME " + book.numeral, main).className = "eyebrow";
+    el("p", "VOLUME " + book.numeral + " · " + (book.curriculumTier === "core" ? "CORE CURRICULUM" : "FURTHER STUDY"), main).className = "eyebrow";
     heading(book.title).className = "book-title";
     el("p", book.subtitle, main).className = "book-subtitle";
     if (book.development) el("p", "Initial development edition: " + allChapters(book).length + " readable chapters with optional practice. Recommended after Foundations; deeper expansion and independent scholarly review are pending.", main).className = "muted";
@@ -701,16 +704,62 @@
     link("Study pathways", "#pathways", actions);
     link("Practice and review", "#practice", actions);
     link("Download volumes", "#editions", actions);
+    const coreRead = coreChapters.filter(chapter => state.done[chapter.id]).length;
+    heading("Core Curriculum", main, "h2");
+    el("p", "Start here. These three volumes develop a foundation in philosophical inquiry, critical reasoning and formal methods. Follow them in sequence or enter at the level appropriate to your experience.", main);
+    el("p", coreRead + " / " + coreChapters.length + " core chapters marked read", main).className = "muted";
+    const coreActions = el("div", "", main);
+    coreActions.className = "book-actions";
+    link("Open Core Curriculum", "#core", coreActions).className = "primary-link";
+    link("Core practice and review", "#practice/pathway/core", coreActions);
+    volumeShelf(coreBooks);
+    heading("Further Study", main, "h2");
+    el("p", "Explore philosophical traditions, major fields, specialized topics and research. The core is recommended preparation, not a prerequisite for access.", main);
+    volumeShelf(furtherBooks);
+  }
+
+  function volumeShelf(group) {
     const shelf = el("div", "", main);
     shelf.className = "book-shelf";
-    for (const book of readingOrder) {
+    for (const book of group) {
       const card = el("section", "", shelf);
       card.className = "volume-card";
       el("p", "VOLUME " + book.numeral, card).className = "eyebrow";
       link(book.title, "#book-" + book.id, heading("", card, "h2"));
       el("p", book.subtitle, card);
-      el("p", allChapters(book).length + " chapters" + (book.development ? " · Initial development edition · Recommended after Foundations" : ""), card).className = "muted";
+      const chapters = allChapters(book);
+      el("p", chapters.filter(c => state.done[c.id]).length + " / " + chapters.length + " chapters marked read" + (book.development ? " · Development edition" : ""), card).className = "muted";
     }
+  }
+
+  function coreCurriculum() {
+    heading("Core Curriculum").className = "book-title";
+    el("p", "A recommended sequence in philosophical inquiry and reasoning.", main).className = "book-subtitle";
+    el("p", "By working through the core, readers practice identifying philosophical problems, reconstructing and evaluating arguments, translating claims into logic, testing definitions and counterexamples, and understanding the limits of evidence and inference.", main);
+    const read = coreChapters.filter(c => state.done[c.id]).length;
+    el("p", read + " / " + coreChapters.length + " core chapters marked read. Reading progress records exposure, not demonstrated mastery.", main).className = "muted";
+    const resume = coreChapters.find(c => !state.done[c.id]) || coreChapters[0];
+    const actions = el("div", "", main);
+    actions.className = "book-actions";
+    link(read === 0 ? "Start core curriculum" : read === coreChapters.length ? "Review core curriculum" : "Continue core curriculum", resumeRoute(resume), actions).className = "primary-link";
+    link("Practice core reasoning", "#practice/pathway/core", actions);
+    link("All volumes", "#library", actions);
+    for (const book of coreBooks) {
+      heading("Volume " + book.numeral + " · " + book.title, main, "h2");
+      el("p", book.subtitle, main);
+      const chapters = allChapters(book);
+      el("p", chapters.filter(c => state.done[c.id]).length + " / " + chapters.length + " chapters marked read", main).className = "muted";
+      const list = el("ol", "", main);
+      list.className = "chapter-list";
+      for (const chapter of chapters) {
+        const li = el("li", "", list);
+        link(chapterLabel(chapter), readingRoute(chapter), li);
+        if (state.done[chapter.id]) el("span", " · Read", li).className = "muted";
+      }
+      link("Volume practice", "#practice/volume/" + book.id, main);
+    }
+    el("p", "The core is an open independent-study pathway, not an accredited credential. Further study remains available at every stage.", main).className = "muted";
+    link("Explore further study", "#library", main);
   }
 
   function editions() {
@@ -740,7 +789,8 @@
   }
 
   const pathways = [
-    ["comprehensive", "Comprehensive philosophical study", ["intro-03"], readingOrder.flatMap(allChapters).filter(c => !c.id.startsWith("intro-")).map(c => c.id)],
+    ["core", "Core Curriculum", [], coreChapters.map(c => c.id)],
+    ["comprehensive", "Comprehensive philosophical study", [], readingOrder.flatMap(allChapters).map(c => c.id)],
     ["critical-thinking", "Critical thinking and rational inquiry", ["intro-02", "intro-04"], allChapters(books.find(b => b.id === "critical-thinking")).map(c => c.id)],
     ["logic", "Formal logic and analytical reasoning", ["intro-04"], ["adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04", "adv-logic-05", "adv-logic-06", "adv-logic-07"]],
     ["ethics", "Advanced ethics and metaethics", ["adv-method-03"], ["adv-metaethics-01", "adv-normative-02", "adv-normative-01", "adv-bioethics-01", "adv-bioethics-02", "adv-politics-01"]],
@@ -760,11 +810,17 @@
     el("p", "Open any chapter directly or follow a sequence. The first correct response schedules a one-day review. Correct responses at the scheduled times extend review to 3, 7, 14 and 30 days.", main);
     for (const [slug, name, prerequisites, ids] of pathways) {
       const group = details(name, main);
-      const prep = el("p", "Optional preparation: ", group);
-      prerequisites.forEach((id, index) => {
-        if (index) prep.append(", ");
-        link(byId.get(id).title, "#" + id, prep);
-      });
+      if (slug === "core") {
+        group.open = true;
+        link("Open the Core Curriculum overview", "#core", group);
+      }
+      if (prerequisites.length) {
+        const prep = el("p", "Optional preparation: ", group);
+        prerequisites.forEach((id, index) => {
+          if (index) prep.append(", ");
+          link(byId.get(id).title, "#" + id, prep);
+        });
+      }
       const list = el("ol", "", group);
       ids.forEach(id => link(byId.get(id).title, "#" + id, el("li", "", list)));
       link("Practice this pathway", "#practice/pathway/" + slug, group);
@@ -1161,9 +1217,12 @@
       " / " + lessons.length + " chapters marked read";
     nav.replaceChildren();
     link("All volumes", "#library", nav);
+    link("Core Curriculum", "#core", nav);
     const [current] = location.hash.slice(1).split("/");
     const active = byId.get(current);
     for (const book of readingOrder) {
+      if (book === coreBooks[0]) el("p", "Core Curriculum", nav).className = "eyebrow";
+      if (book === furtherBooks[0]) el("p", "Further Study", nav).className = "eyebrow";
       const group = details("Vol. " + book.numeral + " · " + book.title, nav);
       group.open = current === "book-" + book.id || allChapters(book).includes(active);
       link("Volume contents", "#book-" + book.id, group);
@@ -1194,6 +1253,7 @@
     if (["", "home", "library", "catalog", "advanced"].includes(id)) return library();
     if (id === "search") return search();
     if (id === "practice") return practice(parts);
+    if (id === "core") return coreCurriculum();
     if (id === "pathways") return routes();
     if (id === "editions") return editions();
     if (id === "records") return records();
