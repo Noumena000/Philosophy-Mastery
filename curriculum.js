@@ -3,19 +3,34 @@ window.PHILOSOPHY_VOLUMES = [
   {
     "id": "foundations",
     "title": "Foundations of Philosophical Inquiry",
-    "subtitle": "An optional refresher in philosophical concepts and reasoning.",
+    "subtitle": "A core introduction to philosophical questions, methods, knowledge and reality.",
     "parts": [
       {
-        "title": "Foundational concepts",
+        "title": "The nature and purpose of philosophy",
         "chapters": [
           "intro-01",
           "intro-02",
-          "intro-03",
+          "intro-03"
+        ]
+      },
+      {
+        "title": "The practice of philosophical inquiry",
+        "chapters": [
           "intro-04",
           "intro-05",
-          "intro-06",
+          "intro-06"
+        ]
+      },
+      {
+        "title": "Appearance, reality and philosophical awakening",
+        "chapters": [
           "intro-07",
-          "intro-08",
+          "intro-08"
+        ]
+      },
+      {
+        "title": "Knowledge, skepticism and metaphysics",
+        "chapters": [
           "intro-09",
           "intro-10",
           "intro-11",
