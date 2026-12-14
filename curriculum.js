@@ -25,6 +25,49 @@ window.PHILOSOPHY_VOLUMES = [
     ]
   },
   {
+    "id": "critical-thinking",
+    "title": "Critical Thinking and Rational Inquiry",
+    "subtitle": "The Art of Critical Thinking: reasoning well in an uncertain world.",
+    "development": true,
+    "parts": [
+      {
+        "title": "The foundations of good reasoning",
+        "chapters": [
+          "critical-01",
+          "critical-02",
+          "critical-03",
+          "critical-04"
+        ]
+      },
+      {
+        "title": "Errors, evidence and uncertainty",
+        "chapters": [
+          "critical-05",
+          "critical-06",
+          "critical-07",
+          "critical-08"
+        ]
+      },
+      {
+        "title": "Language, disagreement and practical judgment",
+        "chapters": [
+          "critical-09",
+          "critical-10",
+          "critical-11",
+          "critical-12"
+        ]
+      },
+      {
+        "title": "Applied logic and argument analysis",
+        "chapters": [
+          "critical-13",
+          "critical-14",
+          "critical-15"
+        ]
+      }
+    ]
+  },
+  {
     "id": "reasoning",
     "title": "Philosophical Method and Formal Logic",
     "subtitle": "Reconstruct arguments, test theories and reason with precision.",
@@ -247,49 +290,6 @@ window.PHILOSOPHY_VOLUMES = [
         "chapters": [
           "adv-research-01",
           "adv-research-02"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "critical-thinking",
-    "title": "Critical Thinking and Rational Inquiry",
-    "subtitle": "The Art of Critical Thinking: reasoning well in an uncertain world.",
-    "development": true,
-    "parts": [
-      {
-        "title": "The foundations of good reasoning",
-        "chapters": [
-          "critical-01",
-          "critical-02",
-          "critical-03",
-          "critical-04"
-        ]
-      },
-      {
-        "title": "Errors, evidence and uncertainty",
-        "chapters": [
-          "critical-05",
-          "critical-06",
-          "critical-07",
-          "critical-08"
-        ]
-      },
-      {
-        "title": "Language, disagreement and practical judgment",
-        "chapters": [
-          "critical-09",
-          "critical-10",
-          "critical-11",
-          "critical-12"
-        ]
-      },
-      {
-        "title": "Applied logic and argument analysis",
-        "chapters": [
-          "critical-13",
-          "critical-14",
-          "critical-15"
         ]
       }
     ]
