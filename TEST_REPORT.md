@@ -1,5 +1,9 @@
 # Verification record
 
+## December 16, 2026 · Illustrated development edition
+
+All 81 Node tests passed. A local WebKitGTK check decoded 12 images in the visual guide and followed their section links at 1024, 390 and 320 CSS pixels. All 72 chapters opened in continuous mode. The static HTML exports passed internal link checks. All eight EPUB 3 packages passed manifest, fragment and embedded SVG checks, with 12 illustrations and nonempty alternative text. Chromium was unavailable, so its interaction tests and tagged PDF rebuild remain outstanding. The seven existing PDFs still represent an earlier edition. Device and screen reader testing remain pending.
+
 ## December 16, 2026 · Development edition 2026.12-study-2
 
 Node passed 79 of 79 tests, including coverage of the 16 diagnostic chapters, archived replacements, and summary and reading-guide fields. The content suite now loads the logic overlay and checks the existing 15-chapter Critical Thinking sequence. The navigation test distinguishes approved parallel-study links from internal chapter links.

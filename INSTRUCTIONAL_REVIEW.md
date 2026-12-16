@@ -1,5 +1,9 @@
 # Instructional review register
 
+## December 16, 2026 · Illustrated development edition
+
+The Visual guide on the library page connects 12 figures to their teaching sections. Directional arrows distinguish explanation, inference and accessibility in different diagrams. Captions invite readers to change a premise, inspect a counterexample or compare two theories. Each plate appears with its section in both reading modes and in HTML and EPUB exports.
+
 ## December 16, 2026 · Development edition 2026.12-study-2
 
 The current library has eight volumes, 72 chapters, 112,852 section words, 695 active questions and 384 archived items. Dedicated summaries appear in 32 chapters and teaching notes in 17. All 72 chapters have guided reading entries. A citation does not guarantee access to a full text. Counts below this update describe earlier snapshots.

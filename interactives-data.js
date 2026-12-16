@@ -491,3 +491,136 @@ window.PHILOSOPHY_INTERACTIVES = {
     }
   ]
 };
+
+// Static teaching plates. Each drawing uses the same coordinate system in the
+// reader and in exports. All essential claims are also available as plain text.
+(() => {
+  const ink = "#18364a", sea = "#146763", ochre = "#9b481e", paper = "#fbf7ed";
+  const mint = "#d2ebe2", sand = "#f5dfba", white = "#ffffff";
+  const rect = (x,y,w,h,fill,r=8) => '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+fill+'"/>';
+  const dot = (x,y,r,fill) => '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
+  const path = (d,fill="none",stroke="none",width=2) => '<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'"/>';
+  const label = (x,y,s,size=17,color=ink,weight=600) =>
+    '<text x="'+x+'" y="'+y+'" font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="'+weight+'" font-size="'+size+'" fill="'+color+'">'+s+'</text>';
+  function arrow(x,y,u,v,color=ink) {
+    const angle = Math.atan2(v-y,u-x)*180/Math.PI;
+    return path('M'+x+' '+y+'L'+u+' '+v,"none",color,2.5) +
+      '<g transform="translate('+u+' '+v+') rotate('+angle+')">'+path("M0 0L-10 -5V5Z",color)+'</g>';
+  }
+  const node = (x,y,w,s,fill=mint) => rect(x-w/2,y-21,w,42,fill)+label(x,y+6,s,16);
+  const plates = [];
+  function plate(chapter,section,title,description,caption,height,art) {
+    plates.push({chapter,section,title,description,caption,height,
+      svg:'<svg xmlns="http://www.w3.org/2000/svg" width="400" height="'+height+'" viewBox="0 0 400 '+height+'">'+
+        rect(0,0,400,height,paper,0)+art+'</svg>'});
+  }
+  plate("intro-01",3,"Which fact explains the other?",
+    "One account makes the gods’ love explain piety. The other makes piety explain the gods’ love.",
+    "Read each arrow as “explains.” Even perfect agreement about which acts the gods love would leave the direction of explanation open.",212,
+    label(200,29,"FIRST ACCOUNT",14,ochre)+node(92,67,162,"The gods love it",sand)+arrow(180,67,226,67)+node(308,67,150,"It is pious")+
+    path("M20 106H380","none","#cfc9b7",1)+label(200,134,"SECOND ACCOUNT",14,sea)+
+    node(92,172,162,"The gods love it",sand)+arrow(226,172,180,172)+node(308,172,150,"It is pious"));
+
+  plate("intro-08",0,"What the prisoner can see",
+    "Side view of the cave. A fire behind the prisoner casts the shadow of a carried vessel on the wall. The seated prisoner looks toward the shadow, away from its source.",
+    "Trace the light from left to right. Now begin at the prisoner’s eye. Which parts of the causal story could the prisoner discover simply by watching the wall?",274,
+    rect(0,0,400,274,ink,0)+path("M0 47L46 29 75 46 123 24 172 53 234 38 306 51 364 35 400 41V0H0Z","#0b2334")+
+    path("M44 157L358 54V167Z","#eec686")+path("M44 157L358 83V142Z","#ffe7b1")+
+    path("M358 44L379 33 400 46V236H357L351 210 358 177Z","#a7b7b3")+
+    path("M132 129L358 57V158L132 157Z","#9c6238")+
+    path("M0 192L47 181 77 188H125V160H144V198L185 222 212 232H358V225H400V274H0Z","#0c2534")+
+    path("M26 173Q12 159 42 123Q39 146 54 138Q75 169 47 178Z","#f38d48")+
+    path("M34 175Q27 161 44 147Q47 160 54 165L48 177Z","#ffe39b")+
+    path("M20 180L65 174M23 174L62 181","none","#b67447",5)+
+    path("M120 127H146L140 132V136Q155 142 139 158H127Q111 142 126 136V132Z",ink)+
+    path("M354 56H377L371 76V88Q389 107 371 158H359Q342 107 359 88V76Z","#382e30")+
+    dot(234,169,13,"#e9be8b")+path("M221 170Q215 150 238 154L241 163 231 162 226 173Z","#0b2334")+
+    dot(242,168,1.8,ink)+path("M226 182Q213 197 212 224H248L253 209 269 228H281L258 195 240 202 239 184Z","#83bdb1")+
+    path("M232 188L247 199 258 192","none","#e9be8b",6)+arrow(253,164,340,125,white)+
+    label(93,100,"Vessel",16,white)+path("M113 105L130 122","none",white,1.5)+
+    label(45,216,"Fire",16,white)+label(236,258,"Prisoner",16,white)+label(342,23,"Shadow",16,white)+path("M355 28L364 51","none",white,1.5));
+
+  plate("intro-09",2,"The two routes to a true belief",
+    "Smith’s evidence supports the false claim that Jones owns a Ford. Brown’s actual presence in Barcelona makes the disjunction true independently of Smith’s evidence.",
+    "Smith reasons validly from the left. The fact on the right makes his conclusion true. What would happen to its truth if Brown had stayed in Madrid?",248,
+    label(100,29,"SMITH’S EVIDENCE",14,sea)+label(300,29,"ACTUAL LOCATION",14,ochre)+
+    rect(12,47,178,89,mint)+rect(210,47,178,89,sand)+label(101,75,"Jones owns",17)+label(101,96,"a Ford",17)+label(101,121,"False",15,sea)+
+    label(299,75,"Brown is in",17)+label(299,96,"Barcelona",17)+label(299,121,"True",15,ochre)+
+    arrow(101,140,151,181,sea)+arrow(299,140,249,181,ochre)+rect(49,186,302,45,ink)+label(200,215,"Ford or Barcelona • True",18,white));
+
+  plate("adv-logic-03",1,"A witness for every row",
+    "Arrows go from a to b, b to a and c to b. Each starting point has a target. No single target receives all three arrows.",
+    "Try adding an arrow from b on the left to b on the right. That one change makes b a common witness without introducing another object.",258,
+    label(80,31,"Choose x",17)+label(320,31,"Find y",17)+
+    arrow(106,78,294,128,sea)+arrow(106,133,294,81,ochre)+arrow(106,208,294,146,sea)+
+    ["a","b","c"].map((s,i)=>dot(80,74+68*i,23,ink)+label(80,81+68*i,s,22,white)+
+      dot(320,74+68*i,23,i===2?sand:mint)+label(320,81+68*i,s,22)).join(""));
+
+  plate("adv-logic-04",2,"When two steps reach farther than one",
+    "The only arrows are w to v and v to u. P is true at v and false at u. From w, P holds at every immediate successor but fails two steps away.",
+    "At w, □P holds and □□P fails. Adding the missing arrow from w to u would make □P false at w, removing this counterexample to axiom 4.",215,
+    label(200,28,"ACCESSIBLE WORLDS",14,sea)+arrow(92,87,156,87)+arrow(244,87,308,87)+
+    [52,200,348].map((x,i)=>dot(x,87,36,[ink,mint,sand][i])+label(x,95,["w","v","u"][i],25,i?ink:white)+
+    label(x,151,["Start","P true","P false"][i],16)).join("")+
+    label(200,190,"No direct arrow from w to u",16,ochre));
+  plate("adv-indian-01",0,"How smoke becomes evidence",
+    "A plume above a hill supplies a sign. A kitchen illustrates the proposed smoke–fire connection. Applying that connection to the hill supports the inference to fire.",
+    "The fire on the hill is inferred. A familiar kitchen illustrates the connection, but one kitchen alone cannot establish it in every relevant case.",266,
+    rect(15,15,178,167,mint)+rect(207,15,178,167,sand)+
+    path("M15 137L57 91 80 110 117 76 193 137Z",sea)+path("M15 137L57 91 80 110 101 98 146 137Z",ink)+
+    path("M117 79C92 60 147 57 121 33M126 76Q153 67 140 52","none","#58736d",5)+
+    path("M239 136V78L295 37 352 78V136Z",ink)+rect(268,87,55,49,paper,2)+
+    path("M277 136Q264 124 292 99L297 115 307 108Q324 132 311 136Z",ochre)+
+    path("M317 55V30H330V66Z",ink)+path("M323 30Q311 20 332 12","none","#58736d",4)+
+    label(104,163,"Hill • sign",16)+label(296,163,"Kitchen • case",16)+
+    arrow(104,185,142,211)+arrow(296,185,258,211)+node(200,237,276,"Is there fire on the hill?"));
+
+  plate("adv-mind-01",0,"Mary’s first experience of red",
+    "A grayscale scene represents Mary before release. The same scene in color represents her first experience of red after learning all the physical facts about color vision.",
+    "Keep Mary’s prior physical knowledge fixed. Does this change give her a new fact, a new ability, or a new way to grasp a familiar fact?",231,
+    [0,1].map(i=>'<g transform="translate('+(12+192*i)+' 14)">'+rect(0,0,184,158,i?"#cce5e2":"#d5d5d5")+
+      path("M0 104H184V158H0Z",i?"#ead3a8":"#bdbdbd")+path("M48 132Q95 108 157 123Q136 144 48 132",i?"#c2a677":"#969696")+
+      path("M90 59Q54 42 44 74Q38 103 66 126L85 129Q93 124 104 129Q133 127 141 80Q138 45 103 54Z",i?"#b92f32":"#565656")+
+      path("M92 61Q91 45 103 32","none",i?"#5c3b23":"#363636",4)+path("M93 49Q63 52 62 26Q91 26 93 49",i?sea:"#707070")+
+      path("M56 89Q55 69 72 66","none",i?"#f69a72":"#b5b5b5",5)+label(92,193,i?"First sight":"Before release",17)+'</g>').join(""));
+  const values = [[20,20,20],[24,33,55],[22,70,90]];
+  plate("adv-politics-01",2,"Which distribution would you choose?",
+    "A gives 20, 20, 20. B gives 24, 33, 55. C gives 22, 70, 90. B has the highest minimum. C has the greatest sum.",
+    "Each bar represents one group on the same scale, starting at zero. Compare the shortest bars first, then the totals. Equal liberties and fair opportunity are held fixed.",339,
+    label(200,27,"PROSPECTS BY GROUP",15,sea)+
+    values.map((row,j)=>label(31,90+j*95,"ABC"[j],24)+row.map((v,i)=>{
+      const y=44+j*95+i*25;
+      return rect(60,y,v*3,18,[sea,ink,"#b75b2c"][i],2)+label(82+v*3,y+15,String(v),16);
+    }).join("")).join("")+path("M58 42V305","none",ink,1.5)+label(200,327,"Minimums • A 20    B 24    C 22",16));
+
+  plate("adv-ai-01",1,"Where would understanding reside?",
+    "A question enters a room containing an operator and a rulebook. A fitting response leaves it. The systems reply evaluates the combined arrangement rather than the operator alone.",
+    "The operator follows rules without understanding Chinese. The outer boundary marks the larger candidate proposed by the systems reply. What evidence could distinguish the two claims?",277,
+    rect(69,47,262,181,ink)+label(200,73,"WHOLE SYSTEM",15,white)+
+    label(200,25,"Question",17)+arrow(200,30,200,48,ochre)+
+    dot(139,115,19,"#f4cd95")+path("M106 171Q110 136 139 136Q169 136 172 171Z",mint)+
+    path("M218 103Q238 98 255 109Q270 98 292 103V165Q269 160 255 170Q238 160 218 165Z",paper)+path("M255 109V169M225 116L247 119M225 129L247 132M263 119L284 115M263 132L284 128","none",ink)+
+    label(139,201,"Operator",16,white)+label(255,201,"Rulebook",16,white)+arrow(200,228,200,246,ochre)+label(200,265,"Response",17));
+
+  plate("adv-research-02",1,"One passage, three readings",
+    "A denial of obligation under coercion fits three hypotheses. The author changed views, restricted the original claim, or used obligation in a different sense.",
+    "Look for a neighboring discussion of voluntary promises. Which reading would gain support if the author still said that those promises bind?",281,
+    rect(30,13,340,65,ink)+label(200,40,"A coerced promise",18,white)+label(200,62,"does not bind.",18,white)+
+    path("M54 78V242","none",ink,2)+
+    ["Change of view","Restriction to voluntary acts","Shift in the sense of duty"].map((s,i)=>
+    arrow(54,119+61*i,83,119+61*i)+node(232,119+61*i,286,s,i===1?sand:mint)).join(""));
+
+  plate("critical-07",0,"Two effects of a common cause",
+    "Warm weather may increase both cold drink sales and visits to the pool. There is no direct causal arrow between these two effects in this model.",
+    "If drink sales increased during a winter discount, would pool attendance rise too? The proposed explanation gives us no reason to expect that result from the discount alone.",242,
+    dot(200,48,22,"#e7a13a")+Array.from({length:12},(_,i)=>'<g transform="rotate('+30*i+' 200 48)">'+path("M200 17V8","none",ochre,3)+'</g>').join("")+
+    label(200,106,"Warm weather",19)+arrow(167,116,93,164,sea)+arrow(233,116,307,164,sea)+
+    node(99,193,176,"Cold drink sales")+node(301,193,176,"Pool visits"));
+  plate("critical-14",3,"A lucky guess tests one direction",
+    "The proposed necessity claim places knowledge inside true belief. A lucky true guess falls inside true belief but outside knowledge, challenging the converse.",
+    "The outer region includes every true belief. The dot shows why truth and belief together may be insufficient. A challenge to necessity would require a case outside the outer region that still counts as knowledge.",234,
+    rect(17,15,366,203,mint,25)+label(200,48,"True belief",20,sea)+
+    rect(33,70,171,126,ink,63)+label(119,139,"Knowledge",18,white)+
+    dot(291,110,10,ochre)+label(291,149,"Lucky true",17)+label(291,171,"guess",17));
+  window.PHILOSOPHY_PLATES = plates;
+})();

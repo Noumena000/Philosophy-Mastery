@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const key = "philosophy-mastery:v1";
-  const release = "2026.12-study-2";
+  const release = "2026.12-illustrated-1";
   const study = window.PHILOSOPHY_STUDY;
   const revisions = window.PHILOSOPHY_REVISIONS || {};
   const lessons = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
@@ -164,6 +164,46 @@
 
   function chapterLabel(chapter) {
     return chapterInfo.get(chapter.id).number + " · " + chapter.title;
+  }
+
+  const plates = window.PHILOSOPHY_PLATES || [];
+  function renderPlate(plate, parent) {
+    const fig = el("figure", "", parent);
+    fig.className = "study-plate";
+    const image = el("img", "", fig);
+    image.alt = plate.description;
+    image.width = 400;
+    image.height = plate.height;
+    const bytes = new TextEncoder().encode(plate.svg);
+    image.src = "data:image/svg+xml;base64," + btoa(String.fromCharCode(...bytes));
+    const caption = el("figcaption", "", fig);
+    el("b", plate.title, caption);
+    el("span", plate.caption, caption);
+  }
+
+  function sectionPlates(chapter, index, parent) {
+    for (const plate of plates) {
+      if (plate.chapter === chapter.id && plate.section === index) renderPlate(plate, parent);
+    }
+  }
+
+  function visualGuide() {
+    heading("Visual guide");
+    el("p", "Follow a diagram into the section that explains it. The figures also appear in the HTML and EPUB editions.", main);
+    for (const book of readingOrder) {
+      const entries = plates.filter(p => chapterInfo.get(p.chapter).book === book);
+      if (!entries.length) continue;
+      heading(book.title, main, "h2");
+      const grid = el("div", "", main);
+      grid.className = "plate-grid";
+      for (const plate of entries) {
+        const chapter = byId.get(plate.chapter);
+        const panel = el("div", "", grid);
+        renderPlate(plate, panel);
+        link("Read " + chapter.sections[plate.section][0], readingRoute(chapter, plate.section), panel);
+      }
+    }
+    link("Return to the library", "#library", main);
   }
 
   function renderVisual(visual, parent) {
@@ -591,6 +631,7 @@
         p.id = "section-" + (i + 1) + "-p-" + (index + 1);
         p.tabIndex = -1;
       });
+      sectionPlates(chapter, i, section);
       const hasExtras = (componentData[chapter.id] || []).some(spec => spec.section === i) ||
         (chapter.textbookNotes || []).some(note => note.section === i);
       const extras = focused && hasExtras ? details("Explore further · optional notes and activities", section) : section;
@@ -704,6 +745,7 @@
     const last = byId.get(state.lastChapter);
     if (last) link("Continue " + last.title, resumeRoute(last), actions).className = "primary-link";
     link("Study pathways", "#pathways", actions);
+    link("Visual guide", "#figures", actions);
     link("Practice and review", "#practice", actions);
     link("Download volumes", "#editions", actions);
     const shelf = el("div", "", main);
@@ -992,6 +1034,7 @@
     page.head.querySelector('[name="viewport"]').content = "width=device-width, initial-scale=1";
     page.documentElement.lang = "en";
     el("style", `body{margin:2rem auto;padding:0 1rem;max-width:48rem;font:18px/1.65 Georgia,serif}
+      .study-plate img{width:100%;max-width:400px;height:auto;display:block;margin:auto}.study-plate b{display:block}
       aside{border-left:2px solid #888;padding-left:1rem} h1,h2,h3{line-height:1.25} a{color:#245d60} table{border-collapse:collapse;width:100%}
       th,td{border:1px solid gray;text-align:left;padding:.3rem .5rem;overflow-wrap:anywhere}
       caption,figcaption{padding:.4rem} figure{margin:1.5rem 0} @media print{
@@ -1015,6 +1058,7 @@
         const h = heading((i + 1) + ". " + name, article, "h3");
         h.id = chapter.id + "-section-" + (i + 1);
         textbookParagraphs(prose, article, chapter, seen);
+        sectionPlates(chapter, i, article);
         components(chapter, i, article, "static");
         textbookNotes(chapter, i, article, "h4", false);
         for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, article);
@@ -1225,6 +1269,7 @@
     if (["", "home", "library", "catalog", "advanced"].includes(id)) return library();
     if (id === "search") return search();
     if (id === "practice") return practice(parts);
+    if (id === "figures") return visualGuide();
     if (id === "pathways") return routes();
     if (id === "editions") return editions();
     if (id === "records") return records();
