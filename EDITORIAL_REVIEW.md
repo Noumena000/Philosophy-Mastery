@@ -1,4 +1,18 @@
-# Scholarly editorial register · 2026.12-editorial-1
+# Scholarly editorial register
+
+## December 16, 2026 · Illustrated development edition
+
+Twelve original diagrams illustrate specific arguments and cases across the eight volumes. These are targeted additions with interpretive questions and text equivalents. They do not change the prose or question bank. No new full chapter or independent review is claimed.
+
+## December 16, 2026 · Development edition 2026.12-study-2
+
+Internal targeted revision only. No new full-chapter read-through or independent review is claimed. Summaries and notes cover Foundations 8–12, Method 1–3 and Logic 1–2. Logic 3 gains a reading guide and model and witness examples. Critical Thinking 13–15 gain worked arguments and 21 new questions. Six existing questions now carry supporting context in practice and exports. Seven replacement questions in normative theory, consent and AI governance have new IDs. The prior objects remain in retiredChecks.
+
+The preceding IDs and original answers are preserved. This pass does not establish that all primary-source locators, interpretations or remaining distractors are correct. The downloadable EPUB files reflect this revision. Existing PDFs retain their earlier content.
+
+---
+
+## Earlier records
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 

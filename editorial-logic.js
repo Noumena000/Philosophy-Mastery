@@ -569,3 +569,323 @@
     console.error("The adv-logic-01 textbook overlay was not applied; the earlier version remains.", error);
   }
 })();
+
+// December 16 teaching revision. Apply after the specialized logic reconstruction.
+// Copy only changed fields. Earlier overlays and historical question objects stay intact.
+(() => {
+  "use strict";
+  const revisions = window.PHILOSOPHY_REVISIONS;
+  const originals = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
+    ...(window.PHILOSOPHY_NEW_CHAPTERS || [])];
+  function chapter(id) {
+    const original = originals.find(c => c.id === id);
+    if (!original) throw new Error("Missing chapter " + id);
+    return { ...original, ...revisions[id] };
+  }
+  function patch(id, fields) {
+    revisions[id] = { ...revisions[id], ...fields };
+  }
+  function review(id, first, last, section, title, prose) {
+    const c = chapter(id);
+    patch(id, { summary: [first, last], textbookNotes: [
+      ...(c.textbookNotes || []), { section, title, prose: [prose] }
+    ] });
+  }
+
+  review("intro-08",
+    "A prisoner might predict the next shadow perfectly and still be wrong about what produces it. Plato separates success within a familiar practice from understanding the conditions that make its objects intelligible. The Sun concerns the source of intelligibility, the Line orders modes of cognition, and the Cave dramatizes what it costs to move between them.",
+    "Turning toward the light initially makes the prisoner a worse judge of what is visible. So does returning to the darkness. These two failures look alike to an observer, yet call for different educational responses. The demand to return adds a political question. What can a city justly ask of a person whose education it made possible?",
+    5, "Debate · Does insight confer authority?",
+    "Imagine two cities with equally knowledgeable philosophers. One raised them at public expense with the expectation of service. In the other, they educated themselves despite official hostility. In Republic VII, 519c–520e, Socrates uses the circumstances of education to explain a difference in obligation. If that difference matters, superior insight alone cannot explain the duty to govern. Whether it establishes a right to govern is a further question.");
+  review("intro-09",
+    "Truth rules out a false belief counting as knowledge. Justification explains how a believer can have good reasons. Gettier separates those achievements by arranging for a justified conclusion to be true through a fact unrelated to the believer’s grounds.",
+    "Different repairs target different relations. Safety concerns nearby error, sensitivity asks what the person would believe if the claim were false, and competence accounts ask whose ability explains success. A proposed repair also owes an explanation of ordinary knowledge acquired through other people.",
+    4, "Concept · Holding the method fixed",
+    "A conservator identifies an authentic coin among excellent replicas. If she used its color, she would have judged the replicas genuine too. If she used a reliable assay, she would have rejected them. The actual coin and verdict stay fixed. The nearby errors change with the method. A safety judgment therefore needs an account of which ways of forming a belief count as relevantly similar.");
+  review("intro-10",
+    "A skeptical possibility starts an argument. To threaten ordinary knowledge it needs a connection to what we claim to know. Closure provides one such connection when we know an implication and competently deduce its consequence while retaining our original knowledge.",
+    "A skeptic and a Moorean can accept that connection and reverse the direction of argument. Other replies restrict closure, reconsider which alternatives matter, or ask how conversational standards change. Fallibility alone settles little until we explain why this particular source of possible error can be set aside.",
+    4, "Argument · Where the disagreement moves",
+    "Let H mean that I have hands and D that I am a handless subject undergoing a perfect simulation. Grant that knowing H would put me in a position to know that D is false by deduction. The skeptic denies the latter knowledge and infers that I lack the former. Moore’s defender begins with knowledge of H. Calling either argument valid leaves open which starting claim deserves greater confidence.");
+  review("intro-11",
+    "We can ask how someone acquired a concept, what justifies a judgment using it, and whether the judgment could have been false. A single answer about experience rarely resolves all three. Locke’s challenge to innateness and Hume’s challenge to inductive warrant therefore have different targets.",
+    "Kant asks what a subject must contribute for experience of objects to be possible. Later disputes over necessity and the a priori make it especially important to specify whether a claim concerns a way of knowing, the meanings of expressions, or the ways things could be.",
+    1, "Distinction · Learning a proof",
+    "A child first encounters odd numbers through rows of counters. Two rows with one unpaired counter each can be joined by pairing the leftovers. The crucial step is seeing why the pairing works for arbitrary odd rows. A successful demonstration with seven and nine can prompt that insight. Its success on that occasion alone cannot warrant the universal claim.");
+  review("intro-12",
+    "An inventory of what exists depends on how we formulate our best account of the world. Quine’s test looks at what must be available as values of bound variables for a theory to be true. A paraphrase can change the apparent inventory, so it matters what the paraphrase preserves.",
+    "Universals, material constitution and grounding pose different explanatory tasks. We can agree on which objects exist while disputing what makes them alike, what they could survive, or which facts depend on others. Economy earns its force through comparison of theories that explain the same phenomena.",
+    1, "Method · The cost of a paraphrase",
+    "Two roses share a color. A theorist who paraphrases this as ‘both roses are red’ avoids an explicit variable ranging over colors. Now consider ‘the roses share exactly three properties’. Can the same strategy preserve the counting claim? A local success in eliminating a noun leaves the more ambitious project of translating a whole theory open.");
+  review("adv-method-01",
+    "Reconstruction assigns inferential roles to claims. A missing premise may explain how a speaker reached a conclusion, but the interpreter must supply evidence for attributing it. The strongest defensible interpretation preserves the speaker’s problem and commitments.",
+    "When two readings compete, locate the passage on which they predict different commitments. Separate your verdict on what the author meant from your assessment of how the argument could be improved.",
+    6, "Method · Charge each reading its costs",
+    "Suppose a speaker condemns deception because it damages trust, then excuses a harmless deception. Adding ‘every deception damages trust’ secures a broad inference at the price of conflict with the exception. Restricting the conclusion preserves the exception but narrows the thesis. Which cost matters depends partly on what the speaker was trying to establish.");
+  review("adv-method-02",
+    "A proposed analysis makes commitments in both directions. A case that satisfies the conditions while lacking the target challenges sufficiency. A genuine instance that lacks a condition challenges necessity.",
+    "Disagreement over an example can expose a faulty analysis, an ambiguous description, or a difference in the project being pursued. Explain which use of the concept is at stake before deciding whether to repair a condition or revise the concept itself.",
+    6, "Evidence · What a survey could settle",
+    "Suppose speakers divide evenly over whether a coerced promise counts as a promise. That bears on a claim about uniform ordinary usage. It leaves open whether a theory of obligation should give coerced assurances the same normative force as voluntary ones. Moving between the two inquiries requires a premise about the authority of usage.");
+  review("adv-method-03",
+    "Reflective equilibrium permits revision of both principles and judgments about cases. Wider reflection introduces rival theories and relevant background beliefs, including evidence about how a settled judgment arose.",
+    "A coherent set of beliefs can inherit one bias through many routes. Test the independence of those routes and record which commitments changed under criticism. Agreement among participants and justification for an individual remain distinct achievements.",
+    6, "Objection · Agreement from a shared source",
+    "Three judges endorse the same principle and offer apparently different examples. All three learned which cases were paradigmatic from one manual. Their agreement supplies weaker independent support than the number of examples suggests. A useful next case would be one the manual systematically excludes, chosen by a critic who disputes its organizing principle.");
+  review("adv-logic-01",
+    "Semantic consequence excludes a particular combination of truth values. A countermodel must make every premise true together and the conclusion false. A false conclusion by itself supplies too little information.",
+    "A complete truth table settles propositional validity under the chosen translation. The adequacy of that translation and the actual truth of the premises remain separate. Soundness of a proof system connects derivability with consequence in one direction, completeness in the other.",
+    3, "Technique · Make the conclusion fail first",
+    "To test P → Q, R → Q, Q therefore P ∨ R, assign false to both P and R. The third premise requires Q to be true. Both conditionals now hold, so the assignment succeeds. The premises describe two sufficient routes to Q without saying that they exhaust its possibilities.");
+  review("adv-logic-02",
+    "A derivation records what each line depends on. Opening a subproof licenses local reasoning. Conditional introduction discharges an assumption and places the conditional outside the subproof.",
+    "Check that each cited line remains accessible and matches the rule’s form. A closed subproof can justify a new claim through an appropriate rule even though its interior lines are unavailable for reiteration. Failure to find a proof leaves validity unsettled.",
+    4, "Technique · Reopen the question of dependence",
+    "Derive Q under the temporary assumption P using the premise P → Q. After closing the subproof, suppose Q is needed again. An independent premise P would let you derive Q afresh. The earlier occurrence of Q remains out of scope even when the very same formula becomes available by another route.");
+
+  // Extend existing sections so section links and saved positions continue to resolve.
+  function extend(id, additions) {
+    const c = chapter(id);
+    patch(id, { sections: c.sections.map(([title, paragraphs, ...rest], i) =>
+      [title, [...paragraphs, ...(additions[i] || [])], ...rest]) });
+  }
+  extend("critical-13", [
+    [
+      "Consider a dispute about freedom. One speaker says, “If our choices have causes, we are not free.” Another replies, “I chose to stay because I wanted to help. That desire caused my choice, and I stayed freely.” It is tempting to replace each sentence with a letter and look for a contradiction. We first need to settle the unit of analysis. Is the first speaker making a claim about every choice or about the entire history of the universe? A single freely caused choice bears differently on those claims.",
+      "Take the first reading and focus on the particular decision to stay. Let C mean that this decision had a cause and F that it was free. The first speaker is committed to C → ¬F in this instance. The reply offers C ∧ F. That combination makes the conditional false. The formalization shows exactly what would count against the claim. It leaves the harder philosophical question in view. Does acting from one’s own desire establish freedom in the sense the first speaker disputes?",
+      "If the first speaker meant that the entire past together with natural laws fixes a unique future, C says too little. A cause might merely increase the probability of an outcome. Replace C with D for the stronger thesis and ask whether the reply supplies D. The very same example can be a counterexample to one thesis and irrelevant to the other. This is why a symbolization key belongs to the argument."
+    ], [
+      "The expression “We cannot have both complete predictability and freedom” invites a mistake about scope. For the moment read it as ruling out their joint occurrence in the case under discussion. With P for complete predictability and F for freedom, the relevant claim is ¬(P ∧ F). A completely unpredictable free decision is compatible with that claim. So is a predictable unfree one. Translating it as ¬P ∧ ¬F would exclude both possibilities. A stronger claim about what is possible in any circumstances would require an account of modality.",
+      "A useful test is to find the smallest disagreement between translations. Give P the value true and F the value false. The conjunction inside the parentheses is false, so its negation is true. In the second formula the first conjunct ¬P is already false. One assignment is enough to separate the formulas. Agreement in one row, by contrast, would leave every other row to check.",
+      "Now translate “Either the action was free or the agent was excused, but not both.” Write E for the agent’s being excused. Start with F ∨ E, which allows both. Add ¬(F ∧ E) as a second requirement. The resulting conjunction excludes the two extreme cases in which both claims have the same truth value. Remove the opening disjunction and a case in which neither holds slips back in."
+    ], [
+      "Compare “If the act was free, the agent understood it” with “The act was free only if the agent understood it.” Both rule out freedom together with a lack of understanding. If U represents understanding, both give F → U on this reading. A person who understands an action performed under coercion illustrates why U → F would add something substantial.",
+      "Nested clauses make it worth delaying the choice of a main connective. Consider “If the act was free, then if it caused harm, the agent owes an explanation.” With H for harm and A for owing an explanation, write F → (H → A). To make it false, F must be true and H → A false. That requires H true and A false. The same three conditions make (F ∧ H) → A false. In classical propositional logic these formulas therefore agree on every assignment.",
+      "Move the parentheses to obtain (F → H) → A. Imagine an unfree harmless act for which no explanation is owed. F → H is materially true because F is false, while A is false. The new conditional fails. The original claim placed no demand on that case. Reading a formula back into words often reveals the change before a table does."
+    ], [
+      "A critic proposes a further inference. If an agent is responsible, the agent understood the act or had a fair opportunity to learn about it. The agent did not understand the act. Therefore the agent had a fair opportunity to learn. Let R mean responsibility, U understanding and L a fair opportunity. The premises give R → (U ∨ L) and ¬U. The conclusion is L.",
+      "Try to keep the premises and deny the conclusion. Setting L false and U false makes the disjunction false. Setting R false then makes the conditional true. Picture an agent who had no way to discover the danger and bears no responsibility. The premises allow precisely this possibility. The conclusion outruns them.",
+      "Adding R would close the gap. It would also assume what a dispute over responsibility might be trying to settle. There is a less demanding repair. Retain the premises and conclude R → L. Under the temporary supposition R the disjunction follows, and ¬U leaves L. Once the supposition is withdrawn, the result is conditional. We have discovered a requirement for responsibility under the stated circumstances without deciding whether anyone meets it."
+    ]
+  ]);
+  extend("critical-14", [
+    [
+      "Ask what someone accomplishes by giving a definition of knowledge. If knowing that a proposition is true requires believing it, a case of knowledge without belief defeats the requirement. A believer who happens to be mistaken provides no such case. That example bears on a different proposal, namely that belief suffices for knowledge.",
+      "Use K for knowledge, B for belief, T for truth and J for justification, all concerning one proposition and one person at a fixed time. Suppose we grant K → B, K → T and K → J. We can collect the consequences into K → (B ∧ T ∧ J). Nothing about collecting them changes the direction of implication. The claim that the three conditions jointly suffice requires (B ∧ T ∧ J) → K.",
+      "Imagine a proposed account that gets the first direction right but the second wrong. It will include all the genuine instances and some impostors. We call it too broad. If it excludes genuine instances, it is too narrow. A single account can have both defects when it admits the wrong cases and excludes some of the right ones."
+    ], [
+      "Consider the difference between an exception and an exemption from a single requirement. A library admits a researcher only if she presents a card or a letter. Let A mean admission, C a card and L a letter. The claim is A → (C ∨ L). A researcher who enters with a letter alone is consistent with the policy. She is a counterexample to A → C.",
+      "Now suppose a colleague reads the rule as a promise of entry to everyone who presents either document. A person with a card may arrive when every seat is occupied. Denial of entry violates (C ∨ L) → A and leaves A → (C ∨ L) true. Before calling the decision inconsistent, ask whether the original wording made a promise.",
+      "Change the text to “Anyone with a card is admitted unless the room is full.” Write F for a full room. On the weak exception reading, (C ∧ ¬F) → A. What if the room is full and a cardholder enters as another reader leaves? The formula makes no prediction while F holds. A prohibition on admission during that time would require a further clause. This distinction matters whenever ordinary speakers treat silence as permission or prohibition."
+    ], [
+      "A contrapositive is easier to remember by constructing the forbidden case. For A → (C ∨ L), a violation consists of admission without a card and without a letter. Thus (¬C ∧ ¬L) → ¬A has exactly the same violations. Writing (¬C ∨ ¬L) → ¬A would make the absence of either document disqualifying. The reader with a letter alone exposes the error.",
+      "In empirical reasoning the status of a rule matters as much as its direction. Suppose that if a theory and an instrument assumption are both correct, a trace will appear. The trace fails to appear. Contraposition yields ¬(T ∧ I), equivalent to ¬T ∨ ¬I. To single out the theory we still need a defense of the instrument assumption. A valid inference can leave the most interesting explanatory question unresolved.",
+      "The reverse problem arises when a trace does appear. A competing mechanism might produce it too. The trace may supply evidence for the theory even when it cannot establish the theory deductively. Deciding how much support it supplies calls for comparison with what rival explanations would lead us to expect."
+    ], [
+      "Return to the proposed analysis of knowledge. A normally reliable public clock stopped yesterday at two. By coincidence a visitor looks exactly at two today and forms a true belief about the time. Grant for the argument that she has ordinary justification for trusting the clock. If the coincidence prevents her from knowing, we have B, T and J together with ¬K. The joint sufficiency claim fails. None of the three necessity claims has been put under pressure by this example.",
+      "A defender can dispute the grant of justification. Perhaps a belief based on a malfunctioning instrument lacks the right connection to the fact. This reply relocates the issue. We now need a reason for understanding justification in that way, together with an account of what warrants ordinary reliance on instruments when their mechanisms are hidden from us.",
+      "Adding a fourth requirement excludes cases, so it can help with an analysis that is too broad. It cannot restore any genuine case already excluded by the first three conditions. Replacing a condition works differently. It may admit some cases while excluding others. A good repair should be tested against an old success as well as the example that provoked it."
+    ]
+  ]);
+  extend("critical-15", [
+    [
+      "Take the claim that every promise creates a reason for action. We might write ∀x(Px → Rx), where the domain consists of acts, P marks promises and R marks acts that create a reason. A dispute can arise about R before we ever find a counterexample. Creating a reason may mean counting in favor of performance even when stronger reasons prevail. It may instead mean settling what one ought to do. A promise rightly broken in an emergency separates the two readings only if some reason to keep it survives.",
+      "A proposed refutation must use the same predicate throughout. If the original claim concerns a reason that can be outweighed, showing that the agent ought to break the promise leaves the original claim open. Ask what further evidence would show that the promise supplied no reason at all. A case of coercion might be relevant, though it raises a second problem about what qualifies as a promise.",
+      "There is also a difference between restricting a universal and asserting existence. If the only act in the domain is a greeting, ∀x(Px → Rx) is true because no act meets P. The assertion ∃x(Px ∧ Rx) is false. A speaker who wishes to affirm both needs both claims."
+    ], [
+      "Suppose each of two witnesses consulted at least one of two records. Ana consulted the ledger alone. Ben consulted the diary alone. The witnesses form the range for x and the records the range for y. Write Cxy for consultation. To check ∀x∃y Cxy, let a critic choose either witness. We can always name a record that person consulted. To check ∃y∀x Cxy we must name a record before the critic picks a witness. Whichever record we name, the critic can pick the other person.",
+      "Changing a single fact reveals what the stronger claim requires. Let Ben consult the ledger as well. The ledger now works for both. The weaker claim remains true. This pair of models explains direction of entailment more effectively than a slogan about word order. Whenever one record works for everyone it also answers each individual challenge. The first model shows why the converse fails.",
+      "A further distinction concerns numerical difference. Saying that each witness consulted a record allows both to consult the same one. To insist on different records for Ana and Ben, require ∃y∃z(Cay ∧ Cbz ∧ y ≠ z), with a and b naming the two witnesses. Even this permits some overlap if they consult additional records. Requiring no overlap would rule out any record consulted by both."
+    ], [
+      "Consider the argument that a verdict is unjust because the only witness was unreliable. A premise stating that every verdict relying solely on unreliable testimony is unjust supplies a possible bridge if we also know that the verdict relied solely on that testimony. Having only one witness does not settle whether there was physical evidence. Put the hidden restriction on the table before testing the inference.",
+      "Suppose instead that the stated premise is U, the verdict relied solely on unreliable testimony, and the conclusion is J, the verdict is unjust. U → J suffices as an added premise. A more sweeping thesis that any use of unreliable testimony makes a verdict unjust would also work given the meaning of U. The speaker can reject that sweeping thesis and still defend the narrower inference. Sufficiency for a repair does not show that the speaker needs to accept that particular repair.",
+      "To test a proposed necessary assumption, deny it while keeping the stated reasons fixed. Ask whether those reasons can still do the work claimed. A conclusion that happens to be true for an unrelated reason cannot rescue the original inference. Conversely, an argument that loses one route may retain a second independent route. Map the routes before deciding what the whole argument needs."
+    ], [
+      "The same care applies when evidence supports a conclusion by degree. Suppose two surviving letters attribute a doctrine to a teacher. If the letters are independent and each writer heard the teacher, agreement may be impressive. Learning that the second writer copied the first weakens the case for counting two sources. The doctrine might still be correctly attributed.",
+      "Now discover that the first letter was written before the teacher was born. If the dates and identities are secure, that discovery rules out the first writer’s having heard the teacher in person. It has a different logical force from the discovery of copying. One result defeats a specific historical claim. The other reduces the independent support available for a broader interpretation.",
+      "In the next stage of formal study, translate the claim that every surviving letter has a source and the claim that all surviving letters share a source. Then ask whether the truth of either statement settles the credibility of the source. The quantifiers tell us how witnesses can be distributed. Assessing their credibility requires further premises about the history of transmission."
+    ]
+  ]);
+
+  patch("adv-logic-03", {
+    primaryReading: { citation: "Magnus, Button, Trueman and Zach, forall x: Calgary, Part IV, especially the discussion of multiple generality. Compare the treatment of existential elimination in the first-order deduction chapters.",
+      url: "https://forallx.openlogicproject.org/html/" },
+    readingAnalysis: "Read the two quantifier orders aloud, pausing after the outer quantifier. In a relation where each object bears R only to itself, choose the witness permitted by each order. Then compare the deduction rule. A name introduced to reason about an unspecified witness cannot be carried into a conclusion that purports to identify it. Semantic dependence and restrictions on proof lines address related problems by different means."
+  });
+  extend("adv-logic-03", [[], [
+    "A useful way to inspect an interpretation is to lay out its relation by rows. Take the domain {a, b, c}. Let a point to b, b to a and c to b. For each row there is at least one target. For each column we can find a missing entry. Thus ∀x∃y Rxy is true and ∃y∀x Rxy false. Add the pair (b,b) and column b becomes complete. The same object now witnesses every row. No change to the domain was needed.",
+    "Negate the common-witness claim one quantifier at a time. ¬∃y∀x Rxy becomes ∀y¬∀x Rxy, which becomes ∀y∃x ¬Rxy. The missing row can depend on the column inspected. In the original model b fails to point to b, and a fails to point to a and to c. Demanding a single row missing every entry would be stronger. It would contradict the very fact that every row has a target."
+  ], [], [
+    "Why insist on a fresh name? Suppose we know that someone wrote an unsigned review and that Mira edited the issue. If we could choose Mira as the witness for authorship, we could infer that one person both wrote a review and edited the issue. An issue with exactly two contributors, one doing each job, refutes that inference. Even a new name becomes dangerous if we let a statement identifying it escape the subproof.",
+    "There is a legitimate contrast. From ∃x Fx and ∀x(Fx → Hx) we can prove ∃x(Fx ∧ Hx). Inside the witness subproof combine Fa and Ha before using existential introduction. Both properties were established for the same witness. Starting instead with ∃x Fx and ∃x Hx would require two independent witness choices. One person could satisfy F and another H, leaving nobody who satisfies both."
+  ]]);
+
+  // Context accompanies an unchanged question in review, practice and exports.
+  for (const [id, contexts] of Object.entries({
+    "adv-logic-02": {
+      scope: "Harbor proof. Premises 1. P → Q and 2. Q → R. Inside a subproof, 3. assume P, 4. derive Q, 5. derive R. Outside it, 6. conclude P → R by discharging P.",
+      audit: "Harbor proof. Lines 1 and 2 give P → Q and Q → R. Line 3 assumes P."
+    },
+    "adv-logic-03": {
+      q2: "Compare ∀x∃y Rxy (a witness for each object) with ∃y∀x Rxy (one common witness).",
+      fresh: "Premises 1. ∃x Fx and 2. ∀x(Fx → Hx). In a subproof, 3. assume Fa with fresh a, 4. infer Fa → Ha, 5. infer Ha, 6. infer ∃x Hx. Outside, 7. conclude ∃x Hx by ∃E.",
+      "empty-class": "Compare ∀x(Researcher(x) → ∃y(Journal(y) ∧ Cites(x,y))) with ∃y(Journal(y) ∧ ∀x(Researcher(x) → Cites(x,y)))."
+    },
+    "adv-research-02": { scope: "An author once defended the obligation to keep promises. A later work discusses threats and denies that a promise binds." }
+  })) {
+    patch(id, { checks: chapter(id).checks.map(q => {
+      const context = contexts[q.id.slice(id.length + 1)];
+      return context ? { ...q, context } : q;
+    }) });
+  }
+
+  const site = "https://noumena000.github.io/Philosophy-Mastery/#";
+  for (const [current, next] of [["critical-12", "critical-13"], ["critical-13", "critical-14"], ["critical-14", "critical-15"]]) {
+    const navigation = chapter(current).navigation.filter(([, url]) => url !== site + next);
+    patch(current, { navigation: [["Next chapter: " + chapter(next).title, site + next], ...navigation] });
+  }
+  window.PHILOSOPHY_PRE_DEC16 = {};
+  // Each row pairs a choice with its own explanation. Historical indices never move.
+  function item(id, key, section, concept, question, hint, answer, rows, replaces) {
+    const c = chapter(id);
+    const old = replaces && c.checks.find(q => q.id === id + "-" + replaces);
+    if (replaces && !old) throw new Error("Unknown former question " + replaces);
+    if (old && !window.PHILOSOPHY_PRE_DEC16[id]) {
+      window.PHILOSOPHY_PRE_DEC16[id] = { checks: JSON.parse(JSON.stringify(c.checks)) };
+    }
+    const q = { id: id + "-dec16-" + key, section, concept, question, hint, answer,
+      options: rows.map(row => row[0]), feedback: rows.map(row => row[1]),
+      difficulty: old ? old.difficulty : "intermediate", cumulative: old ? old.cumulative : true,
+      cross: old ? !!old.cross : false };
+    patch(id, old ? { checks: c.checks.map(x => x === old ? q : x),
+      retiredChecks: [...(c.retiredChecks || []), old] } : { checks: [...c.checks, q] });
+  }
+  const a = "critical-13", b = "critical-14", c = "critical-15";
+  item(a,"cause",0,"Translation keys","A critic argues that a choice was caused by desire, so it was determined by the entire prior state and the laws. Which additional claim would bridge the gap?",
+    "Ask whether the cause could merely change a probability.",2,[
+    ["Every determined choice has some cause.","This runs from determination to causation."],
+    ["A desire can influence a choice without fixing it.","That leaves determination open."],
+    ["Desire-caused choices are fixed by that state and the laws.","This gives the required direction and strength."],
+    ["A determined choice may still express the agent’s own desires.","This allows coexistence without establishing determination."]]);
+  item(a,"scope",1,"Scope of negation","A critic denies that a theory is both simple (S) and accurate (A). Which assignment fits that denial but contradicts the stronger claim that it is neither?",
+    "Look for a case that separates the two claims.",1,[
+    ["S true, A true","That makes the conjunction true."],["S true, A false","One property survives, but the conjunction fails."],
+    ["S false, A false","Both denials hold."],["No assignment separates them.","One true conjunct separates them."]]);
+  item(a,"exclusive",1,"Exclusive alternatives","A panel may accept either argument or both. It must accept at least one. Which formula captures the allowed outcomes for A and B?",
+    "Try accepting both, then try accepting neither.",0,[
+    ["A ∨ B","Inclusive disjunction excludes just the empty choice."],["¬(A ∧ B)","This excludes the permitted double choice."],
+    ["(A ∨ B) ∧ ¬(A ∧ B)","This adds exclusivity."],["A ↔ B","This allows neither and excludes exactly one."]]);
+  item(a,"nested",2,"Nested conditionals","Which assignment falsifies P → (Q → R)?","Start with the outermost connective.",3,[
+    ["P false, Q true, R false","The outer antecedent is false."],["P true, Q false, R false","The inner antecedent is false."],
+    ["P true, Q true, R true","The inner consequent holds."],["P true, Q true, R false","The outer antecedent holds while its consequent fails."]]);
+  item(a,"group",2,"Grouping","A claim says that if both consent C and understanding U hold, authorization A follows. Which formula gives the same truth conditions as (C ∧ U) → A?",
+    "List the values needed for a violation.",1,[
+    ["(C → U) → A","This fails when C and A are both false."],["C → (U → A)","Both fail exactly when C and U hold but A fails."],
+    ["C ∧ (U → A)","This asserts C outright."],["A → (C ∧ U)","This reverses the direction."]]);
+  item(a,"counter",3,"Countervaluation","Which assignment refutes the inference from R → (U ∨ L) and ¬U to L?",
+    "Keep both premises true while denying the conclusion.",2,[
+    ["R true, U false, L false","The conditional fails."],["R false, U true, L false","The second premise fails."],
+    ["R false, U false, L false","The conditional and negation hold, but L fails."],["R true, U false, L true","The conclusion holds."]]);
+  item(a,"repair",3,"Conditional repair","From P → (Q ∨ R) and ¬Q, which claim follows without assuming P?","Consider what would follow inside a temporary assumption.",0,[
+    ["P → R","Under P, the disjunction holds and Q is excluded."],["R → P","R might hold without P."],
+    ["P ∧ R","The premises leave P open."],["¬P ∨ ¬R","P and R could both hold."]]);
+  item(b,"breadth",0,"Definitions","An analysis includes every genuine instance and also some impostors. Which diagnosis fits?","Ask which direction lets an impostor through.",1,[
+    ["It excludes genuine instances.","The case rules that out."],["It is too broad.","Its conditions admit cases outside the target."],
+    ["It fails in both directions.","No genuine instance was excluded."],["It supplies sufficient conditions.","An impostor defeats sufficiency."]]);
+  item(b,"joint",0,"Joint conditions","If membership M requires payment P and requires registration R, which conclusion follows?",
+    "Keep the direction of both requirements fixed.",3,[
+    ["(P ∧ R) → M","There could be other requirements."],["(P ∨ R) → M","Neither is offered as enough."],
+    ["M ↔ (P ∧ R)","The reverse direction needs support."],["M → (P ∧ R)","Each member meets both requirements."]]);
+  item(b,"entry",1,"Alternatives","Entry requires a card or a letter. Which observation contradicts that rule on its inclusive reading?",
+    "Focus on someone actually admitted.",0,[
+    ["Entry with neither document.","Both routes are missing."],["Refusal despite showing both documents.","The rule promises no admission."],
+    ["Entry after presenting only a letter.","A letter meets the requirement."],["Entry after presenting both documents.","The inclusive reading permits both."]]);
+  item(b,"exception",1,"Exceptions","The only rule is (C ∧ ¬F) → A. A cardholder arrives while the room is full, so C and F hold. What follows about admission A?",
+    "Evaluate the antecedent before interpreting the policy.",2,[
+    ["The rule implies refusal.","An exception does not prohibit entry."],["The rule implies admission.","The antecedent needs ¬F too."],
+    ["Either result fits.","The antecedent is false."],["The rule is contradicted already.","A violation requires a true antecedent."]]);
+  item(b,"trace",2,"Testing a conjunction","A theory T and calibration assumption I together entail a trace. No trace appears. Which conclusion is warranted?",
+    "Consider the possible sources of a failed prediction.",1,[
+    ["T fails and I holds.","I might be the source of error."],["¬T ∨ ¬I","At least one conjunct must fail."],
+    ["I fails and T holds.","T might be the source of error."],["Both assumptions fail.","The failure of one would suffice."]]);
+  item(b,"clock",3,"Testing sufficiency","Grant that a visitor has a justified true belief from a stopped clock but lacks knowledge. What does the case challenge?",
+    "Identify what the visitor has and what is missing.",2,[
+    ["Truth is required for knowledge.","The case contains no knowledge without truth."],["Knowledge requires belief.","No knower lacks belief here."],
+    ["Justified true belief suffices.","The proposed conditions hold without knowledge."],["Justification requires some evidence.","The clock supplies apparent evidence."]]);
+  item(b,"narrow",3,"Repairing an analysis","A definition excludes a genuine instance. What must happen if we keep every original requirement and add another conjunct?",
+    "Can a conjunction be true with a false conjunct?",3,[
+    ["The instance now satisfies the definition.","The failed requirement remains."],["The definition admits more cases.","Adding a conjunct cannot enlarge the extension."],
+    ["The definition loses another genuine case.","The new conjunct could be redundant."],["That instance stays excluded.","It still fails an original requirement."]]);
+  item(c,"reason",0,"Predicate meaning","A promise gives a reason that can be outweighed. An emergency makes breaking it right. Which finding would refute the claim that every promise gives some reason to keep it?",
+    "Separate the force of a reason from the final verdict.",0,[
+    ["A genuine promise giving no such reason.","This meets the restriction and fails the predicate."],
+    ["A stronger reason to help another person.","A weaker reason may remain."],["A permissible breach that the agent regrets.","Permission leaves open a defeated reason."],
+    ["An assurance that never counted as a promise.","This falls outside the restricted class."]]);
+  item(c,"empty",0,"Empty classes","The domain contains one greeting and no promises. Which pair gives the truth values of ∀x(Px → Rx) and ∃x(Px ∧ Rx), respectively, when P means promise?",
+    "Look for a counterexample and a witness separately.",2,[
+    ["True and true","The existential lacks a witness."],["False and true","There is neither a counterexample nor a witness."],
+    ["True and false","No promise violates the universal and none witnesses the existential."],["False and false","A universal conditional need not have an instance of its antecedent."]]);
+  item(c,"ledger",1,"Quantifier order","Ana consulted only a ledger and Ben only a diary. These are the only witnesses and records. Which single addition makes one record common to both?",
+    "Track each record across the witnesses.",1,[
+    ["Ana consults a new third record.","Ben has not consulted it."],["Ben consults the ledger.","Both have now consulted the ledger."],
+    ["Ben consults the diary again.","Repetition leaves the relation unchanged."],["A third witness consults both records.","Ana and Ben still share none."]]);
+  item(c,"overlap",1,"Identity","Ana consulted both L and D. Ben consulted D alone. L and D are distinct records. Which claim holds?",
+    "Distinguish selecting different records from having disjoint sets.",3,[
+    ["They share no record.","Both consulted D."],["Ben consulted more records than Ana.","Ben consulted one."],
+    ["Each consulted exactly one record.","Ana consulted two."],["Different selections are possible.","Choose L for Ana and D for Ben."]]);
+  item(c,"witness",2,"Unstated premises","A verdict had one witness, who was unreliable. A critic invokes a rule about verdicts based solely on unreliable testimony. Which fact supplies the missing restriction?",
+    "Consider other possible grounds for the verdict.",0,[
+    ["Only that testimony supported the verdict.","This excludes other grounds."],["The witness was the last person questioned.","Order leaves physical evidence open."],
+    ["The judge questioned the witness at length.","Duration says little about other evidence."],["The witness was mistaken about a crucial detail.","This bears on reliability, already granted."]]);
+  item(c,"copy",3,"Source dependence","Two letters support one attribution. The second simply copies the first. What does this discovery most directly undermine?",
+    "Ask how many distinct routes led to the claim.",2,[
+    ["The dating of the earlier letter.","Copying is compatible with the proposed dates."],["The truth of the attribution itself.","A true attribution can be copied."],
+    ["Independent corroboration.","The second report inherits the first."],["Accurate transmission of the wording.","The copy could be exact."]]);
+  item(c,"dates",3,"Historical inference","An authentic letter predates a teacher’s birth. Both dates are certain. What does this exclude?",
+    "Consider the time at which the evidence was produced.",1,[
+    ["The teacher later held the view in the letter.","An earlier view can be adopted later."],["The letter reports hearing that teacher in person before it was written.","The proposed encounter predates the teacher’s birth."],
+    ["A later author copied words from the surviving letter into a commentary.","Later borrowing is possible."],["The letter describes a view also defended by someone else.","Independent agreement remains possible."]]);
+  const ethics = "adv-normative-02";
+  item(ethics,"rules",1,"Criterion and procedure","A theorist judges each act by its consequences but advises keeping promises as a rule because case-by-case forecasts are poor. What role does the rule play?",
+    "Separate how to decide from how to evaluate.",1,[
+    ["A criterion of rightness independent of outcomes.","Outcomes remain the ultimate test."],
+    ["A practical guide to deliberation.","A reliable shortcut can serve an outcome-based standard."],
+    ["An exception to evaluating acts by consequences.","The advice itself rests on likely consequences."],
+    ["A definition of what counts as making a promise.","The advice concerns keeping an existing promise."]],"criterion");
+  item(ethics,"exception",2,"Maxim formulation","A borrower plans to promise falsely whenever short of cash. The proposed maxim mentions the borrower’s unique name and birth date, neither of which motivates the plan. What is the main problem?",
+    "Ask which features explain the proposed exception.",2,[
+    ["The maxim describes a circumstance as well as an act.","Relevant circumstances belong in a maxim."],
+    ["The maxim treats the borrower’s need as a motive.","The need really is part of this plan."],
+    ["Irrelevant details conceal the operative policy.","The same reason would operate on other dates for other borrowers."],
+    ["A universal test requires comparing the sums borrowed.","Nothing suggests that the amount explains this exception."]],"maxim");
+  item(ethics,"agreement",3,"Convergent judgments","Three theorists endorse the same disclosure. One cites its effects, one a duty of honesty, and one the practical wisdom of a good friend. What does their agreement establish?",
+    "Separate the act selected from the reasons for selecting it.",0,[
+    ["Different grounds can support one verdict.","The reasons differ while the act stays fixed."],
+    ["Honesty explains each theorist’s ultimate standard.","The first theorist appeals to effects."],
+    ["The verdict will persist if disclosure becomes harmful.","Changing the effects could change the first judgment."],
+    ["The theorists followed the same decision procedure.","Shared results leave the process unsettled."]],"plural");
+  item("adv-bioethics-01","form",2,"Authorization","A capable patient freely authorizes a procedure orally after understanding the alternatives. An institutional rule separately requires a signed record, which is missing. Which judgment fits?",
+    "Identify what the document is required for in this case.",3,[
+    ["The missing signature defeats the evidence of understanding.","Understanding is independently stipulated."],
+    ["Oral agreement meets the written documentation rule.","The rule specifically requires a signature."],
+    ["The patient’s ability to decide depends on completing the form.","Capacity is already granted."],
+    ["Authorization and procedural compliance diverge.","The patient made the decision, but the required record is missing."]],"oral");
+  item("adv-ai-02","proxy",1,"Calibration","Within each group, 70% of people assigned a 0.7 participation score participate. The agency allocates by need. Which question about the measure remains?",
+    "Distinguish the prediction target from the allocation goal.",3,[
+    ["Does the observed rate equal 70% in the first group at that score?","That rate is given."],
+    ["Is the observed rate the same across groups at that score?","All groups have the stated rate."],
+    ["Does the score match the observed participation rate in this band?","The supplied rate equals the score."],
+    ["Does participation adequately represent need?","Calibration concerns the predicted outcome. Its suitability needs separate justification."]],"calibration");
+  item("adv-ai-02","contest",2,"Contestability","An applicant identifies a wrong entry in a record used to deny support. Which process gives an official the means to correct this decision?",
+    "Trace what the official can change in the individual case.",1,[
+    ["The official can explain the scoring rules and publish monthly error totals.","The incorrect record still stands."],
+    ["The official can verify corrections and reverse the denial.","Both the evidence and its effect on this decision can be addressed."],
+    ["The official can propose new training data for the next annual revision.","Future training leaves the denial untouched."],
+    ["The official can forward objections to a panel limited to policy advice.","Advice alone supplies no authority to revise this result."]],"appeal");
+  item("adv-ai-02","barriers",3,"Proxy choice","An agency gives scarce access support to people likely to participate without it. Its aim is to remove barriers. Which result most directly challenges the ranking?",
+    "Compare participation without help with the difference help makes.",2,[
+    ["High-ranked people participate frequently in the absence of support.","This confirms the prediction without measuring benefit."],
+    ["Scores track past participation across several successive enrollment periods.","Stability leaves the effect of assistance open."],
+    ["Low-ranked people gain the most access from support.","Low baseline participation may mark a removable obstacle."],
+    ["Two independent models produce closely matching rankings for the same people.","Both could be predicting the wrong target."]],"primary");
+})();

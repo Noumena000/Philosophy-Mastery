@@ -29,6 +29,13 @@ def check_epub(path):
         anchors = {name: {element.get("id") for element in root.iter() if element.get("id")}
                    for name, root in pages.items()}
         for name, root in pages.items():
+            for image in root.findall(".//{*}img"):
+                src = urlsplit(image.get("src", ""))
+                target = posixpath.normpath(posixpath.join(posixpath.dirname(name), unquote(src.path)))
+                assert target in manifest.values(), (name, target)
+                if target.endswith(".svg"):
+                    assert image.get("alt", "").strip(), (name, target)
+                    assert ET.fromstring(archive.read(target)).tag == "{http://www.w3.org/2000/svg}svg"
             for anchor in root.findall(".//{*}a"):
                 url = urlsplit(anchor.get("href", ""))
                 if url.scheme or url.netloc:

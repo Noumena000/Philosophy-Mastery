@@ -268,3 +268,13 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
   #sidebar.contents-open a,#sidebar.contents-open summary{min-height:44px}
   #sidebar.contents-open summary{padding-block:.45rem}
 }
+
+/* Static diagrams share their artwork with the standalone editions. */
+.study-plate{max-width:34rem;margin:1.8rem auto;break-inside:avoid}
+.study-plate img{width:100%;max-width:440px;height:auto;display:block;margin:auto;border:1px solid var(--line);border-radius:.65rem;box-sizing:border-box}
+.study-plate figcaption{line-height:1.55;font-size:.95em;padding:.85rem 0 0}
+.study-plate b{display:block;color:var(--ink,inherit);margin-bottom:.25rem;font-size:1.12em}
+.plate-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(19rem,100%),1fr));gap:2rem;margin:1.5rem 0 3rem}
+.plate-grid>div{min-width:0}
+.plate-grid .study-plate{margin:0 0 .6rem}
+.plate-grid a{display:inline-block;min-height:44px}
