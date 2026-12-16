@@ -1,15 +1,15 @@
 # Assessment-bias diagnostics
 
-Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled reader data (all overlays applied). These are surface-cue flags for human review, not judgments of question quality.
+Generated 2026-12-12 by `node scripts/audit_assessments.cjs` from the assembled reader data (all overlays applied). These are surface-cue flags for human review, not judgments of question quality.
 
 ## Whole bank
 
-- Active questions: 489 in 57 chapters.
-- Correct option is the unique longest: 303 (62.0%). If length were unrelated to correctness, roughly 124 (about 23%) would be expected.
-- Correct option at least 25% longer than every distractor: 219 (44.8%).
-- Absolute-language cue (correct option unqualified by absolutes while the distractors use them): 153.
-- Feedback lines under seven words (likely restating rather than explaining): 540 of 1956.
-- Source-order answer positions 0–4: 119 / 150 / 132 / 88 / 0. The reader shuffles display order per question ID, so this is informational.
+- Active questions: 674 in 72 chapters.
+- Correct option is the unique longest: 305 (45.3%). If length were unrelated to correctness, roughly 170 (about 23%) would be expected.
+- Correct option at least 25% longer than every distractor: 178 (26.4%).
+- Absolute-language cue (correct option unqualified by absolutes while the distractors use them): 159.
+- Feedback lines under seven words (likely restating rather than explaining): 579 of 2696.
+- Source-order answer positions 0–4: 168 / 195 / 177 / 134 / 0. The reader shuffles display order per question ID, so this is informational.
 
 ## By chapter (worst length cue first)
 
@@ -28,7 +28,6 @@ Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled 
 | adv-math-01 | 2 | 2 | 0.5 | 1 | 0 | 0/8 |
 | adv-method-03 | 22 | 21 | 5.5 | 19 | 10 | 30/88 |
 | adv-metaethics-01 | 20 | 18 | 5 | 12 | 13 | 21/80 |
-| intro-07 | 16 | 14 | 4 | 13 | 7 | 27/64 |
 | adv-method-01 | 21 | 18 | 5.3 | 14 | 8 | 33/84 |
 | adv-method-02 | 21 | 18 | 5.3 | 18 | 8 | 38/84 |
 | intro-12 | 18 | 15 | 4.5 | 15 | 7 | 42/72 |
@@ -37,10 +36,7 @@ Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled 
 | adv-religion-01 | 5 | 4 | 1.3 | 2 | 1 | 6/20 |
 | adv-aesthetics-01 | 5 | 4 | 1.3 | 3 | 1 | 7/20 |
 | adv-education-01 | 5 | 4 | 1.3 | 2 | 3 | 7/20 |
-| intro-01 | 18 | 14 | 4.5 | 9 | 8 | 28/72 |
-| intro-05 | 17 | 13 | 4.3 | 7 | 5 | 18/68 |
 | adv-metaphysics-01 | 4 | 3 | 1 | 2 | 2 | 8/16 |
-| intro-06 | 15 | 11 | 3.8 | 8 | 7 | 15/60 |
 | adv-logic-07 | 3 | 2 | 0.8 | 2 | 0 | 6/12 |
 | adv-metaphysics-02 | 3 | 2 | 0.8 | 2 | 1 | 4/12 |
 | adv-earlymodern-01 | 5 | 3 | 1.3 | 2 | 1 | 4/20 |
@@ -58,17 +54,36 @@ Generated 2026-12-10 by `node scripts/audit_assessments.cjs` from the assembled 
 | adv-bioethics-01 | 2 | 1 | 0.5 | 0 | 0 | 3/8 |
 | adv-science-01 | 4 | 2 | 1 | 1 | 2 | 4/16 |
 | adv-ai-01 | 4 | 2 | 1 | 2 | 2 | 4/16 |
-| intro-04 | 19 | 9 | 4.8 | 8 | 3 | 33/76 |
+| critical-10 | 12 | 6 | 3 | 0 | 0 | 8/48 |
 | adv-logic-04 | 5 | 2 | 1.3 | 1 | 0 | 8/20 |
 | adv-ancient-01 | 5 | 2 | 1.3 | 1 | 2 | 6/20 |
 | adv-socialep-01 | 5 | 2 | 1.3 | 1 | 2 | 9/20 |
 | adv-language-01 | 5 | 2 | 1.3 | 1 | 2 | 5/20 |
-| intro-02 | 18 | 6 | 4.5 | 0 | 2 | 0/72 |
+| intro-04 | 20 | 7 | 5 | 0 | 3 | 0/80 |
+| intro-01 | 18 | 6 | 4.5 | 0 | 0 | 0/72 |
 | adv-logic-05 | 3 | 1 | 0.8 | 1 | 0 | 5/12 |
 | adv-research-02 | 3 | 1 | 0.8 | 1 | 1 | 2/12 |
+| critical-12 | 12 | 4 | 3 | 1 | 2 | 9/48 |
 | intro-08 | 19 | 6 | 4.8 | 0 | 3 | 0/76 |
 | adv-logic-02 | 19 | 6 | 4.8 | 3 | 0 | 17/76 |
+| intro-02 | 20 | 6 | 5 | 0 | 2 | 0/80 |
+| intro-07 | 20 | 6 | 5 | 0 | 8 | 0/80 |
 | intro-11 | 18 | 5 | 4.5 | 0 | 2 | 0/72 |
-| intro-03 | 20 | 4 | 5 | 0 | 3 | 0/80 |
+| intro-03 | 22 | 6 | 5.5 | 0 | 4 | 0/88 |
+| critical-01 | 16 | 4 | 4 | 0 | 2 | 24/64 |
+| critical-03 | 12 | 3 | 3 | 0 | 1 | 2/48 |
+| critical-04 | 12 | 3 | 3 | 0 | 3 | 7/48 |
+| critical-05 | 12 | 3 | 3 | 0 | 1 | 4/48 |
+| critical-07 | 12 | 3 | 3 | 1 | 3 | 3/48 |
+| critical-11 | 12 | 3 | 3 | 0 | 1 | 4/48 |
+| intro-06 | 18 | 4 | 4.5 | 0 | 3 | 0/72 |
 | adv-logic-03 | 5 | 1 | 1.3 | 0 | 0 | 8/20 |
+| intro-05 | 18 | 3 | 4.5 | 0 | 3 | 0/72 |
+| critical-06 | 12 | 2 | 3 | 1 | 0 | 8/48 |
+| critical-13 | 8 | 1 | 2 | 0 | 0 | 21/32 |
+| critical-14 | 8 | 1 | 2 | 0 | 0 | 26/32 |
+| critical-15 | 8 | 1 | 2 | 0 | 0 | 24/32 |
+| critical-09 | 12 | 1 | 3 | 1 | 2 | 6/48 |
 | adv-logic-01 | 22 | 1 | 5.5 | 0 | 2 | 0/88 |
+| critical-02 | 12 | 0 | 3 | 0 | 3 | 7/48 |
+| critical-08 | 12 | 0 | 3 | 0 | 0 | 7/48 |
