@@ -7900,7 +7900,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     "objectives": [
       "Construct a symbolization key and translate compound statements",
       "Distinguish scope, inclusive and exclusive disjunction, and material implication",
-      "Use truth conditions to test competing translations"
+      "Use truth conditions to test competing translations",
+      "Use truth tables and distinguish logical, epistemic and pragmatic commitments"
     ],
     "sections": [
       [
@@ -7934,6 +7935,33 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "Now reverse the first premise: if a belief is true, then it is knowledge. This is T → K. It does not follow from the first claim, and it faces familiar philosophical objections: a lucky guess can be true without being knowledge. Logical analysis does not settle epistemology, but it isolates which thesis needs defending.",
           "Try translating an unfamiliar sentence by writing a key, locating the main connective, grouping embedded claims, and testing at least one case that should make the sentence false. Reverse the process: read the formula back into English. If the result says something stronger or weaker than the original, revise it. For ambiguous natural language, preserve multiple plausible translations until context resolves the issue."
         ]
+      ],
+      [
+        "Truth tables and logical equivalence",
+        [
+          "A truth table lists every possible assignment of truth values to the atomic sentences in a formula. With two atomic sentences there are four assignments: true–true, true–false, false–true and false–false. To evaluate a compound formula, work from its innermost connectives outward. For example, ¬(P ∧ Q) is false on the first assignment and true on the other three. P ∧ ¬Q, by contrast, is true only on the second. This method lets us distinguish two claims without relying on an intuitive resemblance between their wording.",
+          "Two formulas are logically equivalent if they receive the same truth value on every assignment. A tautology is true on every assignment; a contradiction is false on every assignment; a contingent formula is true on some and false on others. P ∨ ¬P is a classical tautology, but this does not imply that we know whether P is true. Logical status and epistemic status must not be conflated.",
+          "Suppose a public decision must be transparent and either impartial or reviewable: T ∧ (I ∨ R). Compare this with (T ∧ I) ∨ R. Imagine a reviewable decision that is opaque and partial. On this assignment the second formula is true and the first is false. We have identified a substantive difference between the requirements; we have not established which requirement is morally preferable.",
+          "A truth table can also evaluate deductive validity. Look only at rows in which all premises are true. If at least one such row has a false conclusion, the argument is invalid; otherwise it is valid. Validity does not guarantee that the premises are jointly true in the world. In particular, if premises cannot all be true, classical semantic validity holds vacuously. Check premise consistency before treating a valid argument as persuasive."
+        ]
+      ],
+      [
+        "Scope, negation and interpretation",
+        [
+          "Ordinary negation often has an ambiguous target. Suppose a committee member says, 'I do not believe that the proposal is fair.' The statement denies a belief; it need not assert that the proposal is unfair. The person might suspend judgment. If B represents the belief that the proposal is fair and F represents the fairness of the proposal, ¬B and ¬F are not interchangeable. Even when propositional logic treats beliefs as unanalyzed atomic claims, the symbolization key must distinguish these contents.",
+          "De Morgan's laws explain two important equivalences: ¬(P ∧ Q) is equivalent to ¬P ∨ ¬Q, while ¬(P ∨ Q) is equivalent to ¬P ∧ ¬Q. Suppose someone denies that a policy is both effective and equitable. This leaves open that it is effective but inequitable, equitable but ineffective, or neither. Saying it is neither effective nor equitable excludes all but the last case. A critic who attributes the stronger denial to the speaker misrepresents the speaker's position.",
+          "Words such as 'but' and 'although' can contribute meaning that truth-functional notation does not preserve. 'The theory is elegant but false' normally asserts both elegance and falsity, while signaling a contrast between them. The conjunction E ∧ ¬T records the asserted truth conditions, not every pragmatic feature. We should not infer that a translation exhausts the original utterance.",
+          "A useful translation routine is to mark the main connective, identify embedded claims, test the formula on a surprising case, and translate it back into natural language. 'It is not the case that every justified belief is certain' does not say that no justified belief is certain. It denies a universal statement. Chapter 15 develops the additional notation needed to express this accurately."
+        ]
+      ],
+      [
+        "Formal representation and philosophical judgment",
+        [
+          "Suppose a philosopher proposes that a decision is autonomous if it is informed and voluntary. Let A stand for autonomy, I for informed choice, and V for voluntary choice. The proposal is (I ∧ V) → A. Someone then argues that because a decision is autonomous, it is informed. This conclusion requires a different claim, A → I. An instance of an autonomous but uninformed decision would refute that added claim without refuting the original conditional. Formalization keeps the direction of each thesis stable while objections are developed.",
+          "Now consider a second argument: if a decision is autonomous, it should ordinarily be respected; this decision is autonomous; therefore it should ordinarily be respected. The form A → R, A, therefore R is valid. Yet the first premise is normative and may require argument about paternalism, risk and competing obligations. We must also preserve the qualification 'ordinarily' in the key: replacing it with an unconditional duty to respect the decision would change the argument.",
+          "Imagine a debate about whether a particular work is art. One theorist defines art through institutional recognition; another through an intention to express something. Translating each proposed criterion into a conditional helps expose what counts as a counterexample. But a truth table cannot tell us whether the criteria are plausible accounts of art. That requires examples, conceptual analysis and engagement with competing theories.",
+          "Treat formalization as a method for making commitments publicly inspectable. A clear formula enables another reader to challenge a premise, produce a countermodel or propose a more charitable reading. Formal rigor is not a substitute for philosophical judgment; it creates a disciplined setting in which judgment can be exercised."
+        ]
       ]
     ],
     "primaryReading": {
@@ -7955,16 +7983,14 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Review: Deductive and Inductive Reasoning",
         "https://noumena000.github.io/Philosophy-Mastery/#critical-04"
-      ],
-      [
-        "Optional parallel study: Law School Mastery, Logical Translation",
-        "https://noumena000.github.io/Law-School-Mastery/#ch5"
       ]
     ],
     "summary": [
       "A symbolization key fixes the meanings of atomic sentences.",
       "Negation and grouping affect truth conditions; inclusive and exclusive disjunction are distinct.",
-      "Material implication is false exactly in the true-antecedent, false-consequent case. A good translation preserves the intended commitments."
+      "Material implication is false exactly in the true-antecedent, false-consequent case. A good translation preserves the intended commitments.",
+      "Truth tables distinguish equivalence, tautology, contradiction and validity from actual truth or knowledge.",
+      "Track negation and pragmatic meaning: a denial of belief need not be a belief in the negation."
     ],
     "checks": [
       {
@@ -8150,12 +8176,288 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "advanced",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-13-v2-q1",
+        "section": 4,
+        "concept": "Truth conditions",
+        "question": "Which assignment makes ¬(P ∧ Q) false?",
+        "answer": 0,
+        "options": [
+          "P true, Q true",
+          "P true, Q false",
+          "P false, Q true",
+          "P false, Q false"
+        ],
+        "feedback": [
+          "Both conjuncts hold, so their negated conjunction is false.",
+          "Q is false, making the negation true.",
+          "P is false, making the negation true.",
+          "Neither holds, so the negation is true."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q2",
+        "section": 5,
+        "concept": "Equivalence",
+        "question": "Which formula is equivalent to ¬(P ∨ Q)?",
+        "answer": 2,
+        "options": [
+          "¬P ∨ ¬Q",
+          "P ∧ Q",
+          "¬P ∧ ¬Q",
+          "¬(P ∧ Q)"
+        ],
+        "feedback": [
+          "This permits one disjunct to hold.",
+          "This asserts both disjuncts.",
+          "De Morgan's law negates both disjuncts and joins the negations.",
+          "This denies both holding together, not each holding."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q3",
+        "section": 4,
+        "concept": "Scope",
+        "question": "A policy must be transparent and either equitable or efficient. Which translation is appropriate (T, E, F)?",
+        "answer": 1,
+        "options": [
+          "(T ∧ E) ∨ F",
+          "T ∧ (E ∨ F)",
+          "T ∨ (E ∧ F)",
+          "(T ∨ E) ∧ F"
+        ],
+        "feedback": [
+          "Efficiency alone would suffice.",
+          "Transparency is required with at least one alternative.",
+          "Transparency alone would suffice.",
+          "This incorrectly makes efficiency necessary."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q4",
+        "section": 5,
+        "concept": "Belief",
+        "question": "Someone does not believe that a proposal is fair. What follows from that fact alone?",
+        "answer": 3,
+        "options": [
+          "They believe it is unfair.",
+          "They know it is unfair.",
+          "They believe it is fair.",
+          "They lack the stated belief."
+        ],
+        "feedback": [
+          "They may instead suspend judgment.",
+          "Lack of belief does not establish knowledge of unfairness.",
+          "This contradicts the premise.",
+          "Not believing does not imply believing the negation."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q5",
+        "section": 4,
+        "concept": "Tautology",
+        "question": "Which formula is a classical tautology?",
+        "answer": 0,
+        "options": [
+          "P ∨ ¬P",
+          "P ∧ ¬P",
+          "P → ¬P",
+          "P ↔ ¬P"
+        ],
+        "feedback": [
+          "One disjunct holds on each assignment.",
+          "The two conjuncts cannot both hold.",
+          "This is false when P is true.",
+          "The two sides differ in truth value."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q6",
+        "section": 4,
+        "concept": "Countermodels",
+        "question": "Which assignment refutes the proposed equivalence between P ∧ (Q ∨ R) and (P ∧ Q) ∨ R?",
+        "answer": 2,
+        "options": [
+          "P true, Q true, R false",
+          "P false, Q true, R false",
+          "P false, Q false, R true",
+          "P true, Q false, R false"
+        ],
+        "feedback": [
+          "Both formulas are true.",
+          "Both formulas are false.",
+          "The first is false; the second is true because R holds.",
+          "Both formulas are false."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q7",
+        "section": 6,
+        "concept": "Normative premises",
+        "question": "If an autonomous choice ought ordinarily to be respected, and this choice is autonomous, what follows?",
+        "answer": 1,
+        "options": [
+          "Every choice should be respected.",
+          "This choice ought ordinarily to be respected.",
+          "Respect makes the choice autonomous.",
+          "This choice must be respected without exception."
+        ],
+        "feedback": [
+          "The premises concern a particular autonomous choice.",
+          "Modus ponens preserves the qualified conclusion.",
+          "This reverses the conditional.",
+          "This removes the qualification."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q8",
+        "section": 5,
+        "concept": "Pragmatics",
+        "question": "A theory is elegant but false. What does E ∧ ¬T omit?",
+        "answer": 3,
+        "options": [
+          "The asserted falsity.",
+          "The asserted elegance.",
+          "The conjunction of claims.",
+          "The suggestion of contrast."
+        ],
+        "feedback": [
+          "¬T explicitly states falsity.",
+          "E represents elegance.",
+          "The connective ∧ records conjunction.",
+          "'But' signals contrast beyond truth conditions."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-13-v2-q9",
+        "section": 4,
+        "concept": "Validity",
+        "question": "Which truth-table row demonstrates invalidity?",
+        "answer": 0,
+        "options": [
+          "All premises true; conclusion false.",
+          "One premise false; conclusion true.",
+          "All premises false; conclusion false.",
+          "All premises true; conclusion true."
+        ],
+        "feedback": [
+          "Such a row is a countermodel.",
+          "A false premise does not test preservation from all true premises.",
+          "The premises are not all true.",
+          "This is compatible with validity."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-13-v2-q10",
+        "section": 5,
+        "concept": "Negation",
+        "question": "Which formula means the policy is not both effective and fair (E, F)?",
+        "answer": 2,
+        "options": [
+          "¬E ∧ ¬F",
+          "E ∧ ¬F",
+          "¬E ∨ ¬F",
+          "E ∨ F"
+        ],
+        "feedback": [
+          "This says neither holds.",
+          "This specifies which conjunct is false without warrant.",
+          "At least one must fail.",
+          "This requires at least one to hold."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-13-v2-q11",
+        "section": 6,
+        "concept": "Soundness",
+        "question": "A valid ethical argument has a disputed normative premise. What is the appropriate next step?",
+        "answer": 1,
+        "options": [
+          "Reject its conclusion as false.",
+          "Assess the disputed premise independently.",
+          "Treat validity as proof of that premise.",
+          "Translate the conclusion into a tautology."
+        ],
+        "feedback": [
+          "A disputed premise does not establish a false conclusion.",
+          "Soundness requires true premises as well as validity.",
+          "Validity does not prove individual premises true.",
+          "Rephrasing cannot make a substantive claim a logical truth without changing it."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-13-v2-q12",
+        "section": 5,
+        "concept": "Scope",
+        "question": "Which claim denies that a proposal is reliable or transparent, using inclusive 'or'?",
+        "answer": 3,
+        "options": [
+          "It is reliable but opaque.",
+          "It is transparent but unreliable.",
+          "It is not both reliable and transparent.",
+          "It is neither reliable nor transparent."
+        ],
+        "feedback": [
+          "Reliability makes the disjunction true.",
+          "Transparency makes the disjunction true.",
+          "This permits one disjunct to hold.",
+          "Denying the disjunction requires both disjuncts to be false."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "retiredChecks": [],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
+    "developmentStatus": "Expanded philosophical reasoning textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-14",
@@ -8164,7 +8466,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       "Distinguish necessary, sufficient and jointly sufficient conditions",
       "Translate only if, unless, requires, and if and only if",
       "Apply contraposition and distinguish converse and inverse errors",
-      "Use conditions to evaluate philosophical definitions"
+      "Use conditions to evaluate philosophical definitions",
+      "Evaluate conditional chains, branching requirements and philosophical counterexamples"
     ],
     "sections": [
       [
@@ -8198,6 +8501,33 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "To refute a proposed necessary condition for a concept, construct a case of the concept without the condition. To refute a proposed sufficient condition, construct a case meeting the condition but not the concept. This method helps philosophers diagnose counterexamples precisely instead of merely announcing disagreement.",
           "Conditions may be constitutive, causal, evidential or procedural. A passport may be evidence of citizenship without constituting citizenship; a rule may require a document to exercise a right without making the document a necessary condition for possessing the right. Always specify which relation is asserted. Logical validity cannot repair a mistaken interpretation of what the rule concerns."
         ]
+      ],
+      [
+        "Complex requirements and alternatives",
+        [
+          "Conditional indicators are useful, but they are not substitutes for comprehension. 'Only members may vote' says that membership is necessary for voting permission; it does not say every member may vote. 'Any member who has paid dues may vote' says that membership together with payment is sufficient for permission under the stipulated rule. In symbols, V → M and (M ∧ D) → V. The first rule and second rule can hold together without making payment necessary, unless another premise supplies that condition.",
+          "Consider 'An experiment is admissible only if its design is sound or its limitations are explicitly disclosed.' On the inclusive reading this is A → (S ∨ L). Neither sound design nor disclosure alone is required: at least one is required. In contrast, A → (S ∧ L) entails both A → S and A → L. The placement of a conjunction or disjunction changes which individual conditions can be inferred.",
+          "Distinguish alternative sufficient conditions from jointly sufficient conditions. If either a valid permit or a statutory exemption authorizes entry, then P → E and X → E, equivalent together to (P ∨ X) → E. But if a permit and an identity check are jointly sufficient, (P ∧ I) → E, neither P nor I alone is sufficient on the information given. A countermodel with P true, I false and E false establishes why P → E is not entailed.",
+          "Real institutional rules may contain exceptions, time restrictions or further eligibility conditions. A precise analysis should state when a conditional is treated as exceptionless, rather than silently replacing a defeasible rule with an exceptionless one."
+        ]
+      ],
+      [
+        "Conditional chains and countermodels",
+        [
+          "Suppose these principles are accepted: if a procedure is legitimate, it is accountable; if accountable, it is open to review; if open to review, affected parties have an avenue for challenge. Let L, A, R and C represent these claims. The chain L → A → R → C abbreviates three separate conditionals. From L we may infer C by repeated modus ponens. From ¬C we may infer ¬L by repeated modus tollens. From C alone we cannot infer L.",
+          "Not every diagram with arrows permits a chain. If two conditions lead to the same consequence, P → R and Q → R, the shared consequent does not establish a relationship between P and Q. Assign P true, Q false and R true. Both premises hold, but P → Q fails. This pattern occurs when two distinct causes can produce one outcome, or when several independently sufficient criteria can establish the same institutional status.",
+          "Branching consequents require care. From P → (Q ∨ R) and P, infer Q ∨ R, not Q alone. Adding ¬Q licenses R by disjunctive syllogism in classical logic. From P → (Q ∧ R) and P, both Q and R follow. When diagrams are used, retain the difference between an AND requirement and an OR alternative rather than drawing two identical unqualified arrows.",
+          "A countermodel is a coherent assignment of truth values making the premises true and conclusion false. To test P → Q, R → Q, therefore P → R, try P true, R false, Q true. The two premises are true and the conclusion false. This proves that the displayed pattern does not preserve truth, regardless of how persuasive its subject matter may seem."
+        ]
+      ],
+      [
+        "Conceptual analysis and philosophical counterexamples",
+        [
+          "Consider a proposal that a promise creates an obligation whenever it is voluntary. A voluntary promise made under a mistaken understanding of its subject might be offered as a counterexample to sufficiency. Whether the example succeeds depends on the theory of promising, but its logical role is clear: the proposed condition holds while the proposed consequence allegedly fails.",
+          "A different proposal holds that moral responsibility requires knowledge of the likely consequences. Someone might argue that a person who culpably avoids acquiring relevant knowledge can still be responsible. If accepted, that case challenges necessity rather than sufficiency: responsibility is present while the proposed condition is absent. A response could deny that the example involves responsibility, refine the condition to include culpable ignorance, or abandon the condition altogether.",
+          "Consider a proposed analysis of knowledge as justified true belief. In Gettier-style cases the alleged knower possesses a justified true belief whose truth depends on epistemic luck. Such cases are traditionally understood as objections to the sufficiency of the three conditions taken together. They do not by themselves establish that truth or belief is unnecessary for knowledge. Separating directions prevents a familiar but serious misreading of the philosophical debate.",
+          "Not every philosophical concept has a simple set of exceptionless necessary and sufficient conditions. Family-resemblance approaches, context-sensitive accounts and theories of defeasible justification may resist that format. The right lesson is not that all concepts must be definable by a biconditional, but that one should understand the commitments of a proposed definition before assessing its explanatory power."
+        ]
       ]
     ],
     "primaryReading": {
@@ -8219,17 +8549,15 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Previous: Translating Ordinary Language",
         "https://noumena000.github.io/Philosophy-Mastery/#critical-13"
-      ],
-      [
-        "Optional parallel study: Law School Mastery, Necessary and Sufficient Conditions",
-        "https://noumena000.github.io/Law-School-Mastery/#ch7"
       ]
     ],
     "summary": [
       "For P → Q, P is sufficient for Q and Q is necessary for P.",
       "Only if marks a requirement; if marks a sufficient antecedent. Unless does not ordinarily exclude both disjuncts.",
       "The contrapositive is equivalent in classical logic; the converse and inverse are not generally equivalent.",
-      "Counterexamples to necessity and sufficiency test opposite directions of a proposed definition."
+      "Counterexamples to necessity and sufficiency test opposite directions of a proposed definition.",
+      "Conditional chains compose when directions match; shared consequents do not license a chain.",
+      "Distinguish conjunctions and disjunctions in required or sufficient conditions, and test definitions with direction-specific counterexamples."
     ],
     "checks": [
       {
@@ -8415,12 +8743,288 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "advanced",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-14-v2-q1",
+        "section": 4,
+        "concept": "Joint requirements",
+        "question": "Entry is permitted only if identity and authorization are verified (P, I, A). Which expresses the rule?",
+        "answer": 0,
+        "options": [
+          "P → (I ∧ A)",
+          "(I ∧ A) → P",
+          "P → (I ∨ A)",
+          "I → (P ∧ A)"
+        ],
+        "feedback": [
+          "Each verification is required.",
+          "This reverses the requirement.",
+          "Both, not merely one, are required.",
+          "Identity alone is not stated to suffice."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q2",
+        "section": 4,
+        "concept": "Alternative requirements",
+        "question": "A report is accepted only if it is replicated or independently audited. What must be true of an accepted report?",
+        "answer": 2,
+        "options": [
+          "It has been replicated.",
+          "It has been independently audited.",
+          "At least one safeguard holds.",
+          "Both safeguards hold."
+        ],
+        "feedback": [
+          "The audit alternative could meet the requirement.",
+          "Replication could meet the requirement instead.",
+          "At least one disjunct must be true.",
+          "Both are permitted but not required."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q3",
+        "section": 5,
+        "concept": "Conditional chain",
+        "question": "L → A, A → R, R → C, and ¬C. What follows?",
+        "answer": 1,
+        "options": [
+          "L",
+          "¬L",
+          "C",
+          "A"
+        ],
+        "feedback": [
+          "L would entail C.",
+          "Repeated modus tollens yields ¬L.",
+          "C contradicts the given premise.",
+          "A would lead through R to C."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q4",
+        "section": 5,
+        "concept": "Common consequent",
+        "question": "P → R and Q → R. Which assignment shows that P → Q need not follow?",
+        "answer": 3,
+        "options": [
+          "P true, Q true, R true",
+          "P false, Q true, R true",
+          "P false, Q false, R false",
+          "P true, Q false, R true"
+        ],
+        "feedback": [
+          "Both premises and conclusion are true.",
+          "The proposed conclusion is true.",
+          "The proposed conclusion is true.",
+          "Both premises hold and P → Q is false."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q5",
+        "section": 5,
+        "concept": "Disjunctive consequent",
+        "question": "A → (B ∨ C), A and ¬B. What follows?",
+        "answer": 0,
+        "options": [
+          "C",
+          "¬C",
+          "B",
+          "¬A"
+        ],
+        "feedback": [
+          "Modus ponens and disjunctive syllogism establish C.",
+          "Neither disjunct could then be true.",
+          "This contradicts ¬B.",
+          "A is explicitly given."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q6",
+        "section": 4,
+        "concept": "Joint sufficiency",
+        "question": "A license and safety check together guarantee approval. What is warranted?",
+        "answer": 2,
+        "options": [
+          "Either alone guarantees approval.",
+          "Approval guarantees both conditions.",
+          "The conjunction guarantees approval.",
+          "Neither condition can occur alone."
+        ],
+        "feedback": [
+          "Joint sufficiency does not imply individual sufficiency.",
+          "This reverses the conditional.",
+          "This is the stated sufficient combination.",
+          "The claim does not exclude either occurring separately."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q7",
+        "section": 6,
+        "concept": "Conceptual analysis",
+        "question": "Every voluntary promise creates an obligation. Which case would refute this thesis if established?",
+        "answer": 1,
+        "options": [
+          "An involuntary promise without obligation.",
+          "A voluntary promise without obligation.",
+          "An involuntary promise with obligation.",
+          "A voluntary promise with obligation."
+        ],
+        "feedback": [
+          "The antecedent is false.",
+          "The condition holds but the consequence fails.",
+          "This might challenge necessity, not sufficiency.",
+          "This satisfies the conditional."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q8",
+        "section": 6,
+        "concept": "Necessity",
+        "question": "Responsibility requires foreseeing the consequences. Which case challenges this?",
+        "answer": 3,
+        "options": [
+          "A responsible person who foresees them.",
+          "An irresponsible person who foresees them.",
+          "An irresponsible person who does not foresee them.",
+          "A responsible person who does not foresee them."
+        ],
+        "feedback": [
+          "Both responsibility and its requirement hold.",
+          "Foreknowledge is not claimed to suffice.",
+          "This does not violate the stated requirement.",
+          "Responsibility holds while the requirement fails."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-14-v2-q9",
+        "section": 6,
+        "concept": "Gettier cases",
+        "question": "A justified true belief is accepted as not constituting knowledge. Which claim does this directly challenge?",
+        "answer": 0,
+        "options": [
+          "Justified true belief suffices for knowledge.",
+          "Knowledge requires truth.",
+          "Knowledge requires belief.",
+          "Knowledge excludes false beliefs."
+        ],
+        "feedback": [
+          "The proposed jointly sufficient conditions hold without knowledge.",
+          "The case involves a true belief, not false knowledge.",
+          "The case does not involve knowledge without belief.",
+          "This is compatible with the example."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-14-v2-q10",
+        "section": 4,
+        "concept": "Conditional language",
+        "question": "Only registered members may attend. Which inference is justified?",
+        "answer": 2,
+        "options": [
+          "Every registered member may attend.",
+          "Every nonattendee is unregistered.",
+          "Anyone permitted to attend is registered.",
+          "Registration is irrelevant to permission."
+        ],
+        "feedback": [
+          "This mistakes necessity for sufficiency.",
+          "Nonattendance may have other causes.",
+          "Registration is required for permission.",
+          "Registration is expressly required."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-14-v2-q11",
+        "section": 5,
+        "concept": "Contraposition",
+        "question": "A claim is justified only if supported by evidence. Which is equivalent in classical logic?",
+        "answer": 1,
+        "options": [
+          "If supported, it is justified.",
+          "If unsupported, it is unjustified.",
+          "If unjustified, it is unsupported.",
+          "If supported, it is unjustified."
+        ],
+        "feedback": [
+          "This is the converse.",
+          "This is the contrapositive.",
+          "This is the inverse.",
+          "The original relation does not imply this."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-14-v2-q12",
+        "section": 4,
+        "concept": "Defeasible rules",
+        "question": "An author says informed consent normally authorizes treatment. Why might an exceptionless conditional misrepresent the claim?",
+        "answer": 3,
+        "options": [
+          "Consent cannot be represented propositionally.",
+          "Conditionals cannot express permissions.",
+          "The consequent is always false.",
+          "The qualification allows relevant exceptions."
+        ],
+        "feedback": [
+          "A particular consent claim can be a proposition.",
+          "A proposition can concern permission.",
+          "Nothing implies the consequent is always false.",
+          "'Normally' may express a defeasible rule."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "retiredChecks": [],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
+    "developmentStatus": "Expanded philosophical reasoning textbook draft; independent review and learner testing pending."
   },
   {
     "id": "critical-15",
@@ -8428,7 +9032,8 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
     "objectives": [
       "Translate universal, existential and negative quantified claims",
       "Distinguish a required assumption from a sufficient bridge premise",
-      "Use countermodels, the negation test and evidence to evaluate arguments"
+      "Use countermodels, the negation test and evidence to evaluate arguments",
+      "Compare argument structures and distinguish warranted inferences from plausible guesses"
     ],
     "sections": [
       [
@@ -8462,6 +9067,33 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
           "For deductive arguments, ask whether the premises entail the conclusion and whether the premises are acceptable. For inductive arguments, ask how strongly they support the conclusion relative to the background evidence. A useful objection targets the inferential gap rather than attacking an unrelated claim or the person presenting it.",
           "A practical sequence is to identify the conclusion, reconstruct the premises, translate crucial terms or conditionals, distinguish what is asserted from what is assumed, and test the connection. When the reasoning is deductive, try a countermodel. When it is evidential, compare competing explanations and ask what further observations would change your judgment. The point is not to win an argument but to determine what the available reasons warrant."
         ]
+      ],
+      [
+        "Quantified arguments and small models",
+        [
+          "Predicates classify objects or express relations among them; quantifiers specify how many objects satisfy a formula. In a standard first-order model, ∀x(A(x) → B(x)) is true if every object satisfying A also satisfies B, and ∃x(A(x) ∧ B(x)) is true if at least one object satisfies both. Unlike the existential conjunction, an existential conditional ∃x(A(x) → B(x)) may be true simply because some object is not A. That is why translating 'some A are B' with an existential conditional is generally incorrect.",
+          "Use a small model to test an argument: all A are B; some B are C; therefore some A are C. Imagine two objects. The first is A and B but not C; the second is B and C but not A. Both premises are true and the conclusion false. A real argument with this form might assert that all ethical theories are controversial proposals, that some controversial proposals are incoherent, and therefore that some ethical theories are incoherent. The premises do not establish that the incoherent proposal is an ethical theory.",
+          "By contrast, all A are B and some A are C entail some B are C: select the existential witness that is both A and C; the universal premise guarantees that this same witness is B. The difference is whether the information about membership applies to the same object. When reasoning with 'some', do not assume two existential statements concern the same individual.",
+          "Imagine two students and two books, with each student reading a different book and neither reading the other book. Every student has read some book, but no book has been read by every student. With S(x) for student, B(y) for book and R(x,y) for reads, the first is ∀x(S(x) → ∃y(B(y) ∧ R(x,y))); the second is ∃y(B(y) ∧ ∀x(S(x) → R(x,y))). This model distinguishes the two claims."
+        ]
+      ],
+      [
+        "Missing premises and the principle of charity",
+        [
+          "An enthymeme is an argument in which some premise is left unstated. Reconstruction aims to recover the intended reasoning, not to manufacture a premise that rescues any conclusion. Imagine an author writes, 'This decision violates the patient's autonomy, so it is morally wrong.' A candidate bridge is that every decision violating autonomy is morally wrong. But the author might intend a weaker principle allowing sufficiently justified exceptions. A charitable reconstruction considers context, the author's other commitments and the strength of the conclusion.",
+          "A sufficient bridge makes the conclusion deductively follow when added to the existing premises. Suppose an argument says every person with a valid claim is entitled to a hearing and concludes that this claimant is entitled to a hearing. Adding that the claimant has a valid claim is sufficient; merely adding that the claimant has submitted paperwork is not sufficient unless another premise connects paperwork to a valid claim. A sufficient bridge need not be the only way to reach the conclusion.",
+          "The negation test is useful when applied to a clearly specified line of support: ask whether that line still works if the proposed assumption is denied. Suppose someone infers that a source independently corroborates a report because it agrees with the report. The inference depends on the source not merely copying the original report. Denying independence removes the proposed independent corroboration, even if both reports happen to be true.",
+          "A premise that would make an argument valid is not automatically true, and a necessary assumption for one intended inference need not be required for every possible argument for the same conclusion. Philosophical reconstruction requires explicit assessment of the bridge premise as well as of the completed argument."
+        ]
+      ],
+      [
+        "Evidence, warranted inference and parallel reasoning",
+        [
+          "Strengthening evidence raises the credibility of a conclusion relative to the argument and background assumptions; weakening evidence lowers it. Suppose a researcher claims that a dialogue-based course improved reasoning because students' scores rose. Evidence of similar improvement among students who did not take the course makes a rival explanation more plausible. Evidence that comparison groups were initially comparable and only the dialogue-based group improved supports the causal interpretation, although further design limitations may remain.",
+          "An inference question asks what the statements warrant, not what sounds likely in isolation. If a museum displays only works that have been authenticated, and some displayed works are anonymous, it follows that some authenticated works are anonymous. It does not follow that all authenticated works are displayed. A disciplined reader restricts the conclusion to what the premises actually establish.",
+          "Parallel reasoning compares inferential structure rather than subject matter. The argument 'All just institutions are accountable; this institution is accountable; therefore it is just' affirms the consequent of the relevant conditional. So does 'All squares are rectangles; this figure is a rectangle; therefore it is a square.' The latter exposes the flaw more vividly because a nonsquare rectangle is familiar.",
+          "Finally, distinguish evaluating an argument from evaluating its conclusion. If a flawed argument supports a conclusion, a separate argument may still establish it. Rejecting a conclusion solely because a bad argument was offered for it is itself a mistake. A philosopher should be able to articulate why the offered support fails, what additional evidence would improve it, and which questions remain open. These are habits of inquiry, not tricks for selecting answers."
+        ]
       ]
     ],
     "primaryReading": {
@@ -8483,25 +9115,15 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Review: The Anatomy of an Argument",
         "https://noumena000.github.io/Philosophy-Mastery/#critical-03"
-      ],
-      [
-        "Optional parallel study: Law School Mastery, Quantifiers",
-        "https://noumena000.github.io/Law-School-Mastery/#ch10"
-      ],
-      [
-        "Optional parallel study: Necessary Assumptions",
-        "https://noumena000.github.io/Law-School-Mastery/#ch22"
-      ],
-      [
-        "Optional parallel study: Sufficient Assumptions",
-        "https://noumena000.github.io/Law-School-Mastery/#ch23"
       ]
     ],
     "summary": [
       "All A are B uses a universal conditional; some A are B uses an existential conjunction.",
       "Not all is not the same as none; quantifier order can change a claim.",
       "The negation test concerns a line of support, while a sufficient bridge establishes a deductive conclusion with the other premises.",
-      "Strengthening and weakening evidence changes support, not necessarily truth."
+      "Strengthening and weakening evidence changes support, not necessarily truth.",
+      "Small models reveal when existential claims fail to share a witness and when quantifier order changes a claim.",
+      "Evaluate missing premises, evidence, and parallel arguments without confusing support with the truth of the conclusion."
     ],
     "checks": [
       {
@@ -8687,12 +9309,288 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
         "difficulty": "advanced",
         "cumulative": true,
         "cross": true
+      },
+      {
+        "id": "critical-15-v2-q1",
+        "section": 4,
+        "concept": "Existential quantification",
+        "question": "Which formula says some researchers are philosophers (R, P)?",
+        "answer": 0,
+        "options": [
+          "∃x(R(x) ∧ P(x))",
+          "∀x(R(x) → P(x))",
+          "∃x(R(x) → P(x))",
+          "∀x(R(x) ∧ P(x))"
+        ],
+        "feedback": [
+          "One object must satisfy both predicates.",
+          "This says all researchers are philosophers.",
+          "A nonresearcher could satisfy the conditional.",
+          "This requires every object to be both."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q2",
+        "section": 4,
+        "concept": "Quantifier negation",
+        "question": "What is the denial of 'No arguments are sound'?",
+        "answer": 2,
+        "options": [
+          "All arguments are sound.",
+          "Some arguments are unsound.",
+          "At least one argument is sound.",
+          "No sound things are arguments."
+        ],
+        "feedback": [
+          "This is stronger than the denial.",
+          "This is consistent with the original statement.",
+          "One sound argument refutes universal exclusion.",
+          "This is equivalent to the original."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q3",
+        "section": 4,
+        "concept": "Existential witnesses",
+        "question": "All A are B. Some A are C. What follows?",
+        "answer": 1,
+        "options": [
+          "All B are C.",
+          "Some B are C.",
+          "All C are A.",
+          "No B are C."
+        ],
+        "feedback": [
+          "The premises do not constrain all B.",
+          "The witness that is A and C must also be B.",
+          "Other C objects need not be A.",
+          "The witness contradicts this conclusion."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q4",
+        "section": 4,
+        "concept": "Countermodel",
+        "question": "All A are B. Some B are C. Which model shows some A are C need not follow?",
+        "answer": 3,
+        "options": [
+          "One object is A, B and C.",
+          "Every object is A and C.",
+          "One object is A and C; another is B.",
+          "Exactly two objects: one A and B, the other B and C, with no additional memberships."
+        ],
+        "feedback": [
+          "The conclusion is true.",
+          "A and C overlap.",
+          "The A and C object makes the conclusion true.",
+          "Both premises hold while no object is both A and C."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q5",
+        "section": 4,
+        "concept": "Quantifier order",
+        "question": "Each scholar has cited at least one article. Which follows?",
+        "answer": 0,
+        "options": [
+          "No scholar has cited zero articles.",
+          "One article was cited by every scholar.",
+          "Every article has been cited.",
+          "Every scholar cited the same article."
+        ],
+        "feedback": [
+          "This restates the requirement without claiming a shared article.",
+          "The article can differ for each scholar.",
+          "Uncited articles are compatible with the premise.",
+          "A common article is not required."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "foundational",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q6",
+        "section": 5,
+        "concept": "Necessary assumption",
+        "question": "A writer claims two reports independently corroborate a claim because they agree. Which assumption is required for this reasoning?",
+        "answer": 2,
+        "options": [
+          "Both reports are long.",
+          "Both authors agree on other issues.",
+          "Their agreement is not merely repetition of the same source.",
+          "Both reports were written on the same day."
+        ],
+        "feedback": [
+          "Length does not establish independence.",
+          "Agreement elsewhere does not establish independence.",
+          "Mere repetition would undermine independent corroboration.",
+          "Timing alone does not determine independence."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q7",
+        "section": 5,
+        "concept": "Sufficient assumption",
+        "question": "Every transparent procedure is reviewable. Which added premise suffices to conclude that this procedure is reviewable?",
+        "answer": 1,
+        "options": [
+          "This procedure has critics.",
+          "This procedure is transparent.",
+          "Some procedures are transparent.",
+          "Reviewable procedures may have critics."
+        ],
+        "feedback": [
+          "Criticism is not linked to reviewability.",
+          "The universal premise applies to this procedure.",
+          "The existential claim need not concern this procedure.",
+          "This gives no basis for classifying this procedure."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q8",
+        "section": 6,
+        "concept": "Strengthening evidence",
+        "question": "A study attributes improved reasoning scores to a discussion course. Which finding most strengthens the causal inference?",
+        "answer": 3,
+        "options": [
+          "Students preferred the discussion room.",
+          "The course had a distinctive name.",
+          "Scores improved equally among nonparticipants.",
+          "Comparable randomly assigned nonparticipants showed no similar improvement."
+        ],
+        "feedback": [
+          "Room preference does not address causal alternatives.",
+          "The name is irrelevant to the outcome.",
+          "This suggests a rival explanation.",
+          "The comparison addresses preexisting differences and general improvement."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": false,
+        "cross": false
+      },
+      {
+        "id": "critical-15-v2-q9",
+        "section": 6,
+        "concept": "Warranted inference",
+        "question": "Only authenticated works are displayed. Some displayed works are anonymous. What follows?",
+        "answer": 0,
+        "options": [
+          "Some authenticated works are anonymous.",
+          "Every anonymous work is displayed.",
+          "Every authenticated work is displayed.",
+          "No anonymous work is authenticated."
+        ],
+        "feedback": [
+          "The same anonymous displayed work is authenticated.",
+          "Anonymity is not sufficient for display.",
+          "Authentication is necessary for display, not sufficient.",
+          "This contradicts the existential witness."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-15-v2-q10",
+        "section": 6,
+        "concept": "Parallel reasoning",
+        "question": "All just laws are public; this law is public; therefore it is just. Which has the same flaw?",
+        "answer": 2,
+        "options": [
+          "All squares are rectangles; this is a square; therefore it is a rectangle.",
+          "No squares are circles; this is a square; therefore it is not a circle.",
+          "All squares are rectangles; this is a rectangle; therefore it is a square.",
+          "All squares are rectangles; this is not a rectangle; therefore it is not a square."
+        ],
+        "feedback": [
+          "This is valid application of the universal premise.",
+          "This applies universal exclusion correctly.",
+          "Both affirm the consequent.",
+          "This is valid contraposition."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-15-v2-q11",
+        "section": 5,
+        "concept": "Reconstruction",
+        "question": "A writer concludes a policy is unjust because it restricts liberty. Which is a sufficient bridge, though it may need defense?",
+        "answer": 1,
+        "options": [
+          "Some restrictions are costly.",
+          "Every policy that restricts liberty is unjust.",
+          "Every unjust policy restricts liberty.",
+          "Some unjust policies are popular."
+        ],
+        "feedback": [
+          "Cost has not been linked to injustice.",
+          "The premise plus the bridge entails injustice.",
+          "This reverses the required bridge.",
+          "Popularity does not connect the premise and conclusion."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "advanced",
+        "cumulative": true,
+        "cross": true
+      },
+      {
+        "id": "critical-15-v2-q12",
+        "section": 6,
+        "concept": "Invalidity",
+        "question": "An argument for a philosophical thesis is invalid. What can be concluded from that alone?",
+        "answer": 3,
+        "options": [
+          "The thesis is false.",
+          "The thesis is true.",
+          "Every premise is false.",
+          "The premises do not entail the thesis."
+        ],
+        "feedback": [
+          "Invalidity does not establish falsity.",
+          "Invalidity does not establish truth.",
+          "Premises may be true in an invalid argument.",
+          "An invalid argument admits a countermodel."
+        ],
+        "hint": "Identify what the premises actually commit us to.",
+        "difficulty": "intermediate",
+        "cumulative": true,
+        "cross": true
       }
     ],
     "retiredChecks": [],
     "visuals": [],
     "textbookNotes": [],
-    "developmentStatus": "Expanded textbook draft; independent review and learner testing pending."
+    "developmentStatus": "Expanded philosophical reasoning textbook draft; independent review and learner testing pending."
   }
 ]);
 window.PHILOSOPHY_PRE_CRITICAL = Object.fromEntries(window.PHILOSOPHY_NEW_CHAPTERS.filter(c => c.id.startsWith('critical-')).map(c => [c.id, { checks: c.retiredChecks }]));
