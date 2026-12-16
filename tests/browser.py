@@ -44,7 +44,7 @@ def run(base, browser):
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
     expect(page.get_by_role("link", name="Continue Arguments, Reasons and Justification")).to_be_visible()
     manifest = page.evaluate("window.PHILOSOPHY_VOLUMES")
-    assert len(manifest) == 7
+    assert len(manifest) == 8
     routes = set()
     for volume in manifest:
         go(page, base, "book-" + volume["id"], volume["title"])
@@ -167,8 +167,8 @@ def run(base, browser):
     go(page, base, "practice", "Practice and review")
     expect(page.get_by_text("Evidence by concept")).to_be_visible()
     go(page, base, "editions", "Download volumes")
-    assert page.locator('main a[download]').count() == 14
-    for name in ("reasoning.pdf", "reasoning.epub"):
+    assert page.locator('main a[download]').count() == 15
+    for name in ("reasoning.pdf", "reasoning.epub", "critical-thinking.epub"):
         response = context.request.get(base + "downloads/" + name)
         assert response.ok, name
         assert response.body().startswith(b"%PDF-" if name.endswith(".pdf") else b"PK"), name

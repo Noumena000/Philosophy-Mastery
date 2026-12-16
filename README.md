@@ -28,7 +28,7 @@ Chapters include small interactive components (argument maps, sorting tasks, the
 
 ## Editions
 
-The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for the seven previously published volumes. Volume VIII, Critical Thinking and Rational Inquiry, is an initial online and standalone HTML development edition; packaged PDF and EPUB editions remain pending. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
+The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves current EPUB 3 files for all eight volumes. The seven available PDFs are from an earlier edition. A PDF for Critical Thinking is pending. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
 
 ```sh
 python -m playwright install chromium

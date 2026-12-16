@@ -1,4 +1,18 @@
-# Verification record · 2026.12-editorial-1
+# Verification record
+
+## December 16, 2026 · Development edition 2026.12-study-2
+
+Node passed 79 of 79 tests, including coverage of the 16 diagnostic chapters, archived replacements, and summary and reading-guide fields. The content suite now loads the logic overlay and checks the existing 15-chapter Critical Thinking sequence. The navigation test distinguishes approved parallel-study links from internal chapter links.
+
+Local WebKitGTK smoke checks opened every chapter in continuous mode, traversed both diagnostic pages, submitted one response, checked the attempt count, inspected the 72-chapter beginner route and confirmed the scope prompt. A 390-pixel frame checked horizontal overflow in intro-08, adv-logic-03 and critical-13 through critical-15. A seeded archived answer and bookmark for adv-normative-02-maxim were visible in the archive.
+
+Generated all eight standalone volumes through PHILOSOPHY_EXPORT in WebKitGTK and checked their internal fragment targets. Pandoc generated eight EPUB 3 files. All passed the EPUB package and link checks from tests/editions.py. The local SHA256SUMS manifest includes the seven unchanged PDF files.
+
+Chromium was unavailable and a browser download was blocked. The Chromium Playwright suites and tagged PDF rebuild did not complete. WebKitGTK smoke checks do not establish physical phone behavior, assistive technology compatibility, independent review, deployment or learner outcomes.
+
+---
+
+## Earlier records
 
 ## December 11 · Inline philosophical dictionary
 

@@ -1,7 +1,7 @@
 (() => {
   "use strict";
   const key = "philosophy-mastery:v1";
-  const release = "2026.12-textbook-1";
+  const release = "2026.12-study-2";
   const study = window.PHILOSOPHY_STUDY;
   const revisions = window.PHILOSOPHY_REVISIONS || {};
   const lessons = [...window.PHILOSOPHY_LESSONS, ...window.PHILOSOPHY_ADVANCED,
@@ -188,7 +188,7 @@
       const r = chapter.primaryReading;
       heading("Guided primary reading", parent, level);
       const p = el("p", r.citation + " ", parent);
-      if (r.url) link("Read the text", r.url, p);
+      if (r.url) link(chapter.id === "critical-10" ? "Read Hume on testimony" : "Open reading or source record", r.url, p);
       paragraphs(chapter.readingAnalysis || r.prompt, parent);
     }
     heading("References", parent, level);
@@ -226,14 +226,18 @@
     });
   }
 
+  function promptText(q) {
+    return q.context ? q.context + " " + q.question : q.question;
+  }
+
   function question(q, parent) {
     const wrapper = el("section", "", parent);
     wrapper.className = "assessment-item";
     wrapper.id = "question-" + q.id;
     const form = el("form", "", wrapper);
     const fields = el("fieldset", "", form);
-    el("legend", q.question, fields);
-    el("p", q.concept + " · " + q.difficulty, fields).className = "muted";
+    el("legend", promptText(q), fields);
+    el("p", q.difficulty, fields).className = "muted";
     const past = state.attempts[q.id] || [];
     const last = past.at(-1);
     const chosen = last?.choice ?? state.answers[q.id];
@@ -287,6 +291,7 @@
       confidence.disabled = submit.disabled = true;
       retry.hidden = explanation.hidden = false;
       explanation.replaceChildren(summary);
+      el("p", q.concept, explanation).className = "muted";
       explanation.open = announce;
       status.textContent = (choice === q.answer ? "Correct. " : "Incorrect. ") + q.feedback[choice] +
         (last || announce ? "" : " This answer was saved before assessment history was introduced.");
@@ -716,7 +721,7 @@
   function editions() {
     heading("Download volumes");
     el("p", "Development edition " + release, main).className = "muted";
-    el("p", "Published PDF and EPUB 3 files contain readings, figures and practice with explanations. HTML downloads are generated from the current reader. Volumes still in development may have HTML only.", main);
+    el("p", "EPUB 3 and HTML include the latest revisions. PDFs are from an earlier edition and may differ in their questions and chapter text.", main);
     for (const book of books) {
       const section = el("section", "", main);
       heading(book.title, section, "h2");
@@ -727,12 +732,12 @@
 
   function editionLinks(book, parent) {
     if (book.development) {
-      el("p", "Current standalone HTML is available. Packaged PDF and EPUB editions are not yet published.", parent).className = "muted";
-      return;
+      el("p", "Available in EPUB 3 and HTML. A PDF is pending.", parent).className = "muted";
     }
     const group = el("div", "", parent);
     group.className = "book-actions";
-    for (const [format, suffix] of [["PDF", "pdf"], ["EPUB 3", "epub"]]) {
+    for (const [format, suffix] of [["PDF (earlier edition)", "pdf"], ["EPUB 3", "epub"]]) {
+      if (book.development && suffix === "pdf") continue;
       const anchor = link("Download " + format, "./downloads/" + book.id + "." + suffix, group);
       anchor.download = book.id + "." + suffix;
       anchor.setAttribute("aria-label", "Download " + format + " · " + book.title);
@@ -740,7 +745,8 @@
   }
 
   const pathways = [
-    ["comprehensive", "Comprehensive philosophical study", ["intro-03"], readingOrder.flatMap(allChapters).filter(c => !c.id.startsWith("intro-")).map(c => c.id)],
+    ["beginner", "Begin here · Foundations through research", [], readingOrder.flatMap(allChapters).map(c => c.id)],
+    ["comprehensive", "Advanced study · Foundations optional", ["intro-03"], readingOrder.flatMap(allChapters).filter(c => !c.id.startsWith("intro-")).map(c => c.id)],
     ["critical-thinking", "Critical thinking and rational inquiry", ["intro-02", "intro-04"], allChapters(books.find(b => b.id === "critical-thinking")).map(c => c.id)],
     ["logic", "Formal logic and analytical reasoning", ["intro-04"], ["adv-logic-01", "adv-logic-02", "adv-logic-03", "adv-logic-04", "adv-logic-05", "adv-logic-06", "adv-logic-07"]],
     ["ethics", "Advanced ethics and metaethics", ["adv-method-03"], ["adv-metaethics-01", "adv-normative-02", "adv-normative-01", "adv-bioethics-01", "adv-bioethics-02", "adv-politics-01"]],
@@ -749,7 +755,7 @@
     ["law", "Law and legal reasoning", ["adv-method-01"], ["adv-law-01", "adv-law-02", "adv-language-02", "adv-politics-01"]],
     ["governance", "AI ethics and governance", ["adv-socialep-01"], ["adv-ai-01", "adv-ai-02", "adv-bioethics-01", "adv-african-01"]],
     ["mind", "Mind and artificial intelligence", ["intro-07"], ["adv-mind-01", "adv-phenomenology-01", "adv-language-02", "adv-ai-01"]],
-    ["history", "History of philosophy", ["intro-05"], ["adv-ancient-01", "adv-ancient-02", "adv-chinese-01", "adv-indian-01", "adv-medieval-01", "adv-earlymodern-01", "adv-kant-01", "adv-kant-02", "adv-phenomenology-01"]],
+    ["history", "History of philosophy", ["intro-05"], ["adv-ancient-01", "adv-ancient-02", "adv-chinese-01", "adv-indian-01", "adv-comparative-01", "adv-african-01", "adv-medieval-01", "adv-earlymodern-01", "adv-kant-01", "adv-kant-02", "adv-phenomenology-01"]],
     ["comparative", "Comparative philosophical traditions", ["adv-method-01"], ["adv-chinese-01", "adv-indian-01", "adv-comparative-01", "adv-medieval-01", "adv-african-01"]],
     ["teaching", "College-level philosophy teaching", ["intro-06"], ["adv-education-01", "adv-method-02", "adv-socialep-01", "adv-aesthetics-01", "adv-research-02"]],
     ["scholarship", "Advanced philosophical scholarship", ["adv-method-02"], ["adv-method-03", "adv-research-01", "adv-research-02", "adv-socialep-01"]]
@@ -760,7 +766,7 @@
     el("p", "Open any chapter directly or follow a sequence. The first correct response schedules a one-day review. Correct responses at the scheduled times extend review to 3, 7, 14 and 30 days.", main);
     for (const [slug, name, prerequisites, ids] of pathways) {
       const group = details(name, main);
-      const prep = el("p", "Optional preparation: ", group);
+      const prep = prerequisites.length ? el("p", "Optional preparation: ", group) : null;
       prerequisites.forEach((id, index) => {
         if (index) prep.append(", ");
         link(byId.get(id).title, "#" + id, prep);
@@ -770,6 +776,18 @@
       link("Practice this pathway", "#practice/pathway/" + slug, group);
     }
   }
+
+  // One independent prompt per chapter. The test suite checks coverage and live IDs.
+  const diagnosticIds = [
+    "intro-04-ed3-transfer", "adv-method-01-ed1-transfer",
+    "adv-logic-01-ed1-inclusive-or", "adv-logic-02-q2",
+    "intro-08-ed2-transfer", "adv-african-01-audit",
+    "intro-09-ed1-transfer", "adv-epistemology-01-q2",
+    "adv-normative-02-dec16-agreement", "adv-bioethics-01-dec16-form",
+    "adv-ai-02-dec16-barriers", "critical-08-v3-q4",
+    "adv-research-01-q2", "adv-research-02-reply",
+    "critical-14-dec16-trace", "critical-15-dec16-ledger"
+  ];
 
   function practice(parts) {
     heading("Practice and review");
@@ -797,11 +815,7 @@
     const bookPart = book?.parts.find(p => String(p.number) === part);
     const mixed = () => bank.filter(q => q.cross);
     const set = {
-      diagnostic: () => books.flatMap(b => {
-        const chapters = allChapters(b);
-        const questions = selected(chapters.filter(c => !c.id.startsWith("intro-")));
-        return (questions.length ? questions : selected(chapters)).filter(q => q.cumulative).slice(0, 2);
-      }),
+      diagnostic: () => diagnosticIds.map(id => questionLookup.get(id)),
       cross: mixed,
       unfamiliar: () => bank.filter(q => q.cumulative && !attempts(q).length && !Number.isInteger(state.answers[q.id])),
       pathway: () => pathway ? selected(pathway[3].map(id => byId.get(id))).filter(q => q.cumulative) : [],
@@ -815,6 +829,22 @@
     link("All practice sets", "#practice", main);
     const name = sets.find(([slug]) => slug === mode)?.[1] || pathway?.[1] || chapter?.title || bookPart?.title || book?.title;
     heading(name || "Practice set", main, "h2");
+    let updateDiagnostic;
+    if (mode === "diagnostic") {
+      el("p", "These 16 questions sample eight volumes. Use the results to choose a starting point. They cannot establish mastery of a volume.", main);
+      const suggestions = details("Review suggested chapters", main);
+      const refreshSuggestions = () => {
+        suggestions.replaceChildren(suggestions.firstChild);
+        const tried = diagnosticIds.map(id => questionLookup.get(id)).filter(q => attempts(q).length);
+        const missed = tried.filter(q => !attempts(q).at(-1).correct);
+        el("p", tried.length + " of 16 attempted across all practice modes. Suggestions use your latest attempt at each question.", suggestions);
+        const list = el("ul", "", suggestions);
+        for (const q of missed) link(q.chapter.title, readingRoute(q.chapter, q.section), el("li", "", list));
+        if (!missed.length) el("p", "Chapters will appear here when a question needs review.", suggestions);
+      };
+      refreshSuggestions();
+      updateDiagnostic = refreshSuggestions;
+    }
     const questions = Object.hasOwn(set, mode) ? set[mode]() : [];
     if (!questions.length) {
       el("p", "There are no questions in this set.", main);
@@ -827,6 +857,7 @@
     const difficulty = select("Difficulty", [["all", "All levels"], ["foundational", "Foundational"],
       ["intermediate", "Intermediate"], ["advanced", "Advanced"]], main);
     const area = el("section", "", main);
+    if (updateDiagnostic) area.addEventListener("submit", updateDiagnostic);
     let start = 0;
     function show() {
       area.replaceChildren();
@@ -993,7 +1024,7 @@
       chapterVocabulary(terms, seen, article, "h3");
       heading("Practice questions", article, "h3");
       for (const q of selected([chapter])) {
-        el("p", q.question, article);
+        el("p", promptText(q), article);
         const options = el("ol", "", article);
         options.type = "A";
         optionOrder(q).forEach(i => el("li", q.options[i], options));
@@ -1005,7 +1036,7 @@
     for (const chapter of chapters) {
       heading(chapterLabel(chapter), page.body, "h3");
       for (const q of selected([chapter])) {
-        const stem = heading(q.question, page.body, "h4");
+        const stem = heading(promptText(q), page.body, "h4");
         stem.id = "answer-" + q.id;
         explanatoryList(q, page.body);
         link("Review " + q.concept, "#" + chapter.id + "-section-" + (q.section + 1), page.body);

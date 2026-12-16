@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 global.window = {};
-for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "rewrites", "editorial", "experiments", "study"]) {
+for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "rewrites", "editorial", "editorial-logic", "experiments", "study"]) {
   require("../" + file + ".js");
 }
 
@@ -124,7 +124,9 @@ test("editorial replacements retain immutable prior questions without counting t
     assert.ok(!legacyIds.has(retired.id));
     legacyIds.add(retired.id);
     assert.ok(!chapters.some(ch => ch.checks.some(q => q.id === retired.id)));
-    const old = window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id)
+    const old = window.PHILOSOPHY_PRE_DEC16?.[c.id]?.checks.find(q => q.id === retired.id)
+      || window.PHILOSOPHY_PRE_CRITICAL?.[c.id]?.checks.find(q => q.id === retired.id)
+      || window.PHILOSOPHY_PRE_EDITORIAL[c.id]?.checks.find(q => q.id === retired.id) || window.PHILOSOPHY_PRE_SCAFFOLDING?.[c.id]?.checks.find(q => q.id === retired.id)
       || window.PHILOSOPHY_PRE_TEXTBOOK?.[c.id]?.checks?.find(q => q.id === retired.id)
       || window.PHILOSOPHY_PRE_RECONSTRUCTION?.[c.id]?.checks?.find(q => q.id === retired.id);
     assert.deepEqual(retired, old);
@@ -237,6 +239,10 @@ test("links to other chapters are navigation, never bibliography", () => {
   for (const c of chapters) {
     assert.ok(c.references.every(([, url]) => !url.startsWith(site)), c.id);
     for (const [label, url] of c.navigation || []) {
+      if (label.startsWith("Optional parallel study:")) {
+        assert.match(url, /^https:\/\/noumena000\.github\.io\/Law-School-Mastery\/#ch[0-9]+$/);
+        continue;
+      }
       assert.ok(url.startsWith(site) && ids.has(url.slice(site.length).split("/")[0]), c.id + " " + url);
       if (label.startsWith("Next chapter:")) {
         const target = chapters.find(t => t.id === url.slice(site.length).split("/")[0]);
@@ -247,13 +253,13 @@ test("links to other chapters are navigation, never bibliography", () => {
 });
 
 
-test("critical thinking is an additional development volume with twelve coherent chapter routes", () => {
+test("critical thinking is an additional development volume with fifteen coherent chapter routes", () => {
   const critical = books.find(b => b.id === "critical-thinking");
   assert.equal(critical.development, true);
   const ids = critical.parts.flatMap(p => p.chapters);
-  assert.deepEqual(ids, Array.from({length: 12}, (_, i) => "critical-" + String(i + 1).padStart(2, "0")));
+  assert.deepEqual(ids, Array.from({length: 15}, (_, i) => "critical-" + String(i + 1).padStart(2, "0")));
   const selected = ids.map(id => chapters.find(c => c.id === id));
-  assert.equal(selected.reduce((n, c) => n + c.checks.length, 0), 48);
+  assert.equal(selected.reduce((n, c) => n + c.checks.length, 0), 193);
   for (const [i, c] of selected.entries()) {
     assert.ok(c.primaryReading.citation && c.primaryReading.url && c.readingAnalysis);
     assert.ok(c.summary.length && c.developmentStatus);
