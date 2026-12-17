@@ -516,6 +516,7 @@
     heading(chapterLabel(chapter), opening).className = "chapter-title";
     const minutes = chapter.sections.reduce((sum, [, prose]) => sum + readingMinutes(prose), 0);
     el("p", count + " sections · about " + minutes + " min reading", opening).className = "reader-meta";
+    window.PhilosophyAudio?.mount(main, chapter, allChapters(book), route);
 
     const controls = el("div", "", main);
     controls.className = "reader-controls";
@@ -1180,6 +1181,7 @@
   }
 
   function render() {
+    window.PhilosophyAudio?.close();
     dismissDefinition(false);
     const [id, ...parts] = location.hash.slice(1).split("/");
     const chapter = byId.get(id);

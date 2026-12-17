@@ -268,3 +268,20 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
   #sidebar.contents-open a,#sidebar.contents-open summary{min-height:44px}
   #sidebar.contents-open summary{padding-block:.45rem}
 }
+
+/* Read aloud */
+.listen{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:1rem 0;font:1rem/1.55 system-ui,sans-serif;overflow-wrap:anywhere;min-width:0}
+.listen-line{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.listen button,.listen select{min-height:44px;max-width:100%;padding:.5rem .75rem;font:inherit;border:1px solid var(--accent);border-radius:.6rem;background:var(--paper);color:var(--accent);cursor:pointer}
+.listen .speak{background:var(--accent);color:var(--paper);font-weight:650}
+.listen button:disabled{opacity:.55;cursor:default}
+.listen label{display:block;min-width:0;margin:.5rem 0}
+.listen details{margin:.5rem 0 0;padding:.4rem 0;border:0;background:transparent}
+.listen details select{display:block;width:100%}
+.listen summary{cursor:pointer;color:var(--accent);font-weight:600}
+.listen-position{margin-top:.6rem;font-size:.9rem}
+.listen progress{display:block;width:100%;height:.55rem;accent-color:var(--accent);margin:.6rem 0}
+.listen .spoken:not(:empty){padding:.8rem;border-left:3px solid var(--accent);font:1.1rem/1.55 Georgia,serif}
+.listen input{width:1.2rem;height:1.2rem;vertical-align:middle}
+.listen :focus-visible,.speaking-now{outline:3px solid var(--accent);outline-offset:3px}
+@media print{.listen{display:none!important}}
