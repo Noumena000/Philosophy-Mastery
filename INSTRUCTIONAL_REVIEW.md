@@ -1,4 +1,9 @@
 # Instructional review register
+ 
+## December 17, 2026 · Moral reasons companion
+
+A standalone CC BY 4.0 essay connects divine command, egoism, Ross and relational ethics through one museum case. It supplements adv-normative-02 without modifying chapter IDs, assessments, progress or existing volume exports. Cache 28 includes the essay. Structural test and Chromium disclosure and overflow checks passed at 320, 390, 768 and 1440 pixels. Independent review of textual interpretation, citations and accessibility is pending. Full reader and offline regression and inclusion in future editions remain open.
+
 
 ## December 16, 2026 · Illustrated development edition
 
