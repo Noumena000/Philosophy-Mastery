@@ -494,15 +494,20 @@
 
   // Narration uses the actual chapter text, never assessment answers or interface labels.
   let stopNarration = () => {};
-  function narrationPlayer(chapter, current, parent, wholeOnly = false) {
+  function narrationPlayer(chapter, current, parent, wholeOnly = false, onMinimize = null, onMode = () => {}) {
     const panel = el("section", "", parent);
     panel.className = "listen-player";
     panel.setAttribute("aria-label", "Read aloud");
-    el("strong", "Listen to the textbook", panel);
-    const hint = el("p", "Listen to the main reading, using your device’s speech voices.", panel);
+    const playerHeader = el("div", "", panel);
+    playerHeader.className = "listen-heading";
+    el("strong", "Read aloud", playerHeader);
+    if (onMinimize) button("Minimize", playerHeader, onMinimize);
+    const hint = el("p", "", panel);
+    hint.hidden = true;
     hint.className = "listen-hint";
     const engine = window.speechSynthesis;
     if (!engine || typeof window.SpeechSynthesisUtterance !== "function") {
+      hint.hidden = false;
       hint.textContent = "Read aloud is unavailable in this browser. Try your device’s built-in spoken content or screen reader.";
       return;
     }
@@ -570,6 +575,7 @@
     function update(message) {
       play.textContent = mode === "playing" ? "Pause" : mode === "paused" ? "Resume" : "▶ Listen";
       stop.disabled = mode === "idle";
+      onMode(mode);
       progress.max = Math.max(1, queue.length);
       progress.value = position;
       if (message !== undefined && status.textContent !== message) status.textContent = message;
@@ -604,7 +610,7 @@
     speed.addEventListener("change", () => {
       if (mode === "playing") { abort(); speak(); }
     });
-    stopNarration = () => { abort(); mode = "idle"; };
+    stopNarration = () => reset("Stopped.");
     update("Ready to listen.");
   }
 
@@ -635,7 +641,9 @@
     const minutes = chapter.sections.reduce((sum, [, prose]) => sum + readingMinutes(prose), 0);
     el("p", count + " sections · about " + minutes + " min reading", opening).className = "reader-meta";
 
-    if (mode === "contents" || mode === "review") narrationPlayer(chapter, current, main, true);
+    audioToggle.hidden = false;
+    narrationPlayer(chapter, current, audioHost, mode === "contents" || mode === "review",
+      () => closeAudio(true), setAudioMode);
 
     const controls = el("div", "", main);
     controls.className = "reader-controls";
@@ -701,7 +709,6 @@
       const h = heading((i + 1) + ". " + title, section, "h2");
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
-      if ((focused || mode === "continuous") && i === current) narrationPlayer(chapter, current, section);
       textbookParagraphs(prose, section, chapter, seen);
       [...section.querySelectorAll(":scope > p:not(.reader-section-kicker)")].forEach((p, index) => {
         p.id = "section-" + (i + 1) + "-p-" + (index + 1);
@@ -1303,6 +1310,10 @@
   function render() {
     stopNarration();
     stopNarration = () => {};
+    closeAudio();
+    audioToggle.hidden = true;
+    audioHost.replaceChildren();
+    setAudioMode("idle");
     dismissDefinition(false);
     const [id, ...parts] = location.hash.slice(1).split("/");
     const chapter = byId.get(id);
@@ -1328,9 +1339,31 @@
     link("Open the textbook library", "#library", main);
   }
 
+  const audioToggle = document.getElementById("audio-toggle");
+  const audioHost = document.getElementById("reader-audio");
+  function setAudioMode(mode) {
+    audioToggle.dataset.playback = mode;
+    audioToggle.setAttribute("aria-label", mode === "playing" ? "Audio — read aloud, playing" :
+      mode === "paused" ? "Audio — read aloud, paused" : "Audio — read aloud");
+  }
+  function closeAudio(restoreFocus = false) {
+    const wasOpen = !audioHost.hidden;
+    audioHost.hidden = true;
+    audioToggle.setAttribute("aria-expanded", "false");
+    if (wasOpen && restoreFocus) audioToggle.focus({ preventScroll: true });
+  }
   const settingsToggle = document.getElementById("reader-settings-toggle");
   const readerTools = document.querySelector(".reader-tools");
+  audioToggle.addEventListener("click", () => {
+    if (!audioHost.hidden) { closeAudio(true); return; }
+    closeContents();
+    readerTools.classList.remove("reader-tools-open");
+    settingsToggle.setAttribute("aria-expanded", "false");
+    audioHost.hidden = false;
+    audioToggle.setAttribute("aria-expanded", "true");
+  });
   settingsToggle.addEventListener("click", () => {
+    closeAudio();
     closeContents();
     const open = readerTools.classList.toggle("reader-tools-open");
     settingsToggle.setAttribute("aria-expanded", String(open));
@@ -1354,6 +1387,7 @@
   preference("readingfont", () => { state.readingFont = state.readingFont === "sans" ? "serif" : "sans"; });
   preference("theme", () => { state.theme = state.theme === "dark" ? "light" : "dark"; });
   toggle.addEventListener("click", () => {
+    closeAudio();
     if (sidebar.classList.contains("contents-open")) {
       closeContents(true);
       return;
@@ -1369,12 +1403,18 @@
     if (first) first.focus({ preventScroll: true });
   });
   document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && !audioHost.hidden) {
+      event.preventDefault();
+      closeAudio(true);
+      return;
+    }
     if (event.key === "Escape" && sidebar.classList.contains("contents-open")) {
       event.preventDefault();
       closeContents(true);
     }
   });
   document.addEventListener("pointerdown", event => {
+    if (!audioHost.hidden && !audioHost.contains(event.target) && !audioToggle.contains(event.target)) closeAudio();
     if (sidebar.classList.contains("contents-open") &&
         !sidebar.contains(event.target) && !toggle.contains(event.target)) closeContents();
   });

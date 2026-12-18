@@ -5,9 +5,10 @@ const vm = require("node:vm");
 const path = require("node:path");
 const app = fs.readFileSync(path.join(__dirname, "../app.js"), "utf8");
 const source = app.slice(app.indexOf("  let stopNarration"), app.indexOf('  window.addEventListener("pagehide", () => stopNarration())'));
-function fixture(supported = true, wholeOnly = false) {
+function fixture(supported = true, wholeOnly = false, minimizable = false) {
   const nodes = [], spoken = [];
-  let cancelled = 0;
+  let cancelled = 0, minimized = 0;
+  const modes = [];
   const engine = { speak(s) { spoken.push(s); }, cancel() { cancelled++; spoken.at(-1)?.onerror?.(); } };
   function el(tag, text, parent) {
     const node = { tag, textContent: text, attrs: {}, addEventListener(event, fn) { this[event] = fn; }, setAttribute(k,v) { this.attrs[k] = v; } };
@@ -16,10 +17,11 @@ function fixture(supported = true, wholeOnly = false) {
   function button(label, parent, click) { const b = el("button", label, parent); b.click = click; return b; }
   function select(label, choices, parent) { const s = el("select", label, parent); s.value = choices[0][0]; return s; }
   const chapter = { title: "Philosophy", sections: [["One", ["First sentence. ".repeat(60)]], ["Two", ["Second paragraph."]]] };
-  const context = vm.createContext({ el, button, select, window: supported ? { speechSynthesis:engine, SpeechSynthesisUtterance: class {} } : {}, SpeechSynthesisUtterance: class { constructor(text) { this.text=text; } }, document:{documentElement:{lang:"en"}}, chapter, wholeOnly });
-  vm.runInContext(source + "\nnarrationPlayer(chapter, 1, {}, wholeOnly);", context);
+  const context = vm.createContext({ el, button, select, window: supported ? { speechSynthesis:engine, SpeechSynthesisUtterance: class {} } : {}, SpeechSynthesisUtterance: class { constructor(text) { this.text=text; } }, document:{documentElement:{lang:"en"}}, chapter, wholeOnly, onMinimize: minimizable ? () => minimized++ : null, onMode: mode => modes.push(mode) });
+  vm.runInContext(source + "\nnarrationPlayer(chapter, 1, {}, wholeOnly, onMinimize, onMode);", context);
   return { spoken, nodes, cancelled: () => cancelled, cancelRoute: () => vm.runInContext("stopNarration()", context),
-    play: nodes.find(n=>n.tag==="button"), stop: nodes.filter(n=>n.tag==="button")[1],
+    play: nodes.find(n=>n.textContent==="▶ Listen"), stop: nodes.find(n=>n.textContent==="Stop"),
+    minimize: nodes.find(n=>n.textContent==="Minimize"), minimized: () => minimized, modes,
     scope: nodes.find(n=>n.textContent==="Listen to"), speed: nodes.find(n=>n.textContent==="Speed"),
     status: nodes.find(n=>n.attrs.role==="status") };
 }
@@ -52,4 +54,13 @@ test("speech failure provides actionable feedback and stop resets", () => {
 test("unsupported browsers show fallback without inert controls", () => {
   const f=fixture(false); assert.equal(f.play,undefined);
   assert.ok(f.nodes.some(n=>/unavailable in this browser/.test(n.textContent)));
+});
+
+test("minimizing leaves playback active and reports mode to the toolbar", () => {
+  const f=fixture(true, false, true);
+  f.play.click(); assert.equal(f.modes.at(-1),"playing");
+  f.minimize.click(); assert.equal(f.minimized(),1);
+  assert.equal(f.cancelled(),0); f.spoken.at(-1).onend();
+  assert.equal(f.spoken.at(-1).text,"Second paragraph.");
+  f.play.click(); assert.equal(f.modes.at(-1),"paused");
 });
