@@ -492,6 +492,124 @@
   }, { passive: true });
   window.addEventListener("pagehide", rememberPosition);
 
+  // Narration uses the actual chapter text, never assessment answers or interface labels.
+  let stopNarration = () => {};
+  function narrationPlayer(chapter, current, parent, wholeOnly = false) {
+    const panel = el("section", "", parent);
+    panel.className = "listen-player";
+    panel.setAttribute("aria-label", "Read aloud");
+    el("strong", "Listen to the textbook", panel);
+    const hint = el("p", "Listen to the main reading, using your device’s speech voices.", panel);
+    hint.className = "listen-hint";
+    const engine = window.speechSynthesis;
+    if (!engine || typeof window.SpeechSynthesisUtterance !== "function") {
+      hint.textContent = "Read aloud is unavailable in this browser. Try your device’s built-in spoken content or screen reader.";
+      return;
+    }
+    const choices = el("div", "", panel);
+    choices.className = "listen-options";
+    const scope = select("Listen to", wholeOnly ?
+      [["chapter", "Entire chapter"]] :
+      [["section", "This section"], ["chapter", "Entire chapter"]], choices);
+    const speed = select("Speed", [["0.75", "0.75×"], ["1", "1×"], ["1.25", "1.25×"], ["1.5", "1.5×"], ["2", "2×"]], choices);
+    speed.value = "1";
+    const buttons = el("div", "", panel);
+    buttons.className = "listen-buttons";
+    const play = button("▶ Listen", buttons, () => {
+      if (mode === "playing") {
+        // Cancel and retain the current short phrase: native pause is unreliable on mobile.
+        abort();
+        mode = "paused";
+        update("Paused. Resume repeats the current phrase.");
+      } else {
+        if (mode !== "paused") { queue = buildQueue(); position = 0; }
+        mode = "playing";
+        speak();
+      }
+    });
+    const stop = button("Stop", buttons, () => reset("Stopped."));
+    const progress = el("progress", "", panel);
+    progress.setAttribute("aria-label", "Narration progress");
+    const status = el("p", "", panel);
+    status.setAttribute("role", "status");
+    status.className = "listen-status";
+    let queue = [], position = 0, mode = "idle", generation = 0, utterance = null;
+
+    function splitText(value) {
+      // Keep utterances small enough for speech engines that time out on long text.
+      const words = String(value || "").trim().split(/\s+/).filter(Boolean);
+      const chunks = [];
+      let part = "";
+      for (const word of words) {
+        if (part && part.length + word.length + 1 > 180) {
+          chunks.push(part); part = "";
+        }
+        part += (part ? " " : "") + word;
+        if (part.length >= 65 && /[.!?;:]$/.test(word)) { chunks.push(part); part = ""; }
+      }
+      if (part) chunks.push(part);
+      return chunks;
+    }
+    function buildQueue() {
+      const entries = [];
+      chapter.sections.forEach(([title, prose], index) => {
+        if (scope.value === "section" && index !== current) return;
+        const text = [title, ...(Array.isArray(prose) ? prose : [prose])];
+        if (scope.value === "chapter" && index === 0) text.unshift(chapter.title);
+        for (const paragraph of text) for (const chunk of splitText(paragraph))
+          entries.push({ text: chunk, section: index });
+      });
+      return entries;
+    }
+    function abort() {
+      generation++;
+      // Keep cancellation callbacks from an earlier queue from resuming playback.
+      if (utterance || mode === "playing") engine.cancel();
+      utterance = null;
+    }
+    function update(message) {
+      play.textContent = mode === "playing" ? "Pause" : mode === "paused" ? "Resume" : "▶ Listen";
+      stop.disabled = mode === "idle";
+      progress.max = Math.max(1, queue.length);
+      progress.value = position;
+      if (message !== undefined && status.textContent !== message) status.textContent = message;
+    }
+    function reset(message) {
+      abort(); mode = "idle"; queue = []; position = 0;
+      update(message);
+    }
+    function speak() {
+      if (position >= queue.length) {
+        utterance = null; mode = "idle"; update("Reading complete."); return;
+      }
+      const item = queue[position], token = ++generation;
+      const speech = new SpeechSynthesisUtterance(item.text);
+      utterance = speech;
+      speech.lang = document.documentElement.lang || "en";
+      speech.rate = Number(speed.value);
+      update("Reading section " + (item.section + 1) + " of " + chapter.sections.length + ".");
+      speech.onend = () => {
+        if (token !== generation || mode !== "playing") return;
+        utterance = null; position++; speak();
+      };
+      speech.onerror = () => {
+        if (token !== generation || mode !== "playing") return;
+        utterance = null; mode = "paused";
+        update("Speech was interrupted or unavailable. Try Resume, or use your device’s spoken content settings.");
+      };
+      try { engine.speak(speech); }
+      catch { utterance = null; mode = "paused"; update("Speech could not start. Try Resume or your device’s spoken content settings."); }
+    }
+    scope.addEventListener("change", () => reset("Ready to listen."));
+    speed.addEventListener("change", () => {
+      if (mode === "playing") { abort(); speak(); }
+    });
+    stopNarration = () => { abort(); mode = "idle"; };
+    update("Ready to listen.");
+  }
+
+  window.addEventListener("pagehide", () => stopNarration());
+
   function renderChapter(chapter, parts) {
     const { book, part } = chapterInfo.get(chapter.id);
     const route = readerRoute(chapter, parts);
@@ -516,6 +634,8 @@
     heading(chapterLabel(chapter), opening).className = "chapter-title";
     const minutes = chapter.sections.reduce((sum, [, prose]) => sum + readingMinutes(prose), 0);
     el("p", count + " sections · about " + minutes + " min reading", opening).className = "reader-meta";
+
+    if (mode === "contents" || mode === "review") narrationPlayer(chapter, current, main, true);
 
     const controls = el("div", "", main);
     controls.className = "reader-controls";
@@ -581,6 +701,7 @@
       const h = heading((i + 1) + ". " + title, section, "h2");
       h.id = "section-" + (i + 1);
       h.tabIndex = -1;
+      if ((focused || mode === "continuous") && i === current) narrationPlayer(chapter, current, section);
       textbookParagraphs(prose, section, chapter, seen);
       [...section.querySelectorAll(":scope > p:not(.reader-section-kicker)")].forEach((p, index) => {
         p.id = "section-" + (i + 1) + "-p-" + (index + 1);
@@ -1180,6 +1301,8 @@
   }
 
   function render() {
+    stopNarration();
+    stopNarration = () => {};
     dismissDefinition(false);
     const [id, ...parts] = location.hash.slice(1).split("/");
     const chapter = byId.get(id);

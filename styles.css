@@ -268,3 +268,14 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
   #sidebar.contents-open a,#sidebar.contents-open summary{min-height:44px}
   #sidebar.contents-open summary{padding-block:.45rem}
 }
+
+/* Read aloud: accessible native controls, independent of study progress. */
+.listen-player{margin:1rem 0 1.4rem;padding:.85rem 1rem;border:1px solid var(--reader-rule);border-radius:8px;background:var(--paper);font: .9rem/1.5 system-ui,sans-serif}
+.listen-player .listen-hint,.listen-player .listen-status{font-size:.83rem;color:var(--muted);margin:.35rem 0}
+.listen-options,.listen-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .75rem}
+.listen-options label{margin:.2rem 0;display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
+.listen-player select{min-height:44px}
+.listen-player button{margin:.25rem 0;min-height:44px}
+.listen-player button:disabled{cursor:default;opacity:.65}
+.listen-player progress{display:block;width:100%;height:.65rem;margin:.5rem 0;accent-color:var(--accent)}
+@media print{.listen-player{display:none!important}}
