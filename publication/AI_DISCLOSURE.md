@@ -1,0 +1,3 @@
+# Proposed disclosure for author confirmation
+
+Benjamin Moss directed Philosophy Mastery and selected its publication goals. AI tools, including Claude and ChatGPT, assisted with drafting and revising prose, instructional design, examples, questions, explanations, software, visual tables, research leads, test automation and preliminary source comparisons. The project uses a mixture of human direction and generated material. The extent of personal verification varies by passage. No completed external scholarly review, independent accessibility evaluation or classroom study is claimed. The proposed author and imprint require confirmation before publication.

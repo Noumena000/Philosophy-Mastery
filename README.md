@@ -1,8 +1,10 @@
 # Philosophy Mastery
 
+[Publication report](publication/REPORT.md) · [72-chapter audit](publication/MANUSCRIPT_AUDIT.md) · [Build and review procedure](publication/PUBLICATION_MASTER_PLAN.md) · [Teaching guide](publication/INSTRUCTOR_RESOURCE_GUIDE.md)
+
 [Open Philosophy Mastery](https://noumena000.github.io/Philosophy-Mastery/). [Critical Thinking and Rational Inquiry](https://noumena000.github.io/Philosophy-Mastery/#book-critical-thinking) is recommended directly after Foundations; its published volume number is VIII to preserve existing numbering. This development edition is an eight-volume textbook library for advanced independent study, with optional foundational refreshers and untimed multiple-choice practice.
 
-- [Version 1.0 coverage and completion audit](COMPLETION.md)
+- [Historical coverage record](COMPLETION.md)
 - [Curriculum manifest](curriculum.js) defines the published chapter order and stable IDs.
 - [Scholarly editorial register](EDITORIAL_REVIEW.md) distinguishes full reading, correction and pending review.
 - [Instructional review](INSTRUCTIONAL_REVIEW.md) records the academic revision stage and remaining coverage.
@@ -30,7 +32,7 @@ Chapters include small interactive components (argument maps, sorting tasks, the
 
 ## Editions
 
-The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for the seven previously published volumes. Volume VIII, Critical Thinking and Rational Inquiry, is an initial online and standalone HTML development edition; packaged PDF and EPUB editions remain pending. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
+The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for seven older development snapshots. All eight working editions can be built with the publication procedure above. Legacy public downloads do not contain the latest revisions. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. For the original basic export only, install Python Playwright, Chromium and Pandoc 3, then run:
 
 ```sh
 python -m playwright install chromium
@@ -53,6 +55,8 @@ python tests/textbook_browser.py
 
 - **Textbook content** (chapter text, assessment questions, feedback, hints, glossary and flashcards, the review and planning documents, and the PDF and EPUB editions built from them) is licensed under [Creative Commons Attribution 4.0 International](LICENSE-CONTENT) (CC BY 4.0). You may share and adapt it for any purpose, including commercially, if you give credit, link to the license and indicate whether you made changes.
 - **Code** (the reader application, service worker, stylesheet, and the build and test scripts) is licensed under the [MIT License](LICENSE).
+
+The proposed AI disclosure and outstanding rights decisions are in [the disclosure](publication/AI_DISCLOSURE.md) and [the author checklist](COPYRIGHT.md).
 
 Much of the textbook content is stored as data inside JavaScript files such as `lessons.js`, `advanced-lessons.js`, `revisions.js`, `rewrites.js`, `editorial.js` and `learning-tools.js`. The license follows the kind of material, not the file extension: instructional text is CC BY 4.0 and program logic is MIT. Both ask for attribution.
 

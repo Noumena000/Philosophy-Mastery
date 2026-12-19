@@ -1,0 +1,3 @@
+# Corrections
+
+Report the edition, chapter, section, current wording, evidence and proposed correction through project issues. Exclude personal records. Route sensitive reports privately to the author. Reproduce technical problems and verify scholarly corrections against the specified edition. Prioritize incorrect keys, misleading attribution, rights concerns and barriers to access. Record disposition and rationale. Preserve old files, archive superseded items, rebuild every affected format and test links and backups. Publish scope, changed locators and checksums in the next authorized release.

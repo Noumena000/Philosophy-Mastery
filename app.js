@@ -450,6 +450,11 @@
   });
 
   function chapterSummary(chapter, parent, level = "h2") {
+    if (chapter.seminar) {
+      heading("Discussion and writing", parent, level);
+      const list = el("ul", "", parent);
+      chapter.seminar.forEach((task,i) => el("li", ["Discuss · ", "Try · ", "Essay · "][i] + task, list));
+    }
     if (!chapter.summary) return;
     heading("Chapter summary", parent, level);
     paragraphs(chapter.summary, parent);
@@ -1107,6 +1112,9 @@
     for (const chapter of chapters) {
       const article = el("article", "", page.body);
       heading(chapterLabel(chapter), article, "h2").id = chapter.id;
+      heading("Learning objectives", article, "h3");
+      const goals = el("ul", "", article);
+      for (const goal of chapter.objectives) el("li", goal, goals);
       const terms = textbookTerms(chapter), seen = new Set();
       chapter.sections.forEach(([name, prose], i) => {
         const h = heading((i + 1) + ". " + name, article, "h3");
@@ -1140,8 +1148,9 @@
       }
     }
     const colophon = el("footer", "", page.body);
-    el("p", "Textbook content © Benjamin Moss. Licensed under Creative Commons Attribution 4.0 International. Reader software is licensed under MIT. Linked external works retain their own terms.", colophon);
+    el("p", "Original textbook contributions by Benjamin Moss, with AI assistance. Licensed under Creative Commons Attribution 4.0 International. Reader software is licensed under MIT. Linked external works retain their own terms.", colophon);
     link("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/", colophon);
+    colophon.append(page.createTextNode(" · "));
     link("Source, attribution and revision history", "https://github.com/Noumena000/Philosophy-Mastery", colophon);
     const html = "<!doctype html>\n" + page.documentElement.outerHTML;
     if (emit) download(slug + ".html", html, "text/html;charset=utf-8");
