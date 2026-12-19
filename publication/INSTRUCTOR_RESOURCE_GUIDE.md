@@ -1,0 +1,3 @@
+# Teaching kit
+
+Open instructor.html for the 15-, 8- and 6-week sequences, assessment weights, assignments, examples and chapter plans. Open seminars.html for projection and expand the synthesis after discussion. ALIGNMENT.csv pairs each reading and objective set with discussion, transfer, essay and item pool. ASSESSMENT_BLUEPRINT.csv includes answers in words across eight volumes. Use the book’s explanations for distractors. Review moodle.xml with the validation report before trial import. Everything here is public practice. Never reuse it for a secure examination. PILOT.md supplies voluntary feedback forms.

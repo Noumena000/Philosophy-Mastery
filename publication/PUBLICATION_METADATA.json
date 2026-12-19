@@ -1,0 +1,291 @@
+{
+ "collection": "Philosophy Mastery",
+ "repository": "https://github.com/Noumena000/Philosophy-Mastery",
+ "proposedImprint": "Noumena Open Education Initiative",
+ "targetYear": 2027,
+ "publicationDate": null,
+ "doi": null,
+ "isbn": null,
+ "volumes": [
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "Foundations of Philosophical Inquiry",
+   "position": 1,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-foundations",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. The nature and purpose of philosophy, The practice of philosophical inquiry, Appearance, reality and philosophical awakening, Knowledge, skepticism and metaphysics.",
+   "keywords": [
+    "What Is Philosophy?",
+    "Philosophical Inquiry and the Examined Life",
+    "Philosophical Questions and Methods",
+    "Arguments, Reasons and Justification",
+    "The Socratic Method",
+    "Philosophical Thought Experiments",
+    "Appearance and Reality",
+    "Plato's Allegory of the Cave",
+    "The Nature of Knowledge",
+    "Skepticism and Certainty",
+    "Rationalism and Empiricism",
+    "The Nature of Reality"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "Philosophical Method and Formal Logic",
+   "position": 2,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-reasoning",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. Philosophical methodology, Formal logic.",
+   "keywords": [
+    "Argument reconstruction and interpretive charity",
+    "Conceptual analysis and counterexamples",
+    "Reflective equilibrium and theory choice",
+    "Semantic consequence and countermodels",
+    "Natural deduction and conditional proof",
+    "Quantifier scope and first-order models",
+    "Modal logic: necessity, possibility and accessibility",
+    "Nonclassical consequence and reasoning with inconsistency",
+    "Probability, Bayesian confirmation and dependent evidence",
+    "Semantic tableaux and the model behind an open branch"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "History and Traditions of Philosophy",
+   "position": 3,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-history",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. Ancient philosophy, Early modern philosophy, Kant and German idealism, Phenomenology, Comparative philosophy, Chinese philosophy, Medieval philosophy, Indian philosophical traditions, African philosophy.",
+   "keywords": [
+    "Plato: justice, psychic order and the city",
+    "Aristotle, Stoicism and Epicurean value",
+    "Descartes: methodic doubt, the cogito and certainty",
+    "Transcendental idealism and empirical realism",
+    "Hegel on consciousness and immanent critique",
+    "Husserl: intentionality, epoché and constitution",
+    "No-self, personal identity and moral responsibility",
+    "Mohist inclusive care and Confucian criticism",
+    "Medieval arguments about existence and dependence",
+    "Nyāya inference and the regulation of testimony",
+    "Personhood, community and moral standing"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "Knowledge, Reality and Mind",
+   "position": 4,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-knowledge",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. Epistemology, Social epistemology, Metaphysics, Philosophy of mind, Philosophy of language.",
+   "keywords": [
+    "Knowledge, epistemic luck and safety",
+    "Testimony, expertise and epistemic injustice",
+    "Grounding, dependence and explanation",
+    "Persistence, time and causal dependence",
+    "Physicalism and the knowledge argument",
+    "Meaning, implicature and contextual constraint",
+    "Reference, descriptions and semantic externalism"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "Ethics, Law and Political Philosophy",
+   "position": 5,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-value",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. Metaethics, Normative ethics, Philosophy of law, Political philosophy, Applied ethics and bioethics.",
+   "keywords": [
+    "Moral realism, error theory and expressivism",
+    "Contractualism, aggregation and individual complaints",
+    "Consequences, duties and virtue in practical judgment",
+    "Legal validity, obligation and interpretation",
+    "Precedent, analogy and competing accounts of interpretation",
+    "Rawls: the original position and justice as fairness",
+    "Informed consent, comprehension and clinical authority",
+    "Healthcare justice, confidentiality and disability inclusion"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "Special Topics in Philosophy",
+   "position": 6,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-special",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. Philosophy of science, Philosophy of religion, Aesthetics and philosophy of art, Philosophy of education, Philosophy of AI, Philosophy of mathematics.",
+   "keywords": [
+    "Scientific realism and underdetermination",
+    "The logical and evidential problems of evil",
+    "Art, aesthetic value and institutional theories",
+    "Education, indoctrination and epistemic autonomy",
+    "Machine understanding and epistemic responsibility",
+    "AI governance, measurement and accountable delegation",
+    "Mathematical truth and the problem of access"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "Philosophical Research and Scholarship",
+   "position": 7,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-research",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. Methods of scholarship.",
+   "keywords": [
+    "From philosophical question to defensible thesis",
+    "Peer review, interpretation and methodological limits"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": [
+    "Book",
+    "LearningResource"
+   ],
+   "name": "Critical Thinking and Rational Inquiry",
+   "position": 8,
+   "isPartOf": {
+    "@type": "BookSeries",
+    "name": "Philosophy Mastery"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Benjamin Moss"
+   },
+   "inLanguage": "en",
+   "bookEdition": "Development draft",
+   "url": "https://noumena000.github.io/Philosophy-Mastery/#book-critical-thinking",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "educationalLevel": "Undergraduate",
+   "description": "Independent study with guided readings and untimed practice. The foundations of good reasoning, Errors, evidence and uncertainty, Language, disagreement and practical judgment, Applied logic and argument analysis.",
+   "keywords": [
+    "What Does It Mean to Think Critically?",
+    "Beliefs, Evidence and Reasons",
+    "The Anatomy of an Argument",
+    "Deductive and Inductive Reasoning",
+    "Fallacies and Misleading Arguments",
+    "Cognitive Biases and Intellectual Limitations",
+    "Causation and Correlation",
+    "Probability, Risk and Uncertainty",
+    "Language, Rhetoric and Persuasion",
+    "Expertise, Testimony and Misinformation",
+    "Disagreement and Intellectual Humility",
+    "Critical Thinking in Everyday Life",
+    "Translating Ordinary Language into Formal Logic",
+    "Necessary and Sufficient Conditions",
+    "Quantifiers, Assumptions and Argument Evaluation"
+   ],
+   "accessibilitySummary": "Text and structured headings. Device testing and assistive technology review incomplete."
+  }
+ ]
+}

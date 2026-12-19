@@ -1,0 +1,15 @@
+# Editorial guide for the collection
+
+**Prose and sequence.** Open with a dispute the reader can answer provisionally. Develop the reason a distinction matters before naming it. Define terms at first substantive use and repeat definitions in accessible text. Compare a strong objection with the best reply and close by identifying the surviving question. Remove repeated introductions. Treat 3,000–5,000 foundational, 4,000–6,000 standard and 5,000–8,000 advanced words as diagnostics. Technical material earns its length by teaching a procedure and testing its limits.
+
+**Interpretation.** Name the speaker in dialogues. Keep the claim of the text, the editor’s reconstruction and an imagined extension distinct. Attribute a contested interpretation to a source and explain the strongest alternative. A consensus claim needs evidence. Describe traditions in their historical language and setting before making comparisons. Use names and diacritics consistently. Avoid examples that require personal disclosure or assume one cultural norm.
+
+**Argument and notation.** Supply numbered premises for complex arguments, mark supplied premises and identify where a critic can resist. A countermodel must make every premise true and the conclusion false. Define domain, interpretation, scope and proof system. Translate symbols into speech. Place conditions on inferences explicitly, particularly closure, induction and probability. Separate descriptive evidence from normative premises.
+
+**Chicago author–date.** Cite modern work in text as (Gettier 1963, 121–23). Give a full entry such as Gettier, Edmund L. 1963. “Is Justified True Belief Knowledge?” *Analysis* 23 (6), 121–23. https://doi.org/10.1093/analys/23.6.121. For Plato give dialogue and Stephanus numbers, for Aristotle work and Bekker references, for Descartes AT volume and page. Name the translator and edition actually consulted. Pair web entries with author, revision date and stable URL. Separate required passages from further reading. Reconcile both directions of the citation list across formats before approval.
+
+**Teaching and assessment.** Match objectives to observable actions. Provide a worked model before transfer, a short prompt, a serious writing challenge and formative questions. Test one defensible answer with plausible parallel distractors. Explain each option without giving away another item. Independent readers should key blind. Create a new identifier on material revision and preserve immutable earlier records.
+
+**Visuals and access.** Use descriptive captions, scoped table headers and a plain-language statement of the inference. Never rely on color or position. Supply an equivalent for every interaction. Proof at narrow width, high zoom, in print and with speech. Record creator, origin and reuse terms.
+
+**Accountability.** Log AI involvement, verify every quotation against the specified edition and keep unsupported claims on hold. Link out when reproduction is uncertain. Follow the rights checklist, track reviewer decisions and sign off against a fixed commit. Correct misleading errors publicly with version-specific locators.

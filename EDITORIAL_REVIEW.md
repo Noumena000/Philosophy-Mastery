@@ -1,3 +1,5 @@
+> **19 December 2026 · Current status.** Eight volumes, 72 chapters and 674 active items. See the [current audit](publication/MANUSCRIPT_AUDIT.md) and [evidence report](publication/REPORT.md). Foundations has twelve revised cases and five new comparisons. No independent verification is claimed. The earlier counts, tests and milestones below are historical.
+
 # Scholarly editorial register · 2026.12-editorial-1
 
 ## Current continuation · December 10, 2026 · textbook benchmark

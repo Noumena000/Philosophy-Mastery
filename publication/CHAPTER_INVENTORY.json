@@ -1,0 +1,5958 @@
+[
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "1.1",
+  "part": "The nature and purpose of philosophy",
+  "id": "intro-01",
+  "title": "What Is Philosophy?",
+  "objectives": [
+   "Recognize a philosophical question and explain why it matters.",
+   "Identify the main branches of philosophy.",
+   "Distinguish descriptive, conceptual and normative questions; recognize basic methods."
+  ],
+  "primaryReading": {
+   "citation": "Plato, Euthyphro 5d–6e, 9e–11b; H. N. Fowler translation (1914), numbered text. Begin at 5d–6e for the request for a definition, then compare 10a–11b for the direction of explanation.",
+   "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg001.perseus-eng2:5/"
+  },
+  "references": [
+   [
+    "Plato, Euthyphro 5d–6e and 9e–11b (primary; Fowler, 1914; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg001.perseus-eng2:5/"
+   ],
+   [
+    "Plato, Euthyphro (primary; Benjamin Jowett; older English, without standard passage numbers)",
+    "https://www.gutenberg.org/ebooks/1642"
+   ],
+   [
+    "Aristotle, Metaphysics I.2, 982b (primary; W. D. Ross translation; online text uses Part 2)",
+    "https://classics.mit.edu/Aristotle/metaphysics.1.i.html"
+   ],
+   [
+    "Bertrand Russell, The Problems of Philosophy (1912), chapter XV, “The Value of Philosophy” (primary)",
+    "https://www.gutenberg.org/ebooks/5827"
+   ],
+   [
+    "Paul Woodruff, “Plato’s Shorter Ethical Works,” §§2–3 and 13 (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "The argument against “what all the gods love”",
+    "id": "intro-01-euthyphro-dilemma",
+    "section": 3
+   },
+   {
+    "title": "Sort the questions",
+    "id": "intro-01-question-kinds",
+    "section": 4
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The beginning of philosophy",
+    "words": 280
+   },
+   {
+    "section": 2,
+    "heading": "A conversation across centuries and cultures",
+    "words": 243
+   },
+   {
+    "section": 3,
+    "heading": "The great questions of philosophy",
+    "words": 368
+   },
+   {
+    "section": 4,
+    "heading": "Philosophy in conversation: Plato's Euthyphro",
+    "words": 387
+   },
+   {
+    "section": 5,
+    "heading": "Philosophy and the empirical world",
+    "words": 252
+   },
+   {
+    "section": 6,
+    "heading": "The ways philosophers inquire",
+    "words": 274
+   },
+   {
+    "section": 7,
+    "heading": "Can philosophy make progress?",
+    "words": 240
+   },
+   {
+    "section": 8,
+    "heading": "The significance of philosophical inquiry",
+    "words": 923
+   }
+  ],
+  "words": 2967,
+  "duplicateWords": 0,
+  "questions": 18,
+  "concepts": [
+   "Philosophical questions",
+   "Wonder and inquiry",
+   "Historical comparison",
+   "Metaphysics",
+   "Epistemology",
+   "Logic",
+   "Branches of ethics",
+   "Examples and definitions",
+   "Direction of explanation",
+   "Limits of an objection",
+   "Kinds of question",
+   "Facts and moral reasons",
+   "Philosophy and science",
+   "Testing an account",
+   "Thought experiments",
+   "Progress through criticism",
+   "Intellectual humility",
+   "Cumulative application"
+  ],
+  "visuals": [
+   "A map of philosophical questions"
+  ],
+  "notes": 3,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "1.2",
+  "part": "The nature and purpose of philosophy",
+  "id": "intro-02",
+  "title": "Philosophical Inquiry and the Examined Life",
+  "objectives": [
+   "Distinguish questions about ends from questions about means, and explain what the examined life asks of us.",
+   "Explain Socratic wisdom and the care of the soul, and what each does and does not claim.",
+   "Separate a principle from its application and identify where an objection to an argument applies."
+  ],
+  "primaryReading": {
+   "citation": "Plato, Apology 20e–23b (the oracle), 28e–30c (the care of the soul), 37e–38a (the unexamined life); then Crito 46b–49e and 50a–54d. H. N. Fowler translation (1914), numbered text.",
+   "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg002.perseus-eng2:21/"
+  },
+  "references": [
+   [
+    "Plato, Apology 17a–42a, especially 20e–23b, 28e–30c, 32c–d and 37e–38a (primary; H. N. Fowler, 1914; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg002.perseus-eng2:21/"
+   ],
+   [
+    "Plato, Crito 43a–54e, especially 46b–49e and 50a–54d (primary; H. N. Fowler, 1914; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg003.perseus-eng2:49/"
+   ],
+   [
+    "Plato, Republic I, 331b–d, the conversation with Cephalus (primary; Paul Shorey translation; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:1.331/"
+   ],
+   [
+    "Plato, Apology (primary; Benjamin Jowett; older English, without standard passage numbers)",
+    "https://www.gutenberg.org/ebooks/1656"
+   ],
+   [
+    "Xenophon, Memorabilia (primary; H. G. Dakyns translation; a second contemporary portrait of Socrates)",
+    "https://www.gutenberg.org/ebooks/1177"
+   ],
+   [
+    "Aristotle, Nicomachean Ethics I.8, 1099a31–b8 (primary; W. D. Ross translation; online text uses Part 8)",
+    "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html"
+   ],
+   [
+    "“Socrates,” especially §2, “The Socratic problem” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/socrates/"
+   ],
+   [
+    "“Political Obligation,” §1.1 on the Crito and §1.3 on tacit consent and Hume (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/political-obligation/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Socrates, his sources and his city",
+    "id": "intro-02-socratic-timeline",
+    "section": 1
+   },
+   {
+    "title": "Why the Laws say Socrates must stay",
+    "id": "intro-02-crito-argument",
+    "section": 5
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What is worth wanting?",
+    "words": 381
+   },
+   {
+    "section": 2,
+    "heading": "Socrates before the Athenian jury",
+    "words": 468
+   },
+   {
+    "section": 3,
+    "heading": "The wisdom of recognizing ignorance",
+    "words": 549
+   },
+   {
+    "section": 4,
+    "heading": "The care of the soul",
+    "words": 561
+   },
+   {
+    "section": 5,
+    "heading": "The conversation with oneself",
+    "words": 504
+   },
+   {
+    "section": 6,
+    "heading": "When a principle becomes a way of life",
+    "words": 708
+   },
+   {
+    "section": 7,
+    "heading": "Is the examined life always the better life?",
+    "words": 795
+   }
+  ],
+  "words": 3966,
+  "duplicateWords": 0,
+  "questions": 20,
+  "concepts": [
+   "The examined life",
+   "Ends and means",
+   "The Apology",
+   "Plato's Socrates and the historical Socrates",
+   "Recognizing ignorance",
+   "Intellectual humility",
+   "The scope of expertise",
+   "The care of the soul",
+   "Possessions and their use",
+   "The limits of an argument",
+   "Testing a general claim",
+   "Learning from an objection",
+   "Principle and application",
+   "Tacit consent",
+   "Apology and Crito",
+   "Apology and Crito",
+   "Acting under uncertainty",
+   "Interpreting Apology 38a",
+   "Value and moral standing",
+   "Cumulative application"
+  ],
+  "visuals": [
+   "How the weapons case tests a general claim (Republic I, 331c–d)"
+  ],
+  "notes": 4,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "1.3",
+  "part": "The nature and purpose of philosophy",
+  "id": "intro-03",
+  "title": "Philosophical Questions and Methods",
+  "objectives": [
+   "Choose a philosophical method suited to the question.",
+   "Test proposed definitions and distinguish necessary from sufficient conditions in ordinary language.",
+   "Use contrasting cases, reflective equilibrium and fair interpretation; explain what each establishes."
+  ],
+  "primaryReading": {
+   "citation": "Plato, Republic II, 357a–360d, focusing on the ring of Gyges at 359c–360d (Paul Shorey translation; numbered text).",
+   "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:2.359/"
+  },
+  "references": [
+   [
+    "Plato, Republic II, 357a–360d (primary; Paul Shorey translation; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:2.359/"
+   ],
+   [
+    "Plato, Euthyphro 5d–6e (primary; H. N. Fowler, 1914; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg001.perseus-eng2:5/"
+   ],
+   [
+    "Plato, Crito 49a–53a (primary; H. N. Fowler, 1914; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg003.perseus-eng2:49/"
+   ],
+   [
+    "Plato, Republic (primary; Benjamin Jowett; older English, without standard passage numbers)",
+    "https://www.gutenberg.org/ebooks/1497"
+   ],
+   [
+    "W. D. Ross, The Right and the Good (1930), ch. II, discussed in Anthony Skelton, “William David Ross” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/william-david-ross/"
+   ],
+   [
+    "John Rawls, A Theory of Justice (1971; revised edition 1999), §§4 and 9 (primary; publisher's page)",
+    "https://www.hup.harvard.edu/books/9780674000780"
+   ],
+   [
+    "Norman Daniels, Justice and Justification: Reflective Equilibrium in Theory and Practice (1996) (secondary)",
+    "https://doi.org/10.1017/CBO9780511624988"
+   ],
+   [
+    "“Reflective Equilibrium” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/reflective-equilibrium/"
+   ],
+   [
+    "“Thought Experiments,” §§4.2–4.3 on Brown and Norton (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/thought-experiment/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Necessary, sufficient, both or neither?",
+    "id": "intro-03-necessary-sufficient",
+    "section": 1
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Different questions, different ways of knowing",
+    "words": 409
+   },
+   {
+    "section": 2,
+    "heading": "Conceptual analysis: what makes something what it is?",
+    "words": 647
+   },
+   {
+    "section": 3,
+    "heading": "Thought experiments and imagined cases",
+    "words": 612
+   },
+   {
+    "section": 4,
+    "heading": "When principles and judgments come into conflict",
+    "words": 729
+   },
+   {
+    "section": 5,
+    "heading": "Reading philosophers: interpretation and understanding",
+    "words": 418
+   },
+   {
+    "section": 6,
+    "heading": "The unity and limits of philosophical methods",
+    "words": 621
+   }
+  ],
+  "words": 3436,
+  "duplicateWords": 0,
+  "questions": 22,
+  "concepts": [
+   "Kinds of question",
+   "Choosing a method",
+   "Necessary conditions",
+   "Sufficient conditions",
+   "Scope of a counterexample",
+   "Testing a proposed account",
+   "Instance and account",
+   "Controlled comparison",
+   "Intention and negligence",
+   "Limits of thought experiments",
+   "The ring of Gyges",
+   "Reflective equilibrium",
+   "Testing a revision",
+   "Pro tanto reasons",
+   "Prima facie duties",
+   "Wide reflective equilibrium",
+   "Interpretation and evaluation",
+   "Reconstruction and attribution",
+   "Charity and history",
+   "Interpreting before evaluating",
+   "Cumulative methodological judgment",
+   "Refuting and establishing"
+  ],
+  "visuals": [
+   "Methods and what each can contribute"
+  ],
+  "notes": 3,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "2.1",
+  "part": "The practice of philosophical inquiry",
+  "id": "intro-04",
+  "title": "Arguments, Reasons and Justification",
+  "objectives": [
+   "Identify premises, conclusions and unstated reasons.",
+   "Distinguish validity, soundness and truth.",
+   "Recognize deduction, induction and abduction; apply simple conditional patterns."
+  ],
+  "primaryReading": {
+   "citation": "Aristotle, Prior Analytics I.1, 24b18–20 (A. J. Jenkinson translation); David Hume, Enquiry concerning Human Understanding IV, especially Part II, E 4.14–4.23.",
+   "url": "https://classics.mit.edu/Aristotle/prior.1.i.html"
+  },
+  "references": [
+   [
+    "Aristotle, Prior Analytics I.1, 24b18–20 (primary; A. J. Jenkinson translation)",
+    "https://classics.mit.edu/Aristotle/prior.1.i.html"
+   ],
+   [
+    "Aristotle, Rhetoric I.2, 1356b–1357a, on the enthymeme (primary; W. Rhys Roberts translation; online text uses Part 2)",
+    "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"
+   ],
+   [
+    "David Hume, An Enquiry concerning Human Understanding IV, especially Part II, E 4.14–4.23 (primary; numbered text)",
+    "https://davidhume.org/texts/e/4"
+   ],
+   [
+    "David Hume, An Enquiry concerning Human Understanding V, E 5.5–5.6, on custom (primary; numbered text)",
+    "https://davidhume.org/texts/e/5"
+   ],
+   [
+    "Leah Henderson, “The Problem of Induction,” especially §§4.1 and 5.2 (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/induction-problem/"
+   ],
+   [
+    "Igor Douven, “Abduction,” especially §2 on the argument of the bad lot (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/abduction/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Making an unstated premise explicit",
+    "id": "intro-04-promise-enthymeme",
+    "section": 1
+   },
+   {
+    "title": "Modus tollens: a valid pattern",
+    "id": "intro-04-modus-tollens",
+    "section": 3
+   },
+   {
+    "title": "Affirming the consequent: a tempting mistake",
+    "id": "intro-04-affirming-the-consequent",
+    "section": 3
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The difference between conviction and argument",
+    "words": 391
+   },
+   {
+    "section": 2,
+    "heading": "The assumptions behind our reasons",
+    "words": 356
+   },
+   {
+    "section": 3,
+    "heading": "Deduction: why some conclusions must follow",
+    "words": 418
+   },
+   {
+    "section": 4,
+    "heading": "What follows from an assumption?",
+    "words": 556
+   },
+   {
+    "section": 5,
+    "heading": "Hume and the uncertainty of experience",
+    "words": 402
+   },
+   {
+    "section": 6,
+    "heading": "Reasoning toward the best explanation",
+    "words": 388
+   },
+   {
+    "section": 7,
+    "heading": "What a successful objection really establishes",
+    "words": 711
+   }
+  ],
+  "words": 3222,
+  "duplicateWords": 0,
+  "questions": 20,
+  "concepts": [
+   "Premise and conclusion",
+   "The role of a claim",
+   "Argument and explanation",
+   "Unstated premises",
+   "Validity and a doubtful premise",
+   "Supplying premises fairly",
+   "Deductive validity",
+   "Validity and soundness",
+   "Showing invalidity",
+   "Truth and validity",
+   "Reading notation",
+   "Modus ponens",
+   "Modus tollens",
+   "Affirming the consequent",
+   "Inductive reasoning",
+   "The problem of induction",
+   "Inference to the best explanation",
+   "Comparing explanations",
+   "Rebutting and undercutting",
+   "Cumulative evaluation"
+  ],
+  "visuals": [
+   "Three conditional patterns: compare the second premise"
+  ],
+  "notes": 4,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "2.2",
+  "part": "The practice of philosophical inquiry",
+  "id": "intro-05",
+  "title": "The Socratic Method",
+  "objectives": [
+   "Use Socratic questions to clarify a claim and test its consequences.",
+   "Identify necessary and sufficient conditions, inconsistencies and possible revisions in the Laches.",
+   "Explain the limits of refutation and apply the method to a new philosophical problem."
+  ],
+  "primaryReading": {
+   "citation": "Plato, Laches 190d–193d (W. R. M. Lamb translation, 1924; numbered text); optional extension 194d–199e.",
+   "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg019.perseus-eng2:192/"
+  },
+  "references": [
+   [
+    "Plato, Laches 178a–201c, especially 190d–193d and 194d–199e (primary; W. R. M. Lamb, 1924; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg019.perseus-eng2:192/"
+   ],
+   [
+    "Plato, Laches (primary; the same Lamb translation on the Modern Translation Project, with Stephanus numbers)",
+    "https://moderntranslationproject.com/plato/laches/lamb/text/"
+   ],
+   [
+    "Aristotle, Nicomachean Ethics III.6–9 (primary; W. D. Ross translation)",
+    "https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html"
+   ],
+   [
+    "Paul Woodruff, “Plato's Shorter Ethical Works” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/plato-ethics-shorter/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "A map of the Laches",
+    "id": "intro-05-courage-map",
+    "section": 5
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "A conversation about courage",
+    "words": 469
+   },
+   {
+    "section": 2,
+    "heading": "Why standing one's ground is not enough",
+    "words": 431
+   },
+   {
+    "section": 3,
+    "heading": "Endurance and the problem of foolish persistence",
+    "words": 546
+   },
+   {
+    "section": 4,
+    "heading": "The elenchus and the limits of refutation",
+    "words": 475
+   },
+   {
+    "section": 5,
+    "heading": "Nicias and the relationship between courage and knowledge",
+    "words": 501
+   },
+   {
+    "section": 6,
+    "heading": "The value of leaving a question open",
+    "words": 712
+   }
+  ],
+  "words": 3134,
+  "duplicateWords": 0,
+  "questions": 18,
+  "concepts": [
+   "Means and ends",
+   "Virtue",
+   "The Socratic method",
+   "Necessary conditions",
+   "Sufficient conditions",
+   "Behavior and virtue",
+   "Following the reasoning",
+   "Identifying the conflict",
+   "What inconsistency shows",
+   "Wise endurance under pressure",
+   "The elenchus",
+   "Fair examination",
+   "Equivocation",
+   "Nicias' account",
+   "Knowledge of value",
+   "Courage and virtue as a whole",
+   "Aporia",
+   "Applying the method"
+  ],
+  "visuals": [
+   "Five moves in a Socratic examination"
+  ],
+  "notes": 3,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "2.3",
+  "part": "The practice of philosophical inquiry",
+  "id": "intro-06",
+  "title": "Philosophical Thought Experiments",
+  "objectives": [
+   "Identify the role an imagined case plays in an argument, and distinguish kinds of possibility.",
+   "Explain what Gettier cases and trolley cases do and do not establish.",
+   "Control for competing explanations of a verdict, and judge how far intuitions can be trusted."
+  ],
+  "primaryReading": {
+   "citation": "Judith Jarvis Thomson, “The Trolley Problem,” Yale Law Journal 94 (1985), 1395–1415; compare the initial cases and subsequent loop discussion.",
+   "url": "https://doi.org/10.2307/796133"
+  },
+  "references": [
+   [
+    "Judith Jarvis Thomson, “The Trolley Problem,” Yale Law Journal 94 (1985), 1395–1415 (primary)",
+    "https://doi.org/10.2307/796133"
+   ],
+   [
+    "Edmund Gettier, “Is Justified True Belief Knowledge?” Analysis 23 (1963), 121–123 (primary)",
+    "https://doi.org/10.1093/analys/23.6.121"
+   ],
+   [
+    "Plato, Republic II, 359c–360d (primary; Paul Shorey translation; numbered text)",
+    "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0059.tlg030.perseus-eng2:2.359/"
+   ],
+   [
+    "“Thought Experiments,” especially §§4.2–4.3 on Brown and Norton (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/thought-experiment/"
+   ],
+   [
+    "“Doctrine of Double Effect” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/double-effect/"
+   ],
+   [
+    "“The Analysis of Knowledge” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/knowledge-analysis/"
+   ],
+   [
+    "“Reflective Equilibrium” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/reflective-equilibrium/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Three rescue cases",
+    "id": "intro-06-trolley-cases",
+    "section": 3
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The philosophical power of imagination",
+    "words": 460
+   },
+   {
+    "section": 2,
+    "heading": "What is possible, and what merely seems possible?",
+    "words": 618
+   },
+   {
+    "section": 3,
+    "heading": "Gettier and the fragile relationship between truth and knowledge",
+    "words": 713
+   },
+   {
+    "section": 4,
+    "heading": "Moral imagination: the trolley problem",
+    "words": 698
+   },
+   {
+    "section": 5,
+    "heading": "Can imagination give us knowledge?",
+    "words": 559
+   },
+   {
+    "section": 6,
+    "heading": "What imagined cases can and cannot settle",
+    "words": 730
+   }
+  ],
+  "words": 3778,
+  "duplicateWords": 0,
+  "questions": 18,
+  "concepts": [
+   "A thought experiment in science",
+   "Idealization",
+   "What a story can establish",
+   "Kinds of possibility",
+   "Counterexamples to necessity",
+   "Conceivability and possibility",
+   "Epistemic luck",
+   "What a Gettier case shows",
+   "Safety",
+   "Disjunction",
+   "What the trolley cases pressure",
+   "Means and side effects",
+   "The looping track",
+   "The doctrine of double effect",
+   "Thought experiments as arguments",
+   "Order effects",
+   "Kinds of objection to a case",
+   "Cumulative application"
+  ],
+  "visuals": [],
+  "notes": 3,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "3.1",
+  "part": "Appearance, reality and philosophical awakening",
+  "id": "intro-07",
+  "title": "Appearance and Reality",
+  "objectives": [
+   "Distinguish veridical perception, illusion and hallucination, and the three kinds of question a theory of perception must answer.",
+   "Reconstruct the argument from illusion and the argument from hallucination, and identify the assumption each depends on.",
+   "Compare sense-datum, intentionalist and relational accounts, and explain what perception does and does not give us reason to believe."
+  ],
+  "primaryReading": {
+   "citation": "René Descartes, Meditations on First Philosophy I, AT VII 18–23; II, AT VII 30–32 (wax discussion). Haldane and Ross translation of Meditation II, 1911; consult a numbered edition for AT pagination.",
+   "url": "https://en.wikisource.org/wiki/The_Philosophical_Works_of_Decartes/Volume_1/Meditations_on_First_Philosophy/Meditation_2"
+  },
+  "references": [
+   [
+    "Descartes, Six Metaphysical Meditations (primary; historical English translation)",
+    "https://www.gutenberg.org/ebooks/70091"
+   ],
+   [
+    "Berkeley, Three Dialogues between Hylas and Philonous (primary)",
+    "https://www.gutenberg.org/ebooks/4724"
+   ],
+   [
+    "Russell, The Problems of Philosophy, ch. 1 (primary)",
+    "https://www.gutenberg.org/ebooks/5827"
+   ],
+   [
+    "The Problem of Perception (secondary; SEP)",
+    "https://plato.stanford.edu/entries/perception-problem/"
+   ],
+   [
+    "The Disjunctive Theory of Perception (secondary; SEP)",
+    "https://plato.stanford.edu/entries/perception-disjunctive/"
+   ],
+   [
+    "Epistemological Problems of Perception (secondary; SEP)",
+    "https://plato.stanford.edu/entries/perception-episprob/"
+   ],
+   [
+    "“Sense-Data” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/sense-data/"
+   ],
+   [
+    "“The Contents of Perception” (secondary; Stanford Encyclopedia of Philosophy)",
+    "https://plato.stanford.edu/entries/perception-contents/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Three theories, three kinds of experience",
+    "id": "intro-07-theories-of-perception",
+    "section": 4
+   },
+   {
+    "title": "The argument from illusion, step by step",
+    "id": "intro-07-argument-from-illusion",
+    "section": 2
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The world as it appears to us",
+    "words": 451
+   },
+   {
+    "section": 2,
+    "heading": "Descartes and the changing piece of wax",
+    "words": 562
+   },
+   {
+    "section": 3,
+    "heading": "When the senses deceive us",
+    "words": 872
+   },
+   {
+    "section": 4,
+    "heading": "Do we perceive things or representations?",
+    "words": 599
+   },
+   {
+    "section": 5,
+    "heading": "Hallucination and the nature of conscious experience",
+    "words": 627
+   },
+   {
+    "section": 6,
+    "heading": "What perception gives us reason to believe",
+    "words": 856
+   }
+  ],
+  "words": 3967,
+  "duplicateWords": 0,
+  "questions": 20,
+  "concepts": [
+   "Three kinds of question",
+   "Appearance without error",
+   "The piece of wax",
+   "Limits of the wax argument",
+   "The dream hypothesis",
+   "Illusion, hallucination and veridical perception",
+   "The argument from illusion",
+   "A hidden assumption",
+   "Austin's objections",
+   "Indirect realism",
+   "Intentionality",
+   "Representation and error",
+   "Transparency of experience",
+   "Causation and constitution",
+   "The argument from hallucination",
+   "Disjunctivism",
+   "The causal argument",
+   "A factive ground",
+   "Correcting appearances",
+   "Choosing between explanations"
+  ],
+  "visuals": [],
+  "notes": 4,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "3.2",
+  "part": "Appearance, reality and philosophical awakening",
+  "id": "intro-08",
+  "title": "Plato's Allegory of the Cave",
+  "objectives": [
+   "Distinguish narrative detail from interpretive claim",
+   "Explain the return to the cave in the Republic’s political design"
+  ],
+  "primaryReading": {
+   "citation": "Plato, Republic VI 506d–511e and VII 514a–521b; especially 509b, 510b–511e, 518b–d and 519c–520e. The linked reading page gives Greek and English with Stephanus numbers but does not name its translator; the Jowett translation in the references is a public-domain alternative.",
+   "url": "https://adfonteslibrary.org/work-plato-republic"
+  },
+  "references": [
+   [
+    "Plato, Republic (primary; Jowett translation; use numbered edition for passage locations)",
+    "https://www.gutenberg.org/ebooks/1497"
+   ],
+   [
+    "Plato's Ethics and Politics in the Republic (secondary; SEP)",
+    "https://plato.stanford.edu/entries/plato-ethics-politics/"
+   ],
+   [
+    "Plato (secondary; SEP)",
+    "https://plato.stanford.edu/entries/plato/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "The Divided Line",
+    "id": "intro-08-divided-line",
+    "section": 2
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Why Plato tells the story of a cave",
+    "words": 483
+   },
+   {
+    "section": 2,
+    "heading": "The sun and the question of what makes things intelligible",
+    "words": 486
+   },
+   {
+    "section": 3,
+    "heading": "The Divided Line: from images to understanding",
+    "words": 553
+   },
+   {
+    "section": 4,
+    "heading": "The difficult journey toward daylight",
+    "words": 597
+   },
+   {
+    "section": 5,
+    "heading": "Education as a turning of the soul",
+    "words": 510
+   },
+   {
+    "section": 6,
+    "heading": "The return to the cave: knowledge and responsibility",
+    "words": 612
+   },
+   {
+    "section": 7,
+    "heading": "What it means to emerge from the cave",
+    "words": 747
+   }
+  ],
+  "words": 3988,
+  "duplicateWords": 0,
+  "questions": 19,
+  "concepts": [
+   "The Republic's argumentative setting",
+   "Expertise and authority",
+   "The Sun analogy",
+   "The Good and being",
+   "A pluralist objection",
+   "Dianoia and noesis",
+   "Images in mathematical reasoning",
+   "A puzzle about the Line",
+   "Prediction and explanation",
+   "Resistance to understanding",
+   "Readings of the ascent",
+   "Education as turning",
+   "Intellect and orientation",
+   "Refutation and formation",
+   "The argument for return",
+   "A political objection",
+   "Knowledge and legitimacy",
+   "Plato and Descartes",
+   "Applying the allegory responsibly"
+  ],
+  "visuals": [
+   "What does the return establish?"
+  ],
+  "notes": 1,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "4.1",
+  "part": "Knowledge, skepticism and metaphysics",
+  "id": "intro-09",
+  "title": "The Nature of Knowledge",
+  "objectives": [
+   "Distinguish belief, truth and justification",
+   "Test an epistemic account against two kinds of luck"
+  ],
+  "primaryReading": {
+   "citation": "Edmund Gettier, Is Justified True Belief Knowledge?, Analysis 23 (1963), 121–123, Cases I and II.",
+   "url": "https://doi.org/10.1093/analys/23.6.121"
+  },
+  "references": [
+   [
+    "Plato, Meno (primary; historical English translation)",
+    "https://www.gutenberg.org/ebooks/1643"
+   ],
+   [
+    "Plato, Theaetetus (primary; historical English translation)",
+    "https://www.gutenberg.org/ebooks/1726"
+   ],
+   [
+    "The Analysis of Knowledge (secondary; SEP)",
+    "https://plato.stanford.edu/entries/knowledge-analysis/"
+   ],
+   [
+    "Epistemology (secondary; SEP)",
+    "https://plato.stanford.edu/entries/epistemology/"
+   ],
+   [
+    "Virtue Epistemology (secondary; SEP)",
+    "https://plato.stanford.edu/entries/epistemology-virtue/"
+   ],
+   [
+    "Knowledge How (secondary; SEP)",
+    "https://plato.stanford.edu/entries/knowledge-how/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Four analyses, four cases",
+    "id": "intro-09-analyses-and-cases",
+    "section": 4
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What distinguishes knowing from being right?",
+    "words": 550
+   },
+   {
+    "section": 2,
+    "heading": "Plato and the traditional account of knowledge",
+    "words": 553
+   },
+   {
+    "section": 3,
+    "heading": "Gettier and the accident of arriving at the truth",
+    "words": 621
+   },
+   {
+    "section": 4,
+    "heading": "When a true belief is too fortunate",
+    "words": 539
+   },
+   {
+    "section": 5,
+    "heading": "Sensitivity, safety and the possibility of error",
+    "words": 663
+   },
+   {
+    "section": 6,
+    "heading": "Reliable processes, intellectual competence and knowledge first",
+    "words": 723
+   },
+   {
+    "section": 7,
+    "heading": "Knowledge, understanding and the limits of certainty",
+    "words": 678
+   }
+  ],
+  "words": 4327,
+  "duplicateWords": 0,
+  "questions": 17,
+  "concepts": [
+   "Factivity and fallibility",
+   "Kinds of knowledge",
+   "Historical interpretation",
+   "Necessity versus sufficiency",
+   "Doxastic justification",
+   "Undercutting defeaters",
+   "Disjunction introduction",
+   "Gettier luck",
+   "No-false-lemmas repair",
+   "Sensitivity",
+   "Safety",
+   "Modal comparison",
+   "Sensitivity and closure",
+   "Generality problem",
+   "Virtue epistemology",
+   "Knowledge-first epistemology",
+   "Comparative assessment"
+  ],
+  "visuals": [
+   "Testing the two clocks"
+  ],
+  "notes": 1,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "4.2",
+  "part": "Knowledge, skepticism and metaphysics",
+  "id": "intro-10",
+  "title": "Skepticism and Certainty",
+  "objectives": [
+   "Reconstruct a closure-based skeptical argument",
+   "Distinguish a Moorean reply, fallibilism and contextualism"
+  ],
+  "primaryReading": {
+   "citation": "René Descartes, Meditations on First Philosophy I–II (AT VII 17–25), Haldane and Ross translation; compare G. E. Moore, Proof of an External World (1939), concluding demonstration.",
+   "url": "https://en.wikisource.org/wiki/The_Philosophical_Works_of_Decartes/Volume_1/Meditations_on_First_Philosophy/Meditation_1"
+  },
+  "references": [
+   [
+    "Descartes, Meditation II (primary; Haldane and Ross translation)",
+    "https://en.wikisource.org/wiki/The_Philosophical_Works_of_Decartes/Volume_1/Meditations_on_First_Philosophy/Meditation_2"
+   ],
+   [
+    "G. E. Moore, selected excerpts including Proof of an External World (primary excerpts with editorial context)",
+    "https://www.jfieser.com/316/08-316-moore.htm"
+   ],
+   [
+    "Skepticism (secondary; SEP)",
+    "https://plato.stanford.edu/entries/skepticism/"
+   ],
+   [
+    "Epistemic Closure (secondary; SEP)",
+    "https://plato.stanford.edu/entries/closure-epistemic/"
+   ],
+   [
+    "Epistemic Contextualism (secondary; SEP)",
+    "https://plato.stanford.edu/entries/contextualism-epistemology/"
+   ],
+   [
+    "Ancient Skepticism (secondary; SEP)",
+    "https://plato.stanford.edu/entries/skepticism-ancient/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Where each reply to the skeptic pushes back",
+    "id": "intro-10-closure-argument",
+    "section": 7
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What the skeptic asks",
+    "words": 535
+   },
+   {
+    "section": 2,
+    "heading": "Descartes: how doubt escalates",
+    "words": 732
+   },
+   {
+    "section": 3,
+    "heading": "The closure argument",
+    "words": 739
+   },
+   {
+    "section": 4,
+    "heading": "Fallibilism, relevant alternatives and giving up closure",
+    "words": 739
+   },
+   {
+    "section": 5,
+    "heading": "Moore and the order of reasons",
+    "words": 673
+   },
+   {
+    "section": 6,
+    "heading": "Contextualism and subject-sensitive views",
+    "words": 652
+   },
+   {
+    "section": 7,
+    "heading": "Hinges, regress and epistemic circularity",
+    "words": 646
+   },
+   {
+    "section": 8,
+    "heading": "Certainty, doubt and what the replies share",
+    "words": 797
+   }
+  ],
+  "words": 5513,
+  "duplicateWords": 0,
+  "questions": 20,
+  "concepts": [
+   "Ancient skepticism",
+   "Skepticism versus ontology",
+   "Skeptical hypothesis",
+   "Cartesian method",
+   "Limits of the cogito",
+   "Competent deduction and closure",
+   "Skeptical inference",
+   "Evidential indistinguishability",
+   "Fallibilism",
+   "Relevant alternatives",
+   "Sensitivity and closure",
+   "Moorean reversal",
+   "Dialectical sufficiency",
+   "Transmission of warrant",
+   "Attributor contextualism",
+   "Subject-sensitive invariantism",
+   "Hinge commitments",
+   "Epistemic circularity",
+   "Comparing replies",
+   "Standards of epistemic assessment"
+  ],
+  "visuals": [
+   "Two directions of argument"
+  ],
+  "notes": 1,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "4.3",
+  "part": "Knowledge, skepticism and metaphysics",
+  "id": "intro-11",
+  "title": "Rationalism and Empiricism",
+  "objectives": [
+   "Classify grounds of justification independently of concept acquisition",
+   "Compare Descartes’s and Hume’s different evidential aims"
+  ],
+  "primaryReading": {
+   "citation": "David Hume, An Enquiry concerning Human Understanding §§II, IV–V; compare Locke, Essay I.ii, II.i; Leibniz, New Essays, Preface; Kant, Critique of Pure Reason, B Introduction and Second Analogy.",
+   "url": "https://www.gutenberg.org/ebooks/9662"
+  },
+  "references": [
+   [
+    "Locke, Essay Concerning Human Understanding, Book I and II (primary)",
+    "https://www.gutenberg.org/ebooks/10615"
+   ],
+   [
+    "Leibniz, New Essays on Human Understanding (primary, translated text)",
+    "https://www.earlymoderntexts.com/authors/leibniz"
+   ],
+   [
+    "Kant, Critique of Pure Reason (primary; historical English translation)",
+    "https://www.gutenberg.org/ebooks/4280"
+   ],
+   [
+    "Rationalism vs. Empiricism (secondary; SEP)",
+    "https://plato.stanford.edu/entries/rationalism-empiricism/"
+   ],
+   [
+    "A Priori Justification and Knowledge (secondary; SEP)",
+    "https://plato.stanford.edu/entries/apriori/"
+   ],
+   [
+    "The Problem of Induction (secondary; SEP)",
+    "https://plato.stanford.edu/entries/induction-problem/"
+   ],
+   [
+    "Rigid Designators — Stanford Encyclopedia of Philosophy (secondary; discusses Kripke, Naming and Necessity, 1980, and the necessary a posteriori)",
+    "https://plato.stanford.edu/entries/rigid-designators/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "Necessary or contingent? A priori or a posteriori?",
+    "id": "intro-11-necessity-and-apriority",
+    "section": 6
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Reason and experience: three different disputes",
+    "words": 423
+   },
+   {
+    "section": 2,
+    "heading": "A priori justification and the independence of warrant",
+    "words": 479
+   },
+   {
+    "section": 3,
+    "heading": "Descartes and the contribution of intellect",
+    "words": 423
+   },
+   {
+    "section": 4,
+    "heading": "Locke, Leibniz and the question of innate ideas",
+    "words": 498
+   },
+   {
+    "section": 5,
+    "heading": "Hume: ideas, matters of fact and induction",
+    "words": 523
+   },
+   {
+    "section": 6,
+    "heading": "Kant's transformation of the dispute",
+    "words": 436
+   },
+   {
+    "section": 7,
+    "heading": "Necessity, analyticity and the a priori after Kant",
+    "words": 449
+   },
+   {
+    "section": 8,
+    "heading": "Synthesis: a plurality of epistemic routes",
+    "words": 456
+   }
+  ],
+  "words": 3687,
+  "duplicateWords": 0,
+  "questions": 18,
+  "concepts": [
+   "Acquisition and justification",
+   "Acquisition and present warrant",
+   "A priori proof",
+   "Mixed warrant",
+   "Apriority and certainty",
+   "Testimony and the a priori",
+   "Descartes' wax",
+   "An empiricist reply",
+   "Locke against innate principles",
+   "Locke on reflection",
+   "Leibniz's veined marble",
+   "Hume on matters of fact",
+   "Inductive circularity",
+   "Explanation and justification",
+   "Synthetic a priori",
+   "Objective succession",
+   "The necessary a posteriori",
+   "Cumulative application"
+  ],
+  "visuals": [
+   "Growing a square"
+  ],
+  "notes": 1,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 1,
+  "book": "Foundations of Philosophical Inquiry",
+  "number": "4.4",
+  "part": "Knowledge, skepticism and metaphysics",
+  "id": "intro-12",
+  "title": "The Nature of Reality",
+  "objectives": [
+   "Separate ontology, explanation and fundamentality",
+   "Compare alternative accounts of shared properties"
+  ],
+  "primaryReading": {
+   "citation": "W. V. Quine, On What There Is, The Review of Metaphysics 2, no. 5 (1948), 21–38; negative existentials and quantificational commitment.",
+   "url": "https://www.jstor.org/stable/20123117"
+  },
+  "references": [
+   [
+    "Quine, On What There Is (primary text, online transcription)",
+    "https://thereitis.org/on-what-there-is/"
+   ],
+   [
+    "Aristotle, Metaphysics VII (primary, W. D. Ross translation)",
+    "https://classics.mit.edu/Aristotle/metaphysics.7.vii.html"
+   ],
+   [
+    "Metaphysics (secondary; SEP)",
+    "https://plato.stanford.edu/entries/metaphysics/"
+   ],
+   [
+    "Aristotle's Metaphysics (secondary; SEP)",
+    "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+   ],
+   [
+    "Ontological Commitment (secondary; SEP)",
+    "https://plato.stanford.edu/entries/ontological-commitment/"
+   ],
+   [
+    "Nominalism in Metaphysics (secondary; SEP)",
+    "https://plato.stanford.edu/entries/nominalism-metaphysics/"
+   ],
+   [
+    "Material Constitution (secondary; SEP)",
+    "https://plato.stanford.edu/entries/material-constitution/"
+   ],
+   [
+    "Metaphysical Grounding (secondary; SEP)",
+    "https://plato.stanford.edu/entries/grounding/"
+   ]
+  ],
+  "activities": [
+   {
+    "title": "What does a theory commit us to?",
+    "id": "intro-12-quine-criterion",
+    "section": 1
+   },
+   {
+    "title": "Three accounts of resemblance",
+    "id": "intro-12-universals",
+    "section": 2
+   }
+  ],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Being and the scope of metaphysics",
+    "words": 323
+   },
+   {
+    "section": 2,
+    "heading": "Quine and the logic of existence",
+    "words": 447
+   },
+   {
+    "section": 3,
+    "heading": "The problem of universals",
+    "words": 424
+   },
+   {
+    "section": 4,
+    "heading": "Identity, constitution and persistence",
+    "words": 516
+   },
+   {
+    "section": 5,
+    "heading": "Grounding, dependence and fundamentality",
+    "words": 372
+   },
+   {
+    "section": 6,
+    "heading": "Theoretical economy and metaphysical method",
+    "words": 1040
+   }
+  ],
+  "words": 3122,
+  "duplicateWords": 0,
+  "questions": 18,
+  "concepts": [
+   "Substance and explanatory priority",
+   "Existence and fundamentality",
+   "Negative existentials",
+   "Predication and quantification",
+   "Commitment versus acceptance",
+   "Adequate paraphrase",
+   "Realism and trope theory",
+   "Instantiation",
+   "Nominalist explanation",
+   "Numerical identity",
+   "Material constitution",
+   "Transitivity of identity",
+   "Grounding versus causation",
+   "Supervenience and grounding",
+   "Reduction versus elimination",
+   "Qualitative and quantitative parsimony",
+   "Metaontology",
+   "Comparative explanation"
+  ],
+  "visuals": [
+   "The library after division"
+  ],
+  "notes": 1,
+  "summary": true,
+  "revision": [
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "1.1",
+  "part": "Philosophical methodology",
+  "id": "adv-method-01",
+  "title": "Argument reconstruction and interpretive charity",
+  "objectives": [
+   "Distinguish validity from soundness",
+   "Separate textual interpretation from rational reconstruction"
+  ],
+  "primaryReading": {
+   "citation": "Plato, Republic I, 338c–341a, especially 339c–e and 340a–341a; Paul Shorey translation with Stephanus references.",
+   "url": "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0059.tlg030.perseus-eng2%3A1.337-1.341/"
+  },
+  "references": [
+   [
+    "David Hume, A Treatise of Human Nature 3.1.1 (primary; numbered text)",
+    "https://davidhume.org/texts/t/3/1/1"
+   ],
+   [
+    "Donald Davidson, Radical Interpretation, Dialectica 27 (1973), 313–328 (primary; publisher record)",
+    "https://doi.org/10.1111/j.1746-8361.1973.tb00623.x"
+   ],
+   [
+    "Callicles and Thrasymachus (secondary; SEP)",
+    "https://plato.stanford.edu/entries/callicles-thrasymachus/"
+   ],
+   [
+    "Analysis (secondary; SEP)",
+    "https://plato.stanford.edu/entries/analysis/"
+   ],
+   [
+    "Donald Davidson (secondary; SEP)",
+    "https://plato.stanford.edu/entries/davidson/"
+   ],
+   [
+    "Hermeneutics (secondary; SEP)",
+    "https://plato.stanford.edu/entries/hermeneutics/"
+   ],
+   [
+    "Hume's Moral Philosophy (secondary; SEP)",
+    "https://plato.stanford.edu/entries/hume-moral/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Interpretation as a philosophical problem",
+    "words": 477
+   },
+   {
+    "section": 2,
+    "heading": "Three kinds of commitment: assertion, implication and repair",
+    "words": 540
+   },
+   {
+    "section": 3,
+    "heading": "Primary text: Thrasymachus and the error argument",
+    "words": 752
+   },
+   {
+    "section": 4,
+    "heading": "Charity, radical interpretation and historical context",
+    "words": 625
+   },
+   {
+    "section": 5,
+    "heading": "Premise structure, force and normative bridge principles",
+    "words": 674
+   },
+   {
+    "section": 6,
+    "heading": "Logical reconstruction without distortion",
+    "words": 659
+   },
+   {
+    "section": 7,
+    "heading": "Comparing rival reconstructions and objections",
+    "words": 570
+   },
+   {
+    "section": 8,
+    "heading": "Synthesis: accountability in philosophical disagreement",
+    "words": 229
+   }
+  ],
+  "words": 4526,
+  "duplicateWords": 0,
+  "questions": 21,
+  "concepts": [
+   "Exegesis and successor arguments",
+   "Assertion and consequence",
+   "Explanatory bridge",
+   "Scope and charitable repair",
+   "Thrasymachus' commitments",
+   "Competing repairs",
+   "Restriction of domain",
+   "Dialectical refutation",
+   "Radical interpretation",
+   "Historically constrained interpretation",
+   "Author and character",
+   "Argument structure",
+   "Normative distinctions",
+   "Descriptive and normative relations",
+   "Pro tanto versus decisive reasons",
+   "Quantifier scope",
+   "Modal scope",
+   "Defeasible versus deductive support",
+   "Testing necessary conditions",
+   "Internal critique and theory revision",
+   "Evaluating competing reconstructions"
+  ],
+  "visuals": [
+   "Three commitments and two different proposed repairs"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "1.2",
+  "part": "Philosophical methodology",
+  "id": "adv-method-02",
+  "title": "Conceptual analysis and counterexamples",
+  "objectives": [
+   "Distinguish necessity tests from sufficiency tests",
+   "Evaluate counterexamples and repairs to proposed analyses"
+  ],
+  "primaryReading": {
+   "citation": "Plato, Euthyphro 5d–6e, 9d–11b, H. N. Fowler translation (numbered edition); compare Edmund Gettier, Is Justified True Belief Knowledge? (1963), Cases I–II.",
+   "url": "https://atlas.perseus.tufts.edu/library/passage/urn%3Acts%3AgreekLit%3Atlg0059.tlg001.perseus-eng2%3A7-11/"
+  },
+  "references": [
+   [
+    "Plato, Euthyphro (primary, complete Jowett translation)",
+    "https://www.gutenberg.org/ebooks/1642"
+   ],
+   [
+    "Edmund Gettier, Is Justified True Belief Knowledge? (primary; publisher record)",
+    "https://doi.org/10.1093/analys/23.6.121"
+   ],
+   [
+    "G. E. Moore, Principia Ethica §13 (primary)",
+    "https://fair-use.org/g-e-moore/principia-ethica/s.13"
+   ],
+   [
+    "Rudolf Carnap, Logical Foundations of Probability (1950; bibliographic record)",
+    "https://openlibrary.org/books/OL6070472M/Logical_foundations_of_probability."
+   ],
+   [
+    "Sally Haslanger, Gender and Race: (What) Are They? (What) Do We Want Them to Be? (2000; primary publication record)",
+    "https://doi.org/10.1111/0029-4624.00201"
+   ],
+   [
+    "Explication (secondary; IEP)",
+    "https://iep.utm.edu/explicat/"
+   ],
+   [
+    "Concepts (secondary; SEP)",
+    "https://plato.stanford.edu/entries/concepts/"
+   ],
+   [
+    "The Analysis of Knowledge (secondary; SEP)",
+    "https://plato.stanford.edu/entries/knowledge-analysis/"
+   ],
+   [
+    "Moore's Moral Philosophy (secondary; SEP)",
+    "https://plato.stanford.edu/entries/moore-moral/"
+   ],
+   [
+    "Feminist Philosophy of Language (secondary; SEP)",
+    "https://plato.stanford.edu/entries/feminism-language/"
+   ],
+   [
+    "Experimental Philosophy (secondary; SEP)",
+    "https://plato.stanford.edu/entries/experimental-philosophy/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What an analysis is supposed to achieve",
+    "words": 492
+   },
+   {
+    "section": 2,
+    "heading": "Conditions of application, explanatory priority and modal scope",
+    "words": 573
+   },
+   {
+    "section": 3,
+    "heading": "Primary text: Euthyphro and the explanatory demand",
+    "words": 548
+   },
+   {
+    "section": 4,
+    "heading": "Gettier and the logic of counterexample-driven revision",
+    "words": 668
+   },
+   {
+    "section": 5,
+    "heading": "Conceptual analysis, informative identity and Moore's open question",
+    "words": 586
+   },
+   {
+    "section": 6,
+    "heading": "Carnapian explication and conceptual engineering",
+    "words": 692
+   },
+   {
+    "section": 7,
+    "heading": "Experimental philosophy and the evidence of case judgments",
+    "words": 586
+   },
+   {
+    "section": 8,
+    "heading": "Synthesis: diagnose the analysis before repairing it",
+    "words": 281
+   }
+  ],
+  "words": 4426,
+  "duplicateWords": 0,
+  "questions": 21,
+  "concepts": [
+   "Aims of analysis",
+   "Distinct philosophical achievements",
+   "Necessary versus sufficient conditions",
+   "Actual and modal coextension",
+   "Designing counterexamples",
+   "Indicators and definitions",
+   "Explanatory direction",
+   "Text and theory scope",
+   "Sufficiency and Gettier",
+   "Epistemic versus logical success",
+   "Testing repairs",
+   "Explanatory refinement",
+   "Informative analysis",
+   "Open-question argument",
+   "Explicandum and explicatum",
+   "Carnap's criteria",
+   "Ameliorative inquiry",
+   "Design versus implementation",
+   "Experimental case judgments",
+   "Debunking and explanatory relevance",
+   "Selecting a method"
+  ],
+  "visuals": [
+   "What different analytical projects must establish"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "1.3",
+  "part": "Philosophical methodology",
+  "id": "adv-method-03",
+  "title": "Reflective equilibrium and theory choice",
+  "objectives": [
+   "Reconstruct wide reflective equilibrium",
+   "Assess underdetermination, circularity and bias objections"
+  ],
+  "primaryReading": {
+   "citation": "John Rawls, A Theory of Justice, revised edition (1999), §§4 and 9; Norman Daniels, Wide Reflective Equilibrium and Theory Acceptance in Ethics, Journal of Philosophy 76 (1979), 256–282.",
+   "url": "https://doi.org/10.2307/2025881"
+  },
+  "references": [
+   [
+    "John Rawls, A Theory of Justice, revised edition (1999; bibliographic record)",
+    "https://books.google.com/books/about/A_Theory_of_Justice_Revised_Edition.html?id=TWHuAAAAMAAJ"
+   ],
+   [
+    "Norman Daniels, Wide Reflective Equilibrium and Theory Acceptance in Ethics (primary; publication record)",
+    "https://doi.org/10.2307/2025881"
+   ],
+   [
+    "Reflective Equilibrium (secondary; SEP)",
+    "https://plato.stanford.edu/entries/reflective-equilibrium/"
+   ],
+   [
+    "Original Position (secondary; SEP)",
+    "https://plato.stanford.edu/entries/original-position/"
+   ],
+   [
+    "John Rawls (secondary; SEP)",
+    "https://plato.stanford.edu/entries/rawls/"
+   ],
+   [
+    "Nelson Goodman (secondary; SEP)",
+    "https://plato.stanford.edu/entries/goodman/"
+   ],
+   [
+    "Norman Daniels, Two approaches to theory acceptance in ethics (primary; book chapter record)",
+    "https://www.cambridge.org/core/books/abs/justice-and-justification/two-approaches-to-theory-acceptance-in-ethics/A50BB09544566E4DEC885AAFC9935184"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Justification without an unquestionable starting point",
+    "words": 491
+   },
+   {
+    "section": 2,
+    "heading": "Rawls: the original position and the role of considered judgments",
+    "words": 632
+   },
+   {
+    "section": 3,
+    "heading": "Daniels: narrow and wide equilibrium",
+    "words": 640
+   },
+   {
+    "section": 4,
+    "heading": "A worked philosophical comparison: rights and aggregate welfare",
+    "words": 784
+   },
+   {
+    "section": 5,
+    "heading": "Coherence, circularity and the warrant objection",
+    "words": 627
+   },
+   {
+    "section": 6,
+    "heading": "Bias, debunking and underdetermination",
+    "words": 609
+   },
+   {
+    "section": 7,
+    "heading": "Individual, public and metaethical dimensions",
+    "words": 579
+   },
+   {
+    "section": 8,
+    "heading": "Synthesis: a method of disciplined revision",
+    "words": 334
+   }
+  ],
+  "words": 4696,
+  "duplicateWords": 0,
+  "questions": 22,
+  "concepts": [
+   "Method, state and warrant",
+   "Rules and particular inferences",
+   "Original position and justification",
+   "Mutual adjustment",
+   "Considered judgments",
+   "Narrow and wide equilibrium",
+   "Background theory and double counting",
+   "Relative independence",
+   "Discriminating contrast cases",
+   "Principled revision versus compromise",
+   "Institutional and idealized cases",
+   "Consistency versus coherence",
+   "The warrant objection",
+   "Reciprocal support",
+   "Method and epistemological theory",
+   "Debunking argument",
+   "Rival equilibria",
+   "Theory-choice tradeoffs",
+   "Overlapping consensus",
+   "Realism and constructivism",
+   "Individual warrant and public justification",
+   "Formal consequence and reflective revision"
+  ],
+  "visuals": [
+   "Three levels of wide reflective equilibrium"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "2.1",
+  "part": "Formal logic",
+  "id": "adv-logic-01",
+  "title": "Semantic consequence and countermodels",
+  "objectives": [
+   "State what it means for a conclusion to follow from premises, and separate validity from truth and from soundness",
+   "Define semantic consequence for propositional logic and test arguments by truth table",
+   "Construct and check countermodels, including by working backwards from a false conclusion",
+   "Explain why translating “if” and “or” into truth-functional connectives is a substantive decision",
+   "Compare Tarski's model-theoretic account of consequence with its predecessor and its objections, and distinguish entailment from derivability"
+  ],
+  "primaryReading": {
+   "citation": "Alfred Tarski, “On the Concept of Following Logically,” trans. Magda Stroińska and David Hitchcock, History and Philosophy of Logic 23, no. 3 (2002): 155–196. An earlier English version, “On the Concept of Logical Consequence,” trans. J. H. Woodger, is in Logic, Semantics, Metamathematics, 2nd ed., ed. John Corcoran (Hackett, 1983), 409–420.",
+   "url": "https://doi.org/10.1080/0144534021000036683"
+  },
+  "references": [
+   [
+    "Magnus, Button, Trueman and Zach, forall x: Calgary, Parts IV–VII and IX",
+    "https://forallx.openlogicproject.org/html/"
+   ],
+   [
+    "Classical Logic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/logic-classical/"
+   ],
+   [
+    "Logical Consequence — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/logical-consequence/"
+   ],
+   [
+    "Bolzano's Logic — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/bolzano-logic/"
+   ],
+   [
+    "Conditionals — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/conditionals/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What it means for a conclusion to follow",
+    "words": 624
+   },
+   {
+    "section": 2,
+    "heading": "Forms, interpretations and valuations",
+    "words": 527
+   },
+   {
+    "section": 3,
+    "heading": "Semantic consequence and the truth-table test",
+    "words": 646
+   },
+   {
+    "section": 4,
+    "heading": "Countermodels: refuting an argument",
+    "words": 650
+   },
+   {
+    "section": 5,
+    "heading": "What truth-functional language can and cannot say",
+    "words": 741
+   },
+   {
+    "section": 6,
+    "heading": "Structural properties and the oddities of classical consequence",
+    "words": 557
+   },
+   {
+    "section": 7,
+    "heading": "Tarski, Bolzano and the problem of logical constants",
+    "words": 805
+   },
+   {
+    "section": 8,
+    "heading": "Derivations, soundness and completeness",
+    "words": 568
+   },
+   {
+    "section": 9,
+    "heading": "Putting the tools to work",
+    "words": 347
+   }
+  ],
+  "words": 5465,
+  "duplicateWords": 0,
+  "questions": 22,
+  "concepts": [
+   "Validity",
+   "Formal consequence",
+   "Translation",
+   "Semantic consequence",
+   "Truth tables",
+   "Logical truth",
+   "Deduction theorem",
+   "Countermodels",
+   "Backward search",
+   "Search and proof",
+   "Translation and faithfulness",
+   "Truth-functional expressiveness",
+   "Material conditional",
+   "Monotonicity",
+   "Explosion",
+   "Tarski's definition",
+   "Logical constants",
+   "Soundness and completeness",
+   "Decidability",
+   "Senses of soundness",
+   "Confirmation versus entailment",
+   "Formalization"
+  ],
+  "visuals": [
+   "Truth table for P → Q, Q ⊨ P",
+   "Four notions that are easy to confuse"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "2.2",
+  "part": "Formal logic",
+  "id": "adv-logic-02",
+  "title": "Natural deduction and conditional proof",
+  "objectives": [
+   "Use assumption discharge",
+   "Distinguish a proof from a truth-table check"
+  ],
+  "primaryReading": {
+   "citation": "Gerhard Gentzen, “Untersuchungen über das logische Schließen I,” Mathematische Zeitschrift 39 (1935), 176–210. Read the opening discussion of natural deduction and the NJ/NK rules.",
+   "url": "https://geodesic.mathdoc.fr/item/MZ_1935__39_168546/"
+  },
+  "references": [
+   [
+    "Magnus, Button, Trueman and Zach, forall x: Calgary, Parts IV–VII and IX",
+    "https://forallx.openlogicproject.org/html/"
+   ],
+   [
+    "Classical Logic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/logic-classical/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Proofs as records of dependence",
+    "words": 168
+   },
+   {
+    "section": 2,
+    "heading": "Conditional introduction and elimination",
+    "words": 183
+   },
+   {
+    "section": 3,
+    "heading": "Indirect reasoning and negation",
+    "words": 162
+   },
+   {
+    "section": 4,
+    "heading": "Choosing a strategy without guessing",
+    "words": 150
+   },
+   {
+    "section": 5,
+    "heading": "Nested assumptions and proof audit",
+    "words": 149
+   },
+   {
+    "section": 6,
+    "heading": "Interim synthesis",
+    "words": 53
+   },
+   {
+    "section": 7,
+    "heading": "Proof by cases and inclusive disjunction",
+    "words": 340
+   },
+   {
+    "section": 8,
+    "heading": "Interleaving strategies in a longer proof",
+    "words": 364
+   },
+   {
+    "section": 9,
+    "heading": "Proofs of equivalence and local substitution",
+    "words": 324
+   },
+   {
+    "section": 10,
+    "heading": "Classical reductio, negation and constructive warrant",
+    "words": 328
+   },
+   {
+    "section": 11,
+    "heading": "Historical design and rule justification",
+    "words": 318
+   },
+   {
+    "section": 12,
+    "heading": "Transfer: necessity, explanation and warranted assertion",
+    "words": 445
+   }
+  ],
+  "words": 2984,
+  "duplicateWords": 0,
+  "questions": 19,
+  "concepts": [
+   "Indirect reasoning and negation",
+   "Choosing a strategy without guessing",
+   "Availability of a line",
+   "Negation introduction",
+   "Proof and countermodel",
+   "Nested subproofs",
+   "Extending a proof chain",
+   "Conditional and conjunction introduction",
+   "Discharging an assumption",
+   "Dependency in a nested proof",
+   "Affirming the consequent",
+   "Derivation and semantic consequence",
+   "Positive witness and classical reductio",
+   "Proof auditing",
+   "Disjunction elimination",
+   "Branch proof search",
+   "Biconditional introduction",
+   "Local normalization",
+   "Classical and intuitionistic reasoning"
+  ],
+  "visuals": [
+   "A Fitch-style proof of P → R from P → Q and Q → R",
+   "Eliminating V ∨ E by parallel cases"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "review depth against learning goals",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "2.3",
+  "part": "Formal logic",
+  "id": "adv-logic-03",
+  "title": "Quantifier scope and first-order models",
+  "objectives": [
+   "Distinguish ∀∃ from ∃∀",
+   "Build a finite countermodel"
+  ],
+  "primaryReading": null,
+  "references": [
+   [
+    "Magnus, Button, Trueman and Zach, forall x: Calgary, Parts IV–VII and IX",
+    "https://forallx.openlogicproject.org/html/"
+   ],
+   [
+    "Classical Logic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/logic-classical/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Why first-order syntax matters",
+    "words": 146
+   },
+   {
+    "section": 2,
+    "heading": "Scope and witnesses",
+    "words": 174
+   },
+   {
+    "section": 3,
+    "heading": "Quantifier negation and identity",
+    "words": 132
+   },
+   {
+    "section": 4,
+    "heading": "Generalization and freshness",
+    "words": 157
+   },
+   {
+    "section": 5,
+    "heading": "Summary",
+    "words": 124
+   }
+  ],
+  "words": 733,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Quantifier negation and identity",
+   "Generalization and freshness",
+   "Existential elimination",
+   "Existence and uniqueness",
+   "Restricted quantifiers"
+  ],
+  "visuals": [
+   "Proof of ∃x Hx from ∃x Fx and ∀x(Fx → Hx)"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "add guided reading",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "2.4",
+  "part": "Formal logic",
+  "id": "adv-logic-04",
+  "title": "Modal logic: necessity, possibility and accessibility",
+  "objectives": [
+   "Evaluate modal formulas in a Kripke model",
+   "Distinguish reflexive from arbitrary accessibility"
+  ],
+  "primaryReading": {
+   "citation": "Saul A. Kripke, “Semantical Considerations on Modal Logic,” Acta Philosophica Fennica 16 (1963), 83–94. Read the setup of model structures and truth at a point."
+  },
+  "references": [
+   [
+    "Magnus, Button, Trueman and Zach, forall x: Calgary, Parts IV–VII and IX",
+    "https://forallx.openlogicproject.org/html/"
+   ],
+   [
+    "Modal Logic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/logic-modal/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Evaluation shifts across worlds",
+    "words": 148
+   },
+   {
+    "section": 2,
+    "heading": "Reflexivity and vacuity",
+    "words": 152
+   },
+   {
+    "section": 3,
+    "heading": "Nested operators and transitivity",
+    "words": 143
+   },
+   {
+    "section": 4,
+    "heading": "Summary",
+    "words": 121
+   }
+  ],
+  "words": 564,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Nested operators and transitivity",
+   "Summary",
+   "Successorless worlds",
+   "Nesting and transitivity",
+   "Joint possibility"
+  ],
+  "visuals": [
+   "A three-world chain refuting axiom 4"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "2.5",
+  "part": "Formal logic",
+  "id": "adv-logic-05",
+  "title": "Nonclassical consequence and reasoning with inconsistency",
+  "objectives": [
+   "Construct a countermodel to explosion in LP",
+   "Distinguish paraconsistency from dialetheism"
+  ],
+  "primaryReading": {
+   "citation": "Graham Priest, “The Logic of Paradox,” Journal of Philosophical Logic 8 (1979), 219–241. Compare the definition of the three-valued matrix with classical validity.",
+   "url": "https://doi.org/10.1007/BF00258428"
+  },
+  "references": [
+   [
+    "Paraconsistent Logic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/logic-paraconsistent/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Why inconsistency poses a problem",
+    "words": 98
+   },
+   {
+    "section": 2,
+    "heading": "A concrete LP countermodel",
+    "words": 156
+   },
+   {
+    "section": 3,
+    "heading": "Logic and metaphysical commitment",
+    "words": 134
+   },
+   {
+    "section": 4,
+    "heading": "Synthesis",
+    "words": 129
+   }
+  ],
+  "words": 517,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "LP countervaluation",
+   "Disjunctive syllogism",
+   "Paraconsistency and dialetheism"
+  ],
+  "visuals": [
+   "Countervaluation to explosion in LP"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "2.6",
+  "part": "Formal logic",
+  "id": "adv-logic-06",
+  "title": "Probability, Bayesian confirmation and dependent evidence",
+  "objectives": [
+   "Derive posterior odds from prior odds and likelihoods",
+   "Identify base-rate errors and dependency among evidence sources"
+  ],
+  "primaryReading": {
+   "citation": "Thomas Bayes and Richard Price, “An Essay towards Solving a Problem in the Doctrine of Chances” (1763), sections on the inverse problem.",
+   "url": "https://doi.org/10.1098/rstl.1763.0053"
+  },
+  "references": [
+   [
+    "Bayesian Epistemology — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/epistemology-bayesian/"
+   ],
+   [
+    "Probability Interpretations — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/probability-interpret/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Conditional probability and the direction of inference",
+    "words": 201
+   },
+   {
+    "section": 2,
+    "heading": "Odds, confirmation and expected evidence",
+    "words": 175
+   },
+   {
+    "section": 3,
+    "heading": "Dependency and conditional independence",
+    "words": 149
+   },
+   {
+    "section": 4,
+    "heading": "Limits of probabilistic epistemology",
+    "words": 218
+   }
+  ],
+  "words": 743,
+  "duplicateWords": 0,
+  "questions": 4,
+  "concepts": [
+   "Base rate and inverse probability",
+   "Evidence with contrary prior odds",
+   "Sequential updating under copying",
+   "Separate model assumptions from mathematical validity"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 2,
+  "book": "Philosophical Method and Formal Logic",
+  "number": "2.7",
+  "part": "Formal logic",
+  "id": "adv-logic-07",
+  "title": "Semantic tableaux and the model behind an open branch",
+  "objectives": [
+   "Use tableau expansion rules to test consequence",
+   "Explain what termination, soundness and completeness guarantee"
+  ],
+  "primaryReading": {
+   "citation": "Raymond Smullyan, First-Order Logic (1968), sections on analytical tableaux."
+  },
+  "references": [
+   [
+    "Classical Logic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/logic-classical/"
+   ],
+   [
+    "The Open Logic Project",
+    "https://openlogicproject.org/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "A systematic search for a countermodel",
+    "words": 167
+   },
+   {
+    "section": 2,
+    "heading": "A closure proof and two directional guarantees",
+    "words": 185
+   },
+   {
+    "section": 3,
+    "heading": "Quantified branches and fairness",
+    "words": 210
+   },
+   {
+    "section": 4,
+    "heading": "Choosing proofs and recognizing limits",
+    "words": 168
+   }
+  ],
+  "words": 730,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "Open versus saturated",
+   "Fresh witnesses and repeated universals",
+   "Failure to find versus negative result"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "1.1",
+  "part": "Ancient philosophy",
+  "id": "adv-ancient-01",
+  "title": "Plato: justice, psychic order and the city",
+  "objectives": [
+   "Reconstruct the city–soul analogy",
+   "Evaluate the argument that justice benefits its possessor"
+  ],
+  "primaryReading": {
+   "citation": "Plato, Republic II, 357a–367e and IV, 435b–444a. Benjamin Jowett translation available by book.",
+   "url": "https://www.gutenberg.org/ebooks/1497"
+  },
+  "references": [
+   [
+    "Plato's Ethics and Politics in The Republic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/plato-ethics-politics/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The demand to praise justice itself",
+    "words": 147
+   },
+   {
+    "section": 2,
+    "heading": "Three sources of psychic conflict",
+    "words": 164
+   },
+   {
+    "section": 3,
+    "heading": "Why psychic order would matter",
+    "words": 158
+   },
+   {
+    "section": 4,
+    "heading": "Synthesis and comparative transfer",
+    "words": 62
+   }
+  ],
+  "words": 531,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Why psychic order would matter",
+   "Synthesis and comparative transfer",
+   "Qualifications on opposition",
+   "Psychic order and other-directed conduct",
+   "Intrinsic and reputational goods"
+  ],
+  "visuals": [
+   "The opposition argument"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "1.2",
+  "part": "Ancient philosophy",
+  "id": "adv-ancient-02",
+  "title": "Aristotle, Stoicism and Epicurean value",
+  "objectives": [
+   "Compare three accounts of a good life without collapsing their standards",
+   "Distinguish virtue as sufficient from virtue as necessary"
+  ],
+  "primaryReading": {
+   "citation": "Aristotle, Nicomachean Ethics I.7–10; Epictetus, Encheiridion §1; Epicurus, Letter to Menoeceus §§122–135 (Diogenes Laertius X)."
+  },
+  "references": [
+   [
+    "Ancient Ethical Theory — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/ethics-ancient/"
+   ],
+   [
+    "Stoicism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/stoicism/"
+   ],
+   [
+    "Epicurus — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/epicurus/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What makes a life go well?",
+    "words": 159
+   },
+   {
+    "section": 2,
+    "heading": "Virtue, indifferents and control",
+    "words": 174
+   },
+   {
+    "section": 3,
+    "heading": "Epicurean desire and prudence",
+    "words": 166
+   }
+  ],
+  "words": 499,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Technical indifference versus neglect",
+   "Comparing grounds of a verdict"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "2.1",
+  "part": "Early modern philosophy",
+  "id": "adv-earlymodern-01",
+  "title": "Descartes: methodic doubt, the cogito and certainty",
+  "objectives": [
+   "Separate stages of methodic doubt",
+   "Distinguish first-person certainty from a theory of substance"
+  ],
+  "primaryReading": {
+   "citation": "René Descartes, Meditations on First Philosophy (1641), Meditations I–II, AT VII 17–34.",
+   "url": "https://www.earlymoderntexts.com/assets/pdfs/descartes1641.pdf"
+  },
+  "references": [
+   [
+    "Descartes’ Epistemology — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/descartes-epistemology/"
+   ],
+   [
+    "Descartes — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/descartes/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The goal and the first challenge",
+    "words": 146
+   },
+   {
+    "section": 2,
+    "heading": "Dreaming, simple elements and deception",
+    "words": 160
+   },
+   {
+    "section": 3,
+    "heading": "The cogito and its limits",
+    "words": 192
+   },
+   {
+    "section": 4,
+    "heading": "Wax, judgment and philosophical contrast",
+    "words": 175
+   }
+  ],
+  "words": 673,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Dreaming, simple elements and deception",
+   "The cogito and its limits",
+   "Scope of a skeptical hypothesis",
+   "Cogito versus metaphysical theory",
+   "Scope of the wax example"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "3.1",
+  "part": "Kant and German idealism",
+  "id": "adv-kant-01",
+  "title": "Transcendental idealism and empirical realism",
+  "objectives": [
+   "Reconstruct the argument about space’s source",
+   "Evaluate the relationship between empirical realism and transcendental idealism"
+  ],
+  "primaryReading": {
+   "citation": "Immanuel Kant, Critique of Pure Reason, Transcendental Aesthetic, §§2–4, A22–A30/B37–B45."
+  },
+  "references": [
+   [
+    "Kant’s Transcendental Idealism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+   ],
+   [
+    "Immanuel Kant — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/kant/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Why a question about space becomes a question about experience",
+    "words": 146
+   },
+   {
+    "section": 2,
+    "heading": "Two steps in the Aesthetic",
+    "words": 161
+   },
+   {
+    "section": 3,
+    "heading": "Appearances and the two-level distinction",
+    "words": 175
+   },
+   {
+    "section": 4,
+    "heading": "Objections to a transcendental inference",
+    "words": 180
+   }
+  ],
+  "words": 662,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Objections to a transcendental inference",
+   "Appearances and the two-level distinction",
+   "Metaphysical and transcendental exposition",
+   "Empirical reality and transcendental status",
+   "Burden of a transcendental explanation"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "3.2",
+  "part": "Kant and German idealism",
+  "id": "adv-kant-02",
+  "title": "Hegel on consciousness and immanent critique",
+  "objectives": [
+   "Reconstruct the method of the Introduction to the Phenomenology",
+   "Distinguish internal criticism from appeal to an external standard"
+  ],
+  "primaryReading": {
+   "citation": "G. W. F. Hegel, Phenomenology of Spirit (1807), Introduction, commonly numbered §§73–89, and “Sense-Certainty,” §§90–110. Use an edition with paragraph numbers."
+  },
+  "references": [
+   [
+    "Georg Wilhelm Friedrich Hegel — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/hegel/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Why the standpoint of criticism matters",
+    "words": 140
+   },
+   {
+    "section": 2,
+    "heading": "Experience and determinate negation",
+    "words": 145
+   },
+   {
+    "section": 3,
+    "heading": "Sense-certainty as an application",
+    "words": 150
+   },
+   {
+    "section": 4,
+    "heading": "Synthesis",
+    "words": 49
+   }
+  ],
+  "words": 484,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Internal standard",
+   "Interpretation and counterargument"
+  ],
+  "visuals": [
+   "Structure of an immanent test"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "4.1",
+  "part": "Phenomenology",
+  "id": "adv-phenomenology-01",
+  "title": "Husserl: intentionality, epoché and constitution",
+  "objectives": [
+   "Distinguish intentionality, epoché and reduction",
+   "Analyze profiles and horizons without inferring idealism from method alone"
+  ],
+  "primaryReading": {
+   "citation": "Edmund Husserl, Ideas I (1913), §§27, 30–32 and §§41–44, in a scholarly translation."
+  },
+  "references": [
+   [
+    "Phenomenology — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/phenomenology/"
+   ],
+   [
+    "Edmund Husserl — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/husserl/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Objects as given",
+    "words": 149
+   },
+   {
+    "section": 2,
+    "heading": "The suspension and the shift in inquiry",
+    "words": 167
+   },
+   {
+    "section": 3,
+    "heading": "Horizons, fulfillment and correction",
+    "words": 170
+   },
+   {
+    "section": 4,
+    "heading": "Constitution and rival explanations",
+    "words": 154
+   }
+  ],
+  "words": 640,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "The suspension and the shift in inquiry",
+   "Objects as given",
+   "Bracketing versus negation",
+   "Profile and horizon",
+   "Constitution as explanatory level"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "5.1",
+  "part": "Comparative philosophy",
+  "id": "adv-comparative-01",
+  "title": "No-self, personal identity and moral responsibility",
+  "objectives": [
+   "Reconstruct a Buddhist argument against identifying the aggregates as self",
+   "Compare continuity views without flattening their purposes"
+  ],
+  "primaryReading": {
+   "citation": "Anattalakkhaṇa Sutta, SN 22.59, translation by Bhikkhu Sujato.",
+   "url": "https://suttacentral.net/sn22.59/en/sujato"
+  },
+  "references": [
+   [
+    "Buddha — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/buddha/"
+   ],
+   [
+    "Personal Identity — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/identity-personal/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The target of the analysis",
+    "words": 173
+   },
+   {
+    "section": 2,
+    "heading": "Two argumentative strands in the discourse",
+    "words": 183
+   },
+   {
+    "section": 3,
+    "heading": "Continuity without an invariant owner",
+    "words": 176
+   },
+   {
+    "section": 4,
+    "heading": "Comparative care and accountability",
+    "words": 167
+   }
+  ],
+  "words": 699,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Continuity without an invariant owner",
+   "Comparative care and accountability",
+   "Target of the control argument",
+   "Identity versus continuity",
+   "Descriptive and normative bridges"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "6.1",
+  "part": "Chinese philosophy",
+  "id": "adv-chinese-01",
+  "title": "Mohist inclusive care and Confucian criticism",
+  "objectives": [
+   "Reconstruct the social argument for inclusive care",
+   "Evaluate objections about differentiated relationships"
+  ],
+  "primaryReading": {
+   "citation": "Mozi, chapters 14–16 on inclusive care, especially chapter 16. Compare Mencius 3B9 on the rival teachings of Yang Zhu and Mo Di."
+  },
+  "references": [
+   [
+    "Mohism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/mohism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "An argument about the reach of concern",
+    "words": 129
+   },
+   {
+    "section": 2,
+    "heading": "Equal concern and differentiated action",
+    "words": 82
+   },
+   {
+    "section": 3,
+    "heading": "Mencian criticism and its stakes",
+    "words": 290
+   }
+  ],
+  "words": 501,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Concern and role responsibility",
+   "Diagnosis and implementation"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "7.1",
+  "part": "Medieval philosophy",
+  "id": "adv-medieval-01",
+  "title": "Medieval arguments about existence and dependence",
+  "objectives": [
+   "Reconstruct the distinction between essence and existential status",
+   "Compare Ibn Sīnā, Aquinas and medieval methods of arguing about a first principle"
+  ],
+  "primaryReading": {
+   "citation": "Ibn Sīnā, The Metaphysics of The Healing, I.5–7 and VIII.1–3; Thomas Aquinas, On Being and Essence, ch. 4; Maimonides, Guide of the Perplexed II.1."
+  },
+  "references": [
+   [
+    "Ibn Sina’s Metaphysics — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/ibn-sina-metaphysics/"
+   ],
+   [
+    "Medieval Philosophy — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/medieval-philosophy/"
+   ],
+   [
+    "Maimonides — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/maimonides/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Intelligibility and existence",
+    "words": 186
+   },
+   {
+    "section": 2,
+    "heading": "Aquinas and the bridge from thought to reality",
+    "words": 160
+   },
+   {
+    "section": 3,
+    "heading": "Comparative method and a common test",
+    "words": 153
+   }
+  ],
+  "words": 499,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Conceivability and real distinction",
+   "Temporal versus explanatory priority"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "8.1",
+  "part": "Indian philosophical traditions",
+  "id": "adv-indian-01",
+  "title": "Nyāya inference and the regulation of testimony",
+  "objectives": [
+   "Reconstruct an inference through its reason and pervasion",
+   "Evaluate defeaters and compare epistemic roles across traditions"
+  ],
+  "primaryReading": {
+   "citation": "Nyāya-sūtra 1.1.3–7 and 1.1.32–39, on knowledge sources and members of a demonstration."
+  },
+  "references": [
+   [
+    "Epistemology in Classical Indian Philosophy — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/epistemology-india/"
+   ],
+   [
+    "Logic in Classical Indian Philosophy — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/logic-india/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Sources of knowledge and public demonstration",
+    "words": 194
+   },
+   {
+    "section": 2,
+    "heading": "Directional conditions and defeat",
+    "words": 167
+   },
+   {
+    "section": 3,
+    "heading": "Testimony and contemporary comparison",
+    "words": 160
+   }
+  ],
+  "words": 521,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Application versus pervasion",
+   "Different routes to a conclusion"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 3,
+  "book": "History and Traditions of Philosophy",
+  "number": "9.1",
+  "part": "African philosophy",
+  "id": "adv-african-01",
+  "title": "Personhood, community and moral standing",
+  "objectives": [
+   "Distinguish descriptive personhood from achieved moral standing",
+   "Compare communitarian arguments and their implications for rights"
+  ],
+  "primaryReading": {
+   "citation": "Ifeanyi Menkiti, “Person and Community in African Traditional Thought” (1984); Kwame Gyekye, Tradition and Modernity (1997), ch. 2 on person and community."
+  },
+  "references": [
+   [
+    "African Ethics — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/african-ethics/"
+   ],
+   [
+    "Communitarianism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/communitarianism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Several meanings of ‘person’",
+    "words": 156
+   },
+   {
+    "section": 2,
+    "heading": "Formation, recognition and rights",
+    "words": 171
+   },
+   {
+    "section": 3,
+    "heading": "A comparative test for institutional justice",
+    "words": 127
+   }
+  ],
+  "words": 454,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Formation and standing",
+   "Rights and socially recognized achievement"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 4,
+  "book": "Knowledge, Reality and Mind",
+  "number": "1.1",
+  "part": "Epistemology",
+  "id": "adv-epistemology-01",
+  "title": "Knowledge, epistemic luck and safety",
+  "objectives": [
+   "Explain why justified true belief may be insufficient",
+   "Compare safety and sensitivity"
+  ],
+  "primaryReading": {
+   "citation": "Edmund L. Gettier, “Is Justified True Belief Knowledge?” Analysis 23 (1963), 121–123, Case II.",
+   "url": "https://doi.org/10.1093/analys/23.6.121"
+  },
+  "references": [
+   [
+    "The Analysis of Knowledge — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/knowledge-analysis/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "When evidence reaches the wrong truth",
+    "words": 182
+   },
+   {
+    "section": 2,
+    "heading": "Gettier's second case",
+    "words": 175
+   },
+   {
+    "section": 3,
+    "heading": "Safety and sensitivity",
+    "words": 223
+   },
+   {
+    "section": 4,
+    "heading": "Alternative repairs",
+    "words": 168
+   },
+   {
+    "section": 5,
+    "heading": "From individual evidence to institutional warrant",
+    "words": 140
+   }
+  ],
+  "words": 888,
+  "duplicateWords": 0,
+  "questions": 6,
+  "concepts": [
+   "Safety and sensitivity",
+   "Alternative repairs",
+   "Justification transmission",
+   "Environmental luck",
+   "Scope of a repair",
+   "Evidence and truth connection"
+  ],
+  "visuals": [
+   "Two routes into Smith's true disjunction"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 4,
+  "book": "Knowledge, Reality and Mind",
+  "number": "2.1",
+  "part": "Social epistemology",
+  "id": "adv-socialep-01",
+  "title": "Testimony, expertise and epistemic injustice",
+  "objectives": [
+   "Distinguish positive reasons from defeaters for testimony",
+   "Diagnose testimonial and hermeneutical injustice"
+  ],
+  "primaryReading": {
+   "citation": "Miranda Fricker, Epistemic Injustice (2007), ch. 1 on testimonial injustice and ch. 7 on hermeneutical injustice."
+  },
+  "references": [
+   [
+    "Epistemological Problems of Testimony — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/testimony-episprob/"
+   ],
+   [
+    "Social Epistemology — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/epistemology-social/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What another person’s word can give us",
+    "words": 174
+   },
+   {
+    "section": 2,
+    "heading": "Reasoning about multiple sources",
+    "words": 145
+   },
+   {
+    "section": 3,
+    "heading": "Credibility and interpretive resources",
+    "words": 171
+   },
+   {
+    "section": 4,
+    "heading": "Institutional design and professional judgment",
+    "words": 161
+   }
+  ],
+  "words": 651,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Reasoning about multiple sources",
+   "Credibility and interpretive resources",
+   "Undercutting versus rebutting",
+   "Two mechanisms of epistemic injustice",
+   "Role differentiation in testimony"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 4,
+  "book": "Knowledge, Reality and Mind",
+  "number": "3.1",
+  "part": "Metaphysics",
+  "id": "adv-metaphysics-01",
+  "title": "Grounding, dependence and explanation",
+  "objectives": [
+   "Distinguish grounding from causation",
+   "Assess grounding claims and their direction"
+  ],
+  "primaryReading": {
+   "citation": "Jonathan Schaffer, “On What Grounds What,” in Metametaphysics, ed. David Chalmers, David Manley and Ryan Wasserman (Oxford University Press, 2009), 347–383. Read the opening contrast between existence and grounding."
+  },
+  "references": [
+   [
+    "Metaphysical Grounding — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/grounding/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The dependence question",
+    "words": 82
+   },
+   {
+    "section": 2,
+    "heading": "Grounding and supervenience",
+    "words": 163
+   },
+   {
+    "section": 3,
+    "heading": "Partial and full grounds",
+    "words": 167
+   },
+   {
+    "section": 4,
+    "heading": "Synthesis",
+    "words": 55
+   }
+  ],
+  "words": 467,
+  "duplicateWords": 0,
+  "questions": 4,
+  "concepts": [
+   "Partial and full grounds",
+   "Synthesis",
+   "Covariance and explanation",
+   "Partial ground"
+  ],
+  "visuals": [
+   "Three questions about the same vacancy"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 4,
+  "book": "Knowledge, Reality and Mind",
+  "number": "3.2",
+  "part": "Metaphysics",
+  "id": "adv-metaphysics-02",
+  "title": "Persistence, time and causal dependence",
+  "objectives": [
+   "Differentiate persistence, temporal existence and causal dependence",
+   "Identify problems for a simple counterfactual test"
+  ],
+  "primaryReading": {
+   "citation": "David Lewis, “Causation” (1973), Journal of Philosophy 70, 556–567, on counterfactual dependence and chains."
+  },
+  "references": [
+   [
+    "Time — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/time/"
+   ],
+   [
+    "Temporal Parts — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/temporal-parts/"
+   ],
+   [
+    "Counterfactual Theories of Causation — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/causation-counterfactual/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Change and the temporary-intrinsics problem",
+    "words": 198
+   },
+   {
+    "section": 2,
+    "heading": "Existence, temporal passage and the moving present",
+    "words": 165
+   },
+   {
+    "section": 3,
+    "heading": "Difference making and preemption",
+    "words": 188
+   },
+   {
+    "section": 4,
+    "heading": "Relation to explanation and responsibility",
+    "words": 139
+   }
+  ],
+  "words": 690,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "Persistence and temporal ontology",
+   "Backup and causal contribution",
+   "Causation versus responsibility"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 4,
+  "book": "Knowledge, Reality and Mind",
+  "number": "4.1",
+  "part": "Philosophy of mind",
+  "id": "adv-mind-01",
+  "title": "Physicalism and the knowledge argument",
+  "objectives": [
+   "Reconstruct the knowledge argument",
+   "Distinguish ability, acquaintance and phenomenal-concept replies"
+  ],
+  "primaryReading": {
+   "citation": "Frank Jackson, “Epiphenomenal Qualia” (1982), Mary example.",
+   "url": "https://doi.org/10.2307/2960077"
+  },
+  "references": [
+   [
+    "The Knowledge Argument — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/qualia-knowledge/"
+   ],
+   [
+    "Physicalism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/physicalism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "A test of explanatory completeness",
+    "words": 222
+   },
+   {
+    "section": 2,
+    "heading": "Abilities and acquaintance",
+    "words": 191
+   },
+   {
+    "section": 3,
+    "heading": "A new concept of an old property",
+    "words": 163
+   },
+   {
+    "section": 4,
+    "heading": "Why the dispute travels to machine consciousness",
+    "words": 156
+   }
+  ],
+  "words": 732,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "A test of explanatory completeness",
+   "A new concept of an old property",
+   "How abilities answer the argument",
+   "Modes of presentation and ontology",
+   "Transfer to computational claims"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 4,
+  "book": "Knowledge, Reality and Mind",
+  "number": "5.1",
+  "part": "Philosophy of language",
+  "id": "adv-language-01",
+  "title": "Meaning, implicature and contextual constraint",
+  "objectives": [
+   "Distinguish semantic content from pragmatic inference",
+   "Test whether context narrows interpretations"
+  ],
+  "primaryReading": {
+   "citation": "H. P. Grice, “Logic and Conversation,” in Syntax and Semantics 3: Speech Acts (1975), 41–58. Read the initial examples and the discussion of quantity and conversational implicature.",
+   "url": "https://doi.org/10.1163/9789004368811_003"
+  },
+  "references": [
+   [
+    "Implicature — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/implicature/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Where does the extra information come from?",
+    "words": 143
+   },
+   {
+    "section": 2,
+    "heading": "A Gricean reconstruction",
+    "words": 156
+   },
+   {
+    "section": 3,
+    "heading": "Alternatives, embedding and prediction",
+    "words": 174
+   },
+   {
+    "section": 4,
+    "heading": "Context makes alternatives visible",
+    "words": 144
+   },
+   {
+    "section": 5,
+    "heading": "Synthesis",
+    "words": 54
+   }
+  ],
+  "words": 671,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Alternatives, embedding and prediction",
+   "Context makes alternatives visible",
+   "Epistemic access",
+   "Scope of strengthening",
+   "Interpretive hypothesis space"
+  ],
+  "visuals": [
+   "Literal content and quantity inferences"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 4,
+  "book": "Knowledge, Reality and Mind",
+  "number": "5.2",
+  "part": "Philosophy of language",
+  "id": "adv-language-02",
+  "title": "Reference, descriptions and semantic externalism",
+  "objectives": [
+   "Analyze wide and narrow scope readings of a definite description",
+   "Distinguish sense, reference and rigid designation"
+  ],
+  "primaryReading": {
+   "citation": "Bertrand Russell, “On Denoting” (1905), the treatment of the present king of France, and Saul Kripke, Naming and Necessity, lectures I–II.",
+   "url": "https://doi.org/10.1093/mind/XIV.4.479"
+  },
+  "references": [
+   [
+    "Reference — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/reference/"
+   ],
+   [
+    "Descriptions — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/descriptions/"
+   ],
+   [
+    "Rigid Designators — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/rigid-designators/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Sense and reference solve different problems",
+    "words": 150
+   },
+   {
+    "section": 2,
+    "heading": "Russell: existence, uniqueness and predication",
+    "words": 169
+   },
+   {
+    "section": 3,
+    "heading": "Rigidity and the error test",
+    "words": 155
+   },
+   {
+    "section": 4,
+    "heading": "Beyond naming: linguistic division of labor",
+    "words": 157
+   }
+  ],
+  "words": 631,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "Negation scope and failed descriptions",
+   "Reference fixing versus modal role",
+   "Externalism and access"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "1.1",
+  "part": "Metaethics",
+  "id": "adv-metaethics-01",
+  "title": "Moral realism, error theory and expressivism",
+  "objectives": [
+   "Separate moral semantics, metaphysics and epistemology",
+   "Compare naturalism, error theory and expressivism under matched tests"
+  ],
+  "primaryReading": {
+   "citation": "G. E. Moore, Principia Ethica (1903; linked 1922 reprint), §§10–14; J. L. Mackie, Ethics: Inventing Right and Wrong (Penguin, 1977), ch. 1, §§8–9; David Hume, Treatise 3.1.1, especially paragraph 27. Mackie requires a lawful library or purchased edition.",
+   "url": "https://www.gutenberg.org/ebooks/53430"
+  },
+  "references": [
+   [
+    "Moore, Principia Ethica, §§10–14 — primary text",
+    "https://www.gutenberg.org/ebooks/53430"
+   ],
+   [
+    "Hume, Treatise, Book III, Part I, §1 — primary text",
+    "https://davidhume.org/texts/t/3/full"
+   ],
+   [
+    "Moral Realism — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/moral-realism/"
+   ],
+   [
+    "Moral Anti-Realism — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/moral-anti-realism/"
+   ],
+   [
+    "Moral Naturalism — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/naturalism-moral/"
+   ],
+   [
+    "Moral Cognitivism vs. Non-Cognitivism — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/moral-cognitivism/"
+   ],
+   [
+    "Moral Motivation — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/moral-motivation/"
+   ],
+   [
+    "Constructivism in Metaethics — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/constructivism-metaethics/"
+   ],
+   [
+    "Supervenience in Ethics — Stanford Encyclopedia of Philosophy (secondary)",
+    "https://plato.stanford.edu/entries/supervenience-ethics/"
+   ],
+   [
+    "Mackie, Ethics: Inventing Right and Wrong — publisher listing (later edition; primary work)",
+    "https://www.penguin.co.uk/books/13498/ethics-by-mackie-jl/9780140135589"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What kind of claim is a moral claim?",
+    "words": 312
+   },
+   {
+    "section": 2,
+    "heading": "Cognitivism, subjectivism and error theory",
+    "words": 382
+   },
+   {
+    "section": 3,
+    "heading": "Objectivity, explanation and the argument from queerness",
+    "words": 406
+   },
+   {
+    "section": 4,
+    "heading": "Naturalism and the open question",
+    "words": 382
+   },
+   {
+    "section": 5,
+    "heading": "Expressivism, disagreement and embedded moral language",
+    "words": 449
+   },
+   {
+    "section": 6,
+    "heading": "Motivation, amoralists and practical authority",
+    "words": 302
+   },
+   {
+    "section": 7,
+    "heading": "Disagreement, genealogy and moral knowledge",
+    "words": 352
+   },
+   {
+    "section": 8,
+    "heading": "Constructivism and the sources of standards",
+    "words": 313
+   },
+   {
+    "section": 9,
+    "heading": "Supervenience: a constraint without a complete explanation",
+    "words": 503
+   }
+  ],
+  "words": 3401,
+  "duplicateWords": 0,
+  "questions": 20,
+  "concepts": [
+   "Semantics and epistemology",
+   "Metaethics and normative ethics",
+   "Error-theoretic premises",
+   "Expressing and reporting attitudes",
+   "Scope of error theory",
+   "Authority and motivation",
+   "Open-question argument",
+   "Is–ought and open questions",
+   "Frege–Geach problem",
+   "Logical consistency of commitments",
+   "Minimal truth and realism",
+   "Motivational internalism",
+   "Qualified internalism",
+   "Explanatory arguments",
+   "Debunking and warrant",
+   "Constructivist authority",
+   "Forms of dependence",
+   "Methodological scope",
+   "Moral supervenience",
+   "Covariation and explanation"
+  ],
+  "visuals": [
+   "Competing explanations of moral thought"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "review depth against learning goals",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "2.1",
+  "part": "Normative ethics",
+  "id": "adv-normative-01",
+  "title": "Contractualism, aggregation and individual complaints",
+  "objectives": [
+   "Distinguish contractualist rejection from aggregation",
+   "Compare competing rescue rules under controlled cases"
+  ],
+  "primaryReading": {
+   "citation": "T. M. Scanlon, What We Owe to Each Other (1998), ch. 5 on contractualism; John M. Taurek, “Should the Numbers Count?” (1977), opening rescue cases."
+  },
+  "references": [
+   [
+    "Contractualism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/contractualism/"
+   ],
+   [
+    "Consequentialism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/consequentialism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Reasonable rejection as a comparative test",
+    "words": 169
+   },
+   {
+    "section": 2,
+    "heading": "Two rescue problems",
+    "words": 207
+   },
+   {
+    "section": 3,
+    "heading": "Objections: thresholds and claims in expectation",
+    "words": 185
+   },
+   {
+    "section": 4,
+    "heading": "Contract, impartiality and institutional application",
+    "words": 164
+   }
+  ],
+  "words": 725,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Reasonable rejection as a comparative test",
+   "Two rescue problems",
+   "Comparable and heterogeneous complaints",
+   "Threshold objection",
+   "Individual justifiability versus bargaining"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "2.2",
+  "part": "Normative ethics",
+  "id": "adv-normative-02",
+  "title": "Consequences, duties and virtue in practical judgment",
+  "objectives": [
+   "Separate action criteria from decision procedures",
+   "Compare structured criticisms across three families of moral theory"
+  ],
+  "primaryReading": {
+   "citation": "Aristotle, Nicomachean Ethics I.7 and II.1–6; Immanuel Kant, Groundwork of the Metaphysics of Morals, Ak. 4:421–429; John Stuart Mill, Utilitarianism, ch. 2.",
+   "url": "https://www.gutenberg.org/ebooks/11224"
+  },
+  "references": [
+   [
+    "Consequentialism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/consequentialism/"
+   ],
+   [
+    "Kant’s Moral Philosophy — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/kant-moral/"
+   ],
+   [
+    "Virtue Ethics — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/ethics-virtue/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Why the criteria differ",
+    "words": 189
+   },
+   {
+    "section": 2,
+    "heading": "Criteria, rules and decision procedures",
+    "words": 178
+   },
+   {
+    "section": 3,
+    "heading": "Universalizing maxims and cultivating judgment",
+    "words": 199
+   },
+   {
+    "section": 4,
+    "heading": "A controlled comparison",
+    "words": 174
+   }
+  ],
+  "words": 740,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "Decision procedure and criterion",
+   "Maxim formulation",
+   "Convergence across theories"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "3.1",
+  "part": "Philosophy of law",
+  "id": "adv-law-01",
+  "title": "Legal validity, obligation and interpretation",
+  "objectives": [
+   "Distinguish legal validity from moral authority",
+   "Compare Hart and Dworkin"
+  ],
+  "primaryReading": {
+   "citation": "H. L. A. Hart, The Concept of Law, 3rd ed. (Oxford University Press, 2012), chs. V–VI.",
+   "url": "https://doi.org/10.1093/he/9780199644704.001.0001"
+  },
+  "references": [
+   [
+    "Legal Positivism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/legal-positivism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Three questions that come apart",
+    "words": 143
+   },
+   {
+    "section": 2,
+    "heading": "Hart and the rule of recognition",
+    "words": 153
+   },
+   {
+    "section": 3,
+    "heading": "Inclusive, exclusive and interpretive accounts",
+    "words": 172
+   },
+   {
+    "section": 4,
+    "heading": "Enactment and moral obligation",
+    "words": 123
+   },
+   {
+    "section": 5,
+    "heading": "Synthesis",
+    "words": 49
+   }
+  ],
+  "words": 640,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Inclusive, exclusive and interpretive accounts",
+   "Enactment and moral obligation",
+   "Internal point of view",
+   "Contingent moral criteria",
+   "Validity versus justified authority"
+  ],
+  "visuals": [
+   "A constitutional clause requiring equal treatment"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "3.2",
+  "part": "Philosophy of law",
+  "id": "adv-law-02",
+  "title": "Precedent, analogy and competing accounts of interpretation",
+  "objectives": [
+   "Reconstruct a proposed ratio and test its scope",
+   "Distinguish fit, justification and prediction in legal reasoning"
+  ],
+  "primaryReading": {
+   "citation": "Frederick Schauer, “Precedent” (1987), Harvard Law Review 100, 571–605, on constraint and the choice of description."
+  },
+  "references": [
+   [
+    "Precedent and Analogy in Legal Reasoning — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/legal-reas-prec/"
+   ],
+   [
+    "Legal Interpretivism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/law-interpretivist/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "From an outcome to a reason",
+    "words": 148
+   },
+   {
+    "section": 2,
+    "heading": "Constrained analogy",
+    "words": 157
+   },
+   {
+    "section": 3,
+    "heading": "Positivism, interpretivism and legal realism",
+    "words": 186
+   },
+   {
+    "section": 4,
+    "heading": "Worked audit: strongest rival grounds",
+    "words": 139
+   }
+  ],
+  "words": 630,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "Relevant features and distinguishing",
+   "Fit and justification",
+   "Design of comparative legal cases"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "4.1",
+  "part": "Political philosophy",
+  "id": "adv-politics-01",
+  "title": "Rawls: the original position and justice as fairness",
+  "objectives": [
+   "Reconstruct Rawls's choice architecture",
+   "Apply lexical priority and distinguish maximin from average utility"
+  ],
+  "primaryReading": {
+   "citation": "John Rawls, A Theory of Justice, rev. ed. (1999), §§3–4, 11–17, 24–26 and 46."
+  },
+  "references": [
+   [
+    "Original Position — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/original-position/"
+   ],
+   [
+    "John Rawls — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/rawls/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The device and its informational design",
+    "words": 175
+   },
+   {
+    "section": 2,
+    "heading": "Priority and fair terms",
+    "words": 177
+   },
+   {
+    "section": 3,
+    "heading": "Worked comparison and the status of maximin",
+    "words": 203
+   },
+   {
+    "section": 4,
+    "heading": "Reciprocity and rival tests",
+    "words": 191
+   }
+  ],
+  "words": 746,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "The device and its informational design",
+   "Priority and fair terms",
+   "Lexical priority",
+   "Comparing feasible schemes",
+   "Limits of a metric"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "5.1",
+  "part": "Applied ethics and bioethics",
+  "id": "adv-bioethics-01",
+  "title": "Informed consent, comprehension and clinical authority",
+  "objectives": [
+   "Distinguish authorization from documentation",
+   "Evaluate consent under different constraints on choice"
+  ],
+  "primaryReading": {
+   "citation": "Ruth R. Faden and Tom L. Beauchamp, A History and Theory of Informed Consent (Oxford University Press, 1986). Read the discussion of the two senses of informed consent."
+  },
+  "references": [
+   [
+    "Informed Consent — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/informed-consent/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What authorization contributes",
+    "words": 66
+   },
+   {
+    "section": 2,
+    "heading": "Comprehension, capacity and voluntariness",
+    "words": 140
+   },
+   {
+    "section": 3,
+    "heading": "Two levels of evaluation",
+    "words": 137
+   },
+   {
+    "section": 4,
+    "heading": "Synthesis",
+    "words": 51
+   }
+  ],
+  "words": 394,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Capacity and disclosure",
+   "Two senses of consent"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 5,
+  "book": "Ethics, Law and Political Philosophy",
+  "number": "5.2",
+  "part": "Applied ethics and bioethics",
+  "id": "adv-bioethics-02",
+  "title": "Healthcare justice, confidentiality and disability inclusion",
+  "objectives": [
+   "Distinguish benefits, priority, equal status and fair process",
+   "Explain why confidentiality and disability fairness need separate justification"
+  ],
+  "primaryReading": {
+   "citation": "Norman Daniels, Just Health: Meeting Health Needs Fairly (2008), chs. 2–4, on opportunity and fair process."
+  },
+  "references": [
+   [
+    "Disability and Health Care Rationing — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/disability-care-rationing/"
+   ],
+   [
+    "Justice and Access to Health Care — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/justice-healthcareaccess/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Which fact should guide distribution?",
+    "words": 175
+   },
+   {
+    "section": 2,
+    "heading": "Allocation and the possibility of double disadvantage",
+    "words": 159
+   },
+   {
+    "section": 3,
+    "heading": "Confidentiality, role and reasons for narrow disclosure",
+    "words": 179
+   }
+  ],
+  "words": 513,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Equal treatment and effect of the intervention",
+   "Role-limited information use"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 6,
+  "book": "Special Topics in Philosophy",
+  "number": "1.1",
+  "part": "Philosophy of science",
+  "id": "adv-science-01",
+  "title": "Scientific realism and underdetermination",
+  "objectives": [
+   "Explain empirical adequacy versus truth",
+   "Evaluate the no-miracles argument"
+  ],
+  "primaryReading": {
+   "citation": "Larry Laudan, “A Confutation of Convergent Realism,” Philosophy of Science 48 (1981), 19–49. Compare the links claimed between approximate truth, reference and success."
+  },
+  "references": [
+   [
+    "Scientific Realism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/scientific-realism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "From prediction to ontology",
+    "words": 90
+   },
+   {
+    "section": 2,
+    "heading": "Underdetermination has scope",
+    "words": 141
+   },
+   {
+    "section": 3,
+    "heading": "Two arguments and a selective response",
+    "words": 147
+   },
+   {
+    "section": 4,
+    "heading": "Synthesis",
+    "words": 44
+   }
+  ],
+  "words": 422,
+  "duplicateWords": 0,
+  "questions": 4,
+  "concepts": [
+   "Two arguments and a selective response",
+   "Synthesis",
+   "Testing with auxiliaries",
+   "Retrospective selection"
+  ],
+  "visuals": [
+   "Underdetermination diagnosis"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 6,
+  "book": "Special Topics in Philosophy",
+  "number": "2.1",
+  "part": "Philosophy of religion",
+  "id": "adv-religion-01",
+  "title": "The logical and evidential problems of evil",
+  "objectives": [
+   "Reconstruct a logical and an evidential argument from evil",
+   "Assess the free-will defense and skeptical-theist objection"
+  ],
+  "primaryReading": {
+   "citation": "William L. Rowe, “The Problem of Evil and Some Varieties of Atheism” (1979), pp. 335–341.",
+   "url": "https://www.jstor.org/stable/20009775"
+  },
+  "references": [
+   [
+    "The Problem of Evil — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/evil/"
+   ],
+   [
+    "Skeptical Theism — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/skeptical-theism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Consistency and evidential force",
+    "words": 164
+   },
+   {
+    "section": 2,
+    "heading": "Free will and the difference made by natural evil",
+    "words": 194
+   },
+   {
+    "section": 3,
+    "heading": "Rowe and the inference from apparent gratuity",
+    "words": 220
+   },
+   {
+    "section": 4,
+    "heading": "Likelihoods, total evidence and disagreement",
+    "words": 171
+   }
+  ],
+  "words": 749,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Consistency and evidential force",
+   "Rowe and the inference from apparent gratuity",
+   "Defense and theodicy",
+   "Undercutting the evidential step",
+   "Likelihood versus total evidence"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 6,
+  "book": "Special Topics in Philosophy",
+  "number": "3.1",
+  "part": "Aesthetics and philosophy of art",
+  "id": "adv-aesthetics-01",
+  "title": "Art, aesthetic value and institutional theories",
+  "objectives": [
+   "Distinguish perceptual indiscernibility from artistic identity",
+   "Compare institutional, historical and evaluative questions"
+  ],
+  "primaryReading": {
+   "citation": "Arthur Danto, “The Artworld” (1964), pp. 571–584.",
+   "url": "https://doi.org/10.2307/2022937"
+  },
+  "references": [
+   [
+    "The Definition of Art — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/art-definition/"
+   ],
+   [
+    "The Concept of the Aesthetic — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/aesthetic-concept/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The indiscernibility problem",
+    "words": 167
+   },
+   {
+    "section": 2,
+    "heading": "Danto and Dickie",
+    "words": 180
+   },
+   {
+    "section": 3,
+    "heading": "Interpretive evidence and rivals",
+    "words": 183
+   },
+   {
+    "section": 4,
+    "heading": "Moral criticism and aesthetic success",
+    "words": 149
+   }
+  ],
+  "words": 679,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "The indiscernibility problem",
+   "Danto and Dickie",
+   "The burden set by indiscernibles",
+   "Interpretation versus classification",
+   "Moral and aesthetic bridges"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 6,
+  "book": "Special Topics in Philosophy",
+  "number": "4.1",
+  "part": "Philosophy of education",
+  "id": "adv-education-01",
+  "title": "Education, indoctrination and epistemic autonomy",
+  "objectives": [
+   "Distinguish indoctrination from defensible educational authority",
+   "Use Dewey’s account of reflection to audit assessment design"
+  ],
+  "primaryReading": {
+   "citation": "John Dewey, Democracy and Education (1916), chs. 11–12, “Experience and Thinking” and “Thinking in Education.”",
+   "url": "https://www.gutenberg.org/ebooks/852"
+  },
+  "references": [
+   [
+    "Philosophy of Education — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/education-philosophy/"
+   ],
+   [
+    "John Dewey — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/dewey/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The instructional authority problem",
+    "words": 152
+   },
+   {
+    "section": 2,
+    "heading": "Experience and reflective inquiry",
+    "words": 193
+   },
+   {
+    "section": 3,
+    "heading": "Neutrality without false balance",
+    "words": 158
+   },
+   {
+    "section": 4,
+    "heading": "Autonomy, scaffolding and epistemic access",
+    "words": 148
+   }
+  ],
+  "words": 651,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "The instructional authority problem",
+   "Neutrality without false balance",
+   "Dewey and feedback design",
+   "Grade the reasoning",
+   "Scaffolding and autonomy"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 6,
+  "book": "Special Topics in Philosophy",
+  "number": "5.1",
+  "part": "Philosophy of AI",
+  "id": "adv-ai-01",
+  "title": "Machine understanding and epistemic responsibility",
+  "objectives": [
+   "Distinguish behavioral evidence from constitutive criteria",
+   "Separate reliability and accountability"
+  ],
+  "primaryReading": {
+   "citation": "John R. Searle, “Minds, Brains, and Programs,” Behavioral and Brain Sciences 3 (1980), 417–424, Chinese Room case and systems and robot replies.",
+   "url": "https://doi.org/10.1017/S0140525X00005756"
+  },
+  "references": [
+   [
+    "The Chinese Room Argument — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/chinese-room/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Performance as evidence",
+    "words": 75
+   },
+   {
+    "section": 2,
+    "heading": "The Chinese Room and its target",
+    "words": 140
+   },
+   {
+    "section": 3,
+    "heading": "Embodiment and grounding",
+    "words": 144
+   },
+   {
+    "section": 4,
+    "heading": "Reliability and responsibility",
+    "words": 136
+   },
+   {
+    "section": 5,
+    "heading": "Synthesis",
+    "words": 47
+   }
+  ],
+  "words": 542,
+  "duplicateWords": 0,
+  "questions": 4,
+  "concepts": [
+   "Embodiment and grounding",
+   "Reliability and responsibility",
+   "Component and system",
+   "Independent corroboration"
+  ],
+  "visuals": [
+   "The Chinese Room dispute"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 6,
+  "book": "Special Topics in Philosophy",
+  "number": "5.2",
+  "part": "Philosophy of AI",
+  "id": "adv-ai-02",
+  "title": "AI governance, measurement and accountable delegation",
+  "objectives": [
+   "Distinguish accurate prediction from legitimate delegation",
+   "Compare fairness criteria and locate responsibilities across a system"
+  ],
+  "primaryReading": {
+   "citation": "NIST, Artificial Intelligence Risk Management Framework 1.0 (2023), §§1.1–1.2 and the Govern, Map, Measure and Manage functions.",
+   "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10"
+  },
+  "references": [
+   [
+    "Ethics of Artificial Intelligence and Robotics — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/ethics-ai/"
+   ],
+   [
+    "Epistemological Problems of Testimony — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/testimony-episprob/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Delegation changes claims and responsibilities",
+    "words": 166
+   },
+   {
+    "section": 2,
+    "heading": "A worked contrast among fairness measures",
+    "words": 179
+   },
+   {
+    "section": 3,
+    "heading": "Explanation, appeal and monitoring",
+    "words": 164
+   },
+   {
+    "section": 4,
+    "heading": "A transferable ethical audit",
+    "words": 125
+   }
+  ],
+  "words": 634,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "Fairness metrics and target validity",
+   "Contestability as institutional capability",
+   "Evaluating delegation"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 6,
+  "book": "Special Topics in Philosophy",
+  "number": "6.1",
+  "part": "Philosophy of mathematics",
+  "id": "adv-math-01",
+  "title": "Mathematical truth and the problem of access",
+  "objectives": [
+   "Distinguish ontological realism from semantic uniformity",
+   "Reconstruct Benacerraf's epistemic challenge without treating it as a disproof"
+  ],
+  "primaryReading": {
+   "citation": "Paul Benacerraf, “Mathematical Truth,” Journal of Philosophy 70 (1973), 661–679. Read the introduction's paired desiderata, then the epistemological discussion."
+  },
+  "references": [
+   [
+    "Philosophy of Mathematics — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/philosophy-mathematics/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Truth and subject matter",
+    "words": 134
+   },
+   {
+    "section": 2,
+    "heading": "The epistemic challenge",
+    "words": 154
+   },
+   {
+    "section": 3,
+    "heading": "Rivals and pressure points",
+    "words": 139
+   }
+  ],
+  "words": 427,
+  "duplicateWords": 0,
+  "questions": 2,
+  "concepts": [
+   "Epistemic bridge",
+   "Structural invariance"
+  ],
+  "visuals": [
+   "Where the access problem gets its force"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 7,
+  "book": "Philosophical Research and Scholarship",
+  "number": "1.1",
+  "part": "Methods of scholarship",
+  "id": "adv-research-01",
+  "title": "From philosophical question to defensible thesis",
+  "objectives": [
+   "Distinguish a topic from an original thesis",
+   "Design an objection-driven research plan"
+  ],
+  "primaryReading": {
+   "citation": "Edmund L. Gettier, “Is Justified True Belief Knowledge?” Analysis 23 (1963), 121–123, opening assumptions and Case II.",
+   "url": "https://doi.org/10.1093/analys/23.6.121"
+  },
+  "references": [
+   [
+    "Analysis — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/analysis/"
+   ],
+   [
+    "The Analysis of Knowledge — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/knowledge-analysis/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "A question someone could answer differently",
+    "words": 143
+   },
+   {
+    "section": 2,
+    "heading": "Literature review as a map of disagreement",
+    "words": 146
+   },
+   {
+    "section": 3,
+    "heading": "Originality, counterexamples and revisions",
+    "words": 161
+   },
+   {
+    "section": 4,
+    "heading": "Peer review and limits of evidence",
+    "words": 132
+   },
+   {
+    "section": 5,
+    "heading": "Synthesis",
+    "words": 135
+   }
+  ],
+  "words": 717,
+  "duplicateWords": 0,
+  "questions": 5,
+  "concepts": [
+   "Originality, counterexamples and revisions",
+   "Peer review and limits of evidence",
+   "Kinds of scholarly warrant",
+   "Scope and defeasibility",
+   "Interpretive evidence"
+  ],
+  "visuals": [
+   "Match claim type to scholarly burden"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 7,
+  "book": "Philosophical Research and Scholarship",
+  "number": "1.2",
+  "part": "Methods of scholarship",
+  "id": "adv-research-02",
+  "title": "Peer review, interpretation and methodological limits",
+  "objectives": [
+   "Diagnose which replies address a reviewer's actual objection",
+   "Separate interpretive evidence from conclusions that outrun it"
+  ],
+  "primaryReading": {
+   "citation": "Edmund L. Gettier, “Is Justified True Belief Knowledge?” Analysis 23 (1963), 121–123. Compare the two cases and the precise form of the challenge."
+  },
+  "references": [
+   [
+    "Analysis — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/analysis/"
+   ],
+   [
+    "The Analysis of Knowledge — Stanford Encyclopedia of Philosophy",
+    "https://plato.stanford.edu/entries/knowledge-analysis/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What a report is evaluating",
+    "words": 146
+   },
+   {
+    "section": 2,
+    "heading": "Worked report: change or local purpose?",
+    "words": 155
+   },
+   {
+    "section": 3,
+    "heading": "Methodological limits and proportionate replies",
+    "words": 148
+   },
+   {
+    "section": 4,
+    "heading": "Synthesis",
+    "words": 131
+   }
+  ],
+  "words": 580,
+  "duplicateWords": 0,
+  "questions": 3,
+  "concepts": [
+   "Alternative readings",
+   "Counterexample burden",
+   "Evidence from peer review"
+  ],
+  "visuals": [
+   "Comparing readings of the promises example"
+  ],
+  "notes": 0,
+  "summary": false,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "synthesize main argument",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "1.1",
+  "part": "The foundations of good reasoning",
+  "id": "critical-01",
+  "title": "What Does It Mean to Think Critically?",
+  "objectives": [
+   "Distinguish critical thinking from habitual disagreement",
+   "Explain the relationship between intellectual autonomy and rational correction",
+   "Explain how Socratic examination and reflective inquiry expose assumptions",
+   "Distinguish intellectual virtues from indiscriminate skepticism"
+  ],
+  "primaryReading": {
+   "citation": "Plato, Apology 20e–23b; John Dewey, Democracy and Education (1916), chapters 11–12.",
+   "url": "https://www.gutenberg.org/ebooks/852"
+  },
+  "references": [
+   [
+    "Plato, Apology (primary)",
+    "https://www.gutenberg.org/ebooks/1656"
+   ],
+   [
+    "John Dewey (secondary; SEP)",
+    "https://plato.stanford.edu/entries/dewey/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The difference between defending a belief and examining it",
+    "words": 554
+   },
+   {
+    "section": 2,
+    "heading": "Socrates and the discovery of ignorance",
+    "words": 323
+   },
+   {
+    "section": 3,
+    "heading": "Intellectual autonomy and the need for other people",
+    "words": 465
+   },
+   {
+    "section": 4,
+    "heading": "Rational inquiry as a way of living",
+    "words": 487
+   }
+  ],
+  "words": 1829,
+  "duplicateWords": 0,
+  "questions": 16,
+  "concepts": [
+   "Purpose of inquiry",
+   "Autonomy",
+   "Humility",
+   "Transfer",
+   "Question identification",
+   "Origin and justification",
+   "Socratic examination",
+   "Limits of expertise",
+   "Elenchus",
+   "Reflective inquiry",
+   "Autonomy",
+   "Intellectual virtues",
+   "Belief revision",
+   "Provisional judgment",
+   "Standards of criticism",
+   "Calibrated confidence"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "1.2",
+  "part": "The foundations of good reasoning",
+  "id": "critical-02",
+  "title": "Beliefs, Evidence and Reasons",
+  "objectives": [
+   "Separate truth, belief and evidential support",
+   "Distinguish epistemic reasons from reasons for action and recognize defeaters"
+  ],
+  "primaryReading": {
+   "citation": "W. K. Clifford, The Ethics of Belief (1877), part I, opening shipowner example.",
+   "url": "https://infidels.org/library/historical/w-k-clifford-ethics-of-belief/"
+  },
+  "references": [
+   [
+    "Epistemology (secondary; SEP)",
+    "https://plato.stanford.edu/entries/epistemology/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Being convinced and being justified",
+    "words": 471
+   },
+   {
+    "section": 2,
+    "heading": "What makes something evidence?",
+    "words": 355
+   },
+   {
+    "section": 3,
+    "heading": "Truth, justification and the responsibility to inquire",
+    "words": 264
+   },
+   {
+    "section": 4,
+    "heading": "When evidence changes its meaning",
+    "words": 341
+   }
+  ],
+  "words": 1431,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Epistemic reasons",
+   "Evidence",
+   "Defeaters",
+   "Scope",
+   "Truth and justification",
+   "Doxastic justification",
+   "Discriminating evidence",
+   "Coherence",
+   "Burden of proof",
+   "Belief and action",
+   "Undercutting",
+   "Defeating a defeater"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "1.3",
+  "part": "The foundations of good reasoning",
+  "id": "critical-03",
+  "title": "The Anatomy of an Argument",
+  "objectives": [
+   "Distinguish argument from assertion and explanation",
+   "Reconstruct unstated premises without changing the claim"
+  ],
+  "primaryReading": {
+   "citation": "Aristotle, Rhetoric I.2, especially the discussion of rhetorical reasoning and enthymemes.",
+   "url": "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"
+  },
+  "references": [
+   [
+    "Aristotle, Prior Analytics I.1 (primary)",
+    "https://classics.mit.edu/Aristotle/prior.1.i.html"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "From assertions to reasons",
+    "words": 424
+   },
+   {
+    "section": 2,
+    "heading": "The assumptions between premises and conclusions",
+    "words": 380
+   },
+   {
+    "section": 3,
+    "heading": "Reconstructing an argument charitably",
+    "words": 234
+   },
+   {
+    "section": 4,
+    "heading": "The structure of support",
+    "words": 356
+   }
+  ],
+  "words": 1394,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Argument and explanation",
+   "Hidden premises",
+   "Independent support",
+   "Charity",
+   "Conclusion and topic",
+   "Argument versus explanation",
+   "Implicit premise",
+   "Normative premise",
+   "Charity",
+   "Internal criticism",
+   "Linked reasons",
+   "Intermediate conclusion"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "1.4",
+  "part": "The foundations of good reasoning",
+  "id": "critical-04",
+  "title": "Deductive and Inductive Reasoning",
+  "objectives": [
+   "Explain validity, soundness and inductive strength",
+   "Evaluate explanatory inferences without treating them as proof"
+  ],
+  "primaryReading": {
+   "citation": "David Hume, An Enquiry concerning Human Understanding, section IV, part II; compare Aristotle, Prior Analytics I.1.",
+   "url": "https://davidhume.org/texts/e/4"
+  },
+  "references": [
+   [
+    "Aristotle, Prior Analytics I (primary)",
+    "https://classics.mit.edu/Aristotle/prior.1.i.html"
+   ],
+   [
+    "The Problem of Induction (secondary; SEP)",
+    "https://plato.stanford.edu/entries/induction-problem/"
+   ],
+   [
+    "Abduction (secondary; SEP)",
+    "https://plato.stanford.edu/entries/abduction/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What a conclusion can owe to its premises",
+    "words": 450
+   },
+   {
+    "section": 2,
+    "heading": "The uncertainty of ordinary experience",
+    "words": 406
+   },
+   {
+    "section": 3,
+    "heading": "Conditional reasoning and countermodels",
+    "words": 236
+   },
+   {
+    "section": 4,
+    "heading": "Reasoning toward the best explanation",
+    "words": 339
+   }
+  ],
+  "words": 1431,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Validity",
+   "Soundness",
+   "Induction",
+   "Abduction",
+   "Validity",
+   "Modus tollens",
+   "Sampling",
+   "Analogy",
+   "Affirming the consequent",
+   "Auxiliary assumptions",
+   "Abduction",
+   "Standards of inference"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "2.1",
+  "part": "Errors, evidence and uncertainty",
+  "id": "critical-05",
+  "title": "Fallacies and Misleading Arguments",
+  "objectives": [
+   "Diagnose specific failures of support rather than label opponents",
+   "Distinguish fallacious uses of authority, character and alternatives from legitimate reasoning"
+  ],
+  "primaryReading": {
+   "citation": "Aristotle, On Sophistical Refutations, sections 1 and 4, on apparent refutation and ambiguities in language; compare Rhetoric I.2.",
+   "url": "https://classics.mit.edu/Aristotle/sophist_refut.html"
+  },
+  "references": [
+   [
+    "Aristotle, Rhetoric I (primary)",
+    "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "When persuasion exceeds support",
+    "words": 484
+   },
+   {
+    "section": 2,
+    "heading": "Misrepresenting the alternatives",
+    "words": 412
+   },
+   {
+    "section": 3,
+    "heading": "The illusion of evidence",
+    "words": 244
+   },
+   {
+    "section": 4,
+    "heading": "A label is the beginning of the analysis",
+    "words": 354
+   }
+  ],
+  "words": 1494,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Relevance",
+   "Straw man",
+   "False dilemma",
+   "Circularity",
+   "Genetic reasoning",
+   "Appeal to consequences",
+   "Slippery slope",
+   "False dilemma",
+   "Composition",
+   "Appeal to ignorance",
+   "Fallacy fallacy",
+   "Repairing reasoning"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "2.2",
+  "part": "Errors, evidence and uncertainty",
+  "id": "critical-06",
+  "title": "Cognitive Biases and Intellectual Limitations",
+  "objectives": [
+   "Recognize mechanisms that can distort evidence gathering",
+   "Explain why bias labels do not establish that a conclusion is false"
+  ],
+  "primaryReading": {
+   "citation": "Amos Tversky and Daniel Kahneman, Judgment under Uncertainty: Heuristics and Biases, Science 185 (1974), 1124–1131.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17835457/"
+  },
+  "references": [
+   [
+    "John Dewey, Democracy and Education, chapters 11–12 (primary)",
+    "https://www.gutenberg.org/ebooks/852"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Intelligence and the desire to be right",
+    "words": 414
+   },
+   {
+    "section": 2,
+    "heading": "Heuristics and the limits of attention",
+    "words": 408
+   },
+   {
+    "section": 3,
+    "heading": "Why good thinkers need good environments",
+    "words": 223
+   },
+   {
+    "section": 4,
+    "heading": "Designing inquiry to withstand our preferences",
+    "words": 327
+   }
+  ],
+  "words": 1372,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Confirmation bias",
+   "Availability",
+   "Corrective inquiry",
+   "Bias and truth",
+   "Selective evaluation",
+   "Identity and warrant",
+   "Representativeness",
+   "Anchoring",
+   "Advance criteria",
+   "Collective inquiry",
+   "Bias and inference",
+   "Symmetric scrutiny"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "2.3",
+  "part": "Errors, evidence and uncertainty",
+  "id": "critical-07",
+  "title": "Causation and Correlation",
+  "objectives": [
+   "Distinguish association from causal dependence",
+   "Evaluate alternative causal explanations and appropriate comparisons"
+  ],
+  "primaryReading": {
+   "citation": "David Hume, An Enquiry concerning Human Understanding, section VII, Of the Idea of Necessary Connexion.",
+   "url": "https://davidhume.org/texts/e/7"
+  },
+  "references": [
+   [
+    "Scientific Realism (secondary; SEP)",
+    "https://plato.stanford.edu/entries/scientific-realism/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "A pattern is not yet a cause",
+    "words": 404
+   },
+   {
+    "section": 2,
+    "heading": "Hume and the idea of causal connection",
+    "words": 376
+   },
+   {
+    "section": 3,
+    "heading": "Prediction, intervention and causal mechanisms",
+    "words": 213
+   },
+   {
+    "section": 4,
+    "heading": "Comparisons that illuminate causal questions",
+    "words": 325
+   }
+  ],
+  "words": 1318,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Confounding",
+   "Counterfactuals",
+   "Selection",
+   "Evidence",
+   "Reverse causation",
+   "Selection",
+   "Counterfactual comparison",
+   "Method of difference",
+   "Prediction and intervention",
+   "Interaction",
+   "Before-after comparison",
+   "External validity"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "2.4",
+  "part": "Errors, evidence and uncertainty",
+  "id": "critical-08",
+  "title": "Probability, Risk and Uncertainty",
+  "objectives": [
+   "Use base rates and conditional probabilities in ordinary reasoning",
+   "Distinguish likelihood of an outcome from the value or severity of that outcome"
+  ],
+  "primaryReading": {
+   "citation": "Thomas Bayes and Richard Price, An Essay towards Solving a Problem in the Doctrine of Chances (1763), the inverse probability problem.",
+   "url": "https://doi.org/10.1098/rstl.1763.0053"
+  },
+  "references": [
+   [
+    "Bayesian Epistemology (secondary; SEP)",
+    "https://plato.stanford.edu/entries/epistemology-bayesian/"
+   ],
+   [
+    "Probability Interpretations (secondary; SEP)",
+    "https://plato.stanford.edu/entries/probability-interpret/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Rational judgment without certainty",
+    "words": 392
+   },
+   {
+    "section": 2,
+    "heading": "Why base rates matter",
+    "words": 400
+   },
+   {
+    "section": 3,
+    "heading": "Reading numbers without being misled",
+    "words": 239
+   },
+   {
+    "section": 4,
+    "heading": "Expected outcomes and the limits of calculation",
+    "words": 378
+   }
+  ],
+  "words": 1409,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Risk",
+   "Base rates",
+   "Expected value",
+   "Uncertainty",
+   "Independence",
+   "Conditional models",
+   "Base rates",
+   "Bayesian updating",
+   "Relative versus absolute change",
+   "Mean and median",
+   "Expected value",
+   "Decision robustness"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "3.1",
+  "part": "Language, disagreement and practical judgment",
+  "id": "critical-09",
+  "title": "Language, Rhetoric and Persuasion",
+  "objectives": [
+   "Distinguish meaning, implication and persuasive framing",
+   "Identify ambiguity without treating rhetoric as intrinsically deceptive"
+  ],
+  "primaryReading": {
+   "citation": "H. P. Grice, Logic and Conversation (1975), 41–58, discussion of conversational implicature and quantity.",
+   "url": "https://doi.org/10.1163/9789004368811_003"
+  },
+  "references": [
+   [
+    "Implicature (secondary; SEP)",
+    "https://plato.stanford.edu/entries/implicature/"
+   ],
+   [
+    "Aristotle, Rhetoric I.2 (primary)",
+    "https://classics.mit.edu/Aristotle/rhetoric.1.i.html"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What is said and what is communicated",
+    "words": 430
+   },
+   {
+    "section": 2,
+    "heading": "Framing and ambiguity",
+    "words": 393
+   },
+   {
+    "section": 3,
+    "heading": "The philosophical work of defining our terms",
+    "words": 201
+   },
+   {
+    "section": 4,
+    "heading": "The legitimate place of persuasion",
+    "words": 402
+   }
+  ],
+  "words": 1426,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Implicature",
+   "Framing",
+   "Equivocation",
+   "Rhetoric",
+   "Implicature",
+   "Presupposition",
+   "Vagueness",
+   "Operationalization",
+   "Conceptual analysis",
+   "Stipulation",
+   "Emotional appeal",
+   "Framing"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "3.2",
+  "part": "Language, disagreement and practical judgment",
+  "id": "critical-10",
+  "title": "Expertise, Testimony and Misinformation",
+  "objectives": [
+   "Assess testimony in light of expertise, access and independent support",
+   "Recognize the limits of consensus, apparent corroboration and generated citations"
+  ],
+  "primaryReading": {
+   "citation": "Miranda Fricker, Epistemic Injustice (2007), chapter 1, testimonial injustice. Compare David Hume, Enquiry concerning Human Understanding, section X, part I, on testimony.",
+   "url": "https://davidhume.org/texts/e/10"
+  },
+  "references": [
+   [
+    "Epistemological Problems of Testimony (secondary; SEP)",
+    "https://plato.stanford.edu/entries/testimony-episprob/"
+   ],
+   [
+    "Social Epistemology (secondary; SEP)",
+    "https://plato.stanford.edu/entries/epistemology-social/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Knowledge through the words of others",
+    "words": 383
+   },
+   {
+    "section": 2,
+    "heading": "Agreement and independent evidence",
+    "words": 367
+   },
+   {
+    "section": 3,
+    "heading": "Tracing a claim to its source",
+    "words": 229
+   },
+   {
+    "section": 4,
+    "heading": "Evaluating sources in an age of generated text",
+    "words": 393
+   }
+  ],
+  "words": 1372,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Expertise",
+   "Independence",
+   "Misinformation",
+   "Citations",
+   "Testimonial justification",
+   "Scope of trust",
+   "Primary and secondary evidence",
+   "Consensus",
+   "Lateral reading",
+   "Context",
+   "Generated citations",
+   "Testimonial injustice"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "3.3",
+  "part": "Language, disagreement and practical judgment",
+  "id": "critical-11",
+  "title": "Disagreement and Intellectual Humility",
+  "objectives": [
+   "Distinguish first-order evidence from evidence about one's evaluation",
+   "Explain why rational disagreement need not require either stubbornness or automatic compromise"
+  ],
+  "primaryReading": {
+   "citation": "John Stuart Mill, On Liberty (1859), chapter II, especially the discussion of true beliefs held without understanding their grounds.",
+   "url": "https://www.gutenberg.org/files/34901/34901-h/34901-h.htm"
+  },
+  "references": [
+   [
+    "Epistemology (secondary; SEP)",
+    "https://plato.stanford.edu/entries/epistemology/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "When another reasonable person disagrees",
+    "words": 386
+   },
+   {
+    "section": 2,
+    "heading": "What it means to take a rival seriously",
+    "words": 362
+   },
+   {
+    "section": 3,
+    "heading": "Disagreement about facts, standards and values",
+    "words": 218
+   },
+   {
+    "section": 4,
+    "heading": "Mill and the importance of hearing objections",
+    "words": 391
+   }
+  ],
+  "words": 1357,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Higher-order evidence",
+   "Peerhood",
+   "Compromise",
+   "Mill",
+   "Higher-order evidence",
+   "Peerhood",
+   "Conciliationism",
+   "Steadfastness",
+   "Normative disagreement",
+   "Conceptual disagreement",
+   "Mill and discussion",
+   "Limits of dialogue"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "3.4",
+  "part": "Language, disagreement and practical judgment",
+  "id": "critical-12",
+  "title": "Critical Thinking in Everyday Life",
+  "objectives": [
+   "Integrate evidential, inferential and ethical evaluation in practical cases",
+   "Distinguish justified action under uncertainty from certainty about outcomes"
+  ],
+  "primaryReading": {
+   "citation": "John Rawls, A Theory of Justice, revised edition (1999), §§4 and 9; Norman Daniels, Wide Reflective Equilibrium and Theory Acceptance in Ethics (1979).",
+   "url": "https://doi.org/10.2307/2025881"
+  },
+  "references": [
+   [
+    "Reflective Equilibrium (secondary; SEP)",
+    "https://plato.stanford.edu/entries/reflective-equilibrium/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "The relationship between judgment and action",
+    "words": 366
+   },
+   {
+    "section": 2,
+    "heading": "A worked decision under uncertainty",
+    "words": 484
+   },
+   {
+    "section": 3,
+    "heading": "A second case: evidence, responsibility and public judgment",
+    "words": 281
+   },
+   {
+    "section": 4,
+    "heading": "The examined judgment",
+    "words": 545
+   }
+  ],
+  "words": 1676,
+  "duplicateWords": 0,
+  "questions": 12,
+  "concepts": [
+   "Kinds of question",
+   "Prediction and intervention",
+   "Ethical judgment",
+   "Action under uncertainty",
+   "Ends and means",
+   "Decision rules",
+   "Measurement",
+   "Error costs",
+   "Classification",
+   "Decision thresholds",
+   "Reflective equilibrium",
+   "Practical wisdom"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "review depth against learning goals",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "4.1",
+  "part": "Applied logic and argument analysis",
+  "id": "critical-13",
+  "title": "Translating Ordinary Language into Formal Logic",
+  "objectives": [
+   "Construct a symbolization key and translate compound statements",
+   "Distinguish scope, inclusive and exclusive disjunction, and material implication",
+   "Use truth conditions to test competing translations"
+  ],
+  "primaryReading": {
+   "citation": "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+   "url": "https://forallx.openlogicproject.org/html/"
+  },
+  "references": [
+   [
+    "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+    "https://forallx.openlogicproject.org/html/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "Why translate an argument?",
+    "words": 173
+   },
+   {
+    "section": 2,
+    "heading": "Negation, conjunction and disjunction",
+    "words": 174
+   },
+   {
+    "section": 3,
+    "heading": "Conditional statements and their truth conditions",
+    "words": 171
+   },
+   {
+    "section": 4,
+    "heading": "A worked philosophical reconstruction",
+    "words": 248
+   }
+  ],
+  "words": 766,
+  "duplicateWords": 0,
+  "questions": 8,
+  "concepts": [
+   "Symbolization key",
+   "Negation",
+   "Disjunction",
+   "Scope",
+   "Joint antecedent",
+   "Material conditional",
+   "Biconditional",
+   "Limits of formalization"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "4.2",
+  "part": "Applied logic and argument analysis",
+  "id": "critical-14",
+  "title": "Necessary and Sufficient Conditions",
+  "objectives": [
+   "Distinguish necessary, sufficient and jointly sufficient conditions",
+   "Translate only if, unless, requires, and if and only if",
+   "Apply contraposition and distinguish converse and inverse errors",
+   "Use conditions to evaluate philosophical definitions"
+  ],
+  "primaryReading": {
+   "citation": "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+   "url": "https://forallx.openlogicproject.org/html/"
+  },
+  "references": [
+   [
+    "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+    "https://forallx.openlogicproject.org/html/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "What must be true, and what guarantees it?",
+    "words": 174
+   },
+   {
+    "section": 2,
+    "heading": "Translating the language of requirements",
+    "words": 173
+   },
+   {
+    "section": 3,
+    "heading": "Contraposition, inference and common errors",
+    "words": 176
+   },
+   {
+    "section": 4,
+    "heading": "Conditions as philosophical tests",
+    "words": 217
+   }
+  ],
+  "words": 740,
+  "duplicateWords": 0,
+  "questions": 8,
+  "concepts": [
+   "Necessary condition",
+   "Sufficiency",
+   "Only if",
+   "Unless",
+   "Contraposition",
+   "Joint requirements",
+   "Counterexample to sufficiency",
+   "Counterexample to necessity"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ },
+ {
+  "volume": 8,
+  "book": "Critical Thinking and Rational Inquiry",
+  "number": "4.3",
+  "part": "Applied logic and argument analysis",
+  "id": "critical-15",
+  "title": "Quantifiers, Assumptions and Argument Evaluation",
+  "objectives": [
+   "Translate universal, existential and negative quantified claims",
+   "Distinguish a required assumption from a sufficient bridge premise",
+   "Use countermodels, the negation test and evidence to evaluate arguments"
+  ],
+  "primaryReading": {
+   "citation": "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+   "url": "https://forallx.openlogicproject.org/html/"
+  },
+  "references": [
+   [
+    "Magnus, Button, Trueman and Zach, forall x: Calgary (open logic textbook)",
+    "https://forallx.openlogicproject.org/html/"
+   ]
+  ],
+  "activities": [],
+  "sections": [
+   {
+    "section": 1,
+    "heading": "All, some, none and not all",
+    "words": 173
+   },
+   {
+    "section": 2,
+    "heading": "Testing generalizations and quantifier scope",
+    "words": 171
+   },
+   {
+    "section": 3,
+    "heading": "Necessary assumptions and sufficient bridges",
+    "words": 189
+   },
+   {
+    "section": 4,
+    "heading": "Strengthening, weakening and evaluating arguments",
+    "words": 257
+   }
+  ],
+  "words": 790,
+  "duplicateWords": 0,
+  "questions": 8,
+  "concepts": [
+   "Universal translation",
+   "Existential translation",
+   "Quantifier negation",
+   "Quantifier scope",
+   "Sufficient assumption",
+   "Necessary assumption",
+   "Weakening evidence",
+   "Countermodel"
+  ],
+  "visuals": [],
+  "notes": 0,
+  "summary": true,
+  "revision": [
+   "expand short exposition with objection and worked reply",
+   "consider interpretive notes",
+   "develop transfer exercise",
+   "check claims and answer rationales"
+  ]
+ }
+]

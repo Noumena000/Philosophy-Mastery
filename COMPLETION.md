@@ -1,3 +1,5 @@
+> **19 December 2026 · Current status.** Eight volumes, 72 chapters and 674 active items. See the [current audit](publication/MANUSCRIPT_AUDIT.md) and [evidence report](publication/REPORT.md). Foundations has twelve revised cases and five new comparisons. No independent verification is claimed. The earlier counts, tests and milestones below are historical.
+
 # Version 1.0 completion audit
 
 Release 2026.12-editorial-1 is a development edition. The scholarly editorial initiative takes priority over adding chapters: all twelve foundation chapters and metaethics received a full read-through in this pass, four received complete new prose, and the other advanced chapters still require this review. See EDITORIAL_REVIEW.md; previous prose replacements do not establish academic adequacy. The bounded target is seven coherent academic volumes covering the units below. Additional chapters are warranted where an existing unit cannot teach a distinct essential argument at sufficient depth. The authoritative chapter list, depth and assessment statistics appear in [the curriculum manifest](curriculum.js) and [the instructional review register](INSTRUCTIONAL_REVIEW.md).
