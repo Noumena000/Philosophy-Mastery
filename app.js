@@ -422,6 +422,19 @@
     }
   }
 
+  // Static figures (figures.js) placed after a section's prose by figures-data.js, with the same skip-and-report rule.
+  const figureData = window.PHILOSOPHY_FIGURES || {};
+  function figures(chapter, index, parent, mode) {
+    const kit = window.PHILOSOPHY_FIGURES_KIT;
+    if (!kit) return;
+    for (const spec of figureData[chapter.id] || []) {
+      if (spec.section !== index) continue;
+      const errors = kit.validate(spec, chapter.sections.length);
+      if (errors.length) { console.error("Figure skipped:", errors.join("; ")); continue; }
+      kit.render(spec, parent, mode);
+    }
+  }
+
   function textbookNotes(chapter, index, parent, level, interactive = true) {
     for (const note of chapter.textbookNotes || []) {
       if (note.section !== index) continue;
@@ -714,6 +727,7 @@
         p.id = "section-" + (i + 1) + "-p-" + (index + 1);
         p.tabIndex = -1;
       });
+      figures(chapter, i, section, "live");
       const hasExtras = (componentData[chapter.id] || []).some(spec => spec.section === i) ||
         (chapter.textbookNotes || []).some(note => note.section === i);
       const extras = focused && hasExtras ? details("Explore further · optional notes and activities", section) : section;
@@ -1091,7 +1105,8 @@
     el("style", `body{margin:2rem auto;padding:0 1rem;max-width:48rem;font:18px/1.65 Georgia,serif}
       aside{border-left:2px solid #888;padding-left:1rem} h1,h2,h3{line-height:1.25} a{color:#245d60} table{border-collapse:collapse;width:100%}
       th,td{border:1px solid gray;text-align:left;padding:.3rem .5rem;overflow-wrap:anywhere}
-      caption,figcaption{padding:.4rem} figure{margin:1.5rem 0} @media print{
+      caption,figcaption{padding:.4rem} figure{margin:1.5rem 0}
+      .fig{max-width:30rem;margin:1.5rem auto} .fig img{display:block;width:100%;height:auto} .fig figcaption{font-size:.9em} @media print{
       body{font-size:11pt} article{break-before:page} h2,h3{break-after:avoid}
       figure,li{break-inside:avoid}} @media screen and (prefers-color-scheme:dark){body{background:#171e22;color:#edf2f2}a{color:#9ad5cc}} `, page.head);
     heading(title, page.body);
@@ -1112,6 +1127,7 @@
         const h = heading((i + 1) + ". " + name, article, "h3");
         h.id = chapter.id + "-section-" + (i + 1);
         textbookParagraphs(prose, article, chapter, seen);
+        figures(chapter, i, article, "static");
         components(chapter, i, article, "static");
         textbookNotes(chapter, i, article, "h4", false);
         for (const visual of chapter.visuals || []) if (visual.section === i) renderVisual(visual, article);

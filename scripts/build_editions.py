@@ -9,6 +9,7 @@ from pathlib import Path
 import shutil
 import subprocess
 from threading import Thread
+from zipfile import ZipFile
 
 from playwright.sync_api import sync_playwright
 
@@ -35,6 +36,19 @@ def server():
 
 def browser_executable():
     return os.environ.get("PHILOSOPHY_CHROMIUM")
+
+
+def name_svg_files(path):
+    """Pandoc names embedded SVG figures .svgz although they are not compressed, which some readers reject."""
+    revised = path.with_suffix(".tmp")
+    with ZipFile(path) as source, ZipFile(revised, "w") as target:
+        for entry in source.infolist():
+            data = source.read(entry)
+            if entry.filename.endswith((".opf", ".xhtml")):
+                data = data.replace(b".svgz", b".svg")
+            entry.filename = entry.filename.replace(".svgz", ".svg")
+            target.writestr(entry, data)
+    revised.replace(path)
 
 
 def main():
@@ -66,6 +80,7 @@ def main():
                             "--split-level=2", "--toc-depth=2", "--metadata=lang:en",
                             "--metadata", f"title={edition.title()}",
                             "--output", str(path.with_suffix(".epub"))], check=True)
+            name_svg_files(path.with_suffix(".epub"))
             print(f"Built HTML, PDF and EPUB 3 for {identifier}")
         browser.close()
 
