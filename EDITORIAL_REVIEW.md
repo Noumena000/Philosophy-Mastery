@@ -2,6 +2,18 @@
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 
+### Completed increment · December 23 · static figures in all 72 chapters
+
+**Status: drafted with AI assistance; internally checked; not independently reviewed.** At the author's request, every chapter now has at least two static figures (225 in all).
+
+- **Framework.** `figures.js` (drawing kit), `figures-data.js` (specifications), `figures()` in `app.js`, `.fig` styles, offline cache `edition-28`. All artwork is original SVG; no third-party images. See "Static figures" in INTERACTIVES.md.
+- **No chapter prose, question, glossary entry, ID or storage key was changed.** Figures follow the prose of their section, are never scored and save nothing.
+- **Overlap.** Drafts that repeated an existing table were replaced or removed. Several figures still sit beside a table on the same topic, where they show the relation rather than restate the cells.
+- **Sources.** Figures follow the chapters. These details are not in the chapters or were taken from general knowledge, and were not checked against sources in this increment: some dates in the timelines (Rationalism and Empiricism, Hellenistic ethics, Chinese, medieval), and positions on the `scale` figures, which are guides to emphasis. The readings of Kant, Hegel, Menkiti and Gyekye most need a specialist.
+- **Verification.** New `tests/figures.test.cjs` (5 tests) passes. Node suite: 84 of 87 pass; the same three tests in `tests/content.test.cjs` fail on unmodified main. New `tests/figures_browser.py` passes for every chapter at 1280 and 390 px in light and dark, including label collisions. `textbook_browser`, `reconstruction_browser` and `read_aloud_browser` pass. `browser.py`, `section_reader_browser.py` and `interactives_browser.py` stop at the same point on unmodified main. Seven editions rebuilt, validated and installed.
+- **EPUB fix.** Pandoc named uncompressed SVG files `.svgz`; `scripts/build_editions.py` now renames them.
+- **Not checked.** Independent scholarly review, axe-core, screen readers, physical devices, EPUB reading apps, learners, the deployed site.
+
 ### Completed increment · December 11 · intro-07 reconstructed; question bank replaced
 
 **intro-07 · Appearance and Reality — status: internally revised; technically verified; not independently reviewed.** Self-review only; no separate-context review was run.

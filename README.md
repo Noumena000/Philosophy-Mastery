@@ -28,6 +28,8 @@ Progress, preferences, assessment attempts, bookmarks, and prior notes are store
 
 Chapters include small interactive components (argument maps, sorting tasks, theory comparisons, timelines, thought-experiment sequences, truth tables). They run in the browser, need no service, save nothing and are not part of assessment; every one has a text version that appears in printed and downloadable editions. See INTERACTIVES.md, and TEXTBOOK_AUDIT.md for the state of the whole library.
 
+Every chapter also has static figures (argument maps, timelines, scales, small models and drawn scenes) in `figures-data.js`. They are original SVG drawings, follow the reading theme, carry text equivalents and appear in every edition.
+
 ## Editions
 
 The [edition page](https://noumena000.github.io/Philosophy-Mastery/#editions) serves PDF and EPUB 3 for the seven previously published volumes. Volume VIII, Critical Thinking and Rational Inquiry, is an initial online and standalone HTML development edition; packaged PDF and EPUB editions remain pending. The current reader generates standalone HTML for every chapter and volume. A chapter can also be printed from the reader. To generate and verify files locally, install Python Playwright, Chromium and Pandoc 3, then run:
@@ -47,6 +49,7 @@ python -m http.server 8000
 node --test tests/*.cjs
 python tests/browser.py
 python tests/textbook_browser.py
+python tests/figures_browser.py
 ```
 
 ## License

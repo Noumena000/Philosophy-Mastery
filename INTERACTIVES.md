@@ -51,6 +51,31 @@ Formulas accept `¬ ~ !`, `∧ &`, `∨ |`, `→ ->`, `↔ <->`, parentheses and
 4. Rebuild the editions (`python3 scripts/build_editions.py <dir>`), run `python3 tests/editions.py <dir>`, read the component in the PDF text, and install the files with a new `downloads/SHA256SUMS`.
 5. Record the component, the checks actually run and the gaps in `EDITORIAL_REVIEW.md`.
 
+## Static figures
+
+Drawings that need no operation live in a separate kit, so that a diagram never has to pretend to be an exercise. Every chapter has at least two.
+
+| File | Role |
+|---|---|
+| `figures.js` | The drawing kit: `window.PHILOSOPHY_FIGURES_KIT` (`svg`, `describe`, `render`, `validate`). All artwork is drawn here as SVG; no third-party images are used. |
+| `figures-data.js` | The specifications, keyed by chapter ID. `fig(section, title, caption, drawing)`; ids are numbered in order. |
+| `tests/figures.test.cjs`, `tests/figures_browser.py` | Coverage, validity, self-containment, text equivalents; then rendering, overflow and label collisions in Chromium. |
+
+| Type | Shows | Fields |
+|---|---|---|
+| `flow` | Steps, with optional labelled arrows and a return path | `steps[]`, `links?[]`, `loop?` |
+| `tree` | One idea divided into kinds | `root`, `kids[]`, `list?` |
+| `timeline` | Dated order | `items[[when, label, note?, tone?]]` |
+| `scale` | Positions between two poles | `ends[2]`, `items[[0-100, label, note?]]` |
+| `quad` | Cases against questions | `cols[]`, `rows[]`, `cells[][]` |
+| `nest`, `venn` | Inclusion and overlap | `rings[]`, `points?[[text, ring]]`; `a, b, onlyA, onlyB, both` |
+| `lanes` | Parallel columns | `cols[[heading, items[]]]`, `list?` |
+| `graph` | Support, dependence, models | `nodes{id: [x, y, text, tone, width, note]}`, `edges[[from, to, label?, "dash/both/plain/no"?]]` |
+| `bars`, `dots` | Quantities from zero; countable cases | `rows[[label, value, shown?, tone?]]`, `max?`; `groups[[count, label, tone]]` |
+| `art` | A drawn scene | `art` (a key in `figures.js`), `alt` |
+
+A box is `"text"` or `["text", "note", tone]`. Tones are a main, b contrast, n neutral, k solid, x dashed (unstated, missing or rejected). The rules above on content, contested readings, markup and the offline cache apply. In addition: the caption must tell the reader what to look for and must not repeat the labels; meaning may not rest on colour alone; positions on a `scale` are a guide to emphasis, never a measurement; do not redraw a table or component the section already has. `describe` builds the text equivalent from the same data, so only `art` needs a hand-written one. Exports embed each drawing as an image with that text.
+
 ## Not yet covered
 
 First-order model checking, modal frames, proof and tableau steppers, and a base-rate demonstration are planned (see `TEXTBOOK_AUDIT.md`) and need new engine work; the propositional engine does not do them.

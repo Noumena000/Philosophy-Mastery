@@ -288,3 +288,16 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
 @media(max-width:850px){.reader-audio{right:.65rem;width:min(23rem,calc(100vw - 1.3rem))}.toolbar .wordmark{min-width:0;overflow-wrap:normal}.toolbar #audio-toggle{padding-inline:.45rem}}
 @media(max-width:350px){.toolbar .wordmark{font-size:.94rem;overflow-wrap:anywhere}}
 @media print{.reader-audio{display:none!important}}
+
+/* Static teaching figures (figures.js). Print always uses the light palette. */
+:root{--fig-ink:#202a30;--fig-muted:#4b6067;--fig-line:#8fa5a4;--fig-accent:#245d60;--fig-paper:#fff;--fig-soft:#dfecea;--fig-warm:#f6e6cd;--fig-rust:#8f4a1b}
+:root[data-theme=dark]{--fig-ink:#edf2f2;--fig-muted:#c0d0d0;--fig-line:#6d8589;--fig-accent:#9ad5cc;--fig-paper:#232e33;--fig-soft:#2f4a4c;--fig-warm:#4d3f2c;--fig-rust:#f0bd8a}
+.fig{max-width:30rem;margin:2rem auto}
+.fig svg{display:block;width:100%;min-width:300px;height:auto}
+.fig figcaption{font:.92rem/1.55 system-ui,sans-serif}
+.fig figcaption b{color:var(--ink)}
+@media print{
+  :root,:root[data-theme=dark]{--fig-ink:#202a30;--fig-muted:#4b6067;--fig-line:#8fa5a4;--fig-accent:#245d60;--fig-paper:#fff;--fig-soft:#dfecea;--fig-warm:#f6e6cd;--fig-rust:#8f4a1b}
+  .fig{max-width:11cm;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .fig figcaption,.fig figcaption b{color:#202a30}
+}

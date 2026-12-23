@@ -1,5 +1,9 @@
 # Verification record · 2026.12-editorial-1
 
+## December 23 · Static figures
+
+`node --test tests/*.cjs`: 84 of 87 pass, with three failures in `tests/content.test.cjs` that also occur on unmodified main. `tests/figures_browser.py`: 225 figures in 72 chapters at 1280 and 390 px, light and dark. `browser.py`, `section_reader_browser.py` and `interactives_browser.py` stop on conditions already present on main (an edition count, a renamed link and a missing resource). Seven editions rebuilt and validated.
+
 ## December 11 · Inline philosophical dictionary
 
 Added a shared local dictionary dialog for in-text terms in both section and continuous readers, with keyboard dismissal, focus return, responsive light/dark styling and a collapsible chapter glossary. Expanded the dictionary from 113 to 192 entries, including context-specific terms for previously uncovered chapters. Direct JavaScript execution using repository data checked 57 chapters, 291 sections and 1,116 paragraphs: 331 matches, 94 original bold anchors preserved, at least one match per chapter, no overlapping spans and exact prose reconstruction. Existing assessment data and storage schema were not changed. Added structural coverage and updated browser regression expectations; browser tests, physical iPhone, offline install and deployment have not been verified. Static HTML export continues to use plain prose and now includes expanded chapter definitions; existing prebuilt PDF/EPUB editions were not rebuilt. Offline cache bumped to edition 21. Coverage of every technical expression and semantic appropriateness of every match still require editorial review.
