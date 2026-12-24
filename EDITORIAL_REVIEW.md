@@ -2,6 +2,17 @@
 
 ## Current continuation · December 10, 2026 · textbook benchmark
 
+### Completed increment · December 24 · four ethics chapters in Volume V expanded
+
+**Status: drafted with AI assistance; internally checked; not independently reviewed; no separate-context review.**
+
+- **Chapters.** adv-normative-01 (745 to about 2,700 words), adv-normative-02 (757 to 2,500), adv-bioethics-01 (406 to 1,800), adv-bioethics-02 (532 to 2,000), with summaries. New overlay `editorial-ethics.js`, offline cache `edition-29`.
+- **Preservation.** Earlier paragraphs and questions are unchanged and active; new paragraphs follow them. In adv-bioethics-01 the synthesis section moved to the end. Figure section numbers are unaffected.
+- **Questions.** 53 new `-ed1-` items.
+- **Sources.** Attributions, dates and case holdings in the new text come from general knowledge; web searches only confirmed that some reference pages exist. None was checked line by line against a primary text. A specialist should check them, and the legal cases in particular.
+- **Still open.** No glossary entries or notes; surface-cue flags remain on several earlier questions in these chapters, so they are not in the assessment-quality gate. Other short Volume V chapters (law, politics) are unchanged.
+- **Verification.** New `tests/ethics-overlay.test.cjs` passes. The same three tests in `tests/content.test.cjs` fail as on main. `figures_browser.py` and `textbook_browser.py` pass. Volume V PDF and EPUB rebuilt and validated by `tests/editions.py`.
+
 ### Completed increment · December 23 · static figures in all 72 chapters
 
 **Status: drafted with AI assistance; internally checked; not independently reviewed.** At the author's request, every chapter now has at least two static figures (225 in all).
