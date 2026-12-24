@@ -4119,3 +4119,171 @@ All these inquiries have something in common. Whenever a philosopher proposes a 
   }
   // END textbook reconstruction intro-07
 })();
+
+// BEGIN scholarly readability pass · December 11, 2026
+// Targeted prose only: keep section indices, glossary anchors, questions and references stable.
+(() => {
+  const revisions = window.PHILOSOPHY_REVISIONS;
+  const edits = [
+  [
+    "intro-06",
+    1,
+    2,
+    "Philosophers distinguish several kinds of possibility. Logical possibility is about consistency with the rules of logic. Metaphysical possibility is about ways reality really could have been, given any necessities that come from the nature of things. Possibility under the actual laws of nature is called nomological possibility, from the Greek nomos, law. Epistemic possibility is about what is compatible with a person's knowledge or evidence.",
+    "Philosophers distinguish several kinds of possibility. Logical possibility is about consistency with the rules of logic: a square circle fails this test. Metaphysical possibility is about how reality itself could have been, given any necessities that arise from the nature of things. This is the harder question raised by cases such as a mind without a body. Possibility under the actual laws of nature is called nomological possibility, from the Greek nomos, law. A world with different laws might allow what ours does not. Finally, epistemic possibility is about what a person's knowledge or evidence leaves open. You may not know whether a coin has landed heads or tails, even though its actual position is already settled."
+  ],
+  [
+    "intro-06",
+    1,
+    5,
+    "These distinctions matter more when we turn to consciousness. In the Sixth Meditation, Descartes argued that because he could clearly and distinctly conceive of his mind existing without his body, the two must be distinct. Contemporary versions imagine a philosophical zombie: a being physically identical to one of us but without any conscious experience. Physicalism, the view that everything about the mind is ultimately physical, implies that such zombies are impossible. A physicalist can grant that we seem able to conceive of zombies and still deny that conceiving shows possibility. The dispute can't be settled just by insisting that one can imagine the scenario. We need some reason to think that what we conceive represents a genuine metaphysical possibility, and a careful argument must avoid building the disputed possibility into its description of the case.",
+    "The distinction between imagining and genuine possibility becomes important in the philosophy of mind. In the Sixth Meditation, Descartes argued that because he could clearly and distinctly conceive of his mind existing without his body, the two must be distinct. A contemporary version imagines a philosophical zombie: a being physically identical to one of us but without any conscious experience. Would such a being really be possible? Physicalism, the view that everything about the mind is ultimately physical, implies that it would not. A physicalist may agree that the story seems imaginable while denying that it describes a possible world. Neither side can settle the debate merely by repeating what it finds conceivable. The real challenge is to explain why our ability to imagine something should, or should not, count as evidence that reality could be that way."
+  ],
+  [
+    "intro-07",
+    2,
+    4,
+    "Philosophers call this line of thought the argument from illusion. Versions of it were developed by C. D. Broad, H. H. Price and A. J. Ayer between the 1920s and 1940, and it can be set out in three steps. First, in the yellow-wall case, what we are immediately aware of is not the wall, since the wall is not yellow. Second, there is no sharp line between illusory and ordinary experiences: a wall seen under a slightly warm lamp, then a warmer one, then an orange one, gives no point at which the kind of awareness could suddenly change. So whatever account suits the illusion must suit ordinary perception too. Third, we are never immediately aware of ordinary objects themselves, only of items that have the qualities those objects appear to have. Each step can be questioned, and the questions are where the philosophy lies.",
+    "Philosophers call this line of thought the argument from illusion. Versions of it were developed by C. D. Broad, H. H. Price and A. J. Ayer between the 1920s and 1940. Follow the reasoning with the wall as our example. First, the wall itself is white, but what we experience looks yellow. The argument assumes that we must therefore be immediately aware of something yellow other than the wall. Second, imagine gradually changing the light from neutral to warm: it is difficult to identify a moment when ordinary perception becomes a different kind of experience. The argument concludes that the same account must apply to accurate perception and illusion alike. Third, if that is right, we are immediately aware not of ordinary physical objects but of items bearing their apparent qualities. The important work is done by the first assumption and the move from one case to all cases; neither is beyond challenge."
+  ],
+  [
+    "intro-07",
+    2,
+    5,
+    "This argument motivates the sense-datum theory, a view associated in the early twentieth century with G. E. Moore, Bertrand Russell, C. D. Broad, H. H. Price and A. J. Ayer. On traditional versions, a sense-datum is something we are immediately aware of that has the sensible qualities presented in experience. We might be aware of a yellow sense-datum even though the physical surface behind our experience is white. Sense-data are not just the neural processes involved in perception. The theory adds items of awareness that themselves have the qualities in question.",
+    "This argument motivates the sense-datum theory, associated with G. E. Moore, Bertrand Russell, C. D. Broad, H. H. Price and A. J. Ayer. On traditional versions, a sense-datum is something we are immediately aware of that itself has the qualities presented in experience. When the white wall appears yellow, for instance, the theory says that a yellow sense-datum is present to awareness. Notice that the claim is not simply that the brain is involved in vision. Everyone can accept that. The distinctive proposal is that there is an item of awareness which actually has the experienced quality."
+  ],
+  [
+    "intro-07",
+    3,
+    3,
+    "Intentionalism is a family of positions. It is not one account of every aspect of consciousness. Some intentionalists hold that the phenomenal character of experience, meaning what it is like to have it, is fixed by its representational content of the right kind. Others allow that experience has features that content does not fully capture. Explaining how representation can be inaccurate is an important achievement. But it is not yet a full account of why seeing yellow feels the way it does.",
+    "Intentionalism is a family of positions. Explaining what experience represents is one task; explaining why it feels the way it does is another. Some intentionalists hold that the phenomenal character of experience, meaning what it is like to have it, is fixed by its representational content of the right kind. Others allow that content does not capture every feature of experience. To see the difference, ask whether explaining why a wall appears yellow also explains the particular character of seeing yellow. This is a further question, not something settled merely by explaining perceptual error."
+  ],
+  [
+    "intro-07",
+    4,
+    3,
+    "Disjunctivism rejects what is often called the common kind assumption: the demand that a successful perception and an indistinguishable hallucination must share the same basic experiential nature. The position was first clearly stated by J. M. Hinton in work from the 1960s and 1970s, and was developed by Paul Snowdon, John McDowell and M. G. F. Martin. In the successful case, a real object may help make up the perceptual episode. In the hallucinatory case, there is no matching relationship with that object. The theory doesn't require that a person can always tell which kind of experience they are having.",
+    "Disjunctivism rejects what is often called the common kind assumption: the demand that a successful perception and an indistinguishable hallucination must share the same basic experiential nature. Think again of the rose. In the successful case, the actual rose may be part of what makes the experience the kind of event it is. In hallucination, that relationship to the rose is absent. The two experiences might nevertheless be impossible for the person to tell apart. The proposal is associated with J. M. Hinton, Paul Snowdon, John McDowell and M. G. F. Martin. Its central point is that indistinguishability from the inside need not establish sameness of nature."
+  ],
+  [
+    "intro-09",
+    0,
+    5,
+    "Our main concern here is propositional knowledge. Philosophers sometimes write K(S,p) for the claim that a subject S knows a proposition p. The notation makes a simple point: knowledge involves a person standing in a certain relation to what is known. Two people may accept exactly the same proposition while only one of them knows it.",
+    "Our main concern here is propositional knowledge: knowing that something is the case. Philosophers sometimes write K(S,p), meaning that the subject S knows the proposition p. Think of two people who both believe that a train leaves at noon. One checked the accurate timetable; the other made a lucky guess. They accept the same true proposition, but the second lacks an appropriate basis for claiming knowledge. The notation reminds us that knowledge is a relation between someone who knows and what is known; it does not explain that relation by itself."
+  ],
+  [
+    "intro-09",
+    4,
+    0,
+    "The barn-façade and stopped-clock cases draw attention to circumstances in which a belief could easily have been wrong. Philosophers have built theories that make this relationship to alternative possibilities central to the nature of knowledge. These approaches are called modal theories, because they appeal to what might have happened and not only to what did happen.",
+    "The barn-façade and stopped-clock cases suggest that it matters not only how a belief turned out, but how it might have turned out. A glance at the clock gave the right answer, yet a slightly different time would have made it wrong. This motivates modal theories of knowledge: accounts that look at alternative possibilities, not just what actually happened. Two influential proposals, sensitivity and safety, ask different questions about the relationship between belief and truth. Keep the clock in mind as we compare them."
+  ],
+  [
+    "intro-09",
+    4,
+    5,
+    "Readers who know conditional reasoning may wonder whether these conditions are just contrapositives. Chapter 4 explained why the material conditional from P to Q supports an inference from not Q to not P. But sensitivity and safety are about subjunctive or counterfactual conditionals. These are claims about what would happen under specified alternative circumstances. The rules for ordinary material implications don't show that these counterfactual tests are equivalent. How we evaluate them depends on which possible circumstances are relevant.",
+    "The two tests can sound like the same idea stated backwards. In Chapter 4 we learned that an ordinary material conditional from P to Q supports the inference from not Q to not P. But sensitivity and safety make claims about alternative situations: what someone would believe if the facts were different, or whether the belief would be true in nearby circumstances. These are subjunctive or counterfactual conditionals. Their evaluation depends on which alternatives count as relevant, so the rules for material implication do not establish that the tests are equivalent. The useful distinction to remember is the starting point: sensitivity begins with the possibility that the claim is false; safety begins with nearby cases of forming the belief."
+  ],
+  [
+    "intro-09",
+    5,
+    3,
+    "There is also a broader disagreement about justification. Internalists stress grounds or mental states that are available from the subject's own point of view. Externalists allow factors beyond that point of view, such as reliability or a proper connection to reality, to help fix the epistemic standing of a belief. A person in a systematically deceptive environment may have apparently excellent evidence while using an unreliable process. The two approaches can disagree about what this difference means without disagreeing about whether evidence matters at all.",
+    "Imagine two people with the same apparent evidence. One lives in an ordinary environment; the other is being systematically deceived. Is their justification the same? Internalists hold that justification depends on factors internal to the believer, such as accessible reasons or mental states, depending on the version of internalism. Externalists allow factors beyond the believer's own perspective, such as the reliability of the process, to play an essential role. Notice that an externalist need not dismiss evidence and an internalist need not dismiss the importance of truth. The dispute concerns what makes a belief justified, and how much of that depends on the believer's internal epistemic situation."
+  ],
+  [
+    "intro-10",
+    2,
+    0,
+    "Contemporary discussions state the external-world problem in a more compact form. Take an ordinary belief: I am looking at a real tree. Call that claim p. Now take a skeptical hypothesis: my experience is a perfectly realistic deception, it seems to me that I am looking at a tree, and no tree is there. Call that h. The two cannot both be true. If p is true, h is false, so p entails the denial of h. We need a little notation. Write Kp for \"I know that p.\" Write ¬ for \"not,\" so ¬h means \"h is false.\" Write → for \"if … then.\"",
+    "Imagine that you are looking at a tree through a window. Could a perfect deception produce the same experience while no tree is there? We can make the skeptical argument precise with two letters. Let p be the ordinary claim that I am looking at a real tree, and h the skeptical hypothesis that I have the experience but no tree is there. They cannot both be true: p entails that h is false. In the notation that follows, Kp means \"I know that p,\" ¬ means \"not,\" and → means \"if … then.\" The symbols let us track the argument; the puzzle itself is about whether ordinary experience can rule out a deceptive alternative."
+  ],
+  [
+    "intro-10",
+    2,
+    1,
+    "The argument depends on a principle called closure. The idea is that knowledge can be extended by deduction. Suppose I know that my keys are in my coat, and I see that this means they are not on the table. If I deduce that they are not on the table, I come to know that. The principle needs care. Nobody says we know every consequence of what we know, since many consequences are too remote or too complicated to notice. The principle in its defensible form says this. If I know p, I know that p entails q, and I competently deduce q and accept it on that basis, while still knowing p, then I know q. Each condition matters. Without them the principle is false, and the skeptical argument would be attacking a weaker target than it claims.",
+    "The argument relies on a principle called closure: knowledge can be extended through competent deduction. Suppose you know your keys are in your coat, and you know that this entails they are not on the table. If you draw that conclusion competently and believe it on that basis, while retaining the original knowledge, you come to know that they are not on the table. In general, if I know p, know that p entails q, and competently deduce and accept q on that basis while retaining knowledge of p, then I know q. This does not claim that we automatically know every implication of everything we know. It concerns a deduction we actually make successfully."
+  ],
+  [
+    "intro-10",
+    2,
+    2,
+    "Applied to the tree, closure gives the first premise. If I know I am looking at a real tree, then I am in a position to know that I am not the victim of a tree-faking deception. In symbols, Kp → K¬h. The skeptic adds a second premise: I do not know that I am not the victim of such a deception, that is, ¬K¬h. The conclusion is that I do not know p, or ¬Kp. The form of this inference is modus tollens. If A then B, and not B, then not A. Here is why it works. Suppose, for reductio, that I know p. The first premise then gives K¬h, which contradicts the second. So if both premises are true, I cannot know p.",
+    "Now suppose I have made the relevant deduction from the tree claim to the denial of the deceptive alternative. The closure principle supplies the first premise: if I know I am looking at a real tree, then I know that the tree-faking hypothesis is false (Kp → K¬h). The skeptic supplies the second: I do not know that the hypothesis is false (¬K¬h). The conclusion is that I do not know I am looking at a real tree (¬Kp). Read it once without symbols: if knowing the ordinary claim requires knowing that the deception is not occurring, but I do not know that the deception is not occurring, then I do not know the ordinary claim. The form is modus tollens, the valid pattern from \"if A then B\" and \"not B\" to \"not A.\" The question is whether we should accept both premises."
+  ],
+  [
+    "intro-10",
+    6,
+    3,
+    "Hinges connect to an older problem, the regress of reasons. If every justified belief needs another justified belief as its reason, the chain must go on forever, loop back on itself, or stop at something not supported by further reasons. Sextus reports these options as part of the modes attributed to Agrippa. Foundationalists accept stopping points that are justified without being inferred from other beliefs. Coherentists accept a kind of circle, in which beliefs support one another. Infinitists accept the endless chain. The skeptic can challenge each answer. But the skeptic has to say whether the target is the structure of justification in general or the more specific question of knowledge of the external world. An objection to one theory of that structure does not refute every possible epistemology.",
+    "This connects the discussion of hinges with an older problem: how far must we go in giving reasons for our beliefs? If every justified belief needs another justified belief as its reason, the chain seems to have three possible shapes. It can stop, circle back, or continue without end. Sextus reports these possibilities among the modes attributed to Agrippa. Foundationalists allow some beliefs to be justified without inference from other beliefs. Coherentists explain justification through mutual support within a system of beliefs, rather than a single chain with an ultimate starting point. Infinitists accept an endless, non-repeating series of reasons. Each view faces further objections. Keep this general problem of justification distinct from the particular external-world skeptical argument we have been studying. A difficulty for one account of reasons is not yet a proof that we know nothing."
+  ],
+  [
+    "intro-11",
+    0,
+    2,
+    "We need to separate three theses. One is about conceptual acquisition. It concerns where the contents or capacities we think with come from. Another is epistemological. It concerns what justifies a belief or makes knowledge possible. A third is about the scope of reason. It concerns which substantive truths can be discovered without empirical investigation. These claims can come apart. Someone could hold that all concepts are acquired through experience, and still hold that some propositions using those concepts can be known by reasoning alone. Or someone could accept innate conceptual capacities without believing that they give knowledge of any particular fact about the external world.",
+    "The historical debate contains three questions that are worth separating. First, where do our concepts come from? This is the question of conceptual acquisition. Second, what makes our beliefs justified or enables us to know something? This is an epistemological question. Third, how much can reason tell us about reality without empirical investigation? A mathematician might learn the concept of a triangle through experience and nevertheless prove a theorem without measuring triangles. Conversely, someone might believe that we are born with certain conceptual capacities without thinking that those capacities reveal particular facts about the world. The point is that accepting one answer does not automatically settle the other two."
+  ],
+  [
+    "intro-11",
+    1,
+    0,
+    "A proposition is knowable a priori if there is a suitable epistemic route to knowing it that doesn't depend on substantive experiential evidence for its truth. This doesn't mean that no experience is needed to acquire the concepts, develop reasoning skills, attend to the proposition or follow a proof. Someone raised without any instruction might never think of a geometrical theorem. That fact about development fits with the theorem being justifiable by reasoning rather than measurement.",
+    "Consider a geometrical theorem. A student may need a teacher, a textbook and plenty of practice to understand its proof. Yet the proof does not establish the theorem by measuring a collection of shapes. A proposition is knowable a priori if there is an appropriate way of knowing it that does not depend on substantive experiential evidence for its truth. This distinction concerns the grounds for knowledge, not the history of how we learned the concepts or developed the ability to reason with them."
+  ],
+  [
+    "intro-11",
+    5,
+    0,
+    "Kant's Critique of Pure Reason proposes that experience needs contributions from both sensible receptivity and conceptual understanding. The question is no longer just whether knowledge starts in reason or in experience. Kant investigates the conditions under which an objectively ordered experience is possible. His critical philosophy separates what can be known under those conditions from speculative claims that go beyond where they can legitimately apply.",
+    "Kant proposes a change in perspective in the Critique of Pure Reason. Instead of asking only whether reason or experience supplies knowledge, he asks what must be in place for us to experience an objectively ordered world at all. Sensibility supplies what is given to us in experience; the understanding contributes the conceptual activity through which we make judgments about it. His critical philosophy examines the conditions that make such knowledge possible and asks how far those conditions legitimately apply. Kant is not merely splitting the difference between rationalism and empiricism: he is reframing their dispute."
+  ],
+  [
+    "intro-12",
+    0,
+    0,
+    "What is it for something to exist? And what separates the basic building blocks of reality from the things they make up? A physicist might investigate whether a particle exists. A metaphysician can ask what makes something a particle, an individual, or an object that lasts through change. These inquiries don't compete with scientific investigation. But they often concern the categories and explanatory assumptions within which particular investigations work.",
+    "Think of a ship that has been repaired so often that none of its original planks remain. Is it still the same ship? Or consider two apples with exactly the same shade of red. Do they share one property, or do they possess separate instances of redness? These are metaphysical questions. They concern not just the things that exist, but what it is for something to be an object, a property or an enduring individual. Science helps us learn what the world contains; metaphysics often examines the categories and assumptions that enter our account of it. The two inquiries need not compete."
+  ],
+  [
+    "intro-12",
+    1,
+    1,
+    "Russell's theory of descriptions offers one way around the difficulty. Suppose P(x) expresses a suitable description of the mythical creature. The denial that anything fits the description can be written ¬∃x P(x). Take an interpretation with ordinary animals but no object that satisfies P. The denial is true in it. That interpretation doesn't need a special nonexistent object for the predicate to refer to. Quine considers extending the descriptive strategy to proper names themselves. The exact semantic analysis of fiction and empty names is still disputed. But a singular expression's appearing in a sentence isn't enough to show that its referent exists.",
+    "Russell's theory of descriptions suggests a way to make sense of the denial. Instead of treating \"Pegasus\" as the name of an object that must be there, consider a suitable description of the mythical creature and say that nothing satisfies it. Let P(x) stand for that description. The claim that there is no such thing can be written ¬∃x P(x), meaning that no object x satisfies P. A world of ordinary animals with no Pegasus can make the denial true. It need not contain a special nonexistent object. Quine considers extending the descriptive strategy to proper names themselves. The treatment of fiction and empty names remains disputed, but the main point is that mentioning a name does not by itself establish the existence of its referent."
+  ],
+  [
+    "intro-12",
+    1,
+    2,
+    "Quine's criterion looks at what must be values of the bound variables of a suitably regimented theory for the theory to be true. Compare two claims. One is that some red objects exist, written ∃x (Object(x) ∧ Red(x)). The other is that there is a property instantiated by two distinct objects, written ∃p (Property(p) ∧ Instantiates(a,p) ∧ Instantiates(b,p)), assuming we treat the designators a and b suitably. In the first, the variable ranges over objects that satisfy predicates. The second explicitly requires a property among the values of its variables. This difference isn't the same as the difference between using the word red and leaving it out.",
+    "Quine's criterion of ontological commitment asks what must exist for a suitably formalized theory to be true: what must be among the values of its bound variables. Compare the assertion that some red objects exist with the assertion that there is a property shared by two objects. The first can be written ∃x (Object(x) ∧ Red(x)); it says that some object is red. The second can be written ∃p (Property(p) ∧ Instantiates(a,p) ∧ Instantiates(b,p)), treating a and b as designators of the objects. It explicitly requires a property among the things over which the variable ranges. Here ∃ means \"there exists\" and ∧ means \"and.\" The point is not that formal notation settles which ontology is right. It helps expose what each formulation commits us to accepting."
+  ],
+  [
+    "intro-12",
+    4,
+    1,
+    "Suppose p and q are true. On a familiar grounding account, their truth together explains why p ∧ q is true. The conjunction entails each conjunct. But that entailment doesn't show that the conjunctive fact grounds the individual facts. Grounding is meant to capture an explanatory direction that entailment alone doesn't represent. Whether grounding always has the formal properties sometimes given to it, such as asymmetry or transitivity, is a substantive question about the proposed relation.",
+    "Consider two facts: the lamp is on and the door is shut. On a familiar grounding account, those facts together explain why it is true that the lamp is on and the door is shut. In symbols, p and q together ground the conjunctive fact p ∧ q. The conjunction entails each conjunct, but this logical relationship alone does not establish that the conjunction grounds the individual facts. Grounding is intended to capture an explanatory direction that entailment by itself does not supply. Philosophers disagree about whether grounding always has properties such as asymmetry or transitivity."
+  ],
+  [
+    "intro-12",
+    4,
+    2,
+    "Supervenience is another distinct notion. Suppose a higher-level property supervenes on a complete base of physical properties. On the specified modal formulation, there can't be a higher-level difference without a difference in the base. This rules out certain combinations of properties. But it doesn't by itself establish identity, reduction, or an explanation of the higher-level facts. The distinction connects with the metaethical problem of whether moral supervenience can be explained by naturalist identity, non-naturalist dependence or another account.",
+    "Supervenience describes a different kind of relationship. Suppose that a higher-level property supervenes on a complete base of physical properties. On the specified modal account, two possible cases identical in all those physical respects cannot differ in the higher-level property. For instance, a philosopher might propose that there can be no moral difference between two cases without some difference in their underlying nonmoral features. That claim rules out certain combinations of properties, but it does not by itself explain why the dependence holds or show that the higher-level property is identical to a physical one. In metaethics, naturalists and non-naturalists can therefore agree on a supervenience claim while disagreeing about its explanation."
+  ]
+];
+  for (const [id, section, paragraph, previous, revised] of edits) {
+    const prose = revisions[id].sections[section][1];
+    if (prose[paragraph] !== previous) throw new Error('Readability revision anchor changed: ' + id + '/' + section + '/' + paragraph);
+    prose[paragraph] = revised;
+  }
+})();
+// END scholarly readability pass
