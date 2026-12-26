@@ -268,3 +268,21 @@ main button.textbook-term:focus-visible{outline:2px solid var(--accent);outline-
   #sidebar.contents-open a,#sidebar.contents-open summary{min-height:44px}
   #sidebar.contents-open summary{padding-block:.45rem}
 }
+
+/* Library reading edition */
+:root {--bg:#f1eadb;--paper:#fffcf4;--ink:#142b42;--accent:#773545;--line:#d7c9b2;--muted:#525e65}
+:root[data-theme=dark]{--bg:#101923;--paper:#192735;--ink:#faf1dc;--accent:#efd196;--muted:#c4ced5;--line:#52606d}
+main,.volume-card{border-radius:0}
+.vista{display:block;width:100%;height:auto;margin:1.3rem 0;border-block:3px double #997642}
+.study-route{display:grid;gap:.45em;border-left:3px solid #b59354;padding-left:1rem;margin-block:1.3rem}
+.study-route a{margin:0}
+.volume-card{border-top:1px solid var(--line);padding:1rem}
+.folio{display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;gap:.6rem;min-height:14rem;padding:1.4rem 1rem;background:#132d47;color:#fff4da;outline:1px solid #cfac67;outline-offset:-9px;box-shadow:inset 6px 0 #0003;text-decoration:none}
+.folio:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.volume-card:nth-child(3n+2) .folio{background:#632c3a}
+.volume-card:nth-child(3n) .folio{background:#234544}
+.folio strong{font:normal 1.55rem/1.18 Georgia,serif;overflow-wrap:anywhere}
+.folio span{font-size:.73rem;letter-spacing:.16em;color:#f1d596}
+.folio span:last-child{font:2rem Georgia,serif}
+.volume-card:has(.folio) h2,.volume-card:has(.folio) .eyebrow{display:none}
+@media(max-width:700px){.book-shelf{grid-template-columns:1fr}}

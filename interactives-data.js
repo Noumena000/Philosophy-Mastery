@@ -316,6 +316,25 @@ window.PHILOSOPHY_INTERACTIVES = {
 
   "intro-08": [
     {
+      id:"intro-08-return", type:"thought", section:3,
+      title:"The prisoner who predicts every shadow",
+      lead:"Follow the light in Republic VII, 514a–517c. Change one condition at each step. These variations test a reading of the allegory and are not additional episodes in Plato.",
+      stages:[
+        {text:"1 · Facing the wall. A prisoner has learned the sequence of shadows so well that she wins every contest. She can say which outline comes next.",question:"What has she achieved?",choices:[
+          {label:"Knowledge of a pattern",reply:"She might genuinely know a regularity. The case leaves open whether she knows why the pattern holds. Compare the honors for prediction at 516c–d."},
+          {label:"Only an appearance of expertise",reply:"Her success may collapse when the order changes. But denying any knowledge at all requires a reason to discount her accurate observations."}]},
+        {text:"2 · Turning toward the fire. She can now see the artifacts carried above the barrier. Glare makes them harder to distinguish than the familiar shadows.",question:"Which evidence should she trust?",choices:[
+          {label:"The clearer image",reply:"Clarity is a useful guide under familiar conditions. Here it may measure adaptation to darkness. Compare 515c–e."},
+          {label:"The object producing it",reply:"The object explains changes in the shadow. Seeing it once still leaves her to work out how the fire and barrier contribute."}]},
+        {text:"3 · Outside. After studying reflections, things and the night sky, she reasons about the sun’s role in seasons and visibility (516a–c). Imagine she also carries a lamp.",question:"Could the lamp fill the same explanatory role?",choices:[
+          {label:"For a nearby object",reply:"Yes, a lamp can illuminate a page. That qualification helps distinguish local illumination from the broader dependence on the sun that Socrates invokes."},
+          {label:"For the whole cycle of seasons",reply:"A lamp cannot explain that cycle. In VI, 507b–509c the sun helps us think about how the Good makes truth and knowledge possible. Physical illumination alone cannot establish that metaphysical claim."}]},
+        {text:"4 · Back in the cave. Her eyes adjust slowly. The old champion beats her at prediction. Compare 517a and 519c–521b.",question:"Should the city require her to return?",choices:[
+          {label:"Yes, because the city educated her",reply:"This appeals to reciprocity. Ask whether it also binds a person who learned independently. Socrates distinguishes these cases at 520a–b."},
+          {label:"No, because she could keep learning",reply:"Contemplation may benefit her more. Socrates asks what justice requires for the city as a whole. That reply needs a defense of the city’s claim on her time."}]}
+      ],debrief:["The Sun concerns conditions of intelligibility. The Line (509d–511e) distinguishes cognitive activities. The Cave dramatizes education and political responsibility. A neat match between every location and one segment of the Line is an interpretation to defend. Try locating the expert predictor on the Line and explain why the object of her attention matters."]
+    },
+    {
       id: "intro-08-divided-line", type: "levels", section: 2,
       title: "The Divided Line",
       lead: "Socrates asks Glaucon to imagine a line cut into two unequal sections, each cut again in the same proportion (509d–511e). Select a segment to read about it.",
@@ -491,3 +510,28 @@ window.PHILOSOPHY_INTERACTIVES = {
     }
   ]
 };
+
+window.PHILOSOPHY_INTERACTIVES["intro-12"].push({
+  id:"intro-12-ship",type:"thought",section:3,title:"Which ship returns?",
+  lead:"A museum lends its only ship to a working harbor. Vary what happens to the timbers. Keep a distinction between giving a vessel its old name and identifying one enduring object.",
+  stages:[
+    {text:"Each winter a few planks are replaced. After twenty winters every plank has changed, but the ship has served the same route throughout.",question:"What matters most for its persistence?",choices:[
+      {label:"Continuity of operation",reply:"This explains why routine repairs do not end the ship’s career. Ask whether a long spell in dry dock would also break continuity."},
+      {label:"Retention of material",reply:"This takes the loss of original parts seriously. Specify whether one missing plank suffices for loss of identity or where a threshold comes from."}]},
+    {text:"Now learn that a conservator kept every removed plank and rebuilt the original arrangement in a second dock. Both vessels float.",question:"What follows if both have equally strong claims?",choices:[
+      {label:"Both are the original in different respects",reply:"Qualify the respects carefully. Both can resemble the original, but if each is numerically identical to it, transitivity makes the two vessels identical to each other."},
+      {label:"We need to choose a criterion",reply:"Choosing a standard settles a museum policy. Whether it settles an independent fact about persistence is a further question."}]}],
+  debrief:["The second vessel tests a claim that was easy to overlook in the first case. Following a continuous career and following original material can lead to different docks. Which does your account track, and why?"]
+});
+window.PHILOSOPHY_INTERACTIVES["intro-16"]=[{
+  id:"intro-16-bridge",type:"thought",section:2,title:"Is the bridge open?",
+  lead:"Hold the visitor’s evidence fixed. Change the condition of the bridge first, then the reliability of the display.",
+  stages:[
+    {text:"A frozen display reads OPEN. The closed bridge has just reopened by coincidence.",question:"What changed when the gate lifted?",choices:[
+      {label:"Truth of the current report",reply:"Correct at this moment, the display still fails to track the gate."},
+      {label:"Quality of the sensor",reply:"The gate has moved. Nothing has repaired the sensor."}]},
+    {text:"A technician restores continuous monitoring. The gate remains open and the sign looks identical. The visitor knows nothing of the repair.",question:"Does the repair improve the visitor’s position?",choices:[
+      {label:"Yes, the report now tracks the gate",reply:"A reliability account can credit the new connection. It still needs a reason to treat the repaired system as dependable."},
+      {label:"Her accessible reasons are unchanged",reply:"An internalist about justification can emphasize that experience is unchanged. Whether knowledge requires something more remains open."}]}],
+  debrief:["Truth, a reliable route to truth and grounds accessible to a believer can vary separately. Compare the first stage with Gettier’s challenge in The Nature of Knowledge."]
+}];
