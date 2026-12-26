@@ -47,6 +47,7 @@ Append chapter or volume IDs to build a subset, for example `reasoning adv-logic
 ```sh
 python -m http.server 8000
 node --test tests/*.cjs
+python tests/licensing_editions.py
 python tests/browser.py
 python tests/textbook_browser.py
 python tests/figures_browser.py
@@ -58,6 +59,8 @@ python tests/figures_browser.py
 - **Code** (the reader application, service worker, stylesheet, and the build and test scripts) is licensed under the [MIT License](LICENSE).
 
 Much of the textbook content is stored as data inside JavaScript files such as `lessons.js`, `advanced-lessons.js`, `revisions.js`, `rewrites.js`, `editorial.js` and `learning-tools.js`. The license follows the kind of material, not the file extension: instructional text is CC BY 4.0 and program logic is MIT. Both ask for attribution.
+
+[LICENSING.md](LICENSING.md) lists which license covers each file.
 
 Suggested attribution: "Philosophy Mastery by Benjamin Moss, https://github.com/Noumena000/Philosophy-Mastery, licensed under CC BY 4.0."
 

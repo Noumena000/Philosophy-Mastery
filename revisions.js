@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC-BY-4.0 AND MIT | (c) 2026 Benjamin Moss | instructional text: CC BY 4.0; program logic: MIT. See LICENSING.md
 (() => {
   "use strict";
   // Each option is paired with feedback. The answer is authored in the displayed order.
