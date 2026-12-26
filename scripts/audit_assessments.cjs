@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: MIT | (c) 2026 Benjamin Moss. See LICENSING.md
 /*
  * Assessment-bias diagnostics for the active question bank.
  *

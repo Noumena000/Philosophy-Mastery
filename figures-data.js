@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC-BY-4.0 AND MIT | (c) 2026 Benjamin Moss | instructional text: CC BY 4.0; program logic: MIT. See LICENSING.md
 // Teaching figures, keyed by chapter: fig(section, title, caption, drawing). Sections are zero-based.
 // figures.js documents the drawing types; FIGURES in INTERACTIVES.md gives the editorial rules.
 // Boxes are "text" or ["text", "smaller note", tone]. Tones: a main, b contrast, n neutral, k solid, x unstated or rejected.

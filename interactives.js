@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT | (c) 2026 Benjamin Moss. See LICENSING.md
 // Reusable teaching components for the reader and for the static editions.
 //
 // Every component is local-only (no network, no AI service, no storage) and has two renderings of the same

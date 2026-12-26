@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT | (c) 2026 Benjamin Moss. See LICENSING.md
 // Static teaching figures: a small drawing kit for diagrams described as data in figures-data.js.
 //
 // Every figure is SVG drawn here (no third-party artwork, no network, nothing saved). The same specification has
