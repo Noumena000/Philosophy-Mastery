@@ -41,3 +41,19 @@ test('published downloads match their checksums', () => {
     assert.equal(sha('downloads/' + path.basename(name)), hash, name);
   }
 });
+
+test('relative links in the rights documents resolve', () => {
+  for (const file of ['LICENSING.md', 'README.md']) {
+    for (const [, target] of read(file).matchAll(/\]\((?!https?:|mailto:|#)([^)#]+)/g)) {
+      assert.ok(fs.existsSync(path.join(root, target)), file + ' -> ' + target);
+    }
+  }
+});
+
+test('no private records are present in the published repository', () => {
+  // The whole repository is public through GitHub Pages.
+  for (const name of fs.readdirSync(root, {recursive: true})) {
+    if (name.startsWith('.git') || name.includes('node_modules')) continue;
+    assert.doesNotMatch(name, /(^|\/)(docs\/ip|records)\/|employment|handbook|guidebook|expenses\.csv|sessions\.csv/i, name);
+  }
+});
