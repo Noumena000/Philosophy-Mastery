@@ -24,7 +24,7 @@ with server() as base, sync_playwright() as pw:
     expect(page.locator('#section-2')).to_be_visible()
     assert '/section-2/p-' in page.url
     page.goto(base + '#library')
-    page.get_by_role('link', name='Continue Knowledge and Justification').click()
+    page.get_by_role('link', name='Continue The Nature of Knowledge').click()
     expect(page.locator('#section-2')).to_be_visible()
     page.get_by_role('navigation', name='Section navigation').get_by_role('link', name='Section 2 of 7; chapter contents').click()
     expect(page.locator('main')).to_have_attribute('data-reader-view', 'contents')
