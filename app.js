@@ -196,10 +196,12 @@
     const list = el("ul", "", parent);
     chapter.references.forEach(([title, href]) => link(title, href, el("li", "", list)));
     // Links to other chapters of this library are navigation, not scholarship: keep them out of the bibliography.
-    if (chapter.navigation?.length) {
+    // Companion-library links are optional parallel study, kept apart from this library's chapter routes.
+    const onward = [...chapter.navigation || [], ...chapter.parallelStudy || []];
+    if (onward.length) {
       heading("Continue reading", parent, level);
       const next = el("ul", "", parent);
-      chapter.navigation.forEach(([title, href]) => link(title, href, el("li", "", next)));
+      onward.forEach(([title, href]) => link(title, href, el("li", "", next)));
     }
   }
 
