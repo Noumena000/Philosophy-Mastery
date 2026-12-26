@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT | (c) 2026 Benjamin Moss. See LICENSING.md
 """Build standalone HTML, tagged PDF and EPUB 3 chapter or volume editions."""
 import argparse
 from contextlib import contextmanager

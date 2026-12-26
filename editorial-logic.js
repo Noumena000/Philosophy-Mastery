@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC-BY-4.0 AND MIT | (c) 2026 Benjamin Moss | instructional text: CC BY 4.0; program logic: MIT. See LICENSING.md
 /* Textbook-first rewrite of adv-logic-01 (Semantic consequence and countermodels).
    Loaded after editorial.js. The chapter is built and checked completely before it replaces the
    previous version; if any check fails, the earlier version stays in place and the error is logged.

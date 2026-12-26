@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: CC-BY-4.0 AND MIT | (c) 2026 Benjamin Moss | instructional text: CC BY 4.0; program logic: MIT. See LICENSING.md
 (() => {
   "use strict";
   // Each option is paired with feedback. The answer is authored in the displayed order.
@@ -7955,7 +7956,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Review: Deductive and Inductive Reasoning",
         "https://noumena000.github.io/Philosophy-Mastery/#critical-04"
-      ],
+      ]
+    ],
+    "parallelStudy": [
       [
         "Optional parallel study: Law School Mastery, Logical Translation",
         "https://noumena000.github.io/Law-School-Mastery/#ch5"
@@ -8219,7 +8222,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Previous: Translating Ordinary Language",
         "https://noumena000.github.io/Philosophy-Mastery/#critical-13"
-      ],
+      ]
+    ],
+    "parallelStudy": [
       [
         "Optional parallel study: Law School Mastery, Necessary and Sufficient Conditions",
         "https://noumena000.github.io/Law-School-Mastery/#ch7"
@@ -8483,7 +8488,9 @@ window.PHILOSOPHY_NEW_CHAPTERS.push(...[
       [
         "Review: The Anatomy of an Argument",
         "https://noumena000.github.io/Philosophy-Mastery/#critical-03"
-      ],
+      ]
+    ],
+    "parallelStudy": [
       [
         "Optional parallel study: Law School Mastery, Quantifiers",
         "https://noumena000.github.io/Law-School-Mastery/#ch10"
