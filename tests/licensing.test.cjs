@@ -19,7 +19,8 @@ test('license files are present and unchanged without review', () => {
 test('every served script and stylesheet declares its license and is in the map', () => {
   const map = read('LICENSING.md');
   const files = fs.readdirSync(root).filter(n => /\.(js|css)$/.test(n))
-    .concat(fs.readdirSync(path.join(root, 'scripts')).map(n => 'scripts/' + n));
+    .concat(fs.readdirSync(path.join(root, 'scripts'), {withFileTypes: true})
+      .filter(e => e.isFile()).map(e => 'scripts/' + e.name)); // skips __pycache__ left by browser tests
   for (const name of files) {
     assert.match(read(name).split('\n').slice(0, 2).join('\n'), /SPDX-License-Identifier: (CC-BY-4\.0 AND MIT|MIT)/, name);
     assert.ok(map.includes('`' + name + '`'), name + ' is missing from LICENSING.md');
