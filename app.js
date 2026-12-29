@@ -812,7 +812,7 @@
     el("p", "VOLUME " + book.numeral, main).className = "eyebrow";
     heading(book.title).className = "book-title";
     el("p", book.subtitle, main).className = "book-subtitle";
-    if (book.development) el("p", "Initial development edition: twelve readable chapters with optional practice. Recommended after Foundations; deeper expansion and independent scholarly review are pending.", main).className = "muted";
+    if (book.development) el("p", "Initial development edition with optional practice: a core sequence, an applied logic workshop and four applied courses. Recommended after Foundations; deeper expansion and independent scholarly review are pending.", main).className = "muted";
     const chapters = allChapters(book);
     const resume = chapters.find(c => c.id === state.lastChapter) || chapters.find(c => !state.done[c.id]) || chapters[0];
     const actions = el("div", "", main);

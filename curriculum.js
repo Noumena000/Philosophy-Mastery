@@ -307,6 +307,38 @@ window.PHILOSOPHY_VOLUMES = [
           "critical-14",
           "critical-15"
         ]
+      },
+      {
+        "title": "Practical decision making",
+        "chapters": [
+          "critical-16",
+          "critical-17",
+          "critical-18"
+        ]
+      },
+      {
+        "title": "AI and critical thinking",
+        "chapters": [
+          "critical-19",
+          "critical-20",
+          "critical-21"
+        ]
+      },
+      {
+        "title": "Consumer critical thinking",
+        "chapters": [
+          "critical-22",
+          "critical-23",
+          "critical-24"
+        ]
+      },
+      {
+        "title": "Critical thinking and the good life",
+        "chapters": [
+          "critical-25",
+          "critical-26",
+          "critical-27"
+        ]
       }
     ]
   }

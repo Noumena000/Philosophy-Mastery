@@ -20,6 +20,7 @@ The license follows the kind of material, not the file extension.
 | `curriculum.js` | CC BY 4.0 (instructional text) and MIT (program logic) |
 | `revisions.js` | CC BY 4.0 (instructional text) and MIT (program logic) |
 | `rewrites.js` | CC BY 4.0 (instructional text) and MIT (program logic) |
+| `applied-courses.js` | CC BY 4.0 (instructional text) and MIT (program logic) |
 | `editorial.js` | CC BY 4.0 (instructional text) and MIT (program logic) |
 | `editorial-logic.js` | CC BY 4.0 (instructional text) and MIT (program logic) |
 | `interactives-data.js` | CC BY 4.0 (instructional text) and MIT (program logic) |
