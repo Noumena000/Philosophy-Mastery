@@ -1323,7 +1323,16 @@
     "critical-15"
   ]
 };
-  const lookupTerms = [...terms, ...supplementalTerms, ...criticalThinkingTerms, ...appliedLogicTerms].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || []), ...(appliedLogicShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
+  // Applied-course entries. A term the library already defines keeps its definition and becomes available in the new chapter.
+  function appliedCourseTerms() {
+    const known = [...terms, ...supplementalTerms, ...criticalThinkingTerms, ...appliedLogicTerms];
+    return (window.PHILOSOPHY_APPLIED_TERMS || []).filter(([name, , chapter]) => {
+      const match = known.find(t => t[0].toLowerCase() === name.toLowerCase());
+      if (match) (sharedLookup[match[0]] ||= []).push(chapter);
+      return !match;
+    });
+  }
+  const lookupTerms = [...terms, ...supplementalTerms, ...criticalThinkingTerms, ...appliedLogicTerms, ...appliedCourseTerms()].map(t => [t[0], t[1], t[2], [...new Set([...(t[3] || []), ...(sharedLookup[t[0]] || []), ...(criticalThinkingShared[t[0]] || []), ...(appliedLogicShared[t[0]] || [])])], ...(t[4] ? [t[4]] : [])]);
   function termsForChapter(chapter) {
     return lookupTerms.filter(t => t[2] === chapter.id || (t[3] || []).includes(chapter.id));
   }

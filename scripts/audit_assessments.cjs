@@ -28,7 +28,7 @@ const fs = require("fs");
 
 const root = path.resolve(__dirname, "..");
 const ORDER = ["lessons", "learning-tools", "advanced-lessons", "curriculum", "revisions",
-  "rewrites", "editorial", "editorial-logic", "experiments", "interactives", "interactives-data",
+  "rewrites", "editorial", "editorial-logic", "applied-courses", "experiments", "interactives", "interactives-data",
   "figures", "figures-data", "study"];
 
 function load() {

@@ -633,5 +633,78 @@
   fig(3, "Evidence that helps, evidence that hurts", "Both kinds work on the gap between the test scores and the claim about the method. Neither one proves or disproves the claim.", {
     type: "graph", nodes: { p: [200, 32, "Taught group scored higher", "n", 210], c: [200, 196, "The method improves reasoning", "k", 220], a: [68, 114, "Strengthens", "a", 118, "groups matched at the start"], b: [332, 114, "Weakens", "b", 118, "one group had more experience"] }, edges: [["p", "c", "supports?"], ["a", "c"], ["b", "c", "", "dash"]] });
 
+  // ===== Volume VIII · Applied courses =====
+  lesson("critical-16");
+  fig(0, "Choice and luck", "Only the columns are up to the weather. The row records how the choice was made, and it does not change when the result comes in.", {
+    type: "quad", cols: ["Turns out well", "Turns out badly"], rows: ["Sound decision", "Poor decision"], cells: [[["deserved"], ["bad luck"]], [["good luck"], ["predictable"]]] });
+  fig(1, "Laying out a choice", "Writing the steps in order keeps what you control apart from what you do not.", {
+    type: "flow", steps: [["Options", "what you can do"], ["States", "what you cannot control"], ["Outcomes", "one for each pairing"], ["Weigh", "likelihood and worth"]] });
+
+  lesson("critical-17");
+  fig(1, "How much care does a choice need?", "Effort is best spent where an error is both costly and hard to undo.", {
+    type: "quad", cols: ["Easy to undo", "Hard to undo"], rows: ["Low stakes", "High stakes"], cells: [[["just try it"], ["pause briefly"]], [["pilot first"], ["study with care"]]] });
+  fig(2, "Is it worth finding out?", "A search that could not change the choice does not help to make it.", {
+    type: "flow", steps: [["Name the finding", "what would change my mind?"], ["Compare cost", "against what the change is worth"], ["Look or decide", "waiting is also an option"]] });
+
+  lesson("critical-18");
+  fig(1, "How a cascade forms", "Four people agree, but only the first two judgments carry independent evidence.", {
+    type: "flow", steps: [["First", "judges the evidence"], ["Second", "judges the evidence"], ["Third", "defers to two colleagues"], ["Fourth", "defers to three"]] });
+  fig(2, "A discussion that keeps independence", "Views are recorded before anyone can be swayed, and failure is imagined before commitment.", {
+    type: "flow", steps: [["Write alone", "judgments and reasons"], ["Share", "what only you know"], ["Premortem", "suppose it failed"], ["Decide", "record the dissent"]] });
+
+  lesson("critical-19");
+  fig(0, "Reading well and being true", "The two qualities vary separately, so the first cannot stand in for the second.", {
+    type: "quad", cols: ["Accurate", "Inaccurate"], rows: ["Fluent", "Awkward"], cells: [[["useful"], ["the trap"]], [["easy to miss"], ["easy to doubt"]]] });
+  fig(3, "Four kinds of claim", "Each kind of statement in an answer calls for a different kind of check.", {
+    type: "lanes", cols: [["Reason it out", ["a proof step", "a calculation"]], ["Look it up", ["a date", "a quotation"]], ["Weigh it", ["a reading", "a recommendation"]]] });
+
+  lesson("critical-20");
+  fig(0, "Four questions about a citation", "Passing an earlier question does not answer a later one.", {
+    type: "flow", steps: [["Exists?", "there is such a work"], ["Attributed?", "right authors and place"], ["Says it?", "the text contains it"], ["Supports?", "it bears your claim"]] });
+  fig(1, "Two ways an aid misleads", "One error is visible on the page. The other is an absence.", {
+    type: "lanes", cols: [["Commission", ["wrong advice", "you follow it"]], ["Omission", ["nothing flagged", "you miss it"]]] });
+
+  lesson("critical-21");
+  fig(1, "From score to action", "The step from the second box to the third is a moral choice that the score does not make.", {
+    type: "flow", steps: [["Records", "what was measured"], ["Score", "an estimate"], ["Action", "help, refuse or ignore"]] });
+  fig(2, "Two demands of fairness", "With unequal base rates and imperfect prediction, both cannot generally be met.", {
+    type: "lanes", cols: [["Calibration", ["same score", "same frequency of outcome"]], ["Error balance", ["same false positive rate", "same false negative rate"]]] });
+
+  lesson("critical-22");
+  fig(0, "Said and suggested", "The decision usually needs the stronger claim, which was never made.", {
+    type: "flow", steps: [["Said", "clinically tested"], ["Suggested", "shown to work"], ["Ask", "what did the test find?"]] });
+  fig(1, "Three kinds of influence", "The boundaries are disputed, especially the boundary of manipulation.", {
+    type: "lanes", cols: [["Persuade", ["gives reasons", "survives disclosure"]], ["Deceive", ["aims at false belief", "may use true words"]], ["Manipulate", ["evades judgment", "exploits weakness"]]] });
+
+  lesson("critical-23");
+  fig(1, "Put offers on one footing", "Restating each offer the same way removes much of the pull of its wording.", {
+    type: "flow", steps: [["Total price", "with compulsory charges"], ["Period of use", "running costs included"], ["Alternative", "what else the money does"]] });
+  fig(3, "Which nudges are defensible?", "Ask both questions. A favourable answer to one does not settle the other.", {
+    type: "quad", cols: ["Easy to leave", "Hard to leave"], rows: ["Open", "Hidden"], cells: [[["most defensible"], ["obstructs"]], [["bypasses judgment"], ["least defensible"]]] });
+
+  lesson("critical-24");
+  fig(0, "The same doubling", "Relative change is identical in both rows. The number of people affected is not.", {
+    type: "quad", cols: ["Before", "After", "Extra cases"], rows: ["Rare", "Common"], cells: [[["1 in 10,000"], ["2 in 10,000"], ["1 in 10,000"]], [["1 in 10"], ["2 in 10"], ["1 in 10"]]] });
+  fig(1, "What reaches your eyes", "A filter between the whole group and the advertisement removes the cases that count against it.", {
+    type: "flow", steps: [["All who tried", "winners and losers"], ["Filter", "success is selected"], ["Advertisement", "winners only"]] });
+
+  lesson("critical-25");
+  fig(1, "Three theories of well-being", "Each theory gives a different answer to what makes something good for a person.", {
+    type: "lanes", cols: [["Hedonism", ["pleasure", "absence of pain"]], ["Desire", ["getting what you want", "felt or not"]], ["Objective list", ["knowledge", "friendship"]]] });
+  fig(2, "Caring and worth", "A hybrid view asks for both conditions at once.", {
+    type: "quad", cols: ["Worthwhile", "Not worthwhile"], rows: ["Cared about", "Not cared about"], cells: [[["flourishing"], ["contented waste"]], [["drudgery"], ["empty"]]] });
+
+  lesson("critical-26");
+  fig(0, "Sorting desires", "The test for the last group is that no amount would be enough.", {
+    type: "lanes", cols: [["Necessary", ["food", "shelter"]], ["Natural only", ["fine dining", "variety"]], ["Neither", ["statues", "endless fame"]]] });
+  fig(2, "Was it chosen or adapted?", "No single answer decides. The questions are best asked with the person concerned.", {
+    type: "flow", steps: [["Known?", "what else is possible"], ["Tried?", "a real chance"], ["Endorsed?", "on learning its origin"], ["Sayable?", "without penalty"]] });
+
+  lesson("critical-27");
+  fig(1, "Rest or distraction?", "The same activity can be either. The difference lies in how it is entered and left.", {
+    type: "lanes", cols: [["Rest", ["chosen", "can be finished", "restores"]], ["Distraction", ["drifted into", "hard to stop", "avoids something"]]] });
+  fig(3, "A yearly review", "The account of a good life is treated as an argument that can change.", {
+    type: "flow", steps: [["State", "what makes life go well"], ["Compare", "where best hours go"], ["Question", "what is merely inherited?"], ["Revise", "after a year"]] });
+
   window.PHILOSOPHY_FIGURES = all;
 })();

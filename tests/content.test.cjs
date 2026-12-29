@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 global.window = {};
-for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "rewrites", "editorial", "experiments", "study"]) {
+for (const file of ["lessons", "advanced-lessons", "learning-tools", "curriculum", "revisions", "rewrites", "editorial", "applied-courses", "experiments", "study"]) {
   require("../" + file + ".js");
 }
 
@@ -259,12 +259,12 @@ test("companion-library links are optional parallel study, separate from chapter
   assert.equal(linked.reduce((n, c) => n + c.parallelStudy.length, 0), 5);
 });
 
-test("critical thinking is an additional development volume with twelve core chapters and a three-chapter logic workshop", () => {
+test("critical thinking is an additional development volume with a core sequence, a logic workshop and four applied courses", () => {
   const critical = books.find(b => b.id === "critical-thinking");
   assert.equal(critical.development, true);
   const ids = critical.parts.flatMap(p => p.chapters);
-  assert.deepEqual(ids, Array.from({length: 15}, (_, i) => "critical-" + String(i + 1).padStart(2, "0")));
-  const selected = ids.map(id => chapters.find(c => c.id === id));
+  assert.deepEqual(ids, Array.from({length: 27}, (_, i) => "critical-" + String(i + 1).padStart(2, "0")));
+  const selected = ids.slice(0, 15).map(id => chapters.find(c => c.id === id));
   assert.deepEqual(selected.map(c => c.checks.length), [16, ...Array(11).fill(12), 8, 8, 8]);
   for (const c of selected) {
     assert.ok(c.primaryReading.citation && c.primaryReading.url && c.readingAnalysis, c.id);
@@ -272,7 +272,7 @@ test("critical thinking is an additional development volume with twelve core cha
     assert.ok(c.checks.some(q => q.cumulative), c.id);
   }
   // The core sequence and the workshop are each linked chapter to chapter.
-  for (const [route, prefix] of [[ids.slice(0, 12), "Next chapter:"], [ids.slice(12), "Next:"]]) {
+  for (const [route, prefix] of [[ids.slice(0, 12), "Next chapter:"], [ids.slice(12, 15), "Next:"], ...[15, 18, 21, 24].map(n => [ids.slice(n, n + 3), "Next chapter:"])]) {
     for (const [i, id] of route.slice(0, -1).entries()) {
       assert.ok(chapters.find(c => c.id === id).navigation.some(([label, url]) => label.startsWith(prefix) && url.endsWith("#" + route[i + 1])), id);
     }

@@ -1,5 +1,13 @@
 # Scholarly editorial register · 2026.12-editorial-1
 
+## December 29 · Volume VIII applied courses (critical-16 to critical-27)
+
+Added four courses of three chapters each: practical decision making, AI and critical thinking, consumer critical thinking, and critical thinking and the good life. Chapters are in `applied-courses.js` (about 1,000–1,400 prose words and eight questions each), with two static figures per chapter and contextual glossary entries. Drafted with AI assistance.
+
+Evidence (automated only): structural tests and the figure, textbook, reader and interactive browser checks pass.
+
+Gaps: no editorial read-through, independent scholarly review or learner testing. Citations were written from model knowledge and have not been checked against the source texts; the main reading links were checked for the right work, not every reference link. Chapters are below the 1,500-word foundational range. PDF and EPUB editions are not built for this volume.
+
 ## December 11 · Scholarly readability pass (targeted; not a full reconstruction)
 
 **Status: internally revised on a dedicated branch; data-layer invariants checked; browser and edition verification pending.** Intended audience: returning readers with philosophy training who want to recover familiar concepts and learn unfamiliar topics. This pass improves explanations rather than lowering the academic level.
