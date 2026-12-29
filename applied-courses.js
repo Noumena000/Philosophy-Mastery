@@ -453,7 +453,7 @@
         `Kant described enlightenment as emergence from a self-incurred immaturity, the unwillingness to use one's understanding without the guidance of another, and he listed the comfort of having a book or an adviser to think in one's place. He was not forbidding reliance on experts. His target was the abdication of responsibility for one's judgment. The temptation he described now has a remarkably convenient instrument.`,
         `The answer is neither to refuse the instrument nor to give up the judgment. Use a system for what it does well. Keep for yourself the questions of what is worth doing, what you are prepared to assert and what you owe to the people affected. Those are not questions a prediction can close.`]]
     ],
-    reading: ["Immanuel Kant, \"An Answer to the Question: What Is Enlightenment?\" (1784).", "https://en.wikisource.org/wiki/What_is_Enlightenment%3F",
+    reading: ["Immanuel Kant, \"An Answer to the Question: What Is Enlightenment?\" (1784).", "https://sourcebooks.web.fordham.edu/mod/kant-whatis.asp",
       "Distinguish what Kant calls immaturity from ordinary reliance on another's expertise. Which uses of an automated assistant would fall on each side, and why?"],
     refs: [["Kleinberg, Mullainathan and Raghavan, Inherent Trade-Offs in the Fair Determination of Risk Scores (2016)", "https://arxiv.org/abs/1609.05807"],
       sep("Ethics of artificial intelligence and robotics", "ethics-ai"), sep("Computing and moral responsibility", "computing-responsibility")],
@@ -937,7 +937,7 @@
         `This volume began with Socrates and the discovery that one may not know what one supposes oneself to know. The courses since have applied that discovery to probabilities, machines, sellers and finally one's own wants. The tools differ. The underlying disposition is the same: to hold one's judgments so that reasons can reach them.`,
         `Reasoning will not by itself make a life good. It needs courage to act, affection to give it something to care about and a measure of luck. A person can be clever and miserable, or clever and cruel. What critical thought can contribute is modest and real: it can help us avoid being led where we would not choose to go, and help us notice, while there is still time, what is worth going toward.`]]
     ],
-    reading: ["Seneca, On the Shortness of Life, chapters 1–3.", "https://en.wikisource.org/wiki/On_the_shortness_of_life",
+    reading: ["Seneca, On the Shortness of Life, chapters 1–3.", "https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart/text/on-the-shortness-of-life",
       "Seneca claims that life is long enough if well used. What would he count as using it well, and who might lack the freedom his advice presupposes?"],
     refs: [["John Stuart Mill, Autobiography, chapter 5 (primary)", "https://www.gutenberg.org/ebooks/10378"], sep("Aristotle's ethics", "aristotle-ethics"), sep("The meaning of life", "life-meaning"), sep("Iris Murdoch", "murdoch")],
     summary: ["Compare professed values with the use of discretionary time, while recognizing that discretion is unequal.",

@@ -6,7 +6,7 @@ Added four courses of three chapters each: practical decision making, AI and cri
 
 Evidence (automated only): structural tests and the figure, textbook, reader and interactive browser checks pass.
 
-Gaps: no editorial read-through, independent scholarly review or learner testing. Citations and reading links were written from model knowledge and have not been checked against the sources. Chapters are below the 1,500-word foundational range. PDF and EPUB editions are not built for this volume.
+Gaps: no editorial read-through, independent scholarly review or learner testing. Citations were written from model knowledge and have not been checked against the source texts; the main reading links were checked for the right work, not every reference link. Chapters are below the 1,500-word foundational range. PDF and EPUB editions are not built for this volume.
 
 ## December 11 · Scholarly readability pass (targeted; not a full reconstruction)
 
